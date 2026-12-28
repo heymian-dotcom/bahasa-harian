@@ -64,6 +64,16 @@
 - 新詞不可硬塞進對話，答話要接得上問題：問「Kamu bisa membawa semua itu sendiri?」誤「Tidak mudah.」→ 正「Bisa, tetapi tidak mudah.」；寧可把新詞放進練習，也不要寫「Apakah dia mau menerima wawancara?」這種直譯。
 - 題目不要照抄同課的例句（只換人名也算）；微新聞的干擾項要是合情理但和新聞不符的：誤 memasaknya（煮個袋）→ 正 mengirimnya（寄走個袋）。
 
+## L3（B1 新聞閱讀）補充
+
+- 檔案放 `content/L3/`。**每課都有 `journalistTask`（kind `read`）**，這是該課主角：`lines` 6–8 句，連起來是一篇有標題感、有開頭結尾的完整報道（導語 → 細節 → 引述 → 背景或後續），每句 8–18 個詞，至少一句引述、一句被動句。
+- 讀後題 3–4 條（`journalistTask.exercises`）：考內容理解、人物關係、原因、數字或「誰說的」，不可不讀文章就答到；選項全部要在文意上合情理。fill 帶 `options` 為主，可有一條 translate 考文中的關鍵句。
+- 為保持一課約 15 分鐘，主練習只要 8–9 條：minimalPair ×1 → dictation ×1–2 → fill ×2（一條考本課語法、一條考詞形）→ order ×1–2 → translate ×2 → speak ×1。
+- 例句和對話用書面或專業口語（編輯部、採訪、記者會）；對話 5–6 句。
+- 新聞語言要像真的報道，但全部虛構：不用真實政治人物、公司、案件、統計或仍在發生的事件；可用真實城市名，`brief` 註明是虛構報道。涉及罪案、宗教、示威、災難時，用字中立克制，未定罪用 diduga。
+- 重用 L2 的詞綴和句式；見到長詞，`trap` 或 `explain` 指出詞根。
+- 由這級起 `yue` 仍是自然粵語口語，但要準確對應新聞語氣（據稱、透露、證實不可混用）。
+
 ## 常見問題（審校後補充）
 
 - 介紹存在的東西用 Ada，不要用 Itu sebuah…／Itu seekor…：誤「Itu sebuah kursi.」→ 正「Ada sebuah kursi.」；說「那是…」就不加量詞：「Itu anjing saya.」

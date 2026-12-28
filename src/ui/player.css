@@ -59,7 +59,7 @@
 .dialogue-tools { display: flex; flex-wrap: wrap; gap: 10px; }
 .dialogue-tools .button { min-height: 44px; padding: 6px 16px; }
 .speaker { color: var(--muted); font-size: 1rem; }
-.lines .is-current .indo-text { color: var(--accent); }
+.is-current .indo-text { color: var(--accent); }
 
 .ratings {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;

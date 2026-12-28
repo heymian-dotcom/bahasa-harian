@@ -2,7 +2,8 @@
   "levels": [
     {"id": "L0", "title": "發音"},
     {"id": "L1", "title": "A1 入門"},
-    {"id": "L2", "title": "A2 詞綴系統"}
+    {"id": "L2", "title": "A2 詞綴系統"},
+    {"id": "L3", "title": "B1 新聞閱讀"}
   ],
   "units": [
     {
@@ -1534,6 +1535,658 @@
             {"text": "sampaikan", "yue": "傳達（詞根＋-kan）"}
           ],
           "contrasts": [["r", "l"], ["h", ""], ["p", "b"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-01",
+      "level": "L3",
+      "title": "一段新聞怎樣砌",
+      "lessons": [
+        {
+          "id": "L3-01-1",
+          "title": "導語：何時何地發生何事",
+          "grammar": "telah 和 hingga：正式的「已」和「直到」",
+          "focus": "telah",
+          "words": [
+            {"text": "telah", "pron": "têlah", "yue": "已經（正式）"},
+            {"text": "hingga", "yue": "直到、多達"},
+            {"text": "peristiwa", "pron": "pêristiwa", "yue": "事件"},
+            {"text": "wilayah", "yue": "地區"},
+            {"text": "setempat", "pron": "sêtêmpat", "yue": "當地"},
+            {"text": "menimpa", "pron": "mênimpa", "yue": "（災難）降臨、擊中"},
+            {"text": "terletak", "pron": "têrlêtak", "yue": "位於"},
+            {"text": "dini hari", "yue": "凌晨"}
+          ],
+          "contrasts": [["t", "d"], ["h", ""], ["p", "t"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-01-2",
+          "title": "人物同機構",
+          "grammar": "yaitu／yakni：即是；同位語",
+          "focus": "yaitu",
+          "words": [
+            {"text": "yaitu", "yue": "即係"},
+            {"text": "yakni", "yue": "即係（書面）"},
+            {"text": "kepala", "pron": "kêpala", "yue": "頭；主管"},
+            {"text": "dinas", "yue": "（政府）部門"},
+            {"text": "badan", "yue": "機構；身體"},
+            {"text": "lembaga", "pron": "lêmbaga", "yue": "機構、組織"},
+            {"text": "salah satu", "yue": "其中一個"},
+            {"text": "bernama", "pron": "bêrnama", "yue": "名叫"}
+          ],
+          "contrasts": [["p", "b"], ["k", "g"], ["l", "n"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-01-3",
+          "title": "消息邊度嚟",
+          "grammar": "引述的分寸：mengungkapkan、menegaskan、membenarkan",
+          "focus": "source-verbs",
+          "words": [
+            {"text": "keterangan", "pron": "kêtêrangan", "yue": "說明、口供"},
+            {"text": "membenarkan", "pron": "mêmbênarkan", "yue": "證實"},
+            {"text": "menegaskan", "pron": "mênêgaskan", "yue": "強調"},
+            {"text": "mengungkapkan", "pron": "mêngungkapkan", "yue": "透露"},
+            {"text": "memperkirakan", "pron": "mêmpêrkirakan", "yue": "估計"},
+            {"text": "menurutnya", "pron": "mênurutnya", "yue": "佢認為、據佢講"},
+            {"text": "sementara itu", "pron": "sêmêntara itu", "yue": "與此同時"},
+            {"text": "demikian", "pron": "dêmikian", "yue": "如此、就係咁"}
+          ],
+          "contrasts": [["n", "ng"], ["m", "n"], ["r", "l"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-02",
+      "level": "L3",
+      "title": "正式文章的連接",
+      "lessons": [
+        {
+          "id": "L3-02-1",
+          "title": "介詞",
+          "grammar": "pada、dalam、terhadap、atas、bagi、antara",
+          "focus": "formal-prep",
+          "words": [
+            {"text": "pada", "yue": "喺（時間、抽象）"},
+            {"text": "dalam", "yue": "喺…入面、…之內"},
+            {"text": "terhadap", "pron": "têrhadap", "yue": "對於"},
+            {"text": "atas", "yue": "對、因為；上面"},
+            {"text": "bagi", "yue": "對…嚟講、畀"},
+            {"text": "antara", "yue": "之間"},
+            {"text": "hubungan", "yue": "關係"},
+            {"text": "kebijakan", "pron": "kêbijakan", "yue": "政策"}
+          ],
+          "contrasts": [["t", "d"], ["p", "b"], ["k", "g"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-02-2",
+          "title": "不但、而且",
+          "grammar": "成對連接詞：tidak hanya … tetapi juga；baik … maupun；bukan … melainkan",
+          "focus": "paired-conj",
+          "words": [
+            {"text": "hanya", "yue": "只係"},
+            {"text": "maupun", "yue": "同埋、以及"},
+            {"text": "melainkan", "pron": "mêlainkan", "yue": "而係"},
+            {"text": "serta", "pron": "sêrta", "yue": "以及"},
+            {"text": "selain", "pron": "sêlain", "yue": "除咗"},
+            {"text": "bahkan", "yue": "甚至"},
+            {"text": "kelompok", "pron": "kêlompok", "yue": "組、集團"},
+            {"text": "umum", "yue": "一般、公眾"}
+          ],
+          "contrasts": [["m", "n"], ["r", "l"], ["n", "l"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-02-3",
+          "title": "原因同後果",
+          "grammar": "sebab、oleh sebab itu、dengan demikian",
+          "focus": "cause-effect",
+          "words": [
+            {"text": "sebab", "pron": "sêbab", "yue": "因為；原因"},
+            {"text": "oleh sebab itu", "pron": "oléh sêbab itu", "yue": "因此"},
+            {"text": "dengan demikian", "pron": "dêngan dêmikian", "yue": "噉樣一來"},
+            {"text": "sebaliknya", "pron": "sêbaliknya", "yue": "相反"},
+            {"text": "dampak", "yue": "影響、衝擊"},
+            {"text": "faktor", "yue": "因素"},
+            {"text": "menyebabkan", "pron": "mênyêbabkan", "yue": "導致"},
+            {"text": "mencegah", "pron": "mêncêgah", "yue": "防止"}
+          ],
+          "contrasts": [["c", "j"], ["k", ""], ["t", "k"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-03",
+      "level": "L3",
+      "title": "政治版",
+      "lessons": [
+        {
+          "id": "L3-03-1",
+          "title": "選舉同國會",
+          "grammar": "-nya 把動詞變名詞：naiknya、terpilihnya",
+          "focus": "nya-nominal",
+          "words": [
+            {"text": "parlemen", "pron": "parlêmén", "yue": "國會"},
+            {"text": "undang-undang", "yue": "法例"},
+            {"text": "rancangan", "yue": "草案、設計"},
+            {"text": "kampanye", "pron": "kampanyê", "yue": "競選、宣傳運動"},
+            {"text": "kandidat", "yue": "候選人"},
+            {"text": "suara", "yue": "聲音；選票"},
+            {"text": "terpilih", "pron": "têrpilih", "yue": "當選"},
+            {"text": "jabatan", "yue": "職位"}
+          ],
+          "contrasts": [["p", "b"], ["n", "ng"], ["t", "d"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-03-2",
+          "title": "示威",
+          "grammar": "agar 和 demi：目的",
+          "focus": "agar-demi",
+          "words": [
+            {"text": "agar", "yue": "以便、希望"},
+            {"text": "demi", "pron": "dêmi", "yue": "為咗（崇高目標）"},
+            {"text": "demonstrasi", "pron": "démonstrasi", "yue": "示威"},
+            {"text": "menuntut", "pron": "mênuntut", "yue": "要求（強烈）"},
+            {"text": "massa", "yue": "群眾"},
+            {"text": "hak", "yue": "權利"},
+            {"text": "damai", "yue": "和平"},
+            {"text": "kritik", "yue": "批評"}
+          ],
+          "contrasts": [["k", "g"], ["m", "n"], ["t", "d"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-03-3",
+          "title": "公帑去咗邊",
+          "grammar": "大數目：juta、miliar、triliun",
+          "focus": "big-numbers",
+          "words": [
+            {"text": "miliar", "yue": "十億"},
+            {"text": "triliun", "yue": "萬億"},
+            {"text": "korupsi", "yue": "貪污"},
+            {"text": "pejabat", "pron": "pêjabat", "yue": "官員"},
+            {"text": "dana", "yue": "資金"},
+            {"text": "anggaran", "yue": "預算"},
+            {"text": "memeriksa", "pron": "mêmêriksa", "yue": "檢查、盤問"},
+            {"text": "terlibat", "pron": "têrlibat", "yue": "牽涉在內"}
+          ],
+          "contrasts": [["p", "b"], ["r", "l"], ["t", "k"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-04",
+      "level": "L3",
+      "title": "經濟版",
+      "lessons": [
+        {
+          "id": "L3-04-1",
+          "title": "通脹同貿易",
+          "grammar": "比較數據：mencapai、dibandingkan dengan",
+          "focus": "compare-data",
+          "words": [
+            {"text": "inflasi", "yue": "通脹"},
+            {"text": "pertumbuhan", "pron": "pêrtumbuhan", "yue": "增長"},
+            {"text": "ekspor", "pron": "ékspor", "yue": "出口"},
+            {"text": "impor", "yue": "入口"},
+            {"text": "pajak", "yue": "稅"},
+            {"text": "nilai", "yue": "價值、數值"},
+            {"text": "mencapai", "pron": "mêncapai", "yue": "達到"},
+            {"text": "dibandingkan", "yue": "相比"}
+          ],
+          "contrasts": [["p", "b"], ["j", "c"], ["n", "ng"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-04-2",
+          "title": "搵工",
+          "grammar": "memper-：令…更加",
+          "focus": "memper-verb",
+          "words": [
+            {"text": "pengangguran", "pron": "pêngangguran", "yue": "失業"},
+            {"text": "upah", "yue": "工資"},
+            {"text": "karyawan", "yue": "僱員"},
+            {"text": "kontrak", "yue": "合約"},
+            {"text": "lowongan", "yue": "職位空缺"},
+            {"text": "melamar", "pron": "mêlamar", "yue": "應徵；求婚"},
+            {"text": "tenaga kerja", "pron": "tênaga kêrja", "yue": "勞動力"},
+            {"text": "lapangan kerja", "pron": "lapangan kêrja", "yue": "就業機會"}
+          ],
+          "forms": [
+            {"text": "memperluas", "pron": "mêmpêrluas", "yue": "擴大"},
+            {"text": "memperpanjang", "pron": "mêmpêrpanjang", "yue": "延長"},
+            {"text": "mempermudah", "pron": "mêmpêrmudah", "yue": "令…更容易"}
+          ],
+          "contrasts": [["r", "l"], ["k", "g"], ["p", "b"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-04-3",
+          "title": "做生意",
+          "grammar": "se-…-nya：盡量",
+          "focus": "se-nya",
+          "words": [
+            {"text": "konsumen", "pron": "konsumén", "yue": "消費者"},
+            {"text": "produk", "yue": "產品"},
+            {"text": "merek", "pron": "mérêk", "yue": "品牌"},
+            {"text": "perdagangan", "pron": "pêrdagangan", "yue": "貿易"},
+            {"text": "usaha", "yue": "生意；努力"},
+            {"text": "modal", "yue": "資金、本錢"},
+            {"text": "keuntungan", "pron": "kêuntungan", "yue": "利潤、好處"},
+            {"text": "kerugian", "pron": "kêrugian", "yue": "損失"}
+          ],
+          "forms": [
+            {"text": "secepatnya", "pron": "sêcêpatnya", "yue": "盡快"},
+            {"text": "sebanyak-banyaknya", "pron": "sêbanyak-banyaknya", "yue": "盡量多"}
+          ],
+          "contrasts": [["r", "l"], ["n", "l"], ["k", "g"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-05",
+      "level": "L3",
+      "title": "社會版",
+      "lessons": [
+        {
+          "id": "L3-05-1",
+          "title": "貧富",
+          "grammar": "重疊詞：眾多、各式各樣",
+          "focus": "redup",
+          "words": [
+            {"text": "berbagai", "pron": "bêrbagai", "yue": "各種"},
+            {"text": "kemiskinan", "pron": "kêmiskinan", "yue": "貧窮"},
+            {"text": "miskin", "yue": "窮"},
+            {"text": "kaya", "yue": "有錢"},
+            {"text": "sosial", "yue": "社會嘅"},
+            {"text": "kesenjangan", "pron": "kêsênjangan", "yue": "差距"},
+            {"text": "layak", "yue": "合理、像樣"},
+            {"text": "kebutuhan", "pron": "kêbutuhan", "yue": "需要"}
+          ],
+          "contrasts": [["k", "g"], ["n", "ng"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-05-2",
+          "title": "讀書同考試",
+          "grammar": "ber-＋名詞：具有",
+          "focus": "ber-have",
+          "words": [
+            {"text": "siswa", "yue": "（中小學）學生"},
+            {"text": "kurikulum", "yue": "課程"},
+            {"text": "ujian", "yue": "考試"},
+            {"text": "beasiswa", "pron": "béasiswa", "yue": "獎學金"},
+            {"text": "lulus", "yue": "畢業、合格"},
+            {"text": "universitas", "pron": "univêrsitas", "yue": "大學"},
+            {"text": "kualitas", "yue": "質素"},
+            {"text": "meraih", "pron": "mêraih", "yue": "取得"}
+          ],
+          "forms": [
+            {"text": "berusia", "pron": "bêrusia", "yue": "年齡係"},
+            {"text": "berkualitas", "pron": "bêrkualitas", "yue": "有質素"},
+            {"text": "berpengalaman", "pron": "bêrpêngalaman", "yue": "有經驗"}
+          ],
+          "contrasts": [["l", "r"], ["t", "d"], ["h", ""]],
+          "task": "read"
+        },
+        {
+          "id": "L3-05-3",
+          "title": "信仰同節慶",
+          "grammar": "語氣助詞 -lah、-kah、pun",
+          "focus": "particles",
+          "words": [
+            {"text": "agama", "yue": "宗教"},
+            {"text": "umat", "yue": "信眾"},
+            {"text": "masjid", "yue": "清真寺"},
+            {"text": "gereja", "pron": "gêréja", "yue": "教堂"},
+            {"text": "perayaan", "pron": "pêrayaan", "yue": "慶祝活動"},
+            {"text": "tradisi", "yue": "傳統"},
+            {"text": "budaya", "yue": "文化"},
+            {"text": "menghormati", "pron": "mênghormati", "yue": "尊重"}
+          ],
+          "forms": [
+            {"text": "bacalah", "yue": "請讀"},
+            {"text": "benarkah", "pron": "bênarkah", "yue": "係咪真"},
+            {"text": "pun", "yue": "都、連"}
+          ],
+          "contrasts": [["m", "n"], ["r", "l"], ["h", ""]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-06",
+      "level": "L3",
+      "title": "法治與罪案",
+      "lessons": [
+        {
+          "id": "L3-06-1",
+          "title": "案發現場",
+          "grammar": "結果句：ditemukan tewas",
+          "focus": "found-result",
+          "words": [
+            {"text": "pelaku", "pron": "pêlaku", "yue": "犯案者"},
+            {"text": "pencurian", "pron": "pêncurian", "yue": "盜竊"},
+            {"text": "pembunuhan", "pron": "pêmbunuhan", "yue": "謀殺"},
+            {"text": "menyelidiki", "pron": "mênyêlidiki", "yue": "調查"},
+            {"text": "menemukan", "pron": "mênêmukan", "yue": "搵到、發現"},
+            {"text": "tewas", "pron": "téwas", "yue": "死亡（意外、罪案）"},
+            {"text": "senjata", "pron": "sênjata", "yue": "武器"},
+            {"text": "motif", "yue": "動機"}
+          ],
+          "forms": [
+            {"text": "temukan", "pron": "têmukan", "yue": "搵到（詞根＋-kan）"},
+            {"text": "meninggal", "pron": "mêninggal", "yue": "過身"}
+          ],
+          "contrasts": [["p", "b"], ["c", "j"], ["t", "k"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-06-2",
+          "title": "法庭",
+          "grammar": "-i 被動：dijatuhi、didakwa",
+          "focus": "court-passive",
+          "words": [
+            {"text": "hakim", "yue": "法官"},
+            {"text": "jaksa", "yue": "檢察官"},
+            {"text": "terdakwa", "pron": "têrdakwa", "yue": "被告"},
+            {"text": "sidang", "yue": "聆訊"},
+            {"text": "hukuman", "yue": "刑罰"},
+            {"text": "penjara", "pron": "pênjara", "yue": "監獄"},
+            {"text": "denda", "pron": "dênda", "yue": "罰款"},
+            {"text": "putusan", "yue": "判決"}
+          ],
+          "forms": [
+            {"text": "jatuhi", "yue": "判處（詞根＋-i）"},
+            {"text": "dakwa", "yue": "起訴（詞根）"}
+          ],
+          "contrasts": [["k", "g"], ["d", "t"], ["m", "n"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-06-3",
+          "title": "假新聞同騙案",
+          "grammar": "建議：sebaiknya、jangan sampai",
+          "focus": "sebaiknya",
+          "words": [
+            {"text": "sebaiknya", "pron": "sêbaiknya", "yue": "最好"},
+            {"text": "penipuan", "pron": "pênipuan", "yue": "詐騙"},
+            {"text": "hoaks", "yue": "假消息"},
+            {"text": "media sosial", "pron": "média sosial", "yue": "社交媒體"},
+            {"text": "akun", "yue": "帳戶"},
+            {"text": "menyebarkan", "pron": "mênyêbarkan", "yue": "散播"},
+            {"text": "pribadi", "yue": "私人、個人"},
+            {"text": "keliru", "pron": "kêliru", "yue": "錯、搞錯"}
+          ],
+          "contrasts": [["r", "l"], ["p", "b"], ["k", "g"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-07",
+      "level": "L3",
+      "title": "災害與環境",
+      "lessons": [
+        {
+          "id": "L3-07-1",
+          "title": "救災",
+          "grammar": "sebanyak：數量句",
+          "focus": "sebanyak",
+          "words": [
+            {"text": "sebanyak", "pron": "sêbanyak", "yue": "多達、共"},
+            {"text": "letusan", "pron": "lêtusan", "yue": "爆發"},
+            {"text": "pengungsi", "pron": "pêngungsi", "yue": "難民、災民"},
+            {"text": "mengevakuasi", "pron": "mêngévakuasi", "yue": "撤離（人）"},
+            {"text": "luka", "yue": "傷、受傷"},
+            {"text": "tim", "yue": "隊伍"},
+            {"text": "penyelamatan", "pron": "pênyêlamatan", "yue": "拯救"},
+            {"text": "posko", "yue": "救災站"}
+          ],
+          "forms": [
+            {"text": "ringan", "yue": "輕"},
+            {"text": "berat", "pron": "bêrat", "yue": "重"}
+          ],
+          "contrasts": [["p", "b"], ["n", "ng"], ["t", "k"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-07-2",
+          "title": "氣候",
+          "grammar": "apabila／bila：正式的「如果」",
+          "focus": "apabila",
+          "words": [
+            {"text": "apabila", "yue": "如果（正式）"},
+            {"text": "iklim", "yue": "氣候"},
+            {"text": "pemanasan global", "pron": "pêmanasan global", "yue": "全球暖化"},
+            {"text": "energi", "pron": "énérgi", "yue": "能源"},
+            {"text": "listrik", "yue": "電"},
+            {"text": "kekeringan", "pron": "kêkêringan", "yue": "旱災"},
+            {"text": "melindungi", "pron": "mêlindungi", "yue": "保護"},
+            {"text": "berkelanjutan", "pron": "bêrkêlanjutan", "yue": "可持續"}
+          ],
+          "contrasts": [["l", "r"], ["n", "ng"], ["k", "g"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-07-3",
+          "title": "海洋同動物",
+          "grammar": "semakin … semakin …：愈…愈…",
+          "focus": "semakin-double",
+          "words": [
+            {"text": "satwa", "yue": "野生動物"},
+            {"text": "punah", "yue": "絕種"},
+            {"text": "habitat", "yue": "棲息地"},
+            {"text": "perburuan", "pron": "pêrburuan", "yue": "狩獵"},
+            {"text": "plastik", "yue": "塑膠"},
+            {"text": "mengurangi", "pron": "mêngurangi", "yue": "減少"},
+            {"text": "daur ulang", "yue": "回收再造"},
+            {"text": "ancaman", "yue": "威脅"}
+          ],
+          "forms": [
+            {"text": "kotor", "yue": "污糟"}
+          ],
+          "contrasts": [["r", "l"], ["h", ""], ["n", "ng"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-08",
+      "level": "L3",
+      "title": "健康與科學",
+      "lessons": [
+        {
+          "id": "L3-08-1",
+          "title": "疫情",
+          "grammar": "disebabkan oleh：解釋成因",
+          "focus": "disebabkan",
+          "words": [
+            {"text": "wabah", "yue": "疫情"},
+            {"text": "virus", "yue": "病毒"},
+            {"text": "gejala", "pron": "gêjala", "yue": "症狀"},
+            {"text": "menular", "pron": "mênular", "yue": "傳染"},
+            {"text": "vaksin", "yue": "疫苗"},
+            {"text": "penyakit", "pron": "pênyakit", "yue": "疾病"},
+            {"text": "pencegahan", "pron": "pêncêgahan", "yue": "預防"},
+            {"text": "menderita", "pron": "mêndêrita", "yue": "患有、受苦"}
+          ],
+          "contrasts": [["p", "b"], ["k", ""], ["r", "l"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-08-2",
+          "title": "研究發現",
+          "grammar": "可能程度：mungkin、kemungkinan、pasti",
+          "focus": "certainty",
+          "words": [
+            {"text": "mungkin", "yue": "可能"},
+            {"text": "pasti", "yue": "一定、肯定"},
+            {"text": "kemungkinan", "pron": "kêmungkinan", "yue": "可能性"},
+            {"text": "penelitian", "pron": "pênêlitian", "yue": "研究"},
+            {"text": "peneliti", "pron": "pênêliti", "yue": "研究員"},
+            {"text": "hasil", "yue": "結果"},
+            {"text": "teknologi", "pron": "téknologi", "yue": "科技"},
+            {"text": "membuktikan", "pron": "mêmbuktikan", "yue": "證明"}
+          ],
+          "contrasts": [["n", "l"], ["p", "b"], ["k", "g"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-08-3",
+          "title": "身心健康",
+          "grammar": "lebih baik … daripada …：寧願、不如",
+          "focus": "lebih-baik",
+          "words": [
+            {"text": "mental", "pron": "méntal", "yue": "心理"},
+            {"text": "stres", "pron": "strés", "yue": "壓力"},
+            {"text": "gaya hidup", "yue": "生活方式"},
+            {"text": "olahraga", "yue": "運動"},
+            {"text": "tubuh", "yue": "身體"},
+            {"text": "kebiasaan", "pron": "kêbiasaan", "yue": "習慣"},
+            {"text": "seimbang", "pron": "sêimbang", "yue": "平衡"},
+            {"text": "merawat", "pron": "mêrawat", "yue": "照顧"}
+          ],
+          "contrasts": [["r", "l"], ["b", "p"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-09",
+      "level": "L3",
+      "title": "國際與文化",
+      "lessons": [
+        {
+          "id": "L3-09-1",
+          "title": "外交",
+          "grammar": "kedua、keduanya：集合數",
+          "focus": "kedua",
+          "words": [
+            {"text": "internasional", "pron": "intêrnasional", "yue": "國際"},
+            {"text": "duta besar", "pron": "duta bêsar", "yue": "大使"},
+            {"text": "kerja sama", "pron": "kêrja sama", "yue": "合作"},
+            {"text": "kunjungan", "yue": "訪問、探訪"},
+            {"text": "perbatasan", "pron": "pêrbatasan", "yue": "邊境"},
+            {"text": "konflik", "yue": "衝突"},
+            {"text": "perdamaian", "pron": "pêrdamaian", "yue": "和平"},
+            {"text": "sepakat", "pron": "sêpakat", "yue": "達成共識"}
+          ],
+          "forms": [
+            {"text": "kedua", "pron": "kêdua", "yue": "第二；（前置）兩個都"},
+            {"text": "ketiga", "pron": "kêtiga", "yue": "第三；三個都"},
+            {"text": "pertama", "pron": "pêrtama", "yue": "第一"}
+          ],
+          "contrasts": [["t", "d"], ["p", "b"], ["k", ""]],
+          "task": "read"
+        },
+        {
+          "id": "L3-09-2",
+          "title": "離鄉別井",
+          "grammar": "tempat：…的地方（關係句）",
+          "focus": "tempat",
+          "words": [
+            {"text": "tempat", "pron": "têmpat", "yue": "地方"},
+            {"text": "lahir", "yue": "出世"},
+            {"text": "migran", "yue": "移工、移民"},
+            {"text": "imigrasi", "yue": "入境事務"},
+            {"text": "paspor", "yue": "護照"},
+            {"text": "izin", "yue": "許可"},
+            {"text": "merantau", "pron": "mêrantau", "yue": "離鄉謀生"},
+            {"text": "kampung halaman", "yue": "家鄉"}
+          ],
+          "contrasts": [["n", "ng"], ["r", "l"], ["m", "n"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-09-3",
+          "title": "電影同藝術",
+          "grammar": "sebagai：作為",
+          "focus": "sebagai",
+          "words": [
+            {"text": "sebagai", "pron": "sêbagai", "yue": "作為"},
+            {"text": "seni", "pron": "sêni", "yue": "藝術"},
+            {"text": "film", "yue": "電影"},
+            {"text": "sutradara", "yue": "導演"},
+            {"text": "penyanyi", "pron": "pênyanyi", "yue": "歌手"},
+            {"text": "karya", "yue": "作品"},
+            {"text": "pameran", "pron": "paméran", "yue": "展覽"},
+            {"text": "penghargaan", "pron": "pênghargaan", "yue": "獎項、讚賞"}
+          ],
+          "forms": [
+            {"text": "kenal", "pron": "kênal", "yue": "認識（詞根）"}
+          ],
+          "contrasts": [["m", "n"], ["ny", "n"], ["k", "g"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L3-10",
+      "level": "L3",
+      "title": "讀完整報道",
+      "lessons": [
+        {
+          "id": "L3-10-1",
+          "title": "事實定意見",
+          "grammar": "seharusnya：應該（但未必做到）",
+          "focus": "seharusnya",
+          "words": [
+            {"text": "seharusnya", "pron": "sêharusnya", "yue": "理應"},
+            {"text": "opini", "yue": "意見、評論"},
+            {"text": "editorial", "pron": "éditorial", "yue": "社論"},
+            {"text": "menilai", "pron": "mênilai", "yue": "評價、認為"},
+            {"text": "berpendapat", "pron": "bêrpêndapat", "yue": "認為"},
+            {"text": "objektif", "pron": "objéktif", "yue": "客觀"},
+            {"text": "pendukung", "pron": "pêndukung", "yue": "支持者"},
+            {"text": "penentang", "pron": "pênêntang", "yue": "反對者"}
+          ],
+          "contrasts": [["n", "ng"], ["p", "b"], ["j", "c"]],
+          "task": "read"
+        },
+        {
+          "id": "L3-10-2",
+          "title": "人物專訪",
+          "grammar": "dulu 和 kini：敘事時間",
+          "focus": "narrative-time",
+          "words": [
+            {"text": "dulu", "yue": "以前"},
+            {"text": "kini", "yue": "而家（書面）"},
+            {"text": "tokoh", "yue": "人物、名人"},
+            {"text": "kisah", "yue": "故事"},
+            {"text": "pengalaman", "pron": "pêngalaman", "yue": "經驗"},
+            {"text": "perjuangan", "pron": "pêrjuangan", "yue": "奮鬥"},
+            {"text": "sederhana", "pron": "sêdêrhana", "yue": "簡單、樸素"},
+            {"text": "mewujudkan", "pron": "mêwujudkan", "yue": "實現"}
+          ],
+          "contrasts": [["r", "l"], ["k", "g"], ["h", ""]],
+          "task": "read"
+        },
+        {
+          "id": "L3-10-3",
+          "title": "自己寫摘要",
+          "grammar": "secara＋形容詞：副詞；B1 總複習",
+          "focus": "secara",
+          "words": [
+            {"text": "secara", "pron": "sêcara", "yue": "以…方式"},
+            {"text": "ringkasan", "yue": "摘要"},
+            {"text": "inti", "yue": "核心、重點"},
+            {"text": "menyimpulkan", "pron": "mênyimpulkan", "yue": "總結"},
+            {"text": "paragraf", "yue": "段落"},
+            {"text": "redaksi", "pron": "rédaksi", "yue": "編輯部"},
+            {"text": "edisi", "pron": "édisi", "yue": "版、期"},
+            {"text": "sudut pandang", "yue": "角度"}
+          ],
+          "contrasts": [["r", "l"], ["n", "ng"], ["d", "t"]],
           "task": "read"
         }
       ]

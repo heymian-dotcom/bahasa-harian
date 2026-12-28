@@ -90,11 +90,14 @@ function counts(lesson: Lesson, add: Add) {
     if (!lesson.exercises.some((x) => x.type === type)) add('exercises', `缺少題型 ${type}`)
   }
   const task = lesson.journalistTask
-  if (task?.kind === 'read' && !between(task.lines?.length ?? 0, [3, 5])) {
-    add('journalistTask.lines', '微新聞要 3–5 句')
+  // L0–L2 是微新聞；L3 起以閱讀為主，文章較長。
+  const [min, max] = lesson.id < 'L3' ? [3, 5] : [5, 8]
+  if (task?.kind === 'read' && !between(task.lines?.length ?? 0, [min, max])) {
+    add('journalistTask.lines', `新聞要 ${min}–${max} 句`)
   }
-  if (task && !between(task.exercises.length, [2, 3])) {
-    add('journalistTask.exercises', '記者任務要 2–3 條題目')
+  const most = lesson.id < 'L3' ? 3 : 4
+  if (task && !between(task.exercises.length, [2, most])) {
+    add('journalistTask.exercises', `記者任務要 2–${most} 條題目`)
   }
 }
 
