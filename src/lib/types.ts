@@ -82,9 +82,18 @@ export type Exercise =
 
 export type ExerciseType = Exercise['type']
 
+/** 模擬採訪的一個來回：按 cue 自己開口問，再看示範問法，聽受訪者回答。 */
+export type InterviewTurn = { cue: string; ask: Sentence; reply: Sentence }
+
 export type JournalistTask = {
-  kind: 'ask' | 'read'
+  kind: 'ask' | 'read' | 'interview' | 'write'
   brief: string
+  /** interview：4–6 個來回。 */
+  turns?: InterviewTurn[]
+  /** write：寫稿用的筆記（書面中文）、範文和自我檢查清單。不評分。 */
+  notes?: string[]
+  model?: Sentence[]
+  checklist?: string[]
   /** read：3–5 句原創微新聞。 */
   lines?: Sentence[]
   /** ask：用已學的詞寫採訪問題；read：讀後練習。 */

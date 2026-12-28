@@ -31,16 +31,22 @@ export function weakest(attempts: readonly Attempt[], limit = 3): WeakPoint[] {
 
 export const REVIEW_LIMIT = 40
 const SECONDS_PER_REVIEW = 10
-const LESSON_MINUTES = 11
+export const LESSON_MINUTES = 11
+/** 有寫稿任務的課要多預時間。 */
+export const WRITING_MINUTES = 21
 
 export type TodayPlan = { reviews: number; newLesson: boolean; minutes: number }
 
 /** 約 15 分鐘：先複習，複習量大就當日不學新課。 */
-export function planToday(due: number, hasNextLesson: boolean): TodayPlan {
+export function planToday(
+  due: number,
+  hasNextLesson: boolean,
+  lessonMinutes = LESSON_MINUTES,
+): TodayPlan {
   const reviews = Math.min(due, REVIEW_LIMIT)
   const reviewMinutes = (reviews * SECONDS_PER_REVIEW) / 60
   const newLesson = hasNextLesson && reviews < REVIEW_LIMIT
-  const minutes = Math.ceil(reviewMinutes + (newLesson ? LESSON_MINUTES : 0))
+  const minutes = Math.ceil(reviewMinutes + (newLesson ? lessonMinutes : 0))
   return { reviews, newLesson, minutes }
 }
 

@@ -69,3 +69,25 @@
 .rating { min-height: 60px; padding: 8px; }
 .rating-forgot { background: var(--bad-tint); color: var(--bad); }
 .rating-hard { background: var(--warn-tint); color: var(--warn); }
+
+/* 模擬採訪和寫稿 */
+.interview > li { display: grid; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); }
+.cue { font-size: 1.125rem; font-weight: 600; }
+.turn { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: start; }
+.turn > p { grid-column: 1 / -1; }
+.turn-reply { padding-left: 14px; border-left: 3px solid var(--line); }
+.turn .text-button { justify-self: start; }
+.writing { display: grid; gap: 14px; }
+.writing > label { font-weight: 600; }
+.fact-list { display: grid; gap: 8px; }
+.fact-list li { padding-left: 1.1em; text-indent: -1.1em; }
+.fact-list li::before { content: '・'; }
+.writing textarea {
+  width: 100%; padding: 14px 16px; resize: vertical;
+  font: 400 1.25rem/1.6 var(--indo); color: var(--ink);
+  background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius);
+}
+.writing textarea::placeholder { font: 400 1.0625rem/1.5 var(--ui); color: var(--muted); }
+.writing textarea:focus { outline: none; border-color: var(--accent); }
+.checklist label { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; }
+.checklist input { width: 22px; height: 22px; flex: none; margin: 3px 0 0; accent-color: var(--accent); }

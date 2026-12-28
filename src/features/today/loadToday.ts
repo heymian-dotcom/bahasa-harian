@@ -1,5 +1,5 @@
 import type { AppDb } from '../../data/db.ts'
-import { planToday, type TodayPlan } from '../../lib/progress.ts'
+import { LESSON_MINUTES, planToday, WRITING_MINUTES, type TodayPlan } from '../../lib/progress.ts'
 import { DAY_MS, dayEnd, type StoredCard } from '../../lib/srs.ts'
 import type { Lesson } from '../../lib/types.ts'
 
@@ -23,7 +23,11 @@ export async function loadToday(db: AppDb, lessons: Lesson[], now: number): Prom
   const next = lessons.find((l) => !done.has(l.id))
   const learnedToday = rows.some((r) => (r.completedAt ?? 0) >= end - DAY_MS)
   return {
-    plan: planToday(due.length, next !== undefined && !learnedToday),
+    plan: planToday(
+      due.length,
+      next !== undefined && !learnedToday,
+      next?.journalistTask?.kind === 'write' ? WRITING_MINUTES : LESSON_MINUTES,
+    ),
     due,
     next,
     started: (rows.find((r) => r.id === next?.id)?.step ?? 0) > 0,

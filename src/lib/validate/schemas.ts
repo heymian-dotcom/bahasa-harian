@@ -5,6 +5,7 @@ export const POS = [
   '介詞', '連詞', '助詞', '否定詞', '稱呼', '感歎詞', '短語',
 ]
 
+const TASK_KINDS = ['ask', 'read', 'interview', 'write']
 const any: Check = () => []
 const sentence = obj({ id: str, yue: str }, { audioFile: str })
 
@@ -51,8 +52,14 @@ export const lessonShape = obj(
   {
     forms: arr(form),
     journalistTask: obj(
-      { kind: oneOf('ask', 'read'), brief: str, exercises: arr(exercise, 1) },
-      { lines: arr(sentence, 3) },
+      { kind: oneOf(...TASK_KINDS), brief: str, exercises: arr(exercise, 1) },
+      {
+        lines: arr(sentence, 3),
+        turns: arr(obj({ cue: str, ask: sentence, reply: sentence }), 1),
+        notes: arr(str, 1),
+        model: arr(sentence, 1),
+        checklist: arr(str, 1),
+      },
     ),
     needsReview: arr(obj({ path: str, reason: str })),
   },
@@ -75,7 +82,7 @@ export const syllabusShape = obj({
             words: arr(obj({ text: str, yue: str }, { pron: str }), 1),
             contrasts,
           },
-          { forms: arr(form), task: oneOf('ask', 'read') },
+          { forms: arr(form), task: oneOf(...TASK_KINDS) },
         ),
         1,
       ),

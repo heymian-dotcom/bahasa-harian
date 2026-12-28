@@ -3,7 +3,8 @@
     {"id": "L0", "title": "發音"},
     {"id": "L1", "title": "A1 入門"},
     {"id": "L2", "title": "A2 詞綴系統"},
-    {"id": "L3", "title": "B1 新聞閱讀"}
+    {"id": "L3", "title": "B1 新聞閱讀"},
+    {"id": "L4", "title": "B2 採訪與寫稿"}
   ],
   "units": [
     {
@@ -2277,6 +2278,648 @@
           ],
           "contrasts": [["r", "l"], ["n", "ng"], ["d", "t"]],
           "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L4-01",
+      "level": "L4",
+      "title": "約訪與開場",
+      "lessons": [
+        {
+          "id": "L4-01-1",
+          "title": "開口之前",
+          "grammar": "mohon 和 silakan：客氣的「請」",
+          "focus": "mohon-silakan",
+          "words": [
+            {"text": "silakan", "yue": "請（隨便、請便）"},
+            {"text": "mohon", "yue": "懇請"},
+            {"text": "bersedia", "pron": "bêrsêdia", "yue": "願意"},
+            {"text": "berkenan", "pron": "bêrkênan", "yue": "願意（敬語）"},
+            {"text": "janji", "yue": "約定、承諾"},
+            {"text": "bertanya", "pron": "bêrtanya", "yue": "發問"},
+            {"text": "sebentar", "pron": "sêbêntar", "yue": "一陣"},
+            {"text": "mengganggu", "pron": "mêngganggu", "yue": "打擾"}
+          ],
+          "forms": [
+            {"text": "diwawancarai", "yue": "接受訪問、被訪問"}
+          ],
+          "contrasts": [["n", "ng"], ["p", "b"], ["r", "l"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-01-2",
+          "title": "自我介紹同錄音",
+          "grammar": "間接問句：Kalau boleh tahu, …；Bolehkah saya …",
+          "focus": "indirect-question",
+          "words": [
+            {"text": "memperkenalkan", "pron": "mêmpêrkênalkan", "yue": "介紹"},
+            {"text": "topik", "yue": "話題、題目"},
+            {"text": "rekaman", "pron": "rêkaman", "yue": "錄音"},
+            {"text": "surel", "pron": "surél", "yue": "電郵"},
+            {"text": "mewawancarai", "pron": "mêwawancarai", "yue": "訪問（某人）"},
+            {"text": "durasi", "yue": "長度、時長"},
+            {"text": "keberatan", "pron": "kêbêratan", "yue": "介意、反對"},
+            {"text": "anonim", "yue": "匿名"}
+          ],
+          "forms": [
+            {"text": "bolehkah", "pron": "boléhkah", "yue": "可唔可以（正式）"}
+          ],
+          "contrasts": [["k", "g"], ["n", "ng"], ["p", "b"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-01-3",
+          "title": "寫一封約訪電郵",
+          "grammar": "sehubungan dengan：就…一事；書信格式",
+          "focus": "formal-letter",
+          "words": [
+            {"text": "terhormat", "pron": "têrhormat", "yue": "尊敬嘅"},
+            {"text": "hormat", "yue": "尊敬、敬意"},
+            {"text": "salam", "yue": "問候"},
+            {"text": "perihal", "pron": "pêrihal", "yue": "關於；事由"},
+            {"text": "lampiran", "yue": "附件"},
+            {"text": "sehubungan dengan", "pron": "sêhubungan dêngan", "yue": "就…一事"},
+            {"text": "konfirmasi", "yue": "確認"},
+            {"text": "menantikan", "pron": "mênantikan", "yue": "期待"}
+          ],
+          "contrasts": [["r", "l"], ["h", ""], ["m", "n"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-02",
+      "level": "L4",
+      "title": "追問",
+      "lessons": [
+        {
+          "id": "L4-02-1",
+          "title": "唔好意思，你意思係…",
+          "grammar": "請對方解釋：maksud、misalnya、artinya",
+          "focus": "clarify",
+          "words": [
+            {"text": "maksud", "yue": "意思、用意"},
+            {"text": "misalnya", "yue": "例如"},
+            {"text": "contoh", "yue": "例子"},
+            {"text": "artinya", "yue": "意思即係"},
+            {"text": "mengulangi", "pron": "mêngulangi", "yue": "重複"},
+            {"text": "pelan", "pron": "pêlan", "yue": "慢、輕聲"},
+            {"text": "rinci", "yue": "詳細"},
+            {"text": "lanjut", "yue": "進一步"}
+          ],
+          "forms": [
+            {"text": "nelayan", "pron": "nêlayan", "yue": "漁民"}
+          ],
+          "contrasts": [["l", "n"], ["p", "b"], ["r", "l"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-02-2",
+          "title": "有幾嚴重？",
+          "grammar": "seberapa、sejauh mana：程度問句",
+          "focus": "degree-question",
+          "words": [
+            {"text": "seberapa", "pron": "sêbêrapa", "yue": "幾（程度）"},
+            {"text": "sejauh", "pron": "sêjauh", "yue": "去到幾…；就…而言"},
+            {"text": "penyebab", "pron": "pênyêbab", "yue": "成因"},
+            {"text": "solusi", "yue": "解決方法"},
+            {"text": "langkah", "yue": "步驟、措施"},
+            {"text": "tantangan", "yue": "挑戰"},
+            {"text": "upaya", "yue": "努力、措施"},
+            {"text": "harapan", "yue": "希望"}
+          ],
+          "contrasts": [["k", ""], ["h", ""], ["n", "ng"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-02-3",
+          "title": "由筆記到段落",
+          "grammar": "dengan＋動詞：藉着；一句一個重點",
+          "focus": "dengan-means",
+          "words": [
+            {"text": "catatan", "yue": "筆記"},
+            {"text": "poin", "yue": "重點"},
+            {"text": "mencatat", "pron": "mêncatat", "yue": "記錄"},
+            {"text": "lengkap", "pron": "lêngkap", "yue": "齊全"},
+            {"text": "singkat", "yue": "簡短"},
+            {"text": "urutan", "yue": "次序"},
+            {"text": "kalimat", "yue": "句子"},
+            {"text": "menyusun", "pron": "mênyusun", "yue": "編排、組織"}
+          ],
+          "contrasts": [["p", "t"], ["k", "g"], ["m", "n"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-03",
+      "level": "L4",
+      "title": "查證",
+      "lessons": [
+        {
+          "id": "L4-03-1",
+          "title": "根據邊個？",
+          "grammar": "berdasarkan 和 sesuai dengan",
+          "focus": "based-on",
+          "words": [
+            {"text": "berdasarkan", "pron": "bêrdasarkan", "yue": "根據"},
+            {"text": "sesuai", "pron": "sêsuai", "yue": "符合"},
+            {"text": "akurat", "yue": "準確"},
+            {"text": "memverifikasi", "pron": "mêmvérifikasi", "yue": "核實"},
+            {"text": "asal", "yue": "來源、出處"},
+            {"text": "tercatat", "pron": "têrcatat", "yue": "有記錄"},
+            {"text": "statistik", "yue": "統計"},
+            {"text": "survei", "pron": "survéi", "yue": "調查（問卷）"}
+          ],
+          "contrasts": [["k", "g"], ["t", "d"], ["l", "r"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-03-2",
+          "title": "原來唔係噉",
+          "grammar": "ternyata、justru、rupanya：和預期不同",
+          "focus": "contrary",
+          "words": [
+            {"text": "ternyata", "pron": "têrnyata", "yue": "原來"},
+            {"text": "justru", "yue": "反而、偏偏"},
+            {"text": "rupanya", "yue": "睇嚟、原來"},
+            {"text": "kabarnya", "yue": "聽講"},
+            {"text": "meragukan", "pron": "mêragukan", "yue": "令人懷疑；懷疑"},
+            {"text": "bertentangan", "pron": "bêrtêntangan", "yue": "互相矛盾"},
+            {"text": "kebenaran", "pron": "kêbênaran", "yue": "真相"},
+            {"text": "bohong", "yue": "講大話"}
+          ],
+          "contrasts": [["p", "b"], ["n", "ng"], ["r", "l"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-03-3",
+          "title": "將數據寫入稿",
+          "grammar": "masing-masing、rata-rata：分配和平均",
+          "focus": "distributive",
+          "words": [
+            {"text": "masing-masing", "yue": "各自、分別"},
+            {"text": "rata-rata", "yue": "平均"},
+            {"text": "separuh", "pron": "sêparuh", "yue": "一半"},
+            {"text": "mayoritas", "yue": "大多數"},
+            {"text": "minoritas", "yue": "少數"},
+            {"text": "grafik", "yue": "圖表"},
+            {"text": "total", "yue": "總數"},
+            {"text": "tabel", "pron": "tabêl", "yue": "表格"}
+          ],
+          "contrasts": [["t", "d"], ["r", "l"], ["p", "t"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-04",
+      "level": "L4",
+      "title": "街頭訪問",
+      "lessons": [
+        {
+          "id": "L4-04-1",
+          "title": "你覺得點？",
+          "grammar": "merasa＋感受；terhadap／dengan 的搭配",
+          "focus": "feelings",
+          "words": [
+            {"text": "merasa", "pron": "mêrasa", "yue": "覺得"},
+            {"text": "ragu", "yue": "猶豫、懷疑"},
+            {"text": "yakin", "yue": "肯定、有信心"},
+            {"text": "khawatir", "yue": "擔心"},
+            {"text": "kecewa", "pron": "kêcéwa", "yue": "失望"},
+            {"text": "puas", "yue": "滿意"},
+            {"text": "marah", "yue": "嬲"},
+            {"text": "bangga", "yue": "自豪"}
+          ],
+          "contrasts": [["r", "l"], ["b", "p"], ["k", "g"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-04-2",
+          "title": "贊成同反對",
+          "grammar": "表達立場：sependapat、sepenuhnya、wajar",
+          "focus": "stance",
+          "words": [
+            {"text": "sependapat", "pron": "sêpêndapat", "yue": "意見相同"},
+            {"text": "sepenuhnya", "pron": "sêpênuhnya", "yue": "完全"},
+            {"text": "pandangan", "yue": "觀點"},
+            {"text": "mendukung", "pron": "mêndukung", "yue": "支持"},
+            {"text": "argumen", "pron": "argumén", "yue": "論點"},
+            {"text": "membandingkan", "pron": "mêmbandingkan", "yue": "比較"},
+            {"text": "wajar", "yue": "合理、正常"},
+            {"text": "masuk akal", "yue": "講得通"}
+          ],
+          "contrasts": [["n", "ng"], ["m", "n"], ["d", "t"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-04-3",
+          "title": "綜合多個意見",
+          "grammar": "ada yang … ada pula yang …：有人…亦有人…",
+          "focus": "ada-yang",
+          "words": [
+            {"text": "responden", "pron": "réspondén", "yue": "受訪者（調查）"},
+            {"text": "warganet", "pron": "warganét", "yue": "網民"},
+            {"text": "beragam", "pron": "bêragam", "yue": "多種多樣"},
+            {"text": "sisanya", "yue": "其餘"},
+            {"text": "mengeluhkan", "pron": "mêngêluhkan", "yue": "投訴"},
+            {"text": "menyambut", "pron": "mênyambut", "yue": "迎接、對…反應"},
+            {"text": "antusias", "yue": "熱烈、熱心"},
+            {"text": "sebagian besar", "pron": "sêbagian bêsar", "yue": "大部分"}
+          ],
+          "forms": [
+            {"text": "pula", "yue": "亦、也"}
+          ],
+          "contrasts": [["r", "l"], ["b", "p"], ["ny", "n"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-05",
+      "level": "L4",
+      "title": "敏感的訪問",
+      "lessons": [
+        {
+          "id": "L4-05-1",
+          "title": "面對失去親人嘅人",
+          "grammar": "turut berduka cita；先慰問，後發問",
+          "focus": "condolence",
+          "words": [
+            {"text": "turut", "yue": "一同、亦"},
+            {"text": "berduka", "pron": "bêrduka", "yue": "哀傷"},
+            {"text": "perasaan", "pron": "pêrasaan", "yue": "感受、心情"},
+            {"text": "sabar", "yue": "有耐性、忍耐"},
+            {"text": "kuat", "yue": "強、堅強"},
+            {"text": "menangis", "pron": "mênangis", "yue": "喊"},
+            {"text": "mengenang", "pron": "mêngênang", "yue": "懷念"},
+            {"text": "almarhum", "yue": "已故（男）"}
+          ],
+          "forms": [
+            {"text": "cita", "yue": "（用喺 berduka cita）心情"}
+          ],
+          "contrasts": [["r", "l"], ["d", "t"], ["ng", "n"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-05-2",
+          "title": "私隱同同意",
+          "grammar": "tanpa、kecuali：條件和例外",
+          "focus": "except",
+          "words": [
+            {"text": "persetujuan", "pron": "pêrsêtujuan", "yue": "同意"},
+            {"text": "identitas", "pron": "idéntitas", "yue": "身分"},
+            {"text": "merahasiakan", "pron": "mêrahasiakan", "yue": "保密"},
+            {"text": "trauma", "yue": "創傷"},
+            {"text": "privasi", "yue": "私隱"},
+            {"text": "memaksa", "pron": "mêmaksa", "yue": "強迫"},
+            {"text": "rahasia", "yue": "秘密"},
+            {"text": "berhak", "pron": "bêrhak", "yue": "有權"}
+          ],
+          "forms": [
+            {"text": "kecuali", "pron": "kêcuali", "yue": "除非、除咗"}
+          ],
+          "contrasts": [["p", "b"], ["h", ""], ["k", ""]],
+          "task": "read"
+        },
+        {
+          "id": "L4-05-3",
+          "title": "重組經過",
+          "grammar": "時間次序：awalnya、selanjutnya、menjelang",
+          "focus": "chronology",
+          "words": [
+            {"text": "kronologi", "yue": "事發經過"},
+            {"text": "awalnya", "yue": "起初"},
+            {"text": "selanjutnya", "pron": "sêlanjutnya", "yue": "跟住"},
+            {"text": "menolong", "pron": "mênolong", "yue": "救助、幫助"},
+            {"text": "kesaksian", "pron": "kêsaksian", "yue": "證言、親述"},
+            {"text": "detik", "pron": "dêtik", "yue": "秒"},
+            {"text": "mengingat", "pron": "mêngingat", "yue": "記得；鑑於"},
+            {"text": "menjelang", "pron": "mênjêlang", "yue": "接近（某時間）"}
+          ],
+          "contrasts": [["l", "r"], ["t", "d"], ["n", "ng"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-06",
+      "level": "L4",
+      "title": "記者會",
+      "lessons": [
+        {
+          "id": "L4-06-1",
+          "title": "舉手發問",
+          "grammar": "mengajukan pertanyaan；記者會程序",
+          "focus": "press-qa",
+          "words": [
+            {"text": "mengajukan", "pron": "mêngajukan", "yue": "提出"},
+            {"text": "giliran", "yue": "輪到、次序"},
+            {"text": "moderator", "pron": "modêrator", "yue": "主持"},
+            {"text": "hadirin", "yue": "在場人士"},
+            {"text": "sesi", "pron": "sési", "yue": "環節"},
+            {"text": "menyinggung", "pron": "mênyinggung", "yue": "提及；冒犯"},
+            {"text": "tegas", "pron": "têgas", "yue": "明確、堅決"},
+            {"text": "mikrofon", "yue": "咪"}
+          ],
+          "contrasts": [["g", "k"], ["r", "l"], ["t", "d"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-06-2",
+          "title": "唔答問題點算",
+          "grammar": "enggan、menghindari：拒答的寫法",
+          "focus": "evasive",
+          "words": [
+            {"text": "menanggapi", "pron": "mênanggapi", "yue": "回應"},
+            {"text": "menghindari", "pron": "mênghindari", "yue": "迴避"},
+            {"text": "komentar", "pron": "koméntar", "yue": "評論"},
+            {"text": "enggan", "pron": "ênggan", "yue": "不願"},
+            {"text": "mendesak", "pron": "mêndêsak", "yue": "催促；緊急"},
+            {"text": "bertanggung jawab", "pron": "bêrtanggung jawab", "yue": "負責"},
+            {"text": "transparan", "yue": "透明"},
+            {"text": "evaluasi", "pron": "évaluasi", "yue": "檢討、評估"}
+          ],
+          "contrasts": [["n", "ng"], ["m", "n"], ["d", "t"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-06-3",
+          "title": "寫記者會稿",
+          "grammar": "dalam rangka、sejalan：場合與目的",
+          "focus": "occasion",
+          "words": [
+            {"text": "dalam rangka", "yue": "為咗、藉…之際"},
+            {"text": "meresmikan", "pron": "mêrêsmikan", "yue": "主持啟用、揭幕"},
+            {"text": "menekankan", "pron": "mênêkankan", "yue": "強調"},
+            {"text": "menyoroti", "pron": "mênyoroti", "yue": "聚焦、關注"},
+            {"text": "hadir", "yue": "出席"},
+            {"text": "menandatangani", "pron": "mênandatangani", "yue": "簽署"},
+            {"text": "kesepakatan", "pron": "kêsêpakatan", "yue": "協議"},
+            {"text": "target", "pron": "targét", "yue": "目標"}
+          ],
+          "contrasts": [["k", ""], ["h", ""], ["r", "l"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-07",
+      "level": "L4",
+      "title": "標題與導語",
+      "lessons": [
+        {
+          "id": "L4-07-1",
+          "title": "導語寫乜先",
+          "grammar": "menarik 與 tertarik；選出最重要的一點",
+          "focus": "lead-choice",
+          "words": [
+            {"text": "menarik", "pron": "mênarik", "yue": "有趣、吸引；拉"},
+            {"text": "fokus", "yue": "焦點"},
+            {"text": "pembukaan", "pron": "pêmbukaan", "yue": "開頭；開幕"},
+            {"text": "unsur", "yue": "要素"},
+            {"text": "ringkas", "yue": "簡潔"},
+            {"text": "tepat", "pron": "têpat", "yue": "準確、正好"},
+            {"text": "membingungkan", "pron": "mêmbingungkan", "yue": "令人混亂"},
+            {"text": "utama", "yue": "主要"}
+          ],
+          "contrasts": [["m", "n"], ["t", "d"], ["k", ""]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-07-2",
+          "title": "報章常用字",
+          "grammar": "kian、kendati、pasalnya、tengah：新聞體同義詞",
+          "focus": "news-register",
+          "words": [
+            {"text": "pasalnya", "yue": "因為（新聞）"},
+            {"text": "kendati", "pron": "kêndati", "yue": "儘管"},
+            {"text": "lantaran", "yue": "由於"},
+            {"text": "kian", "yue": "愈嚟愈"},
+            {"text": "usai", "yue": "完結之後"},
+            {"text": "silam", "yue": "（時間）以前"},
+            {"text": "kerap", "pron": "kêrap", "yue": "經常"},
+            {"text": "tengah", "pron": "têngah", "yue": "正在；中間"}
+          ],
+          "contrasts": [["p", "t"], ["k", "g"], ["l", "n"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-07-3",
+          "title": "寫突發新聞",
+          "grammar": "mengakibatkan、menewaskan：後果動詞",
+          "focus": "consequence-verbs",
+          "words": [
+            {"text": "mengakibatkan", "pron": "mêngakibatkan", "yue": "導致（壞事）"},
+            {"text": "menewaskan", "pron": "mênéwaskan", "yue": "導致死亡"},
+            {"text": "menghancurkan", "pron": "mênghancurkan", "yue": "摧毀"},
+            {"text": "terluka", "pron": "têrluka", "yue": "受傷"},
+            {"text": "jiwa", "yue": "人命；心靈"},
+            {"text": "kerusakan", "pron": "kêrusakan", "yue": "損毀"},
+            {"text": "memadamkan", "pron": "mêmadamkan", "yue": "撲滅"},
+            {"text": "kebakaran", "pron": "kêbakaran", "yue": "火警"}
+          ],
+          "forms": [
+            {"text": "api", "yue": "火"}
+          ],
+          "contrasts": [["k", "g"], ["m", "n"], ["r", "l"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-08",
+      "level": "L4",
+      "title": "引述與背景",
+      "lessons": [
+        {
+          "id": "L4-08-1",
+          "title": "邊個話",
+          "grammar": "imbuh、tutur、tandas、papar：引述動詞的語氣",
+          "focus": "quote-verbs",
+          "words": [
+            {"text": "imbuh", "yue": "補充話"},
+            {"text": "tutur", "yue": "講述話"},
+            {"text": "tandas", "yue": "斬釘截鐵噉話"},
+            {"text": "papar", "yue": "解釋話"},
+            {"text": "menyebut", "pron": "mênyêbut", "yue": "提到、稱"},
+            {"text": "mengutip", "pron": "mêngutip", "yue": "引用"},
+            {"text": "menirukan", "pron": "mênirukan", "yue": "模仿、照講"},
+            {"text": "seraya", "pron": "sêraya", "yue": "同時（一邊）"}
+          ],
+          "contrasts": [["t", "d"], ["p", "b"], ["r", "l"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-08-2",
+          "title": "補背景",
+          "grammar": "yang sebelumnya、semula：帶出背景",
+          "focus": "background",
+          "words": [
+            {"text": "latar belakang", "pron": "latar bêlakang", "yue": "背景"},
+            {"text": "awal", "yue": "開始、初"},
+            {"text": "sejarah", "pron": "sêjarah", "yue": "歷史"},
+            {"text": "perkembangan", "pron": "pêrkêmbangan", "yue": "發展"},
+            {"text": "kelanjutan", "pron": "kêlanjutan", "yue": "後續"},
+            {"text": "konteks", "pron": "kontéks", "yue": "脈絡"},
+            {"text": "berulang", "pron": "bêrulang", "yue": "重複發生"},
+            {"text": "semula", "pron": "sêmula", "yue": "原先"}
+          ],
+          "contrasts": [["k", "g"], ["l", "r"], ["h", ""]],
+          "task": "read"
+        },
+        {
+          "id": "L4-08-3",
+          "title": "平衡同改稿",
+          "grammar": "adapun：至於；改稿清單",
+          "focus": "adapun",
+          "words": [
+            {"text": "adapun", "yue": "至於"},
+            {"text": "berimbang", "pron": "bêrimbang", "yue": "平衡"},
+            {"text": "netral", "pron": "nétral", "yue": "中立"},
+            {"text": "memihak", "pron": "mêmihak", "yue": "偏幫"},
+            {"text": "menyunting", "pron": "mênyunting", "yue": "編輯、改稿"},
+            {"text": "naskah", "yue": "稿件"},
+            {"text": "tenggat", "pron": "tênggat", "yue": "截稿期"},
+            {"text": "penyunting", "pron": "pênyunting", "yue": "編輯（人）"}
+          ],
+          "contrasts": [["m", "n"], ["n", "ng"], ["t", "k"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-09",
+      "level": "L4",
+      "title": "人物特寫",
+      "lessons": [
+        {
+          "id": "L4-09-1",
+          "title": "寫場景",
+          "grammar": "seolah-olah：好似；感官描寫",
+          "focus": "as-if",
+          "words": [
+            {"text": "suasana", "yue": "氣氛"},
+            {"text": "aroma", "yue": "香氣"},
+            {"text": "cahaya", "yue": "光"},
+            {"text": "gelap", "pron": "gêlap", "yue": "黑、暗"},
+            {"text": "terang", "pron": "têrang", "yue": "光猛、清楚"},
+            {"text": "indah", "yue": "美"},
+            {"text": "keras", "pron": "kêras", "yue": "硬、大聲、努力"},
+            {"text": "lembut", "pron": "lêmbut", "yue": "柔和、軟"}
+          ],
+          "forms": [
+            {"text": "seolah-olah", "pron": "sêolah-olah", "yue": "好似、彷彿"}
+          ],
+          "contrasts": [["p", "k"], ["r", "l"], ["h", ""]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-09-2",
+          "title": "寫人",
+          "grammar": "-lah yang：強調「正是」",
+          "focus": "lah-focus",
+          "words": [
+            {"text": "wajah", "yue": "面、面容"},
+            {"text": "senyum", "pron": "sênyum", "yue": "笑容"},
+            {"text": "rambut", "yue": "頭髮"},
+            {"text": "tangguh", "yue": "堅韌"},
+            {"text": "rendah hati", "pron": "rêndah hati", "yue": "謙虛"},
+            {"text": "semangat", "pron": "sêmangat", "yue": "熱誠、鬥志"},
+            {"text": "menyerah", "pron": "mênyêrah", "yue": "放棄"},
+            {"text": "cita-cita", "yue": "志向"}
+          ],
+          "forms": [
+            {"text": "dialah", "yue": "正係佢"},
+            {"text": "inilah", "yue": "呢個就係"},
+            {"text": "perahu", "pron": "pêrahu", "yue": "船仔"}
+          ],
+          "contrasts": [["m", "n"], ["ny", "n"], ["r", "l"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-09-3",
+          "title": "寫一篇人物稿",
+          "grammar": "由 masa lalu 到 masa depan：敘事結構",
+          "focus": "profile-structure",
+          "words": [
+            {"text": "masa lalu", "yue": "過去"},
+            {"text": "masa depan", "pron": "masa dêpan", "yue": "將來"},
+            {"text": "kenangan", "pron": "kênangan", "yue": "回憶"},
+            {"text": "peran", "pron": "pêran", "yue": "角色"},
+            {"text": "inspirasi", "yue": "啟發"},
+            {"text": "generasi", "pron": "génêrasi", "yue": "一代"},
+            {"text": "mengabdi", "pron": "mêngabdi", "yue": "奉獻"},
+            {"text": "berjuang", "pron": "bêrjuang", "yue": "奮鬥"}
+          ],
+          "contrasts": [["d", "t"], ["p", "b"], ["n", "ng"]],
+          "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "L4-10",
+      "level": "L4",
+      "title": "更正、操守與總複習",
+      "lessons": [
+        {
+          "id": "L4-10-1",
+          "title": "寫錯咗點算",
+          "grammar": "seandainya：假如（與事實相反）",
+          "focus": "hypothetical",
+          "words": [
+            {"text": "seandainya", "pron": "sêandainya", "yue": "假如（其實唔係）"},
+            {"text": "kesalahan", "pron": "kêsalahan", "yue": "錯誤"},
+            {"text": "ralat", "yue": "更正（啟事）"},
+            {"text": "permintaan maaf", "pron": "pêrmintaan maaf", "yue": "道歉"},
+            {"text": "merevisi", "pron": "mêrévisi", "yue": "修訂"},
+            {"text": "mencabut", "pron": "mêncabut", "yue": "撤回；拔"},
+            {"text": "menyesal", "pron": "mênyêsal", "yue": "後悔"},
+            {"text": "memperbarui", "pron": "mêmpêrbarui", "yue": "更新"}
+          ],
+          "contrasts": [["r", "l"], ["b", "p"]],
+          "task": "interview"
+        },
+        {
+          "id": "L4-10-2",
+          "title": "記者操守",
+          "grammar": "terlepas dari：不論；殊途同歸的正式表達",
+          "focus": "regardless",
+          "words": [
+            {"text": "etika", "pron": "étika", "yue": "道德、操守"},
+            {"text": "kode etik", "pron": "kodê étik", "yue": "專業守則"},
+            {"text": "kepentingan", "pron": "kêpêntingan", "yue": "利益"},
+            {"text": "suap", "yue": "賄賂"},
+            {"text": "independen", "pron": "indêpéndên", "yue": "獨立"},
+            {"text": "kepercayaan", "pron": "kêpêrcayaan", "yue": "信任；信仰"},
+            {"text": "tekanan", "pron": "têkanan", "yue": "壓力"},
+            {"text": "menjaga", "pron": "mênjaga", "yue": "維持、守護"}
+          ],
+          "forms": [
+            {"text": "terlepas dari", "pron": "têrlêpas dari", "yue": "不論、撇開"}
+          ],
+          "contrasts": [["p", "b"], ["k", "g"], ["n", "ng"]],
+          "task": "read"
+        },
+        {
+          "id": "L4-10-3",
+          "title": "你嘅第一篇完整報道",
+          "grammar": "總複習：由採訪到發稿",
+          "focus": "final-report",
+          "words": [
+            {"text": "liputan", "yue": "採訪報道"},
+            {"text": "meliput", "pron": "mêliput", "yue": "採訪報道（動詞）"},
+            {"text": "menerbitkan", "pron": "mênêrbitkan", "yue": "出版、發表"},
+            {"text": "terbit", "pron": "têrbit", "yue": "出版；（日）升"},
+            {"text": "menyeluruh", "pron": "mênyêluruh", "yue": "全面"},
+            {"text": "mendalam", "pron": "mêndalam", "yue": "深入"},
+            {"text": "penulisan", "pron": "pênulisan", "yue": "寫作"},
+            {"text": "penutup", "pron": "pênutup", "yue": "結尾"}
+          ],
+          "contrasts": [["r", "l"], ["t", "d"], ["m", "n"]],
+          "task": "write"
         }
       ]
     }

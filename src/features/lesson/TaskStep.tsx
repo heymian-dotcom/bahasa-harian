@@ -1,19 +1,30 @@
 import { useState } from 'react'
-import type { JournalistTask, Sentence } from '../../lib/types.ts'
+import type { JournalistTask, Lesson, Sentence } from '../../lib/types.ts'
 import { Indo } from '../../ui/Indo.tsx'
 import { Prose } from '../../ui/Prose.tsx'
 import { PassageTools } from '../audio/PassageTools.tsx'
 import { SpeakButtons } from '../audio/SpeakButtons.tsx'
 import { usePlayAll } from '../audio/usePlayAll.ts'
+import { Interview } from './Interview.tsx'
+import { Writing } from './Writing.tsx'
+
+const TITLE: Record<JournalistTask['kind'], string> = {
+  ask: '採訪',
+  read: '讀新聞',
+  interview: '模擬採訪',
+  write: '寫稿',
+}
 
 /** 記者任務的開場；之後的題目沿用一般題型。 */
-export function TaskStep({ task }: { task: JournalistTask }) {
+export function TaskStep({ task, lesson }: { task: JournalistTask; lesson: Lesson }) {
   return (
     <article className="task">
       <p className="instruction">記者任務</p>
-      <h2>{task.kind === 'ask' ? '採訪' : '讀新聞'}</h2>
+      <h2>{TITLE[task.kind]}</h2>
       <Prose text={task.brief} />
       {task.lines && <News lines={task.lines} />}
+      {task.turns && <Interview turns={task.turns} />}
+      {task.kind === 'write' && <Writing task={task} lessonId={lesson.id} />}
     </article>
   )
 }

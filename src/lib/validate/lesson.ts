@@ -95,6 +95,14 @@ function counts(lesson: Lesson, add: Add) {
   if (task?.kind === 'read' && !between(task.lines?.length ?? 0, [min, max])) {
     add('journalistTask.lines', `新聞要 ${min}–${max} 句`)
   }
+  if (task?.kind === 'interview' && !between(task.turns?.length ?? 0, [4, 6])) {
+    add('journalistTask.turns', '模擬採訪要 4–6 個來回')
+  }
+  if (task?.kind === 'write') {
+    if (!between(task.notes?.length ?? 0, [4, 8])) add('journalistTask.notes', '筆記要 4–8 點')
+    if (!between(task.model?.length ?? 0, [5, 9])) add('journalistTask.model', '範文要 5–9 句')
+    if (!between(task.checklist?.length ?? 0, [4, 6])) add('journalistTask.checklist', '檢查清單要 4–6 項')
+  }
   const most = lesson.id < 'L3' ? 3 : 4
   if (task && !between(task.exercises.length, [2, most])) {
     add('journalistTask.exercises', `記者任務要 2–${most} 條題目`)
@@ -128,6 +136,14 @@ function indonesianTexts(lesson: Lesson, all: { x: Exercise; path: string }[]) {
       path: `journalistTask.lines[${i}].id`,
       text: l.id,
     })),
+    ...(lesson.journalistTask?.model ?? []).map((l, i) => ({
+      path: `journalistTask.model[${i}].id`,
+      text: l.id,
+    })),
+    ...(lesson.journalistTask?.turns ?? []).flatMap((t, i) => [
+      { path: `journalistTask.turns[${i}].ask.id`, text: t.ask.id },
+      { path: `journalistTask.turns[${i}].reply.id`, text: t.reply.id },
+    ]),
     ...all.flatMap(({ x, path }) =>
       taughtTexts(x).map((t) => ({ path: `${path}.${t.path}`, text: t.text })),
     ),

@@ -88,6 +88,6 @@ function StepView({ step, lesson }: { step: Exclude<Step, { kind: 'exercise' }>;
     case 'dialogue':
       return <DialogueStep lesson={lesson} />
     case 'task':
-      return lesson.journalistTask ? <TaskStep task={lesson.journalistTask} /> : null
+      return lesson.journalistTask ? <TaskStep task={lesson.journalistTask} lesson={lesson} /> : null
   }
 }
