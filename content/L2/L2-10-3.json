@@ -1,0 +1,278 @@
+{
+  "id": "L2-10-3",
+  "unit": "L2-10",
+  "title": "寫一段報道",
+  "words": [
+    {
+      "id": "melaporkan",
+      "text": "melaporkan",
+      "pron": "mêlaporkan",
+      "pos": "動詞",
+      "yue": "報道、報告",
+      "en": "to report",
+      "root": "lapor",
+      "example": { "id": "Warga sudah melaporkan kasus itu.", "yue": "居民已經報告咗嗰單案。" }
+    },
+    {
+      "id": "menyampaikan",
+      "text": "menyampaikan",
+      "pron": "mênyampaikan",
+      "pos": "動詞",
+      "yue": "傳達、表達",
+      "en": "to convey, deliver",
+      "root": "sampai",
+      "example": { "id": "Juru bicara itu menyampaikan pernyataan resmi.", "yue": "嗰個發言人發表正式聲明。" }
+    },
+    {
+      "id": "berlangsung",
+      "text": "berlangsung",
+      "pron": "bêrlangsung",
+      "pos": "動詞",
+      "yue": "進行",
+      "en": "to take place, be in progress",
+      "root": "langsung",
+      "example": { "id": "Rapat itu berlangsung di kantor wali kota.", "yue": "嗰個會喺市長辦公室舉行。" }
+    },
+    {
+      "id": "sekitar",
+      "text": "sekitar",
+      "pron": "sêkitar",
+      "pos": "副詞",
+      "yue": "大約、附近",
+      "en": "around, approximately; vicinity",
+      "root": "kitar",
+      "example": { "id": "Sekitar lima puluh orang datang.", "yue": "大約五十個人嚟咗。" }
+    },
+    {
+      "id": "sejumlah",
+      "text": "sejumlah",
+      "pron": "sêjumlah",
+      "pos": "數詞",
+      "yue": "若干、一些",
+      "en": "a number of, several",
+      "root": "jumlah",
+      "example": { "id": "Sejumlah toko masih tutup.", "yue": "有啲舖頭仲未開。" }
+    },
+    {
+      "id": "para",
+      "text": "para",
+      "pos": "助詞",
+      "yue": "各位、一眾",
+      "en": "(plural marker for people)",
+      "example": { "id": "Para mahasiswa sedang berdiskusi.", "yue": "啲大學生討論緊。" },
+      "trap": "para 後面的名詞不重疊：para warga，不是 para warga-warga。"
+    },
+    {
+      "id": "kondisi",
+      "text": "kondisi",
+      "pos": "名詞",
+      "yue": "狀況",
+      "en": "condition",
+      "example": { "id": "Dokter sedang mengecek kondisi pasien.", "yue": "醫生檢查緊病人嘅狀況。" },
+      "enBridge": "condition → kondisi。"
+    },
+    {
+      "id": "terkait",
+      "text": "terkait",
+      "pron": "têrkait",
+      "pos": "形容詞",
+      "yue": "有關",
+      "en": "related (to)",
+      "root": "kait",
+      "example": { "id": "Dia tidak mau menjawab pertanyaan terkait kasus itu.", "yue": "佢唔肯答同嗰單案有關嘅問題。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["h", ""], ["p", "b"]],
+  "grammar": {
+    "point": "報道常用詞；A2 詞綴總複習",
+    "focus": "news-a2",
+    "explain": "寫報道時常用：melaporkan（報告）、menyampaikan（傳達）、berlangsung（進行）、sekitar（大約／附近）、sejumlah（若干）、para（一眾人）、terkait（有關）。\n\n複習詞綴時，先找詞根：lapor → melaporkan；sampai → menyampaikan；langsung → berlangsung；jumlah → sejumlah；kait → terkait。\n\n常見組合：me- 是主動，di- 是被動，ber- 常見於不帶受詞的動詞，ke-…-an 可構成抽象名詞（sehat → kesehatan），pe-…-an 常表示過程或活動（pilih → pemilihan）。",
+    "examples": [
+      { "id": "Konferensi pers berlangsung selama satu jam.", "yue": "記者會進行咗一個鐘。", "gloss": "記者會／進行／歷時／一／小時" },
+      { "id": "Sejumlah jalan ditutup karena banjir.", "yue": "有幾條路因為水浸封咗。", "gloss": "若干／道路／被關閉／因為／水災" },
+      { "id": "Para warga menyampaikan masalah mereka.", "yue": "一眾居民反映佢哋嘅問題。", "gloss": "眾／居民／傳達／問題／他們" },
+      {
+        "id": "Polisi mengecek informasi terkait kecelakaan itu.",
+        "yue": "警察查緊同嗰單意外有關嘅資料。",
+        "gloss": "警察／檢查／資訊／有關／意外／那"
+      },
+      { "id": "Kejadian itu dilaporkan kemarin.", "yue": "嗰件事尋日有報道。", "gloss": "事件／那／被報道／昨天" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Andi, bagaimana laporan kamu tentang kecelakaan di jalan tol?",
+      "yue": "Andi，高速公路意外嗰份報道點呀？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Hampir selesai. Saya sedang menulis tentang kondisi para korban.",
+      "yue": "差唔多寫完。我寫緊啲傷者嘅狀況。"
+    },
+    { "speaker": "Maya", "id": "Apakah ada informasi terkait jumlah korban?", "yue": "有冇關於傷亡人數嘅資料？" },
+    {
+      "speaker": "Andi",
+      "id": "Ada. Polisi menyampaikan bahwa sekitar sepuluh orang ada di rumah sakit.",
+      "yue": "有。警方話大約有十個人喺醫院。"
+    },
+    { "speaker": "Maya", "id": "Konferensi pers masih berlangsung?", "yue": "記者會仲開緊？" },
+    {
+      "speaker": "Andi",
+      "id": "Sudah selesai, tetapi sejumlah wartawan masih menunggu di depan gedung.",
+      "yue": "完咗喇，不過仲有啲記者喺座樓門口等緊。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-10-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "harus", "yue": "必須" }, { "text": "halus", "yue": "幼滑" }],
+      "answer": "harus"
+    },
+    {
+      "id": "L2-10-3-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "buru", "yue": "打獵、追捕" }, { "text": "buruh", "yue": "工人" }],
+      "answer": "buruh"
+    },
+    {
+      "id": "L2-10-3-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Sejumlah sekolah ditutup karena banjir.",
+      "yue": "有幾間學校因為水浸關閉咗。"
+    },
+    {
+      "id": "L2-10-3-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Kondisi para korban sudah lebih baik.",
+      "yue": "啲傷者嘅狀況已經好轉。"
+    },
+    {
+      "id": "L2-10-3-x5",
+      "type": "fill",
+      "focus": "news-a2",
+      "sentence": "Polisi akan ___ informasi tentang kondisi korban.",
+      "yue": "警方會公佈有關傷者狀況嘅資料。",
+      "options": ["menyampaikan", "sampai", "berlangsung"],
+      "answer": "menyampaikan"
+    },
+    {
+      "id": "L2-10-3-x6",
+      "type": "fill",
+      "focus": "news-a2",
+      "sentence": "Warga sudah ___ kecelakaan itu.",
+      "yue": "居民已經報告咗嗰單意外。（用 me- -kan 形式，詞根 lapor）",
+      "answer": "melaporkan"
+    },
+    {
+      "id": "L2-10-3-x7",
+      "type": "order",
+      "focus": "news-a2",
+      "yue": "一眾居民等緊政府援助。",
+      "tokens": ["para", "warga", "sedang", "menunggu", "bantuan", "dari", "pemerintah"],
+      "answer": "Para warga sedang menunggu bantuan dari pemerintah."
+    },
+    {
+      "id": "L2-10-3-x8",
+      "type": "order",
+      "focus": "news-a2",
+      "yue": "嗰個會仲進行緊。",
+      "tokens": ["rapat", "itu", "masih", "berlangsung"],
+      "answer": "Rapat itu masih berlangsung.",
+      "accept": ["Masih berlangsung rapat itu."]
+    },
+    {
+      "id": "L2-10-3-x9",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "記者會進行咗兩個鐘。",
+      "answer": "Konferensi pers berlangsung selama dua jam.",
+      "accept": [
+        "Konferensi pers itu berlangsung selama dua jam.",
+        "Konferensi pers berlangsung dua jam.",
+        "Konferensi pers itu berlangsung dua jam.",
+        "Konferensi pers sudah berlangsung selama dua jam.",
+        "Konferensi pers sudah berlangsung dua jam.",
+        "Konferensi persnya berlangsung selama dua jam."
+      ]
+    },
+    {
+      "id": "L2-10-3-x10",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "部長發佈咗同嗰單案有關嘅資料。（用 meny- 形式，詞根 sampai）",
+      "answer": "Menteri menyampaikan informasi terkait kasus itu.",
+      "accept": [
+        "Menteri itu menyampaikan informasi terkait kasus itu.",
+        "Menteri sudah menyampaikan informasi terkait kasus itu.",
+        "Menteri menyampaikan informasi yang terkait dengan kasus itu.",
+        "Menteri menyampaikan informasi terkait dengan kasus itu.",
+        "Menteri menyampaikan informasi tentang kasus itu.",
+        "Menteri menyampaikan informasi mengenai kasus itu.",
+        "Pak Menteri menyampaikan informasi terkait kasus itu.",
+        "Menteri telah menyampaikan informasi terkait kasus itu.",
+        "Menteri itu sudah menyampaikan informasi terkait kasus itu.",
+        "Menteri sudah menyampaikan informasi terkait dengan kasus itu.",
+        "Menteri sudah menyampaikan informasi tentang kasus itu.",
+        "Menteri menyampaikan informasi yang terkait kasus itu."
+      ]
+    },
+    {
+      "id": "L2-10-3-x11",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Para warga melaporkan masalah itu kemarin.",
+      "yue": "啲居民尋日反映咗嗰個問題。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "最後一篇：讀一則水浸報道（內容虛構），留意時間、地點、被動句、引述和 ke-…-an 名詞。",
+    "lines": [
+      { "id": "Kemarin pagi, banjir terjadi di sekitar sebuah pasar di Bogor.", "yue": "尋日朝早，茂物一個街市一帶水浸。" },
+      { "id": "Sejumlah jalan ditutup oleh polisi.", "yue": "警方封咗幾條路。" },
+      { "id": "Sekitar seratus warga harus mengungsi.", "yue": "大約一百個居民要疏散。" },
+      { "id": "“Air sudah mulai turun,” ujar juru bicara pemerintah kota.", "yue": "「啲水開始退喇。」市政府發言人話。" },
+      { "id": "Menurut dia, kesehatan para warga akan dicek oleh dokter.", "yue": "佢話，醫生會檢查居民嘅健康。" }
+    ],
+    "exercises": [
+      {
+        "id": "L2-10-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Banjir terjadi di sekitar sebuah ___ di Bogor.",
+        "yue": "邊度附近水浸？照新聞填。",
+        "options": ["pasar", "sekolah", "stasiun"],
+        "answer": "pasar"
+      },
+      {
+        "id": "L2-10-3-j2",
+        "type": "fill",
+        "focus": "kean-noun",
+        "sentence": "Dokter akan mengecek ___ para warga.",
+        "yue": "醫生會檢查居民嘅乜嘢？照新聞填。",
+        "options": ["kesehatan", "kebersihan", "keamanan"],
+        "answer": "kesehatan"
+      },
+      {
+        "id": "L2-10-3-j3",
+        "type": "translate",
+        "focus": "news-a2",
+        "yue": "（照新聞）大約一百個居民要疏散。",
+        "answer": "Sekitar seratus warga harus mengungsi.",
+        "accept": [
+          "Sekitar seratus orang warga harus mengungsi.",
+          "Kira-kira seratus warga harus mengungsi.",
+          "Kira-kira seratus orang warga harus mengungsi.",
+          "Sekitar seratus warga perlu mengungsi."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "laporkan", "yue": "報道、報告（詞根＋-kan）" }, { "text": "sampaikan", "yue": "傳達（詞根＋-kan）" }]
+}

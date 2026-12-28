@@ -47,12 +47,22 @@
 
 - 格式和 L1 一樣，檔案放 `content/L2/`；`root` 欄每個有詞綴的詞都要填（字典獨立成條的除外）。
 - 每課的重點是「見到長詞，找回詞根」：`explain` 要有清楚的詞根→衍生詞對照，練習至少兩條直接考詞形變化（例如選 memesan／dipesan／pesan，句子要令只有一個形式正確）。
-- 由 L2-02-1 起，`di-` 加任何已學詞根都算已教。介詞 di 必須分開寫（di rumah），動詞 di- 必須黏住（dibeli）；程式分不出 dirumah 這種錯，要自己看清楚。
+- 由 L2-02-1 起，`di-` 加任何已學的及物詞根都算已教（驗證器分不出不及物的錯，例如 didatang，要自己看）。介詞 di 必須分開寫（di rumah），動詞 di- 必須黏住（dibeli）；程式分不出 dirumah 這種錯，要自己看清楚。
 - 句子可以比 L1 長（6–12 個詞），對話 5–6 句，多用新聞、採訪、辦公室和日常事務情境。
 - 被動句是印尼語的常態：不要為了貼近中文而全部寫成主動句；但 yue 要譯成自然粵語，不要硬譯「被」。
 - 微新聞全部虛構，不用真實政治人物、公司或統計數字。
 - 翻譯題若主動和被動都合理，兩種都要放進 `accept`，或在 `yue` 用括號指明「用 di- 句式」。
 - L1-12 的語法（yang、認得 di-）之後的 L1 限制不再適用；其餘未教的 L2 語法仍然不可偷用。
+- 直接命令和 tolong 後用詞根，和正式與否無關：誤「Tolong memotong kue ini.」→ 正「Tolong potong kue ini.」；題目不可用「（正式寫法）」提示，會誤導學習者揀 me- 形。（jangan 後 me- 形和詞根都通，不要拿來做選擇題考點。）
+- 打字填空要考會變的詞根，並寫明形式和詞根：誤：考 beli → membeli（照加就得）→ 正「（用 mem- 形式，詞根 pakai）」考 memakai。翻譯題要考指定詞也用同一種提示：「搵到份新工。（用 men- 形式，詞根 dapat）」。
+- accept 不可漏譯或改意思：「嗰個計劃」誤收 rencana（沒有 itu）→ 正 rencana itu／rencananya；「嗰架車」誤收 mobilnya（多解「佢架車」）→ 正 mobil itu。考 yang 的題不可收 Siapa membayar?
+- 人稱被動中，人稱和詞根之間不可插字，accept 也一樣：誤「Apa yang Anda mau pesan?」→ 正「Apa yang mau Anda pesan?」；誤「buku yang saya membaca」→ 正「buku yang saya baca」。
+- di- 只加及物詞根，不可加在不及物或 ber- 動詞：誤 didatang、ditidur、dijadi、dibekerja → 正 dibeli、dikirim、dicek。做的人是第三人稱時 dibaca oleh dia／olehnya 也對，只有我／你類要避免 dibaca oleh saya。
+- explain 的規則不要說成沒有例外，寫「通常」：p、t、k、s 通常消失，但 proses → memproses，而 memperbaiki 的 p 屬前綴 per-，不是詞根 baik 的字母。
+- yue 要譯出 -nya、itu、人稱和數量：「menyimpan uangnya」誤「將啲錢收好」→ 正「將佢啲錢收好」；「foto itu」誤「張相」→ 正「嗰張相」；teman kantor 是「同事」，不是「公司啲朋友」。
+- 代替「全部」的名詞用 semuanya：誤「Saya akan mengirim semua sekarang.」→ 正「Saya akan mengirim semuanya sekarang.」；後面有名詞才用 semua（semua temannya）。
+- 新詞不可硬塞進對話，答話要接得上問題：問「Kamu bisa membawa semua itu sendiri?」誤「Tidak mudah.」→ 正「Bisa, tetapi tidak mudah.」；寧可把新詞放進練習，也不要寫「Apakah dia mau menerima wawancara?」這種直譯。
+- 題目不要照抄同課的例句（只換人名也算）；微新聞的干擾項要是合情理但和新聞不符的：誤 memasaknya（煮個袋）→ 正 mengirimnya（寄走個袋）。
 
 ## 常見問題（審校後補充）
 
@@ -71,3 +81,6 @@
 - `focus` 看題目考甚麼，不是看單元主題：重組 rumah besar 填 adj-after，譯「嗰本係書」填 noun-sentence，不可填 r-l 或 vowel。
 - `explain`、`trap` 不要說過頭：誤「名詞不用加任何東西表示複數」（有 anak-anak）→ 正「前面有數字時不用改成複數」。同理 aktual 在字典也有「真實存在」一義，只可說「新聞中多指最新的」。
 - 字典已有定論的（kantuk → mengantuk、unit 數汽車）不要寫 needsReview；e 的標音只抄 syllabus.json 和 pairs.json，不可自己估。
+
+- 「昨日」一律寫「尋日」、「昨晚」寫「尋晚」；被動的「被」寫「畀」。
+- memberikan、meminjamkan、menunjukkan 先說東西，收的人用 kepada；只有 membelikan、membuatkan、mencarikan 等代做動詞用「人＋物」。

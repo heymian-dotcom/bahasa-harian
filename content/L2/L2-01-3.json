@@ -1,0 +1,303 @@
+{
+  "id": "L2-01-3",
+  "unit": "L2-01",
+  "title": "寄出、收埋",
+  "words": [
+    {
+      "id": "mengambil",
+      "text": "mengambil",
+      "pron": "mêngambil",
+      "pos": "動詞",
+      "yue": "攞",
+      "en": "to take, fetch",
+      "root": "ambil",
+      "example": { "id": "Dia mengambil kunci dari meja.", "yue": "佢喺枱度攞咗條鎖匙。" },
+      "trap": "ng 是一個音，後面沒有 g：me-ngam-bil。menggoreng 寫成 ngg，才要讀出 g。"
+    },
+    {
+      "id": "mengirim",
+      "text": "mengirim",
+      "pron": "mêngirim",
+      "pos": "動詞",
+      "yue": "寄、傳",
+      "en": "to send",
+      "root": "kirim",
+      "trap": "mengirim 的詞根是 kirim：k 消失了。",
+      "example": { "id": "Saya sudah mengirim foto itu.", "yue": "我傳咗嗰張相喇。" }
+    },
+    {
+      "id": "mengubah",
+      "text": "mengubah",
+      "pron": "mêngubah",
+      "pos": "動詞",
+      "yue": "改變",
+      "en": "to change",
+      "root": "ubah",
+      "example": { "id": "Kami tidak akan mengubah rencana.", "yue": "我哋（唔包括你）唔會改計劃。" },
+      "trap": "詞根是 ubah，正式寫法是 mengubah。你會見到有人寫 merubah，那是常見的誤寫。"
+    },
+    {
+      "id": "mengundang",
+      "text": "mengundang",
+      "pron": "mêngundang",
+      "pos": "動詞",
+      "yue": "邀請",
+      "en": "to invite",
+      "root": "undang",
+      "example": { "id": "Dewi mengundang semua teman kantor.", "yue": "Dewi 邀請晒公司啲同事。" }
+    },
+    {
+      "id": "menyewa",
+      "text": "menyewa",
+      "pron": "mênyéwa",
+      "pos": "動詞",
+      "yue": "租",
+      "en": "to rent",
+      "root": "sewa",
+      "trap": "menyewa 是「向人租」（租入），不是「租給人」。",
+      "example": { "id": "Mereka menyewa rumah di Bandung.", "yue": "佢哋喺萬隆租屋。" }
+    },
+    {
+      "id": "menyimpan",
+      "text": "menyimpan",
+      "pron": "mênyimpan",
+      "pos": "動詞",
+      "yue": "收好、儲存",
+      "en": "to keep, store, save",
+      "root": "simpan",
+      "example": { "id": "Ibu menyimpan uangnya di tas.", "yue": "阿媽將佢啲錢收喺袋度。" }
+    },
+    {
+      "id": "mengecek",
+      "text": "mengecek",
+      "pron": "mêngêcék",
+      "pos": "動詞",
+      "yue": "檢查、check",
+      "en": "to check",
+      "root": "cek",
+      "enBridge": "check → cek → mengecek。",
+      "example": { "id": "Polisi sedang mengecek mobil itu.", "yue": "警察查緊嗰架車。" }
+    },
+    {
+      "id": "memasak",
+      "text": "memasak",
+      "pron": "mêmasak",
+      "pos": "動詞",
+      "yue": "煮",
+      "en": "to cook",
+      "root": "masak",
+      "example": { "id": "Ayah memasak sup ikan.", "yue": "爸爸煮魚湯。" }
+    }
+  ],
+  "forms": [
+    { "text": "ambil", "yue": "攞（詞根）" },
+    { "text": "kirim", "yue": "寄（詞根）" },
+    { "text": "ubah", "yue": "改（詞根）" },
+    { "text": "undang", "yue": "邀請（詞根）" },
+    { "text": "sewa", "pron": "séwa", "yue": "租（詞根）" },
+    { "text": "simpan", "yue": "收好（詞根）" },
+    { "text": "cek", "pron": "cék", "yue": "檢查（詞根）" },
+    { "text": "masak", "yue": "煮（詞根）" }
+  ],
+  "contrasts": [["k", ""], ["ny", "n"], ["n", "ng"]],
+  "grammar": {
+    "point": "meng-、meny-、menge-：其餘詞根",
+    "focus": "me-meng",
+    "explain": "母音、g、h 開頭的詞根加 meng-：ambil → mengambil；ubah → mengubah；goreng → menggoreng。k 開頭也加 meng-，但 k 消失：kirim → mengirim。\n\ns 開頭加 meny-，s 消失：sewa → menyewa；simpan → menyimpan。只有一個音節的詞根加 menge-：cek → mengecek。l、m、r、w、y 開頭只加 me-：lihat → melihat；masak → memasak。\n\n整個單元的總結：\nb → mem-（beli → membeli）\np → mem-，p 消失（pilih → memilih）\nc、d、j → men-（cari → mencari）\nt → men-，t 消失（tunggu → menunggu）\n母音、g、h → meng-（ambil → mengambil）\nk → meng-，k 消失（kirim → mengirim）\ns → meny-，s 消失（simpan → menyimpan）\nl、m、r、w、y → me-（masak → memasak）\n單音節 → menge-（cek → mengecek）\n\n記住 p、t、k、s 這四個通常會消失，查字典時要把它們補回來。有些外來詞例外，例如 proses → memproses，p 仍然保留。叫人做事時照樣用詞根：Tolong cek ini（唔該 check 下呢個）。",
+    "examples": [
+      { "id": "Andi mengambil tiket di stasiun.", "yue": "Andi 喺車站攞飛。", "gloss": "Andi／領取／票／在／車站" },
+      {
+        "id": "Jurnalis itu akan mengirim artikelnya malam ini.",
+        "yue": "嗰個記者今晚會傳佢篇文。",
+        "gloss": "記者／那／將會／傳送／文章（他的）／晚上／今"
+      },
+      { "id": "Kami menyewa mobil di Bali.", "yue": "我哋（唔包括你）喺峇里租車。", "gloss": "我們／租用／汽車／在／峇里" },
+      { "id": "Tolong cek nomor telepon ini.", "yue": "唔該 check 下呢個電話號碼。", "gloss": "請／檢查／號碼／電話／這" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Lina", "id": "Rudi, kamu sudah mengundang Pak Hasan ke rapat?", "yue": "Rudi，你請咗 Hasan 先生嚟開會未？" },
+    { "speaker": "Rudi", "id": "Sudah. Dia akan datang pukul dua.", "yue": "請咗喇。佢兩點會到。" },
+    { "speaker": "Lina", "id": "Bisa tolong cek artikel saya sebelum rapat?", "yue": "開會之前可唔可以幫我 check 下我篇文？" },
+    { "speaker": "Rudi", "id": "Bisa. Di mana foto untuk artikel itu?", "yue": "得。篇文啲相喺邊？" },
+    {
+      "speaker": "Lina",
+      "id": "Saya menyimpan fotonya di ponsel. Saya akan mengirim semuanya sekarang.",
+      "yue": "啲相我存咗喺手機度。我而家全部傳晒。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-01-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "masa", "yue": "時期" }, { "text": "masak", "yue": "煮、熟" }],
+      "answer": "masak"
+    },
+    {
+      "id": "L2-01-3-x2",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [{ "text": "kenyang", "pron": "kênyang", "yue": "飽" }, { "text": "kenang", "pron": "kênang", "yue": "懷念" }],
+      "answer": "kenyang"
+    },
+    {
+      "id": "L2-01-3-x3",
+      "type": "dictation",
+      "focus": "ny",
+      "text": "Kami menyewa mobil untuk tiga hari.",
+      "yue": "我哋（唔包括你）租車租三日。"
+    },
+    {
+      "id": "L2-01-3-x4",
+      "type": "dictation",
+      "focus": "me-meng",
+      "text": "Saya akan mengambil tas saya di kantor.",
+      "yue": "我會喺公司攞返我個袋。"
+    },
+    {
+      "id": "L2-01-3-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Tolong ___ foto itu sekarang.",
+      "yue": "唔該而家傳嗰張相。",
+      "options": ["kirim", "mengirim", "menyimpan"],
+      "answer": "kirim"
+    },
+    {
+      "id": "L2-01-3-x6",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Rudi selalu ___ kuncinya di tas.",
+      "yue": "Rudi 成日都將佢條鎖匙收喺袋度。（用 me- 正式形式，詞根 simpan）",
+      "answer": "menyimpan"
+    },
+    {
+      "id": "L2-01-3-x7",
+      "type": "order",
+      "focus": "me-meng",
+      "yue": "佢哋會喺大學附近租屋。",
+      "tokens": ["mereka", "akan", "menyewa", "rumah", "di", "dekat", "kampus"],
+      "answer": "Mereka akan menyewa rumah di dekat kampus.",
+      "accept": ["Di dekat kampus mereka akan menyewa rumah."]
+    },
+    {
+      "id": "L2-01-3-x8",
+      "type": "order",
+      "focus": "me-meng",
+      "yue": "Dewi 會請晒佢啲朋友嚟屋企。",
+      "tokens": ["Dewi", "akan", "mengundang", "semua", "temannya", "ke", "rumah"],
+      "answer": "Dewi akan mengundang semua temannya ke rumah."
+    },
+    {
+      "id": "L2-01-3-x9",
+      "type": "translate",
+      "focus": "me-meng",
+      "yue": "爸爸煮緊雞湯。",
+      "answer": "Ayah sedang memasak sup ayam.",
+      "accept": [
+        "Ayah saya sedang memasak sup ayam.",
+        "Ayahku sedang memasak sup ayam.",
+        "Bapak sedang memasak sup ayam.",
+        "Bapak saya sedang memasak sup ayam.",
+        "Ayah memasak sup ayam.",
+        "Ayah sedang masak sup ayam.",
+        "Ayah saya sedang masak sup ayam.",
+        "Ayah lagi masak sup ayam.",
+        "Bapak memasak sup ayam.",
+        "Ayah saya memasak sup ayam.",
+        "Bapak saya memasak sup ayam.",
+        "Bapak sedang masak sup ayam.",
+        "Bapak saya sedang masak sup ayam.",
+        "Ayah masak sup ayam.",
+        "Bapak lagi masak sup ayam."
+      ]
+    },
+    {
+      "id": "L2-01-3-x10",
+      "type": "translate",
+      "focus": "me-meng",
+      "yue": "我哋（唔包括你）唔會改嗰個計劃。",
+      "answer": "Kami tidak akan mengubah rencana itu.",
+      "accept": [
+        "Kami tidak akan mengubah rencananya.",
+        "Kami tidak akan ubah rencana itu.",
+        "Kami tidak akan ubah rencananya."
+      ]
+    },
+    {
+      "id": "L2-01-3-x11",
+      "type": "translate",
+      "focus": "me-meng",
+      "yue": "Rina check 緊嗰個電話號碼。（用 menge- 形式，詞根 cek）",
+      "answer": "Rina sedang mengecek nomor telepon itu.",
+      "accept": [
+        "Rina mengecek nomor telepon itu.",
+        "Rina lagi mengecek nomor telepon itu.",
+        "Rina sedang mengecek nomor HP itu."
+      ]
+    },
+    {
+      "id": "L2-01-3-x12",
+      "type": "speak",
+      "focus": "ny",
+      "text": "Saya menyimpan nomor telepon narasumber itu.",
+      "yue": "我儲存咗嗰個受訪者嘅電話號碼。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則生活短訊（內容虛構）：一個寄到日惹的袋去了哪裏？讀完 5 句再回答。",
+    "lines": [
+      { "id": "Pak Made menyewa sebuah rumah kecil di Yogyakarta.", "yue": "Made 先生喺日惹租咗間細屋。" },
+      { "id": "Hari Senin, istrinya yang tinggal di Bali mengirim sebuah tas.", "yue": "星期一，佢住喺峇里嘅太太寄咗個袋嚟。" },
+      { "id": "Tas itu datang hari Rabu, tetapi Pak Made sedang bekerja.", "yue": "個袋星期三到，但係 Made 先生返緊工。" },
+      {
+        "id": "Bu Wati yang tinggal di rumah sebelah menerima tas itu dan menyimpannya.",
+        "yue": "住隔籬屋嘅 Wati 女士收咗個袋，幫佢收好。"
+      },
+      { "id": "Malam itu, Pak Made mengambil tasnya dari Bu Wati.", "yue": "嗰晚，Made 先生喺 Wati 女士度攞返佢個袋。" }
+    ],
+    "exercises": [
+      {
+        "id": "L2-01-3-j1",
+        "type": "fill",
+        "focus": "date",
+        "sentence": "Tas itu datang hari ___.",
+        "yue": "個袋星期幾到？照新聞填。",
+        "options": ["Senin", "Rabu", "Kamis"],
+        "answer": "Rabu"
+      },
+      {
+        "id": "L2-01-3-j2",
+        "type": "fill",
+        "focus": "me-meng",
+        "sentence": "Bu Wati menerima tas itu dan ___.",
+        "yue": "Wati 女士收到個袋之後點做？照新聞填。",
+        "options": ["menyimpannya", "menyewanya", "mengirimnya"],
+        "answer": "menyimpannya"
+      },
+      {
+        "id": "L2-01-3-j3",
+        "type": "translate",
+        "focus": "me-meng",
+        "yue": "（照新聞寫）佢太太寄咗個袋。",
+        "answer": "Istrinya mengirim sebuah tas.",
+        "accept": [
+          "Istrinya mengirim tas.",
+          "Istrinya mengirim tas itu.",
+          "Istrinya sudah mengirim sebuah tas.",
+          "Istrinya sudah mengirim tas itu.",
+          "Istri Pak Made mengirim sebuah tas.",
+          "Istri Pak Made mengirim tas.",
+          "Istri Pak Made mengirim tas itu.",
+          "Istri dia mengirim sebuah tas.",
+          "Istrinya kirim sebuah tas.",
+          "Istrinya kirim tas.",
+          "Istrinya yang tinggal di Bali mengirim sebuah tas.",
+          "Istrinya yang tinggal di Bali mengirim tas."
+        ]
+      }
+    ]
+  }
+}

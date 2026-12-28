@@ -1,0 +1,242 @@
+{
+  "id": "L2-03-2",
+  "unit": "L2-03",
+  "title": "讀者、農民、司機",
+  "words": [
+    {
+      "id": "penulis",
+      "text": "penulis",
+      "pron": "pênulis",
+      "pos": "名詞",
+      "yue": "作者",
+      "en": "writer, author",
+      "root": "tulis",
+      "example": { "id": "Penulis buku itu tinggal di Bandung.", "yue": "嗰本書嘅作者住喺萬隆。" }
+    },
+    {
+      "id": "pembaca",
+      "text": "pembaca",
+      "pron": "pêmbaca",
+      "pos": "名詞",
+      "yue": "讀者",
+      "en": "reader",
+      "root": "baca",
+      "example": { "id": "Banyak pembaca suka artikel ini.", "yue": "好多讀者鍾意呢篇文章。" }
+    },
+    {
+      "id": "pekerja",
+      "text": "pekerja",
+      "pron": "pêkêrja",
+      "pos": "名詞",
+      "yue": "工人、僱員",
+      "en": "worker, employee",
+      "root": "kerja",
+      "example": { "id": "Semua pekerja sedang beristirahat.", "yue": "啲工人全部都休息緊。" }
+    },
+    {
+      "id": "petani",
+      "text": "petani",
+      "pron": "pêtani",
+      "pos": "名詞",
+      "yue": "農民",
+      "en": "farmer",
+      "root": "tani",
+      "example": { "id": "Kakek saya petani.", "yue": "我阿爺係農民。" }
+    },
+    {
+      "id": "pemain",
+      "text": "pemain",
+      "pron": "pêmain",
+      "pos": "名詞",
+      "yue": "球員、演員",
+      "en": "player, performer",
+      "root": "main",
+      "example": { "id": "Pemain itu masih muda.", "yue": "嗰個球員仲好後生。" }
+    },
+    {
+      "id": "penonton",
+      "text": "penonton",
+      "pron": "pênonton",
+      "pos": "名詞",
+      "yue": "觀眾",
+      "en": "spectator, audience",
+      "root": "tonton",
+      "example": { "id": "Penonton sudah pulang.", "yue": "啲觀眾返咗屋企喇。" }
+    },
+    {
+      "id": "pengusaha",
+      "text": "pengusaha",
+      "pron": "pêngusaha",
+      "pos": "名詞",
+      "yue": "商人、企業家",
+      "en": "businessperson",
+      "root": "usaha",
+      "example": { "id": "Pengusaha itu punya tiga toko.", "yue": "嗰個商人有三間舖。" }
+    },
+    {
+      "id": "pengemudi",
+      "text": "pengemudi",
+      "pron": "pêngêmudi",
+      "pos": "名詞",
+      "yue": "司機",
+      "en": "driver",
+      "root": "kemudi",
+      "example": { "id": "Pengemudi bus itu sedang makan.", "yue": "嗰個巴士司機食緊嘢。" }
+    }
+  ],
+  "contrasts": [["p", "b"], ["r", "l"], ["n", "ng"]],
+  "grammar": {
+    "point": "pe-：做這件事的人",
+    "focus": "pe-noun",
+    "explain": "pe- 放在詞根前，通常表示「做這件事的人」，類似英文的 -er。變音方式和 me- 大致一樣：menulis → penulis；membaca → pembaca；A1 學過的 penjual、pembeli 也是同一類。\n\n詞根開首的 t、k 照樣通常消失：tulis → penulis、tonton → penonton（t 消失）；kemudi → pengemudi（k 消失）。母音開頭的詞根用 peng-，字母保留：usaha → pengusaha。\n\n和 ber- 動詞對應的，多數只加 pe-：bekerja → pekerja；bermain → pemain。petani（農民）來自 tani（農耕），同樣只加 pe-。\n\n並非每個詞根都能隨意加 pe-，學一個記一個較穩妥。",
+    "examples": [
+      { "id": "Penulis itu menulis tentang petani.", "yue": "嗰個作者寫關於農民嘅嘢。", "gloss": "作者／那位／寫／關於／農民" },
+      { "id": "Pembaca bisa mengirim pendapat mereka.", "yue": "讀者可以寄佢哋嘅意見嚟。", "gloss": "讀者／可以／寄／意見／他們的" },
+      { "id": "Pemain terkenal itu berbicara dengan penonton.", "yue": "嗰個出名嘅球員同觀眾傾偈。", "gloss": "球員／出名的／那位／說話／和／觀眾" },
+      { "id": "Pengemudi itu menunggu di depan hotel.", "yue": "嗰個司機喺酒店門口等緊。", "gloss": "司機／那位／等／在／前面／酒店" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Pak Agus, Bapak penulis artikel tentang petani itu?",
+      "yue": "Agus 先生，嗰篇講農民嘅文章係咪你寫㗎？"
+    },
+    { "speaker": "Agus", "id": "Ya. Saya juga anak petani.", "yue": "係呀。我都係農民嘅仔。" },
+    { "speaker": "Dewi", "id": "Siapa pembaca artikel Bapak?", "yue": "睇你篇文章嘅係啲咩人呢？" },
+    { "speaker": "Agus", "id": "Banyak pengusaha dan pekerja di kota.", "yue": "好多係城市入面嘅商人同打工仔。" },
+    { "speaker": "Dewi", "id": "Apakah mereka tahu situasi petani sekarang?", "yue": "佢哋知唔知農民而家嘅情況㗎？" },
+    {
+      "speaker": "Agus",
+      "id": "Belum banyak yang tahu. Karena itu, saya menulis artikel itu.",
+      "yue": "知嘅人仲唔多。所以我先寫嗰篇文章。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-03-2-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "paku", "yue": "釘" }, { "text": "baku", "yue": "標準嘅" }],
+      "answer": "baku"
+    },
+    {
+      "id": "L2-03-2-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "rupa"
+    },
+    {
+      "id": "L2-03-2-x3",
+      "type": "dictation",
+      "focus": "pe-noun",
+      "text": "Pemain itu sedang beristirahat.",
+      "yue": "嗰個球員休息緊。"
+    },
+    {
+      "id": "L2-03-2-x4",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Pengusaha itu membeli beras dari petani.",
+      "yue": "嗰個商人向農民買米。"
+    },
+    {
+      "id": "L2-03-2-x5",
+      "type": "fill",
+      "focus": "pe-noun",
+      "sentence": "___ itu sudah menulis tiga buku.",
+      "yue": "嗰個作者寫咗三本書。",
+      "options": ["Penulis", "Tulisan", "Menulis"],
+      "answer": "Penulis"
+    },
+    {
+      "id": "L2-03-2-x6",
+      "type": "fill",
+      "focus": "pe-noun",
+      "sentence": "Semua ___ sudah masuk ke gedung.",
+      "yue": "啲觀眾全部入咗大廈喇。（用 pe- 形式，詞根 tonton）",
+      "answer": "penonton"
+    },
+    {
+      "id": "L2-03-2-x7",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰個的士司機人好好。",
+      "tokens": ["pengemudi", "taksi", "itu", "sangat", "baik"],
+      "answer": "Pengemudi taksi itu sangat baik."
+    },
+    {
+      "id": "L2-03-2-x8",
+      "type": "order",
+      "focus": "pe-noun",
+      "yue": "好多觀眾嚟睇嗰個球員。",
+      "tokens": ["banyak", "penonton", "datang", "untuk", "melihat", "pemain", "itu"],
+      "answer": "Banyak penonton datang untuk melihat pemain itu.",
+      "accept": ["Untuk melihat pemain itu banyak penonton datang."]
+    },
+    {
+      "id": "L2-03-2-x9",
+      "type": "translate",
+      "focus": "pe-noun",
+      "yue": "嗰個巴士司機成日遲到。",
+      "answer": "Pengemudi bus itu sering terlambat.",
+      "accept": [
+        "Pengemudi bus itu sering datang terlambat.",
+        "Pengemudi bus itu sering telat.",
+        "Pengemudi bus itu selalu terlambat.",
+        "Pengemudi bus itu selalu datang terlambat.",
+        "Pengemudi bus itu selalu telat.",
+        "Sopir bus itu sering terlambat.",
+        "Sopir bus itu sering datang terlambat.",
+        "Sopir bus itu sering telat.",
+        "Sopir bus itu selalu terlambat.",
+        "Sopir bus itu selalu datang terlambat.",
+        "Sopir bus itu selalu telat.",
+        "Supir bus itu sering terlambat.",
+        "Supir bus itu sering datang terlambat.",
+        "Supir bus itu sering telat.",
+        "Supir bus itu selalu terlambat.",
+        "Supir bus itu selalu datang terlambat.",
+        "Supir bus itu selalu telat."
+      ]
+    },
+    {
+      "id": "L2-03-2-x10",
+      "type": "translate",
+      "focus": "pe-noun",
+      "yue": "嗰個商人想租間舖。",
+      "answer": "Pengusaha itu mau menyewa toko.",
+      "accept": [
+        "Pengusaha itu mau menyewa sebuah toko.",
+        "Pengusaha itu mau sewa toko.",
+        "Pengusaha itu mau sewa sebuah toko.",
+        "Pengusaha itu ingin menyewa toko.",
+        "Pengusaha itu ingin menyewa sebuah toko.",
+        "Pengusaha itu ingin sewa toko.",
+        "Pengusaha itu ingin sewa sebuah toko."
+      ]
+    },
+    {
+      "id": "L2-03-2-x11",
+      "type": "translate",
+      "focus": "pe-noun",
+      "yue": "邊個係嗰本書嘅作者？",
+      "answer": "Siapa penulis buku itu?",
+      "accept": [
+        "Penulis buku itu siapa?",
+        "Siapakah penulis buku itu?",
+        "Buku itu penulisnya siapa?",
+        "Siapa pengarang buku itu?",
+        "Pengarang buku itu siapa?"
+      ]
+    },
+    {
+      "id": "L2-03-2-x12",
+      "type": "speak",
+      "focus": "pe-noun",
+      "text": "Kami mendapat banyak surat dari pembaca.",
+      "yue": "我哋（唔包括你）收到好多讀者嘅信。"
+    }
+  ]
+}

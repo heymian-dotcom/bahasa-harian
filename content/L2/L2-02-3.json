@@ -1,0 +1,254 @@
+{
+  "id": "L2-02-3",
+  "unit": "L2-02",
+  "title": "遲到、漏低",
+  "words": [
+    {
+      "id": "terlambat",
+      "text": "terlambat",
+      "pron": "têrlambat",
+      "pos": "形容詞",
+      "yue": "遲到",
+      "en": "late",
+      "root": "lambat",
+      "example": { "id": "Maaf, saya terlambat.", "yue": "唔好意思，我遲到咗。" }
+    },
+    {
+      "id": "tertinggal",
+      "text": "tertinggal",
+      "pron": "têrtinggal",
+      "pos": "動詞",
+      "yue": "漏低、落後",
+      "en": "left behind",
+      "root": "tinggal",
+      "example": { "id": "Ponsel saya tertinggal di meja.", "yue": "我部手機漏咗喺枱度。" }
+    },
+    {
+      "id": "terbuka",
+      "text": "terbuka",
+      "pron": "têrbuka",
+      "pos": "形容詞",
+      "yue": "開住",
+      "en": "open",
+      "root": "buka",
+      "example": { "id": "Pintu kantor itu masih terbuka.", "yue": "嗰間公司度門仲開住。" }
+    },
+    {
+      "id": "tertutup",
+      "text": "tertutup",
+      "pron": "têrtutup",
+      "pos": "形容詞",
+      "yue": "閂住、封閉",
+      "en": "closed",
+      "root": "tutup",
+      "example": { "id": "Pintu toko itu masih tertutup.", "yue": "嗰間舖度門仲閂住。" }
+    },
+    {
+      "id": "terkenal",
+      "text": "terkenal",
+      "pron": "têrkênal",
+      "pos": "形容詞",
+      "yue": "出名",
+      "en": "well known, famous",
+      "root": "kenal",
+      "example": { "id": "Penjual kue itu sangat terkenal.", "yue": "嗰個賣蛋糕嘅人好出名。" }
+    },
+    {
+      "id": "tertarik",
+      "text": "tertarik",
+      "pron": "têrtarik",
+      "pos": "形容詞",
+      "yue": "有興趣",
+      "en": "interested",
+      "root": "tarik",
+      "trap": "「對…有興趣」是 tertarik dengan（或 pada），不要照中文或英文另選介詞。",
+      "example": { "id": "Saya tertarik dengan pekerjaan itu.", "yue": "我對嗰份工有興趣。" }
+    },
+    {
+      "id": "tersedia",
+      "text": "tersedia",
+      "pron": "têrsêdia",
+      "pos": "形容詞",
+      "yue": "有得供應",
+      "en": "available",
+      "root": "sedia",
+      "example": { "id": "Di hotel itu tersedia makan pagi.", "yue": "嗰間酒店有早餐供應。" }
+    },
+    {
+      "id": "jadwal",
+      "text": "jadwal",
+      "pos": "名詞",
+      "yue": "時間表",
+      "en": "schedule, timetable",
+      "example": { "id": "Jadwal kereta sudah diubah.", "yue": "火車時間表改咗喇。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["p", "t"], ["h", ""]],
+  "grammar": {
+    "point": "ter-：狀態和不小心",
+    "focus": "ter-verb",
+    "explain": "ter- 放在詞根前，常見兩種意思。第一種是「已經處於某個狀態」：buka → terbuka（開着的），tutup → tertutup（關着的）。第二種是「不小心、無意中」：tinggal → tertinggal（遺留了、落下了）。\n\n比較 di- 和 ter-：Pintu itu dibuka 是有人做了「打開」這個動作；Pintu itu terbuka 只說門現在開着，不理會誰開的。\n\n有些 ter- 詞已經固定成一個形容詞，整個記住較好：terkenal（出名，詞根 kenal）、terlambat（遲到，詞根 lambat）、tertarik（有興趣，詞根 tarik）、tersedia（有供應，詞根 sedia）。",
+    "examples": [
+      { "id": "Pintu itu dibuka oleh polisi.", "yue": "警察打開咗嗰道門。", "gloss": "門／那道／被打開／由／警察" },
+      { "id": "Pintu itu terbuka.", "yue": "嗰道門開住。", "gloss": "門／那道／開着" },
+      { "id": "Tas saya tertinggal di taksi.", "yue": "我個袋漏咗喺的士度。", "gloss": "袋／我的／遺留／在／的士" },
+      { "id": "Kami tertarik dengan rumah itu.", "yue": "我哋（唔包括你）對嗰間屋有興趣。", "gloss": "我們／有興趣／對／房子／那間" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Permisi, Pak. Apakah kereta ke Bogor terlambat?", "yue": "唔好意思，先生。去茂物嘅火車係咪遲咗？" },
+    { "speaker": "Joko", "id": "Ya, Bu. Karena banjir, jadwalnya diubah.", "yue": "係呀，女士。因為水浸，時間表改咗。" },
+    { "speaker": "Maya", "id": "Apakah tersedia bus ke Bogor?", "yue": "有冇去茂物嘅巴士呀？" },
+    { "speaker": "Joko", "id": "Ada, Bu. Busnya menunggu di depan stasiun.", "yue": "有呀，女士。架巴士喺車站門口等緊。" },
+    {
+      "speaker": "Maya",
+      "id": "Saya jurnalis. Apakah banyak warga terlambat ke kantor hari ini?",
+      "yue": "我係記者。今日係咪好多市民返工遲到？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Ya, banyak. Pintu toko di dekat stasiun juga masih tertutup.",
+      "yue": "係呀，好多。車站附近啲舖頭道門都仲閂住。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-02-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "marah"
+    },
+    {
+      "id": "L2-02-3-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "tuju", "yue": "去向" }, { "text": "tujuh", "yue": "七" }],
+      "answer": "tujuh"
+    },
+    {
+      "id": "L2-02-3-x3",
+      "type": "dictation",
+      "focus": "ter-verb",
+      "text": "Pintu kamar itu terbuka.",
+      "yue": "嗰間房度門開住。"
+    },
+    {
+      "id": "L2-02-3-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Jadwal rapat besok sudah saya terima.",
+      "yue": "聽日嘅會議時間表我收到喇。"
+    },
+    {
+      "id": "L2-02-3-x5",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Jalan itu ___ oleh polisi kemarin.",
+      "yue": "尋日警察封咗嗰條路。",
+      "options": ["ditutup", "tertutup", "tutup"],
+      "answer": "ditutup"
+    },
+    {
+      "id": "L2-02-3-x6",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Pintu belakang restoran itu selalu ___.",
+      "yue": "嗰間餐廳嘅後門成日閂住。（由 menutup 變 ter- 形式）",
+      "answer": "tertutup"
+    },
+    {
+      "id": "L2-02-3-x7",
+      "type": "order",
+      "focus": "ter-verb",
+      "yue": "我部手機漏咗喺屋企。",
+      "tokens": ["ponsel", "saya", "tertinggal", "di", "rumah"],
+      "answer": "Ponsel saya tertinggal di rumah.",
+      "accept": ["Di rumah ponsel saya tertinggal."]
+    },
+    {
+      "id": "L2-02-3-x8",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰間餐廳喺呢個城市好出名。",
+      "tokens": ["restoran", "itu", "sangat", "terkenal", "di", "kota", "ini"],
+      "answer": "Restoran itu sangat terkenal di kota ini.",
+      "accept": ["Di kota ini restoran itu sangat terkenal."]
+    },
+    {
+      "id": "L2-02-3-x9",
+      "type": "translate",
+      "focus": "ter-verb",
+      "yue": "Dewi 對嗰個計劃有興趣。",
+      "answer": "Dewi tertarik dengan rencana itu.",
+      "accept": ["Dewi tertarik pada rencana itu.", "Dewi tertarik terhadap rencana itu.", "Dewi tertarik akan rencana itu."]
+    },
+    {
+      "id": "L2-02-3-x10",
+      "type": "translate",
+      "focus": "ter-verb",
+      "yue": "Rina 今日遲到。",
+      "answer": "Rina terlambat hari ini.",
+      "accept": [
+        "Hari ini Rina terlambat.",
+        "Rina hari ini terlambat.",
+        "Rina datang terlambat hari ini.",
+        "Hari ini Rina datang terlambat.",
+        "Rina telat hari ini.",
+        "Hari ini Rina telat.",
+        "Rina hari ini telat."
+      ]
+    },
+    {
+      "id": "L2-02-3-x11",
+      "type": "speak",
+      "focus": "ter-verb",
+      "text": "Tiket kereta masih tersedia.",
+      "yue": "火車飛仲有得買。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀以下微新聞（內容虛構），然後回答問題。",
+    "lines": [
+      { "id": "Kereta dari Bandung ke Jakarta terlambat dua jam kemarin malam.", "yue": "尋晚由萬隆去雅加達嘅火車遲咗兩個鐘。" },
+      { "id": "Kereta itu terlambat karena lampunya rusak.", "yue": "班火車遲到，係因為啲燈壞咗。" },
+      { "id": "Karena itu, bus tersedia untuk warga yang tidak mau menunggu.", "yue": "所以，有巴士畀唔想等嘅市民搭。" },
+      { "id": "Seorang warga mengatakan bahwa ponselnya tertinggal di bus itu.", "yue": "有個市民話佢部手機漏咗喺嗰架巴士度。" },
+      { "id": "Ponsel itu sekarang disimpan di stasiun.", "yue": "嗰部手機而家收喺車站。" }
+    ],
+    "exercises": [
+      {
+        "id": "L2-02-3-x12",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Kereta itu terlambat karena ___ rusak.",
+        "yue": "班火車點解遲到？（按新聞填）",
+        "options": ["lampunya", "pintunya", "jembatan"],
+        "answer": "lampunya"
+      },
+      {
+        "id": "L2-02-3-x13",
+        "type": "fill",
+        "focus": "ter-verb",
+        "sentence": "Ponsel warga itu tertinggal di ___.",
+        "yue": "嗰個市民部手機漏咗喺邊？（按新聞填）",
+        "options": ["kereta", "bus", "stasiun"],
+        "answer": "bus"
+      },
+      {
+        "id": "L2-02-3-x14",
+        "type": "translate",
+        "focus": "ter-verb",
+        "yue": "嗰班火車遲咗兩個鐘。（用 ter- 形式，詞根 lambat）",
+        "answer": "Kereta itu terlambat dua jam.",
+        "accept": [
+          "Keretanya terlambat dua jam.",
+          "Kereta itu terlambat selama dua jam.",
+          "Kereta itu sudah terlambat dua jam.",
+          "Kereta itu datang terlambat dua jam."
+        ]
+      }
+    ]
+  }
+}

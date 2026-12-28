@@ -1,0 +1,213 @@
+{
+  "id": "L2-02-1",
+  "unit": "L2-02",
+  "title": "包裹寄咗未？",
+  "words": [
+    {
+      "id": "surat",
+      "text": "surat",
+      "pos": "名詞",
+      "yue": "信",
+      "en": "letter",
+      "example": { "id": "Surat itu sudah dikirim kemarin.", "yue": "嗰封信尋日寄咗喇。" }
+    },
+    {
+      "id": "paket",
+      "text": "paket",
+      "pron": "pakét",
+      "pos": "名詞",
+      "yue": "包裹",
+      "en": "parcel, package",
+      "example": { "id": "Paket ini untuk Bu Sari.", "yue": "呢個包裹係畀 Sari 女士嘅。" }
+    },
+    {
+      "id": "alamat",
+      "text": "alamat",
+      "pos": "名詞",
+      "yue": "地址",
+      "en": "address",
+      "example": { "id": "Alamat saya ditulis di buku itu.", "yue": "我嘅地址寫咗喺嗰本書度。" }
+    },
+    {
+      "id": "barang",
+      "text": "barang",
+      "pos": "名詞",
+      "yue": "貨、嘢",
+      "en": "goods, item, thing",
+      "example": { "id": "Barang itu dibawa ke kantor.", "yue": "嗰啲嘢攞咗去公司。" }
+    },
+    {
+      "id": "kemudian",
+      "text": "kemudian",
+      "pron": "kêmudian",
+      "pos": "副詞",
+      "yue": "之後、跟住",
+      "en": "then, afterwards",
+      "example": { "id": "Dia makan, kemudian berangkat ke kantor.", "yue": "佢食嘢，跟住出發返公司。" }
+    },
+    {
+      "id": "langsung",
+      "text": "langsung",
+      "pos": "副詞",
+      "yue": "直接、即刻",
+      "en": "directly, right away",
+      "example": { "id": "Setelah rapat, saya langsung pulang.", "yue": "開完會之後，我即刻返屋企。" }
+    },
+    {
+      "id": "sampai",
+      "text": "sampai",
+      "pos": "動詞",
+      "yue": "到（達）、直到",
+      "en": "to arrive; until",
+      "example": { "id": "Paket itu belum sampai.", "yue": "嗰個包裹仲未到。" }
+    },
+    {
+      "id": "kurir",
+      "text": "kurir",
+      "pos": "名詞",
+      "yue": "速遞員",
+      "en": "courier",
+      "example": { "id": "Kurir itu membawa paket ke kantor kami.", "yue": "嗰個速遞員攞住個包裹嚟我哋（唔包括你）公司。" }
+    }
+  ],
+  "forms": [{ "text": "di-", "yue": "（被動）" }],
+  "contrasts": [["p", "t"], ["k", ""], ["r", "l"]],
+  "grammar": {
+    "point": "di- + 詞根：主動變被動",
+    "focus": "di-verb",
+    "explain": "之前的主動句把「做的人」放在前面：Rina mengirim surat itu（Rina 寄了那封信）。如果想先講物件，就用 di- 句：Surat itu dikirim Rina。印尼語的被動句十分常用，不帶「倒楣」的意思，翻成中文時通常不用「被」。\n\n變形方法：去掉主動的前綴，還原詞根，再加 di-。membeli → beli → dibeli；memilih → pilih → dipilih；mengirim → kirim → dikirim；menerima → terima → diterima；menyimpan → simpan → disimpan。mem-、men- 等前綴吃掉的 p、t、k、s 通常要還原。\n\n做的人放在後面，可以用 oleh 引出：Surat itu ditulis oleh nenek saya。做的人緊接在動詞後面時，oleh 通常可以省略：Surat itu ditulis nenek saya。也可以完全不提做的人：Surat itu sudah dikirim。\n\ndi- 是動詞的一部分，要和詞根連寫（dibeli）；表示地點的 di 是獨立的詞，要分開寫（di rumah）。",
+    "examples": [
+      { "id": "Andi mengirim paket itu.", "yue": "Andi 寄咗嗰個包裹。", "gloss": "Andi／寄／包裹／那個" },
+      { "id": "Paket itu dikirim Andi.", "yue": "嗰個包裹係 Andi 寄嘅。", "gloss": "包裹／那個／被寄／Andi" },
+      { "id": "Suratnya sudah diterima oleh Bu Sari.", "yue": "封信 Sari 女士收到喇。", "gloss": "那封信／已經／被收到／由／女士／Sari" },
+      { "id": "Barang ini disimpan di kantor.", "yue": "呢啲嘢收喺公司。", "gloss": "物品／這／被存放／在／辦公室" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dewi", "id": "Pak Joko, paket untuk Bu Sari sudah sampai?", "yue": "Joko 先生，畀 Sari 女士嗰個包裹到咗未呀？" },
+    { "speaker": "Joko", "id": "Sudah. Paket itu dibawa kurir kemarin sore.", "yue": "到咗喇。尋日下晝速遞員攞嚟嘅。" },
+    {
+      "speaker": "Dewi",
+      "id": "Hari ini Bu Sari tidak masuk. Barangnya bisa dikirim ke rumahnya?",
+      "yue": "Sari 女士今日冇返工。啲嘢可唔可以寄去佢屋企？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Bisa. Tolong cek alamatnya, kemudian tulis di paket itu.",
+      "yue": "得。唔該 check 下佢個地址，跟住寫喺個包裹度。"
+    },
+    { "speaker": "Dewi", "id": "Alamatnya sudah ditulis. Suratnya juga akan dikirim?", "yue": "地址寫咗喇。封信係咪都會寄埋？" },
+    {
+      "speaker": "Joko",
+      "id": "Ya. Kurir akan langsung membawa semuanya ke rumahnya.",
+      "yue": "係呀。速遞員會直接將啲嘢全部攞去佢屋企。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-02-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "sikap", "yue": "態度" }, { "text": "sikat", "yue": "刷" }],
+      "answer": "sikat"
+    },
+    {
+      "id": "L2-02-1-x2",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "rusa", "yue": "鹿" }, { "text": "rusak", "yue": "壞咗" }],
+      "answer": "rusak"
+    },
+    { "id": "L2-02-1-x3", "type": "dictation", "focus": "r-l", "text": "Kurir itu belum sampai.", "yue": "嗰個速遞員仲未到。" },
+    {
+      "id": "L2-02-1-x4",
+      "type": "dictation",
+      "focus": "di-verb",
+      "text": "Barang itu disimpan di kamar saya.",
+      "yue": "嗰啲嘢收咗喺我間房度。"
+    },
+    {
+      "id": "L2-02-1-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Paket ini sudah ___ oleh ibu saya.",
+      "yue": "呢個包裹我阿媽收咗喇。",
+      "options": ["diterima", "menerima", "terima"],
+      "answer": "diterima"
+    },
+    {
+      "id": "L2-02-1-x6",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Barang itu akan ___ besok.",
+      "yue": "嗰啲嘢聽日會寄出。（用 di- 形式，詞根 kirim）",
+      "answer": "dikirim"
+    },
+    {
+      "id": "L2-02-1-x7",
+      "type": "order",
+      "focus": "di-verb",
+      "yue": "嗰封信係我嫲嫲寫嘅。",
+      "tokens": ["surat", "itu", "ditulis", "oleh", "nenek", "saya"],
+      "answer": "Surat itu ditulis oleh nenek saya."
+    },
+    {
+      "id": "L2-02-1-x8",
+      "type": "order",
+      "focus": "di-verb",
+      "yue": "嗰個包裹直接攞咗去公司。",
+      "tokens": ["paket", "itu", "langsung", "dibawa", "ke", "kantor"],
+      "answer": "Paket itu langsung dibawa ke kantor.",
+      "accept": ["Paket itu dibawa langsung ke kantor."]
+    },
+    {
+      "id": "L2-02-1-x9",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "嗰封信寄咗未呀？（用 di- 句式）",
+      "answer": "Surat itu sudah dikirim belum?",
+      "accept": [
+        "Surat itu sudah dikirim?",
+        "Apakah surat itu sudah dikirim?",
+        "Apa surat itu sudah dikirim?",
+        "Sudah dikirim belum surat itu?",
+        "Sudahkah surat itu dikirim?",
+        "Surat itu sudah dikirim atau belum?",
+        "Surat itu sudah dikirimkan belum?",
+        "Surat itu sudah dikirimkan?",
+        "Suratnya sudah dikirim belum?",
+        "Suratnya sudah dikirim?",
+        "Apakah suratnya sudah dikirim?",
+        "Apa suratnya sudah dikirim?",
+        "Sudah dikirim belum suratnya?",
+        "Sudahkah suratnya dikirim?",
+        "Suratnya sudah dikirim atau belum?",
+        "Suratnya sudah dikirimkan belum?",
+        "Suratnya sudah dikirimkan?"
+      ]
+    },
+    {
+      "id": "L2-02-1-x10",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "嗰個蛋糕切咗喇。（用 di- 句式）",
+      "answer": "Kue itu sudah dipotong.",
+      "accept": ["Kuenya sudah dipotong.", "Kue itu telah dipotong.", "Kuenya telah dipotong."]
+    },
+    {
+      "id": "L2-02-1-x11",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "呢啲嘢係喺街市買嘅。（用 di- 句式）",
+      "answer": "Barang ini dibeli di pasar.",
+      "accept": ["Barang-barang ini dibeli di pasar."]
+    },
+    {
+      "id": "L2-02-1-x12",
+      "type": "speak",
+      "focus": "final-ptk",
+      "text": "Alamat di paket itu salah.",
+      "yue": "嗰個包裹上面嘅地址錯咗。"
+    }
+  ]
+}

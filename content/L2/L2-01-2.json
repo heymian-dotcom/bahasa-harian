@@ -1,0 +1,245 @@
+{
+  "id": "L2-01-2",
+  "unit": "L2-01",
+  "title": "搵嘢、等人",
+  "words": [
+    {
+      "id": "menjual",
+      "text": "menjual",
+      "pron": "mênjual",
+      "pos": "動詞",
+      "yue": "賣",
+      "en": "to sell",
+      "root": "jual",
+      "example": { "id": "Toko itu menjual ponsel murah.", "yue": "嗰間舖頭賣平手機。" }
+    },
+    {
+      "id": "mencari",
+      "text": "mencari",
+      "pron": "mêncari",
+      "pos": "動詞",
+      "yue": "搵",
+      "en": "to look for",
+      "root": "cari",
+      "example": { "id": "Warga masih mencari anjing itu.", "yue": "啲居民仲搵緊嗰隻狗。" }
+    },
+    {
+      "id": "mencoba",
+      "text": "mencoba",
+      "pron": "mêncoba",
+      "pos": "動詞",
+      "yue": "試",
+      "en": "to try",
+      "root": "coba",
+      "example": { "id": "Saya mau mencoba sambal ini.", "yue": "我想試下呢啲辣椒醬。" }
+    },
+    {
+      "id": "menunggu",
+      "text": "menunggu",
+      "pron": "mênunggu",
+      "pos": "動詞",
+      "yue": "等",
+      "en": "to wait (for)",
+      "root": "tunggu",
+      "trap": "menunggu 的詞根是 tunggu：t 消失了。後面直接接要等的人或物，不像英文 wait 要加 for。",
+      "example": { "id": "Kami menunggu bus di depan stasiun.", "yue": "我哋（唔包括你）喺車站前面等巴士。" }
+    },
+    {
+      "id": "menerima",
+      "text": "menerima",
+      "pron": "mênêrima",
+      "pos": "動詞",
+      "yue": "收到、接受",
+      "en": "to receive, accept",
+      "root": "terima",
+      "example": { "id": "Polisi sudah menerima informasi itu.", "yue": "警方已經收到嗰啲資料。" }
+    },
+    {
+      "id": "mendapat",
+      "text": "mendapat",
+      "pron": "mêndapat",
+      "pos": "動詞",
+      "yue": "得到",
+      "en": "to get, obtain",
+      "root": "dapat",
+      "example": { "id": "Dia mendapat pekerjaan baru di Jakarta.", "yue": "佢喺雅加達搵到份新工。" }
+    },
+    {
+      "id": "menolak",
+      "text": "menolak",
+      "pron": "mênolak",
+      "pos": "動詞",
+      "yue": "拒絕",
+      "en": "to refuse, reject",
+      "root": "tolak",
+      "example": { "id": "Narasumber itu menolak wawancara.", "yue": "嗰個受訪者拒絕訪問。" }
+    },
+    {
+      "id": "menjadi",
+      "text": "menjadi",
+      "pron": "mênjadi",
+      "pos": "動詞",
+      "yue": "成為、變成",
+      "en": "to become",
+      "root": "jadi",
+      "example": { "id": "Kakak saya mau menjadi guru.", "yue": "我阿哥／家姐想做老師。" }
+    }
+  ],
+  "forms": [
+    { "text": "cari", "yue": "搵（詞根）" },
+    { "text": "tunggu", "yue": "等（詞根）" },
+    { "text": "terima", "pron": "têrima", "yue": "收（詞根）" },
+    { "text": "dapat", "yue": "得到、可以（詞根）" },
+    { "text": "tolak", "yue": "拒絕（詞根）" },
+    { "text": "jadi", "yue": "成為；所以（詞根）" }
+  ],
+  "contrasts": [["c", "j"], ["t", "d"], ["n", "ng"]],
+  "grammar": {
+    "point": "men-：詞根以 c、d、j、t 開頭",
+    "focus": "me-men",
+    "explain": "詞根以 c、d、j 開頭，加 men-，原字母保留：cari → mencari；coba → mencoba；dapat → mendapat；jual → menjual；jadi → menjadi。A1 學過的 mendengar、menjawab 也是這樣。\n\n詞根以 t 開頭，加 men-，t 通常消失：tunggu → menunggu；terima → menerima；tolak → menolak。A1 學過的 tulis → menulis 是同一規則。看到 menunggu，要找 tunggu。\n\nmenjadi 後面接身分或結果：menjadi guru（做老師）。口語常用詞根 jadi 代替 menjadi；jadi 放在句首時，多解作「所以」。\n\n叫人做事時用詞根，不加 men-：Tolong tunggu（唔該等等）。",
+    "examples": [
+      { "id": "Ibu itu menjual ikan di pasar.", "yue": "嗰位女士喺街市賣魚。", "gloss": "女士／那／賣／魚／在／市場" },
+      { "id": "Andi sedang mencari kuncinya.", "yue": "Andi 搵緊佢條鎖匙。", "gloss": "Andi／正在／尋找／鑰匙（他的）" },
+      { "id": "Kami menunggu narasumber di kantor.", "yue": "我哋（唔包括你）喺公司等受訪者。", "gloss": "我們／等候／受訪者／在／辦公室" },
+      { "id": "Rina akan menjadi jurnalis.", "yue": "Rina 將會做記者。", "gloss": "Rina／將會／成為／記者" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dewi", "id": "Agus, kamu sedang mencari siapa?", "yue": "Agus，你搵緊邊個呀？" },
+    { "speaker": "Agus", "id": "Pak Hasan. Dia menjual ikan di pasar ini.", "yue": "Hasan 先生。佢喺呢個街市賣魚。" },
+    { "speaker": "Dewi", "id": "Mengapa kamu mencari dia?", "yue": "你做乜搵佢？" },
+    { "speaker": "Agus", "id": "Saya mau mendapat informasi tentang banjir dari dia.", "yue": "我想喺佢度攞啲關於水浸嘅資料。" },
+    { "speaker": "Dewi", "id": "Apakah dia mau berbicara dengan kamu?", "yue": "佢肯唔肯同你傾？" },
+    { "speaker": "Agus", "id": "Kemarin dia menolak. Hari ini saya akan mencoba lagi.", "yue": "尋日佢拒絕咗。今日我會再試下。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-01-2-x1",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [{ "text": "cari", "yue": "搵" }, { "text": "jari", "yue": "手指" }],
+      "answer": "cari"
+    },
+    {
+      "id": "L2-01-2-x2",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
+      "answer": "dari"
+    },
+    {
+      "id": "L2-01-2-x3",
+      "type": "dictation",
+      "focus": "me-men",
+      "text": "Toko itu menjual sepatu murah.",
+      "yue": "嗰間舖頭賣平鞋。"
+    },
+    {
+      "id": "L2-01-2-x4",
+      "type": "dictation",
+      "focus": "me-men",
+      "text": "Kami sedang menunggu taksi di depan hotel.",
+      "yue": "我哋（唔包括你）喺酒店前面等緊的士。"
+    },
+    {
+      "id": "L2-01-2-x5",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Tolong ___ di depan pintu, Pak.",
+      "yue": "唔該喺門口等，先生。",
+      "options": ["tunggu", "menunggu", "menjadi"],
+      "answer": "tunggu"
+    },
+    {
+      "id": "L2-01-2-x6",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Maya sedang ___ telepon dari narasumber.",
+      "yue": "Maya 等緊受訪者嘅電話。（用 men- 形式，詞根 tunggu）",
+      "answer": "menunggu"
+    },
+    {
+      "id": "L2-01-2-x7",
+      "type": "order",
+      "focus": "me-men",
+      "yue": "我個細佬／細妹想做記者。",
+      "tokens": ["adik", "saya", "mau", "menjadi", "jurnalis"],
+      "answer": "Adik saya mau menjadi jurnalis."
+    },
+    {
+      "id": "L2-01-2-x8",
+      "type": "order",
+      "focus": "sudah-belum",
+      "yue": "警方仲未收到嗰啲資料。",
+      "tokens": ["polisi", "belum", "menerima", "informasi", "itu"],
+      "answer": "Polisi belum menerima informasi itu."
+    },
+    {
+      "id": "L2-01-2-x9",
+      "type": "translate",
+      "focus": "me-men",
+      "yue": "Rina 喺萬隆搵到份新工。（用 men- 形式，詞根 dapat）",
+      "answer": "Rina mendapat pekerjaan baru di Bandung.",
+      "accept": [
+        "Rina sudah mendapat pekerjaan baru di Bandung.",
+        "Rina mendapatkan pekerjaan baru di Bandung.",
+        "Rina sudah mendapatkan pekerjaan baru di Bandung.",
+        "Rina mendapat sebuah pekerjaan baru di Bandung.",
+        "Rina mendapatkan sebuah pekerjaan baru di Bandung.",
+        "Di Bandung Rina mendapat pekerjaan baru.",
+        "Di Bandung Rina mendapatkan pekerjaan baru."
+      ]
+    },
+    {
+      "id": "L2-01-2-x10",
+      "type": "translate",
+      "focus": "me-men",
+      "yue": "佢拒絕咗嗰個訪問。",
+      "answer": "Dia menolak wawancara itu.",
+      "accept": ["Dia sudah menolak wawancara itu.", "Dia tolak wawancara itu.", "Dia sudah tolak wawancara itu."]
+    },
+    {
+      "id": "L2-01-2-x11",
+      "type": "translate",
+      "focus": "me-men",
+      "yue": "你搵緊乜嘢？",
+      "answer": "Anda sedang mencari apa?",
+      "accept": [
+        "Kamu sedang mencari apa?",
+        "Anda mencari apa?",
+        "Kamu mencari apa?",
+        "Bapak sedang mencari apa?",
+        "Ibu sedang mencari apa?",
+        "Bapak mencari apa?",
+        "Ibu mencari apa?",
+        "Sedang mencari apa?",
+        "Anda lagi cari apa?",
+        "Kamu lagi cari apa?",
+        "Anda sedang cari apa?",
+        "Kamu sedang cari apa?",
+        "Kamu cari apa?",
+        "Apa yang Anda cari?",
+        "Apa yang sedang Anda cari?",
+        "Apa yang kamu cari?",
+        "Apa yang sedang kamu cari?",
+        "Kamu lagi mencari apa?",
+        "Mencari apa?",
+        "Sedang cari apa?",
+        "Lagi cari apa?",
+        "Cari apa?",
+        "Apa yang sedang Bapak cari?",
+        "Apa yang sedang Ibu cari?",
+        "Apa yang Bapak cari?",
+        "Apa yang Ibu cari?"
+      ]
+    },
+    {
+      "id": "L2-01-2-x12",
+      "type": "speak",
+      "focus": "c-j",
+      "text": "Kami mencari jurnalis dari Jakarta.",
+      "yue": "我哋（唔包括你）搵緊一個雅加達嚟嘅記者。"
+    }
+  ]
+}

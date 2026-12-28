@@ -1,0 +1,298 @@
+{
+  "id": "L2-05-1",
+  "unit": "L2-05",
+  "title": "解釋、準備、歸還",
+  "words": [
+    {
+      "id": "menjelaskan",
+      "text": "menjelaskan",
+      "pron": "mênjêlaskan",
+      "pos": "動詞",
+      "yue": "解釋",
+      "en": "to explain",
+      "root": "jelas",
+      "example": { "id": "Polisi sedang menjelaskan situasi di lokasi.", "yue": "警方喺現場解釋緊情況。" }
+    },
+    {
+      "id": "membersihkan",
+      "text": "membersihkan",
+      "pron": "mêmbêrsihkan",
+      "pos": "動詞",
+      "yue": "清潔",
+      "en": "to clean",
+      "root": "bersih",
+      "example": { "id": "Warga membersihkan jalan setelah banjir.", "yue": "水浸之後啲居民清潔條街。" }
+    },
+    {
+      "id": "menyiapkan",
+      "text": "menyiapkan",
+      "pron": "mênyiapkan",
+      "pos": "動詞",
+      "yue": "準備",
+      "en": "to prepare",
+      "root": "siap",
+      "example": { "id": "Ibu sedang menyiapkan makan malam.", "yue": "阿媽準備緊晚飯。" }
+    },
+    {
+      "id": "menaikkan",
+      "text": "menaikkan",
+      "pron": "mênaikkan",
+      "pos": "動詞",
+      "yue": "加（價）、提高",
+      "en": "to raise, increase",
+      "root": "naik",
+      "trap": "menaikkan 有兩個 k：詞根 naik 的 k，加上後綴 -kan 的 k。",
+      "example": { "id": "Pemerintah akan menaikkan harga beras.", "yue": "政府會加米價。" }
+    },
+    {
+      "id": "menurunkan",
+      "text": "menurunkan",
+      "pron": "mênurunkan",
+      "pos": "動詞",
+      "yue": "減（價）、降低",
+      "en": "to lower, reduce",
+      "root": "turun",
+      "example": { "id": "Toko itu menurunkan harga sepatu.", "yue": "嗰間舖減咗鞋價。" }
+    },
+    {
+      "id": "mengembalikan",
+      "text": "mengembalikan",
+      "pron": "mêngêmbalikan",
+      "pos": "動詞",
+      "yue": "還返",
+      "en": "to return, give back",
+      "root": "kembali",
+      "example": { "id": "Saya akan mengembalikan kunci itu besok.", "yue": "我聽日會還返嗰條鎖匙。" }
+    },
+    {
+      "id": "menyelesaikan",
+      "text": "menyelesaikan",
+      "pron": "mênyêlêsaikan",
+      "pos": "動詞",
+      "yue": "完成、解決",
+      "en": "to finish, resolve",
+      "root": "selesai",
+      "example": { "id": "Dia sudah menyelesaikan tugasnya.", "yue": "佢做完咗佢份工作喇。" }
+    },
+    {
+      "id": "menggunakan",
+      "text": "menggunakan",
+      "pron": "mênggunakan",
+      "pos": "動詞",
+      "yue": "使用",
+      "en": "to use",
+      "root": "guna",
+      "trap": "menggunakan 寫成 ngg，g 要讀出來：meng-gu-na-kan。",
+      "example": { "id": "Kami menggunakan kamera itu untuk wawancara.", "yue": "我哋（唔包括你）用嗰部相機做訪問。" }
+    }
+  ],
+  "forms": [
+    { "text": "jelas", "pron": "jêlas", "yue": "清楚" },
+    { "text": "kembali", "pron": "kêmbali", "yue": "返嚟、返去" },
+    { "text": "guna", "yue": "用處（詞根）" },
+    { "text": "jelaskan", "pron": "jêlaskan", "yue": "解釋（詞根＋-kan）" },
+    { "text": "bersihkan", "pron": "bêrsihkan", "yue": "清潔（詞根＋-kan）" },
+    { "text": "naikkan", "yue": "加、提高（詞根＋-kan）" },
+    { "text": "turunkan", "yue": "減、降低（詞根＋-kan）" }
+  ],
+  "contrasts": [["k", "g"], ["r", "l"], ["n", "l"]],
+  "grammar": {
+    "point": "-kan：令事情發生",
+    "focus": "kan-verb",
+    "explain": "後綴 -kan 常把形容詞或不及物動詞變成「令某事物……」的及物動詞，後面要接受詞。通常和 me- 一起出現：見到 me-…-kan，先去掉頭尾找詞根。\n\n形容詞：bersih → membersihkan（令它乾淨）；jelas → menjelaskan（令它清楚，即解釋）；siap → menyiapkan（令它準備好）。動詞：naik → menaikkan；turun → menurunkan；kembali → mengembalikan；selesai → menyelesaikan。guna → menggunakan 則可以當一個固定詞記：使用。\n\n新聞必用對比：Harga naik（價錢上升，沒有受詞）和 Pemerintah menaikkan harga（政府調高價錢，有人做、有受詞）。\n\n叫人做事時通常去掉 me-，但保留 -kan：Tolong bersihkan meja ini（唔該抹乾淨呢張枱）。\n\n被動句也一樣，拿走 me-、換上 di-，-kan 留在後面：menjelaskan → dijelaskan，menaikkan → dinaikkan。新聞很常見：Harga beras dinaikkan（米價被調高）。",
+    "examples": [
+      { "id": "Harga beras naik.", "yue": "米價升咗。", "gloss": "價格／米／上升" },
+      { "id": "Pemerintah menaikkan harga beras.", "yue": "政府加咗米價。", "gloss": "政府／調高／價格／米" },
+      { "id": "Kamar itu sudah bersih.", "yue": "嗰間房乾淨喇。", "gloss": "房間／那／已經／乾淨" },
+      { "id": "Adik sudah membersihkan kamar itu.", "yue": "細佬／妹清潔咗嗰間房喇。", "gloss": "弟妹／已經／清潔／房間／那" },
+      { "id": "Kamar itu sudah dibersihkan.", "yue": "嗰間房清潔咗喇。", "gloss": "房間／那／已經／被清潔" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Rudi, apakah kamu sudah menyelesaikan laporan tentang harga beras?",
+      "yue": "Rudi，你寫完份講米價嘅報告未呀？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Belum. Saya masih menunggu informasi dari penjual di pasar.",
+      "yue": "未呀。我仲等緊街市啲賣家嘅資料。"
+    },
+    { "speaker": "Dewi", "id": "Apakah pemerintah akan menaikkan harga beras?", "yue": "政府係咪會加米價呀？" },
+    {
+      "speaker": "Rudi",
+      "id": "Tidak. Menurut menteri, pemerintah akan menurunkan harganya.",
+      "yue": "唔會。部長話政府會減米價。"
+    },
+    { "speaker": "Dewi", "id": "Bagus. Tolong tulis informasi itu di laporan.", "yue": "好。唔該將呢個資料寫落報告度。" },
+    { "speaker": "Rudi", "id": "Baik. Saya akan menyiapkan laporan itu sebelum rapat.", "yue": "好。開會之前我會準備好嗰份報告。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-05-1-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "guna", "yue": "用處" }, { "text": "gula", "yue": "糖" }],
+      "answer": "guna"
+    },
+    {
+      "id": "L2-05-1-x2",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "pakar", "yue": "專家" }, { "text": "pagar", "yue": "圍欄" }],
+      "answer": "pagar"
+    },
+    {
+      "id": "L2-05-1-x3",
+      "type": "dictation",
+      "focus": "kan-verb",
+      "text": "Mereka sedang membersihkan kamar itu.",
+      "yue": "佢哋清潔緊嗰間房。"
+    },
+    {
+      "id": "L2-05-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Toko itu akan menurunkan harga.",
+      "yue": "嗰間舖會減價。"
+    },
+    {
+      "id": "L2-05-1-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Harga tiket kereta ___ lagi.",
+      "yue": "火車飛又加價喇。",
+      "options": ["naik", "menaikkan", "menurunkan"],
+      "answer": "naik"
+    },
+    {
+      "id": "L2-05-1-x6",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Pemerintah akan ___ harga beras.",
+      "yue": "政府會加米價。（用 me-…-kan 形式，詞根 naik）",
+      "answer": "menaikkan"
+    },
+    {
+      "id": "L2-05-1-x7",
+      "type": "order",
+      "focus": "kan-verb",
+      "yue": "我仲未還嗰本書。",
+      "tokens": ["saya", "belum", "mengembalikan", "buku", "itu"],
+      "answer": "Saya belum mengembalikan buku itu."
+    },
+    {
+      "id": "L2-05-1-x8",
+      "type": "order",
+      "focus": "kan-verb",
+      "yue": "政府會減米價。（用 di- 句式，物件放句首）",
+      "tokens": ["harga", "beras", "akan", "diturunkan", "oleh", "pemerintah"],
+      "answer": "Harga beras akan diturunkan oleh pemerintah."
+    },
+    {
+      "id": "L2-05-1-x9",
+      "type": "translate",
+      "focus": "kan-verb",
+      "yue": "我哋（唔包括你）今日一定要清潔辦公室。",
+      "answer": "Kami harus membersihkan kantor hari ini.",
+      "accept": [
+        "Kami harus membersihkan kantor itu hari ini.",
+        "Kami harus membersihkan kantor kami hari ini.",
+        "Kami harus bersihkan kantor hari ini.",
+        "Kami harus bersihkan kantor itu hari ini.",
+        "Kami harus bersihkan kantor kami hari ini.",
+        "Hari ini kami harus membersihkan kantor.",
+        "Hari ini kami harus membersihkan kantor itu.",
+        "Hari ini kami harus membersihkan kantor kami.",
+        "Hari ini kami harus bersihkan kantor.",
+        "Hari ini kami harus bersihkan kantor itu.",
+        "Hari ini kami harus bersihkan kantor kami.",
+        "Kami hari ini harus membersihkan kantor.",
+        "Kami hari ini harus membersihkan kantor itu.",
+        "Kami hari ini harus bersihkan kantor.",
+        "Kami hari ini harus bersihkan kantor itu.",
+        "Kami hari ini harus membersihkan kantor kami.",
+        "Kantor harus kami bersihkan hari ini.",
+        "Hari ini kantor harus kami bersihkan."
+      ]
+    },
+    {
+      "id": "L2-05-1-x10",
+      "type": "translate",
+      "focus": "kan-verb",
+      "yue": "佢用緊我部相機。（用 meng-…-kan 形式，詞根 guna）",
+      "answer": "Dia sedang menggunakan kamera saya.",
+      "accept": [
+        "Dia sedang menggunakan kameraku.",
+        "Dia sedang menggunakan kamera aku.",
+        "Dia menggunakan kamera saya.",
+        "Dia menggunakan kameraku.",
+        "Dia menggunakan kamera aku.",
+        "Dia lagi menggunakan kamera saya.",
+        "Dia lagi menggunakan kameraku.",
+        "Dia lagi menggunakan kamera aku."
+      ]
+    },
+    {
+      "id": "L2-05-1-x11",
+      "type": "translate",
+      "focus": "kan-verb",
+      "yue": "你可唔可以解釋呢個問題？（用 bisa 同 masalah）",
+      "answer": "Apakah Anda bisa menjelaskan masalah ini?",
+      "accept": [
+        "Apakah Anda dapat menjelaskan masalah ini?",
+        "Apakah kamu bisa menjelaskan masalah ini?",
+        "Apakah kamu dapat menjelaskan masalah ini?",
+        "Apakah Bapak bisa menjelaskan masalah ini?",
+        "Apakah Bapak dapat menjelaskan masalah ini?",
+        "Apakah Ibu bisa menjelaskan masalah ini?",
+        "Apakah Ibu dapat menjelaskan masalah ini?",
+        "Anda bisa menjelaskan masalah ini?",
+        "Anda dapat menjelaskan masalah ini?",
+        "Kamu bisa menjelaskan masalah ini?",
+        "Kamu dapat menjelaskan masalah ini?",
+        "Bapak bisa menjelaskan masalah ini?",
+        "Bapak dapat menjelaskan masalah ini?",
+        "Ibu bisa menjelaskan masalah ini?",
+        "Ibu dapat menjelaskan masalah ini?",
+        "Bisa Anda menjelaskan masalah ini?",
+        "Bisakah Anda menjelaskan masalah ini?",
+        "Dapat Anda menjelaskan masalah ini?",
+        "Dapatkah Anda menjelaskan masalah ini?",
+        "Bisa kamu menjelaskan masalah ini?",
+        "Bisakah kamu menjelaskan masalah ini?",
+        "Dapat kamu menjelaskan masalah ini?",
+        "Dapatkah kamu menjelaskan masalah ini?",
+        "Bisa Bapak menjelaskan masalah ini?",
+        "Bisakah Bapak menjelaskan masalah ini?",
+        "Dapat Bapak menjelaskan masalah ini?",
+        "Dapatkah Bapak menjelaskan masalah ini?",
+        "Bisa Ibu menjelaskan masalah ini?",
+        "Bisakah Ibu menjelaskan masalah ini?",
+        "Dapat Ibu menjelaskan masalah ini?",
+        "Dapatkah Ibu menjelaskan masalah ini?",
+        "Bisa tolong jelaskan masalah ini?",
+        "Bisakah Anda jelaskan masalah ini?",
+        "Bisa Anda jelaskan masalah ini?",
+        "Bisa jelaskan masalah ini?",
+        "Bisa menjelaskan masalah ini?",
+        "Bisakah masalah ini Anda jelaskan?",
+        "Bisakah masalah ini kamu jelaskan?",
+        "Apakah masalah ini bisa Anda jelaskan?",
+        "Apakah masalah ini bisa kamu jelaskan?",
+        "Masalah ini bisa Anda jelaskan?",
+        "Masalah ini bisa kamu jelaskan?",
+        "Bisakah kamu jelaskan masalah ini?",
+        "Bisa kamu jelaskan masalah ini?"
+      ]
+    },
+    {
+      "id": "L2-05-1-x12",
+      "type": "speak",
+      "focus": "n-l",
+      "text": "Polisi menjelaskan kejadian itu dengan jelas.",
+      "yue": "警方清楚噉解釋咗嗰件事。"
+    }
+  ]
+}

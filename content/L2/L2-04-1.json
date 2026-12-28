@@ -1,0 +1,218 @@
+{
+  "id": "L2-04-1",
+  "unit": "L2-04",
+  "title": "安全、衛生、機會",
+  "words": [
+    {
+      "id": "kesehatan",
+      "text": "kesehatan",
+      "pron": "kêséhatan",
+      "pos": "名詞",
+      "yue": "健康",
+      "en": "health",
+      "root": "sehat",
+      "example": { "id": "Kesehatan sangat penting.", "yue": "健康好重要。" }
+    },
+    {
+      "id": "kebersihan",
+      "text": "kebersihan",
+      "pron": "kêbêrsihan",
+      "pos": "名詞",
+      "yue": "清潔、衛生",
+      "en": "cleanliness, hygiene",
+      "root": "bersih",
+      "example": { "id": "Kebersihan restoran itu baik sekali.", "yue": "嗰間餐廳嘅衛生好好。" }
+    },
+    {
+      "id": "keamanan",
+      "text": "keamanan",
+      "pron": "kêamanan",
+      "pos": "名詞",
+      "yue": "安全、治安",
+      "en": "safety, security",
+      "root": "aman",
+      "example": { "id": "Polisi berbicara tentang keamanan kota.", "yue": "警察講咗城市嘅治安。" }
+    },
+    {
+      "id": "kesempatan",
+      "text": "kesempatan",
+      "pron": "kêsêmpatan",
+      "pos": "名詞",
+      "yue": "機會",
+      "en": "chance, opportunity",
+      "root": "sempat",
+      "example": { "id": "Saya mendapat kesempatan untuk belajar di Australia.", "yue": "我得到去澳洲讀書嘅機會。" }
+    },
+    {
+      "id": "kehidupan",
+      "text": "kehidupan",
+      "pron": "kêhidupan",
+      "pos": "名詞",
+      "yue": "生活",
+      "en": "life, way of life",
+      "root": "hidup",
+      "example": { "id": "Artikel itu tentang kehidupan petani.", "yue": "嗰篇文章講農民嘅生活。" }
+    },
+    {
+      "id": "kecelakaan",
+      "text": "kecelakaan",
+      "pron": "kêcêlakaan",
+      "pos": "名詞",
+      "yue": "意外、車禍",
+      "en": "accident",
+      "root": "celaka",
+      "example": { "id": "Ada kecelakaan di dekat stasiun.", "yue": "車站附近有意外。" }
+    },
+    {
+      "id": "keputusan",
+      "text": "keputusan",
+      "pron": "kêputusan",
+      "pos": "名詞",
+      "yue": "決定",
+      "en": "decision",
+      "root": "putus",
+      "example": { "id": "Keputusan itu belum dibuat.", "yue": "嗰個決定仲未做。" }
+    },
+    {
+      "id": "kesulitan",
+      "text": "kesulitan",
+      "pron": "kêsulitan",
+      "pos": "名詞",
+      "yue": "困難",
+      "en": "difficulty",
+      "root": "sulit",
+      "example": { "id": "Banyak warga mendapat kesulitan karena banjir.", "yue": "好多市民因為水浸遇到困難。" }
+    }
+  ],
+  "forms": [
+    { "text": "sehat", "pron": "séhat", "yue": "健康（形容詞）" },
+    { "text": "aman", "yue": "安全（形容詞）" },
+    { "text": "hidup", "yue": "生活、在生" },
+    { "text": "sulit", "yue": "難" }
+  ],
+  "contrasts": [["h", ""], ["k", "g"], ["p", "t"]],
+  "grammar": {
+    "point": "ke-…-an：抽象名詞",
+    "focus": "kean-noun",
+    "explain": "ke-…-an 夾住形容詞或詞根，可以變成抽象名詞，類似英文的 -ness、-ty。bersih（乾淨）→ kebersihan（清潔、衛生）；sehat（健康的）→ kesehatan（健康）；aman（安全的）→ keamanan（安全、治安）；sulit（困難的）→ kesulitan（困難）。\n\nhidup（活、生活）→ kehidupan（生活）。keputusan（決定）和 kesempatan（機會）的詞根分別是 putus 和 sempat，可以整個詞記住。\n\n注意形容詞和名詞的位置：Kota ini aman（這個城市很安全）用形容詞；Keamanan kota ini penting（這個城市的治安很重要）用名詞。",
+    "examples": [
+      { "id": "Kota ini aman.", "yue": "呢個城市好安全。", "gloss": "城市／這個／安全" },
+      { "id": "Keamanan kota ini sangat penting.", "yue": "呢個城市嘅治安好重要。", "gloss": "治安／城市／這個／很／重要" },
+      { "id": "Kesehatan warga menjadi masalah.", "yue": "市民嘅健康成為問題。", "gloss": "健康／市民／成為／問題" },
+      { "id": "Kehidupan di desa tidak selalu mudah.", "yue": "喺鄉下生活唔一定容易。", "gloss": "生活／在／鄉村／不／總是／容易" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Sari", "id": "Pak Made, bagaimana kehidupan warga di desa ini?", "yue": "Made 先生，呢條村嘅村民生活點呀？" },
+    { "speaker": "Made", "id": "Sekarang lebih baik. Jalan baru sudah dibangun.", "yue": "而家好咗。新路起好喇。" },
+    { "speaker": "Sari", "id": "Bagaimana dengan keamanan di jalan itu?", "yue": "條路安唔安全呢？" },
+    { "speaker": "Made", "id": "Masih ada masalah. Kemarin ada kecelakaan di jalan itu.", "yue": "仲有問題。尋日條路有意外。" },
+    { "speaker": "Sari", "id": "Apakah sudah ada keputusan dari pemerintah?", "yue": "政府有決定未呀？" },
+    { "speaker": "Made", "id": "Sudah. Lampu baru akan dibeli bulan ini.", "yue": "有喇。今個月會買新燈。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-04-1-x1",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "buru", "yue": "打獵、追捕" }, { "text": "buruh", "yue": "工人" }],
+      "answer": "buruh"
+    },
+    {
+      "id": "L2-04-1-x2",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kaji", "yue": "研究" }, { "text": "gaji", "yue": "人工、薪水" }],
+      "answer": "gaji"
+    },
+    {
+      "id": "L2-04-1-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Rumah itu bersih dan aman.",
+      "yue": "嗰間屋又乾淨又安全。"
+    },
+    {
+      "id": "L2-04-1-x4",
+      "type": "dictation",
+      "focus": "kean-noun",
+      "text": "Saya tidak punya kesempatan untuk bertemu dengan dia.",
+      "yue": "我冇機會見佢。"
+    },
+    {
+      "id": "L2-04-1-x5",
+      "type": "fill",
+      "focus": "kean-noun",
+      "sentence": "Saya mau tinggal di kota yang ___.",
+      "yue": "我想住喺安全嘅城市。",
+      "options": ["aman", "keamanan", "kesehatan"],
+      "answer": "aman"
+    },
+    {
+      "id": "L2-04-1-x6",
+      "type": "fill",
+      "focus": "kean-noun",
+      "sentence": "Tidur itu penting untuk ___.",
+      "yue": "瞓覺對健康好重要。（用 ke-…-an 形式，詞根 sehat）",
+      "answer": "kesehatan"
+    },
+    {
+      "id": "L2-04-1-x7",
+      "type": "order",
+      "focus": "kean-noun",
+      "yue": "嗰個決定對我哋（唔包括你）好難。",
+      "tokens": ["keputusan", "itu", "sangat", "sulit", "untuk", "kami"],
+      "answer": "Keputusan itu sangat sulit untuk kami.",
+      "accept": ["Untuk kami keputusan itu sangat sulit.", "Keputusan itu untuk kami sangat sulit."]
+    },
+    {
+      "id": "L2-04-1-x8",
+      "type": "order",
+      "focus": "di",
+      "yue": "嗰單意外喺橋附近發生。",
+      "tokens": ["kecelakaan", "itu", "terjadi", "di", "dekat", "jembatan"],
+      "answer": "Kecelakaan itu terjadi di dekat jembatan.",
+      "accept": ["Di dekat jembatan kecelakaan itu terjadi."]
+    },
+    {
+      "id": "L2-04-1-x9",
+      "type": "translate",
+      "focus": "kean-noun",
+      "yue": "嗰條村嘅治安點呀？（用 ke-…-an 形式，詞根 aman）",
+      "answer": "Bagaimana keamanan desa itu?",
+      "accept": [
+        "Bagaimana keamanan di desa itu?",
+        "Keamanan desa itu bagaimana?",
+        "Keamanan di desa itu bagaimana?",
+        "Bagaimana dengan keamanan desa itu?",
+        "Bagaimana dengan keamanan di desa itu?",
+        "Bagaimanakah keamanan desa itu?",
+        "Bagaimanakah keamanan di desa itu?",
+        "Gimana keamanan desa itu?",
+        "Gimana keamanan di desa itu?"
+      ]
+    },
+    {
+      "id": "L2-04-1-x10",
+      "type": "translate",
+      "focus": "kean-noun",
+      "yue": "佢哋遇到好多困難。（用 ke-…-an 形式，詞根 sulit）",
+      "answer": "Mereka mendapat banyak kesulitan.",
+      "accept": [
+        "Mereka mengalami banyak kesulitan.",
+        "Mereka menghadapi banyak kesulitan.",
+        "Mereka menemui banyak kesulitan.",
+        "Mereka mendapatkan banyak kesulitan.",
+        "Mereka sudah mendapat banyak kesulitan.",
+        "Mereka punya banyak kesulitan."
+      ]
+    },
+    {
+      "id": "L2-04-1-x11",
+      "type": "speak",
+      "focus": "kean-noun",
+      "text": "Kebersihan kamar mandi itu masih menjadi masalah.",
+      "yue": "嗰個沖涼房嘅衛生仲係個問題。"
+    }
+  ]
+}

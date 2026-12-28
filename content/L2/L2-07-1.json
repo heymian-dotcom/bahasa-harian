@@ -1,0 +1,224 @@
+{
+  "id": "L2-07-1",
+  "unit": "L2-07",
+  "title": "最高、最快",
+  "words": [
+    {
+      "id": "paling",
+      "text": "paling",
+      "pos": "副詞",
+      "yue": "最",
+      "en": "most",
+      "example": { "id": "Ini toko yang paling murah.", "yue": "呢間係最平嘅舖。" }
+    },
+    {
+      "id": "tinggi",
+      "text": "tinggi",
+      "pos": "形容詞",
+      "yue": "高",
+      "en": "tall, high",
+      "example": { "id": "Gunung itu sangat tinggi.", "yue": "嗰座山好高。" }
+    },
+    {
+      "id": "rendah",
+      "text": "rendah",
+      "pron": "rêndah",
+      "pos": "形容詞",
+      "yue": "低",
+      "en": "low",
+      "example": { "id": "Harga di pasar itu lebih rendah.", "yue": "嗰個街市啲價錢低啲。" }
+    },
+    {
+      "id": "cepat",
+      "text": "cepat",
+      "pron": "cêpat",
+      "pos": "形容詞",
+      "yue": "快",
+      "en": "fast, quick",
+      "example": { "id": "Kereta itu sangat cepat.", "yue": "嗰架火車好快。" }
+    },
+    {
+      "id": "lambat",
+      "text": "lambat",
+      "pos": "形容詞",
+      "yue": "慢",
+      "en": "slow",
+      "trap": "paling lambat 是「最慢」（在通告中也指「最遲」）；terlambat 是「遲到」，不是「最慢」。",
+      "example": { "id": "Bus ini terlalu lambat.", "yue": "呢架巴士太慢喇。" }
+    },
+    {
+      "id": "populer",
+      "text": "populer",
+      "pron": "populér",
+      "pos": "形容詞",
+      "yue": "受歡迎",
+      "en": "popular",
+      "enBridge": "popular → populer。",
+      "example": { "id": "Nasi goreng sangat populer di Indonesia.", "yue": "炒飯喺印尼好受歡迎。" }
+    },
+    {
+      "id": "penduduk",
+      "text": "penduduk",
+      "pron": "pênduduk",
+      "pos": "名詞",
+      "yue": "居民、人口",
+      "en": "resident, population",
+      "example": { "id": "Penduduk kota itu dua juta orang.", "yue": "嗰個城市嘅人口有兩百萬。" }
+    },
+    {
+      "id": "luas",
+      "text": "luas",
+      "pos": "形容詞",
+      "yue": "闊大、面積",
+      "en": "wide, spacious; area",
+      "example": { "id": "Kantor baru kami sangat luas.", "yue": "我哋（唔包括你）新辦公室好大。" }
+    }
+  ],
+  "forms": [
+    { "text": "terbesar", "pron": "têrbêsar", "yue": "最大" },
+    { "text": "tertinggi", "pron": "têrtinggi", "yue": "最高" },
+    { "text": "termahal", "pron": "têrmahal", "yue": "最貴" },
+    { "text": "terbaik", "pron": "têrbaik", "yue": "最好" },
+    { "text": "terkecil", "pron": "têrkêcil", "yue": "最細" }
+  ],
+  "contrasts": [["p", "t"], ["r", "l"], ["h", ""]],
+  "grammar": {
+    "point": "最高級：paling 和 ter-",
+    "focus": "paling",
+    "explain": "表示「最……」有兩種方法：paling 加形容詞，或 ter- 加形容詞。paling tinggi ＝ tertinggi。\n\nbesar → terbesar；tinggi → tertinggi；mahal → termahal；baik → terbaik；kecil → terkecil。兩者不要疊用：說 paling besar 或 terbesar，不說 paling terbesar。ter- 通常只加在簡單的形容詞；較長的詞和 populer 這類外來詞，多用 paling。\n\n注意：A2 第二單元的 ter- 表示狀態或不小心（terbuka、tertinggal），外形相同但意思不同。比較 terlambat（遲到）和 paling lambat（最慢）。\n\n說「某範圍內最……的東西」：kota terbesar di Indonesia（印尼最大的城市）。名詞在前，最高級在後，範圍用 di。",
+    "examples": [
+      { "id": "Dia paling tinggi di keluarganya.", "yue": "佢係屋企最高嗰個。", "gloss": "他／最／高／在／家庭（他的）" },
+      { "id": "Itu gedung tertinggi di kota ini.", "yue": "嗰座係呢個城市最高嘅大廈。", "gloss": "那／大樓／最高／在／城市／這" },
+      {
+        "id": "Menurut saya, ini restoran terbaik di Bandung.",
+        "yue": "我覺得呢間係萬隆最好嘅餐廳。",
+        "gloss": "按照／我／這／餐廳／最好／在／萬隆"
+      },
+      { "id": "Apa kota terbesar di Australia?", "yue": "澳洲最大嘅城市係邊個？", "gloss": "什麼／城市／最大／在／澳洲" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Pak Hasan, desa mana yang paling besar?", "yue": "Hasan 先生，邊條村最大呀？" },
+    { "speaker": "Hasan", "id": "Desa kami. Penduduknya lima ribu orang.", "yue": "我哋條村。有五千個村民。" },
+    { "speaker": "Maya", "id": "Apa pekerjaan warga di desa Bapak?", "yue": "你條村啲居民做咩工作㗎？" },
+    { "speaker": "Hasan", "id": "Banyak penduduk menjadi petani.", "yue": "好多村民都係耕田。" },
+    { "speaker": "Maya", "id": "Bagaimana dengan harga beras?", "yue": "啲米價又點呢？" },
+    { "speaker": "Hasan", "id": "Sekarang lebih rendah daripada bulan lalu.", "yue": "而家比上個月低。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-07-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kilap", "yue": "光澤" }, { "text": "kilat", "yue": "閃電" }],
+      "answer": "kilat"
+    },
+    {
+      "id": "L2-07-1-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "ruas", "yue": "一節" }, { "text": "luas", "yue": "闊大、面積" }],
+      "answer": "luas"
+    },
+    {
+      "id": "L2-07-1-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Rumah itu paling mahal di desa ini.",
+      "yue": "嗰間屋係呢條村最貴嘅。"
+    },
+    {
+      "id": "L2-07-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Bus itu lambat, jadi kami naik kereta.",
+      "yue": "嗰架巴士好慢，所以我哋（唔包括你）搭火車。"
+    },
+    {
+      "id": "L2-07-1-x5",
+      "type": "fill",
+      "focus": "paling",
+      "sentence": "Itu gedung paling ___ di kota ini.",
+      "yue": "嗰座係呢個城市最高嘅大廈。",
+      "options": ["tinggi", "tertinggi", "rendah"],
+      "answer": "tinggi"
+    },
+    {
+      "id": "L2-07-1-x6",
+      "type": "fill",
+      "focus": "paling",
+      "sentence": "Ini restoran ___ di kota kami.",
+      "yue": "呢間係我哋（唔包括你）城市最好嘅餐廳。（用 ter- 形式，詞根 baik）",
+      "answer": "terbaik"
+    },
+    {
+      "id": "L2-07-1-x7",
+      "type": "order",
+      "focus": "paling",
+      "yue": "公司入面邊個最快？",
+      "tokens": ["siapa", "yang", "paling", "cepat", "di", "kantor"],
+      "answer": "Siapa yang paling cepat di kantor?",
+      "accept": [
+        "Di kantor siapa yang paling cepat?",
+        "Yang paling cepat di kantor siapa?",
+        "Siapa di kantor yang paling cepat?"
+      ]
+    },
+    {
+      "id": "L2-07-1-x8",
+      "type": "order",
+      "focus": "paling",
+      "yue": "呢間係我哋（唔包括你）酒店最細嘅房。",
+      "tokens": ["ini", "kamar", "terkecil", "di", "hotel", "kami"],
+      "answer": "Ini kamar terkecil di hotel kami.",
+      "accept": ["Di hotel kami, ini kamar terkecil."]
+    },
+    {
+      "id": "L2-07-1-x9",
+      "type": "translate",
+      "focus": "paling",
+      "yue": "呢間餐廳係呢個城市最受歡迎嘅。（用 paling）",
+      "answer": "Restoran ini paling populer di kota ini.",
+      "accept": [
+        "Restoran ini yang paling populer di kota ini.",
+        "Restoran ini adalah yang paling populer di kota ini.",
+        "Ini restoran paling populer di kota ini.",
+        "Ini restoran yang paling populer di kota ini.",
+        "Ini adalah restoran paling populer di kota ini.",
+        "Ini adalah restoran yang paling populer di kota ini.",
+        "Restoran ini adalah restoran paling populer di kota ini.",
+        "Restoran ini adalah restoran yang paling populer di kota ini.",
+        "Di kota ini, restoran ini paling populer.",
+        "Di kota ini, restoran ini yang paling populer."
+      ]
+    },
+    {
+      "id": "L2-07-1-x10",
+      "type": "translate",
+      "focus": "paling",
+      "yue": "邊個城市嘅人口最多？",
+      "answer": "Kota mana yang penduduknya paling banyak?",
+      "accept": [
+        "Kota mana yang paling banyak penduduknya?",
+        "Kota mana yang punya penduduk paling banyak?",
+        "Kota mana yang paling banyak punya penduduk?",
+        "Kota apa yang penduduknya paling banyak?",
+        "Penduduk kota mana yang paling banyak?",
+        "Kota mana penduduknya paling banyak?",
+        "Penduduk kota mana paling banyak?",
+        "Kota mana yang jumlah penduduknya paling banyak?",
+        "Kota mana yang jumlah penduduknya paling besar?",
+        "Kota mana yang penduduknya terbanyak?",
+        "Kota mana yang berpenduduk paling banyak?",
+        "Kota mana yang memiliki penduduk paling banyak?"
+      ]
+    },
+    {
+      "id": "L2-07-1-x11",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Sekolah kami luas, tetapi gedungnya rendah.",
+      "yue": "我哋（唔包括你）學校好大，但啲樓好矮。"
+    }
+  ]
+}

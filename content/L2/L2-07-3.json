@@ -1,0 +1,280 @@
+{
+  "id": "L2-07-3",
+  "unit": "L2-07",
+  "title": "越嚟越貴",
+  "words": [
+    {
+      "id": "semakin",
+      "text": "semakin",
+      "pron": "sêmakin",
+      "pos": "副詞",
+      "yue": "越嚟越",
+      "en": "more and more",
+      "yueBridge": "semakin mahal＝「越嚟越貴」：semakin 放在形容詞前面，次序和粵語一樣。",
+      "example": { "id": "Cuaca semakin panas.", "yue": "天氣越嚟越熱。" }
+    },
+    {
+      "id": "meningkat",
+      "text": "meningkat",
+      "pron": "mêningkat",
+      "pos": "動詞",
+      "yue": "上升、增加",
+      "en": "to rise, increase",
+      "root": "tingkat",
+      "example": { "id": "Jumlah pasien meningkat.", "yue": "病人數目上升咗。" }
+    },
+    {
+      "id": "menurun",
+      "text": "menurun",
+      "pron": "mênurun",
+      "pos": "動詞",
+      "yue": "下降、減少",
+      "en": "to fall, decrease",
+      "root": "turun",
+      "trap": "menurun 是自己下跌，後面不接受詞；menurunkan 是有人把它降低。",
+      "example": { "id": "Harga beras mulai menurun.", "yue": "米價開始下跌。" }
+    },
+    {
+      "id": "ekonomi",
+      "text": "ekonomi",
+      "pron": "ékonomi",
+      "pos": "名詞",
+      "yue": "經濟",
+      "en": "economy, economics",
+      "enBridge": "economy → ekonomi。",
+      "example": { "id": "Dia belajar ekonomi di kampus.", "yue": "佢喺大學讀經濟。" }
+    },
+    {
+      "id": "angka",
+      "text": "angka",
+      "pos": "名詞",
+      "yue": "數字",
+      "en": "figure, number",
+      "example": { "id": "Angka itu tidak benar.", "yue": "嗰個數字唔啱。" }
+    },
+    {
+      "id": "data",
+      "text": "data",
+      "pos": "名詞",
+      "yue": "數據",
+      "en": "data",
+      "example": { "id": "Kami belum punya data baru.", "yue": "我哋（唔包括你）仲未有新數據。" }
+    },
+    {
+      "id": "gaji",
+      "text": "gaji",
+      "pos": "名詞",
+      "yue": "人工、薪水",
+      "en": "salary, wage",
+      "example": { "id": "Gaji saya naik bulan ini.", "yue": "我今個月加咗人工。" }
+    },
+    {
+      "id": "biaya",
+      "text": "biaya",
+      "pos": "名詞",
+      "yue": "費用、成本",
+      "en": "cost, fee",
+      "example": { "id": "Biaya sekolah semakin tinggi.", "yue": "學費越嚟越貴。" }
+    }
+  ],
+  "contrasts": [["k", "g"], ["n", "ng"], ["d", "t"]],
+  "grammar": {
+    "point": "semakin（越來越）；升跌的說法",
+    "focus": "semakin",
+    "explain": "semakin 加形容詞表示「越來越……」：semakin mahal、semakin sulit。\n\n描述升跌要分清有沒有人去做。自己上升或下跌，不接受詞：naik / meningkat、turun / menurun。有人把它調高或調低，要接受詞：menaikkan、menurunkan。比較 Gaji meningkat（工資上升）和 Perusahaan menaikkan gaji（公司加薪）。\n\nmeningkat 的詞根是 tingkat；menurun 和 menurunkan 的詞根都是 turun。三個詞開頭的 t 都消失了。\n\n說明由多少變成多少：naik dari … menjadi …。新聞中常見 meningkat lima persen（上升百分之五）。",
+    "examples": [
+      { "id": "Biaya hidup semakin tinggi.", "yue": "生活費越嚟越高。", "gloss": "費用／生活／越來越／高" },
+      {
+        "id": "Jumlah mobil di kota ini meningkat dari dua ribu menjadi tiga ribu.",
+        "yue": "呢個城市嘅汽車由兩千架增加到三千架。",
+        "gloss": "數目／汽車／在／城市／這／增加／從／兩千／變成／三千"
+      },
+      { "id": "Harga cabai menurun lima persen.", "yue": "辣椒價錢跌咗百分之五。", "gloss": "價格／辣椒／下降／五／百分比" },
+      { "id": "Perusahaan itu menaikkan gaji pekerja.", "yue": "嗰間公司加咗員工人工。", "gloss": "公司／那／提高／工資／員工" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Pak Agus, bagaimana situasi ekonomi keluarga Bapak sekarang?",
+      "yue": "Agus 先生，你屋企而家經濟情況點呀？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Semakin sulit. Biaya hidup meningkat, tetapi gaji saya tidak naik.",
+      "yue": "越嚟越難。生活費升咗，但我人工冇加。"
+    },
+    { "speaker": "Dewi", "id": "Biaya apa yang paling tinggi?", "yue": "邊樣開支最大？" },
+    { "speaker": "Agus", "id": "Biaya sekolah anak. Harga beras juga belum menurun.", "yue": "細路嘅學費。米價都仲未跌。" },
+    { "speaker": "Dewi", "id": "Boleh saya menulis gaji Bapak di artikel?", "yue": "我可唔可以喺篇文度寫你嘅人工？" },
+    { "speaker": "Agus", "id": "Jangan tulis angkanya, ya.", "yue": "唔好寫個數字出嚟呀。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-07-3-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kaji", "yue": "研究" }, { "text": "gaji", "yue": "人工、薪水" }],
+      "answer": "gaji"
+    },
+    {
+      "id": "L2-07-3-x2",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "padan", "yue": "夾、相稱" }, { "text": "padang", "yue": "曠野" }],
+      "answer": "padang"
+    },
+    {
+      "id": "L2-07-3-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Data baru itu menunjukkan angka yang berbeda.",
+      "yue": "嗰啲新數據顯示出唔同嘅數字。"
+    },
+    {
+      "id": "L2-07-3-x4",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Gaji kakak saya semakin tinggi.",
+      "yue": "我哥哥／家姐嘅人工越嚟越高。"
+    },
+    {
+      "id": "L2-07-3-x5",
+      "type": "fill",
+      "focus": "semakin",
+      "sentence": "Pemerintah akan ___ biaya sekolah.",
+      "yue": "政府會減低學費。",
+      "options": ["menurun", "menurunkan", "turun"],
+      "answer": "menurunkan"
+    },
+    {
+      "id": "L2-07-3-x6",
+      "type": "fill",
+      "focus": "semakin",
+      "sentence": "Jumlah pasien terus ___.",
+      "yue": "病人數目不斷上升。（用 me- 形式，詞根 tingkat）",
+      "answer": "meningkat"
+    },
+    {
+      "id": "L2-07-3-x7",
+      "type": "order",
+      "focus": "semakin",
+      "yue": "街市啲辣椒越嚟越貴。",
+      "tokens": ["cabai", "di", "pasar", "semakin", "mahal"],
+      "answer": "Cabai di pasar semakin mahal.",
+      "accept": ["Di pasar cabai semakin mahal."]
+    },
+    {
+      "id": "L2-07-3-x8",
+      "type": "order",
+      "focus": "semakin",
+      "yue": "嗰條村嘅經濟開始變差。",
+      "tokens": ["ekonomi", "desa", "itu", "mulai", "menurun"],
+      "answer": "Ekonomi desa itu mulai menurun."
+    },
+    {
+      "id": "L2-07-3-x9",
+      "type": "translate",
+      "focus": "semakin",
+      "yue": "呢個城市越嚟越大。（用 semakin）",
+      "answer": "Kota ini semakin besar.",
+      "accept": [
+        "Kota ini menjadi semakin besar.",
+        "Kota ini semakin lama semakin besar.",
+        "Semakin lama kota ini semakin besar.",
+        "Kota ini sudah semakin besar.",
+        "Kota ini semakin membesar."
+      ]
+    },
+    {
+      "id": "L2-07-3-x10",
+      "type": "translate",
+      "focus": "semakin",
+      "yue": "佢嘅人工由三百萬升到四百萬印尼盾。",
+      "answer": "Gajinya naik dari tiga juta menjadi empat juta rupiah.",
+      "accept": [
+        "Gajinya naik dari tiga juta ke empat juta rupiah.",
+        "Gajinya meningkat dari tiga juta menjadi empat juta rupiah.",
+        "Gajinya meningkat dari tiga juta ke empat juta rupiah.",
+        "Gajinya sudah naik dari tiga juta menjadi empat juta rupiah.",
+        "Gajinya sudah naik dari tiga juta ke empat juta rupiah.",
+        "Gajinya sudah meningkat dari tiga juta menjadi empat juta rupiah.",
+        "Gajinya sudah meningkat dari tiga juta ke empat juta rupiah.",
+        "Gaji dia naik dari tiga juta menjadi empat juta rupiah.",
+        "Gaji dia naik dari tiga juta ke empat juta rupiah.",
+        "Gaji dia meningkat dari tiga juta menjadi empat juta rupiah.",
+        "Gaji dia meningkat dari tiga juta ke empat juta rupiah.",
+        "Gaji dia sudah naik dari tiga juta menjadi empat juta rupiah.",
+        "Gaji dia sudah naik dari tiga juta ke empat juta rupiah.",
+        "Gaji dia sudah meningkat dari tiga juta menjadi empat juta rupiah.",
+        "Gaji dia sudah meningkat dari tiga juta ke empat juta rupiah.",
+        "Gajinya naik dari tiga juta rupiah menjadi empat juta rupiah.",
+        "Gajinya naik dari tiga juta rupiah ke empat juta rupiah.",
+        "Gajinya meningkat dari tiga juta rupiah menjadi empat juta rupiah.",
+        "Gajinya meningkat dari tiga juta rupiah ke empat juta rupiah.",
+        "Gaji dia naik dari tiga juta rupiah menjadi empat juta rupiah.",
+        "Gaji dia naik dari tiga juta rupiah ke empat juta rupiah.",
+        "Gaji dia meningkat dari tiga juta rupiah menjadi empat juta rupiah.",
+        "Gaji dia meningkat dari tiga juta rupiah ke empat juta rupiah."
+      ]
+    },
+    {
+      "id": "L2-07-3-x11",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Angka itu terus menurun sejak bulan lalu.",
+      "yue": "嗰個數字由上個月起一直下跌。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則生活費短訊（內容和數字全屬虛構）：注意哪些上升、哪些下跌。",
+    "lines": [
+      {
+        "id": "Menurut data sebuah kampus, biaya hidup di sebuah kota kecil di Jawa semakin tinggi.",
+        "yue": "一間大學嘅數據顯示，爪哇一個小城嘅生活費越嚟越高。"
+      },
+      {
+        "id": "Harga satu kilo beras naik dari dua belas ribu menjadi lima belas ribu rupiah.",
+        "yue": "一公斤米由一萬二千盾升到一萬五千盾。"
+      },
+      { "id": "Namun, gaji banyak pekerja tidak naik.", "yue": "不過，好多打工仔嘅人工冇加。" },
+      { "id": "Akibatnya, jumlah pembeli di pasar menurun.", "yue": "結果，街市嘅買家少咗。" },
+      { "id": "Seorang penjual mengatakan bahwa pekerjaannya semakin sulit.", "yue": "有個賣家話佢份工越嚟越難做。" }
+    ],
+    "exercises": [
+      {
+        "id": "L2-07-3-j1",
+        "type": "fill",
+        "focus": "semakin",
+        "sentence": "Sekarang harga satu kilo beras ___ ribu rupiah.",
+        "yue": "照新聞：而家一公斤米幾多千盾？",
+        "options": ["dua belas", "lima belas", "lima puluh"],
+        "answer": "lima belas"
+      },
+      {
+        "id": "L2-07-3-j2",
+        "type": "fill",
+        "focus": "semakin",
+        "sentence": "Jumlah pembeli di pasar ___.",
+        "yue": "照新聞：街市嘅買家數目點樣？",
+        "options": ["meningkat", "menurun", "sama"],
+        "answer": "menurun"
+      },
+      {
+        "id": "L2-07-3-j3",
+        "type": "translate",
+        "focus": "semakin",
+        "yue": "（照新聞寫）好多打工仔嘅人工冇加。",
+        "answer": "Gaji banyak pekerja tidak naik.",
+        "accept": [
+          "Gaji banyak pekerja tidak meningkat.",
+          "Namun, gaji banyak pekerja tidak naik.",
+          "Banyak pekerja tidak naik gaji.",
+          "Banyak pekerja gajinya tidak naik.",
+          "Gaji banyak pekerja nggak naik."
+        ]
+      }
+    ]
+  }
+}

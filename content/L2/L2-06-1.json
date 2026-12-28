@@ -1,0 +1,300 @@
+{
+  "id": "L2-06-1",
+  "unit": "L2-06",
+  "title": "如果落雨",
+  "words": [
+    {
+      "id": "kalau",
+      "text": "kalau",
+      "pos": "連詞",
+      "yue": "如果（日常）",
+      "en": "if, when",
+      "yueBridge": "「如果……就……」的「就」，印尼語通常不用說出來。",
+      "example": { "id": "Kalau hujan, saya naik taksi.", "yue": "如果落雨，我就搭的士。" }
+    },
+    {
+      "id": "jika",
+      "text": "jika",
+      "pos": "連詞",
+      "yue": "如果（正式）",
+      "en": "if (formal)",
+      "example": { "id": "Jika ada informasi, tolong telepon polisi.", "yue": "如果有任何資料，請打電話畀警方。" }
+    },
+    {
+      "id": "supaya",
+      "text": "supaya",
+      "pos": "連詞",
+      "yue": "等、以便",
+      "en": "so that",
+      "example": { "id": "Saya bangun pagi supaya tidak terlambat.", "yue": "我早起身，等自己唔會遲到。" },
+      "yueBridge": "粵語「帶遮，等你唔好淋到雨」的「等」正是 supaya，後面同樣接一句話。"
+    },
+    {
+      "id": "cuaca",
+      "text": "cuaca",
+      "pos": "名詞",
+      "yue": "天氣",
+      "en": "weather",
+      "example": { "id": "Cuaca hari ini sangat panas.", "yue": "今日天氣好熱。" }
+    },
+    {
+      "id": "payung",
+      "text": "payung",
+      "pos": "名詞",
+      "yue": "遮",
+      "en": "umbrella",
+      "example": { "id": "Jangan lupa membawa payung.", "yue": "咪唔記得帶遮。" }
+    },
+    {
+      "id": "acara",
+      "text": "acara",
+      "pos": "名詞",
+      "yue": "活動、節目",
+      "en": "event, programme",
+      "example": { "id": "Acara itu mulai pukul tujuh.", "yue": "嗰個活動七點開始。" }
+    },
+    {
+      "id": "batal",
+      "text": "batal",
+      "pos": "形容詞",
+      "yue": "取消",
+      "en": "cancelled",
+      "example": { "id": "Rapat hari ini batal.", "yue": "今日個會取消咗。" }
+    },
+    {
+      "id": "tetap",
+      "text": "tetap",
+      "pron": "têtap",
+      "pos": "副詞",
+      "yue": "仍然、照樣",
+      "en": "still, nevertheless",
+      "example": { "id": "Hujan, tetapi dia tetap pergi.", "yue": "落緊雨，但佢照去。" }
+    }
+  ],
+  "contrasts": [["p", "t"], ["c", "j"], ["l", "r"]],
+  "grammar": {
+    "point": "kalau／jika（如果）；supaya（以便）",
+    "focus": "kalau",
+    "explain": "kalau 和 jika 都是「如果」。kalau 口語和一般文章都用；jika 較正式，新聞、通告常見。條件句放前或放後都可以，放在前面時用逗號分開。動詞形式完全不變。\n\nKalau hujan, acara itu batal. ＝ Acara itu batal kalau hujan.\n\nsupaya 表示目的（「等……」「以便……」），後面接一個完整的意思：Bawa payung supaya kamu tidak kehujanan。如果前後是同一個人，後半的主語通常可以省略。\n\ntetap 放在動詞前，表示情況有變化或阻礙，仍然照做：Dia tetap pergi。",
+    "examples": [
+      { "id": "Acara itu batal kalau hujan.", "yue": "如果落雨，嗰個活動就取消。", "gloss": "活動／那／取消／如果／下雨" },
+      { "id": "Kalau hujan, kami tetap pergi.", "yue": "就算落雨，我哋（唔包括你）都照去。", "gloss": "如果／下雨／我們／仍然／去" },
+      {
+        "id": "Jika Anda punya pertanyaan, tolong telepon saya.",
+        "yue": "如果你有問題，請打電話畀我。",
+        "gloss": "如果／您／有／問題／請／打電話給／我"
+      },
+      { "id": "Bawa payung supaya kamu tidak kehujanan.", "yue": "帶遮啦，等你唔好淋到雨。", "gloss": "帶／傘／以便／你／不／淋雨" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Sari", "id": "Budi, bagaimana cuaca di lokasi acara?", "yue": "Budi，活動場地天氣點呀？" },
+    { "speaker": "Budi", "id": "Sekarang hujan, tetapi acara itu tidak batal.", "yue": "而家落緊雨，不過嗰個活動冇取消。" },
+    { "speaker": "Sari", "id": "Jadi, kita tetap pergi?", "yue": "咁我哋照去呀？" },
+    { "speaker": "Budi", "id": "Ya. Bawa payung supaya kamera kamu tidak rusak.", "yue": "係呀。帶遮啦，等你部相機唔好整壞。" },
+    { "speaker": "Sari", "id": "Baik. Jika acara itu batal, tolong telepon saya.", "yue": "好。如果嗰個活動取消咗，唔該打電話畀我。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-06-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "sikap", "yue": "態度" }, { "text": "sikat", "yue": "刷" }],
+      "answer": "sikat"
+    },
+    {
+      "id": "L2-06-1-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "malah"
+    },
+    {
+      "id": "L2-06-1-x3",
+      "type": "dictation",
+      "focus": "kalau",
+      "text": "Kalau terlambat, kami naik taksi.",
+      "yue": "如果遲咗，我哋（唔包括你）就搭的士。"
+    },
+    {
+      "id": "L2-06-1-x4",
+      "type": "dictation",
+      "focus": "c-j",
+      "text": "Cuaca hari ini bagus untuk acara itu.",
+      "yue": "今日天氣好，啱搞嗰個活動。"
+    },
+    {
+      "id": "L2-06-1-x5",
+      "type": "fill",
+      "focus": "kalau",
+      "sentence": "Saya menulis nomor itu ___ tidak lupa.",
+      "yue": "我寫低嗰個號碼，等自己唔會唔記得。",
+      "options": ["supaya", "karena", "tetapi"],
+      "answer": "supaya"
+    },
+    {
+      "id": "L2-06-1-x6",
+      "type": "fill",
+      "focus": "kalau",
+      "sentence": "___ ada masalah, tolong telepon kami.",
+      "yue": "如果有問題，請打電話畀我哋（唔包括你）。（填較正式嘅「如果」）",
+      "answer": "Jika",
+      "accept": ["Apabila"]
+    },
+    {
+      "id": "L2-06-1-x7",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Kalau sudah siap, paket itu harus ___ besok.",
+      "yue": "如果準備好，嗰個包裹聽日一定要寄出去。",
+      "options": ["dikirim", "mengirim", "kirim"],
+      "answer": "dikirim"
+    },
+    {
+      "id": "L2-06-1-x8",
+      "type": "order",
+      "focus": "kalau",
+      "yue": "嗰個活動因為天氣而取消咗。",
+      "tokens": ["acara", "itu", "batal", "karena", "cuaca"],
+      "answer": "Acara itu batal karena cuaca.",
+      "accept": ["Karena cuaca acara itu batal."]
+    },
+    {
+      "id": "L2-06-1-x9",
+      "type": "order",
+      "focus": "kalau",
+      "yue": "如果天氣好，我哋（唔包括你）就會出發。",
+      "tokens": ["kalau", "cuaca", "bagus", "kami", "akan", "berangkat"],
+      "answer": "Kalau cuaca bagus, kami akan berangkat.",
+      "accept": ["Kami akan berangkat kalau cuaca bagus."]
+    },
+    {
+      "id": "L2-06-1-x10",
+      "type": "translate",
+      "focus": "kalau",
+      "yue": "佢病咗，但係照返工。（用 tetap）",
+      "answer": "Dia sakit, tetapi tetap bekerja.",
+      "accept": [
+        "Dia sakit, tetapi tetap masuk kerja.",
+        "Dia sakit, tetapi tetap pergi bekerja.",
+        "Dia sakit, tetapi tetap pergi ke kantor.",
+        "Dia sakit, tetapi tetap masuk kantor.",
+        "Dia sakit, tetapi dia tetap bekerja.",
+        "Dia sakit, tetapi dia tetap masuk kerja.",
+        "Dia sakit, tetapi dia tetap pergi bekerja.",
+        "Dia sakit, tetapi dia tetap pergi ke kantor.",
+        "Dia sakit, tetapi dia tetap masuk kantor.",
+        "Dia sakit, tetapi ia tetap bekerja.",
+        "Dia sakit, tetapi ia tetap masuk kerja.",
+        "Dia sakit, tetapi ia tetap pergi bekerja.",
+        "Dia sakit, tetapi ia tetap pergi ke kantor.",
+        "Dia sakit, tetapi ia tetap masuk kantor.",
+        "Dia sakit, tapi tetap bekerja.",
+        "Dia sakit, tapi tetap masuk kerja.",
+        "Dia sakit, tapi tetap pergi bekerja.",
+        "Dia sakit, tapi tetap pergi ke kantor.",
+        "Dia sakit, tapi tetap masuk kantor.",
+        "Dia sakit, tapi dia tetap bekerja.",
+        "Dia sakit, tapi dia tetap masuk kerja.",
+        "Dia sakit, tapi dia tetap pergi bekerja.",
+        "Dia sakit, tapi dia tetap pergi ke kantor.",
+        "Dia sakit, tapi dia tetap masuk kantor.",
+        "Dia sakit, tapi ia tetap bekerja.",
+        "Dia sakit, tapi ia tetap masuk kerja.",
+        "Dia sakit, tapi ia tetap pergi bekerja.",
+        "Dia sakit, tapi ia tetap pergi ke kantor.",
+        "Dia sakit, tapi ia tetap masuk kantor.",
+        "Dia sakit, namun tetap bekerja.",
+        "Dia sakit, namun tetap masuk kerja.",
+        "Dia sakit, namun tetap pergi bekerja.",
+        "Dia sakit, namun tetap pergi ke kantor.",
+        "Dia sakit, namun tetap masuk kantor.",
+        "Dia sakit, namun dia tetap bekerja.",
+        "Dia sakit, namun dia tetap masuk kerja.",
+        "Dia sakit, namun dia tetap pergi bekerja.",
+        "Dia sakit, namun dia tetap pergi ke kantor.",
+        "Dia sakit, namun dia tetap masuk kantor.",
+        "Dia sakit, namun ia tetap bekerja.",
+        "Dia sakit, namun ia tetap masuk kerja.",
+        "Dia sakit, namun ia tetap pergi bekerja.",
+        "Dia sakit, namun ia tetap pergi ke kantor.",
+        "Dia sakit, namun ia tetap masuk kantor.",
+        "Ia sakit, tetapi tetap bekerja.",
+        "Ia sakit, tetapi tetap masuk kerja.",
+        "Ia sakit, tetapi tetap pergi bekerja.",
+        "Ia sakit, tetapi tetap pergi ke kantor.",
+        "Ia sakit, tetapi tetap masuk kantor.",
+        "Ia sakit, tetapi dia tetap bekerja.",
+        "Ia sakit, tetapi dia tetap masuk kerja.",
+        "Ia sakit, tetapi dia tetap pergi bekerja.",
+        "Ia sakit, tetapi dia tetap pergi ke kantor.",
+        "Ia sakit, tetapi dia tetap masuk kantor.",
+        "Ia sakit, tetapi ia tetap bekerja.",
+        "Ia sakit, tetapi ia tetap masuk kerja.",
+        "Ia sakit, tetapi ia tetap pergi bekerja.",
+        "Ia sakit, tetapi ia tetap pergi ke kantor.",
+        "Ia sakit, tetapi ia tetap masuk kantor.",
+        "Ia sakit, tapi tetap bekerja.",
+        "Ia sakit, tapi tetap masuk kerja.",
+        "Ia sakit, tapi tetap pergi bekerja.",
+        "Ia sakit, tapi tetap pergi ke kantor.",
+        "Ia sakit, tapi tetap masuk kantor.",
+        "Ia sakit, tapi dia tetap bekerja.",
+        "Ia sakit, tapi dia tetap masuk kerja.",
+        "Ia sakit, tapi dia tetap pergi bekerja.",
+        "Ia sakit, tapi dia tetap pergi ke kantor.",
+        "Ia sakit, tapi dia tetap masuk kantor.",
+        "Ia sakit, tapi ia tetap bekerja.",
+        "Ia sakit, tapi ia tetap masuk kerja.",
+        "Ia sakit, tapi ia tetap pergi bekerja.",
+        "Ia sakit, tapi ia tetap pergi ke kantor.",
+        "Ia sakit, tapi ia tetap masuk kantor.",
+        "Ia sakit, namun tetap bekerja.",
+        "Ia sakit, namun tetap masuk kerja.",
+        "Ia sakit, namun tetap pergi bekerja.",
+        "Ia sakit, namun tetap pergi ke kantor.",
+        "Ia sakit, namun tetap masuk kantor.",
+        "Ia sakit, namun dia tetap bekerja.",
+        "Ia sakit, namun dia tetap masuk kerja.",
+        "Ia sakit, namun dia tetap pergi bekerja.",
+        "Ia sakit, namun dia tetap pergi ke kantor.",
+        "Ia sakit, namun dia tetap masuk kantor.",
+        "Ia sakit, namun ia tetap bekerja.",
+        "Ia sakit, namun ia tetap masuk kerja.",
+        "Ia sakit, namun ia tetap pergi bekerja.",
+        "Ia sakit, namun ia tetap pergi ke kantor.",
+        "Ia sakit, namun ia tetap masuk kantor."
+      ]
+    },
+    {
+      "id": "L2-06-1-x11",
+      "type": "translate",
+      "focus": "kalau",
+      "yue": "着褸啦，等你唔好凍親。（用 supaya）",
+      "answer": "Pakai jaket supaya kamu tidak kedinginan.",
+      "accept": [
+        "Pakai jaket supaya tidak kedinginan.",
+        "Pakai jaket supaya Anda tidak kedinginan.",
+        "Pakai jaket supaya kau tidak kedinginan.",
+        "Pakailah jaket supaya tidak kedinginan.",
+        "Pakailah jaket supaya kamu tidak kedinginan.",
+        "Pakailah jaket supaya Anda tidak kedinginan.",
+        "Pakailah jaket supaya kau tidak kedinginan.",
+        "Tolong pakai jaket supaya tidak kedinginan.",
+        "Tolong pakai jaket supaya kamu tidak kedinginan.",
+        "Tolong pakai jaket supaya Anda tidak kedinginan.",
+        "Tolong pakai jaket supaya kau tidak kedinginan.",
+        "Pakai jaketmu supaya tidak kedinginan.",
+        "Pakai jaketmu supaya kamu tidak kedinginan.",
+        "Pakai jaketmu supaya kau tidak kedinginan."
+      ]
+    },
+    {
+      "id": "L2-06-1-x12",
+      "type": "speak",
+      "focus": "c-j",
+      "text": "Jika tidak batal, acara itu mulai pukul lima.",
+      "yue": "如果冇取消，嗰個活動五點開始。"
+    }
+  ]
+}

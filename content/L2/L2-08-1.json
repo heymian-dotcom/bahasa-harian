@@ -1,0 +1,246 @@
+{
+  "id": "L2-08-1",
+  "unit": "L2-08",
+  "title": "互相認識",
+  "words": [
+    {
+      "id": "saling",
+      "text": "saling",
+      "pos": "副詞",
+      "yue": "互相",
+      "en": "each other, mutually",
+      "example": { "id": "Kami saling membantu di kantor.", "yue": "我哋（唔包括你）喺公司互相幫忙。" }
+    },
+    {
+      "id": "mengenal",
+      "text": "mengenal",
+      "pron": "mêngênal",
+      "pos": "動詞",
+      "yue": "認識",
+      "en": "to know, be acquainted with",
+      "root": "kenal",
+      "example": { "id": "Saya sudah lama mengenal tetangga itu.", "yue": "我識咗嗰個鄰居好耐。" },
+      "trap": "mengenal 的詞根是 kenal：加 meng- 後 k 消失。認識人用 mengenal，知道事情用 tahu。"
+    },
+    {
+      "id": "berbagi",
+      "text": "berbagi",
+      "pron": "bêrbagi",
+      "pos": "動詞",
+      "yue": "分享",
+      "en": "to share",
+      "root": "bagi",
+      "example": { "id": "Dia suka berbagi makanan dengan teman.", "yue": "佢鍾意同朋友分享嘢食。" }
+    },
+    {
+      "id": "bergabung",
+      "text": "bergabung",
+      "pron": "bêrgabung",
+      "pos": "動詞",
+      "yue": "加入",
+      "en": "to join",
+      "root": "gabung",
+      "example": { "id": "Maya akan bergabung dengan kami besok.", "yue": "Maya 聽日會加入我哋（唔包括你）。" }
+    },
+    {
+      "id": "berdiskusi",
+      "text": "berdiskusi",
+      "pron": "bêrdiskusi",
+      "pos": "動詞",
+      "yue": "討論",
+      "en": "to discuss",
+      "root": "diskusi",
+      "example": { "id": "Kami berdiskusi tentang berita itu.", "yue": "我哋（唔包括你）討論嗰單新聞。" },
+      "enBridge": "discussion → diskusi → berdiskusi。"
+    },
+    {
+      "id": "tetangga",
+      "text": "tetangga",
+      "pron": "têtangga",
+      "pos": "名詞",
+      "yue": "鄰居",
+      "en": "neighbour",
+      "example": { "id": "Tetangga saya seorang dokter.", "yue": "我鄰居係醫生。" }
+    },
+    {
+      "id": "komunitas",
+      "text": "komunitas",
+      "pos": "名詞",
+      "yue": "社群",
+      "en": "community",
+      "example": { "id": "Komunitas jurnalis itu sering bertemu.", "yue": "嗰個記者社群成日聚會。" },
+      "enBridge": "community → komunitas（-ty → -tas）。"
+    },
+    {
+      "id": "ramah",
+      "text": "ramah",
+      "pos": "形容詞",
+      "yue": "友善、好客",
+      "en": "friendly, hospitable",
+      "example": { "id": "Penjual di pasar itu sangat ramah.", "yue": "嗰個街市嘅檔主好友善。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["n", "ng"], ["p", "b"]],
+  "grammar": {
+    "point": "saling：互相；ber- 動詞",
+    "focus": "saling",
+    "explain": "saling 放在動詞前面，表示「互相」：membantu（幫助）→ saling membantu（互相幫忙）；mengenal（認識）→ saling mengenal（互相認識）。動詞照用原來的形式，後面通常不用再寫受詞。\n\n有些 ber- 動詞本身已經是兩方或多方一起做的事，例如 bertemu、berbicara、berdiskusi，通常不用再加 saling。berbagi 比較特別：saling berbagi 也很常見，強調大家都拿出來分享。\n\n找詞根：berbagi ← bagi（分）；bergabung ← gabung；berdiskusi ← diskusi。「加入某個群體」說 bergabung dengan …。",
+    "examples": [
+      { "id": "Warga desa itu saling membantu.", "yue": "嗰條村啲居民互相幫忙。", "gloss": "居民／村／那／互相／幫助" },
+      { "id": "Kami belum saling mengenal.", "yue": "我哋（唔包括你）仲未互相認識。", "gloss": "我們／還沒／互相／認識" },
+      { "id": "Mahasiswa di kampus berdiskusi tentang banjir.", "yue": "校園啲大學生討論水浸件事。", "gloss": "大學生／在／校園／討論／關於／水災" },
+      { "id": "Saya mau bergabung dengan komunitas itu.", "yue": "我想加入嗰個社群。", "gloss": "我／想／加入／與／社群／那" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Selamat sore, Pak. Saya Maya, tetangga baru Bapak.", "yue": "午安，先生。我係 Maya，你嘅新鄰居。" },
+    {
+      "speaker": "Hasan",
+      "id": "Selamat datang! Kita belum saling mengenal. Saya Hasan.",
+      "yue": "歡迎歡迎！我哋仲未互相認識。我係 Hasan。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Senang bertemu dengan Bapak. Warga di jalan ini ramah sekali.",
+      "yue": "好開心識到你。呢條街啲居民好友善。"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Ya, kami saling membantu. Kamu mau bergabung dengan komunitas warga?",
+      "yue": "係呀，我哋（唔包括你）互相幫忙。你想唔想加入居民社群？"
+    },
+    { "speaker": "Maya", "id": "Mau, Pak. Komunitas itu punya acara apa?", "yue": "想呀，先生。嗰個社群有咩活動？" },
+    {
+      "speaker": "Hasan",
+      "id": "Setiap Minggu pagi kami berdiskusi dan berbagi makanan.",
+      "yue": "我哋（唔包括你）逢星期日朝早一齊討論同分享嘢食。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-08-1-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "pagi", "yue": "朝早" }, { "text": "bagi", "yue": "分（嘢）；對…嚟講" }],
+      "answer": "bagi"
+    },
+    {
+      "id": "L2-08-1-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "marah"
+    },
+    {
+      "id": "L2-08-1-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Kami berdiskusi dengan tetangga.",
+      "yue": "我哋（唔包括你）同鄰居討論。"
+    },
+    {
+      "id": "L2-08-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Warga di komunitas ini sangat ramah.",
+      "yue": "呢個社群啲居民好友善。"
+    },
+    {
+      "id": "L2-08-1-x5",
+      "type": "fill",
+      "focus": "saling",
+      "sentence": "Saya dan tetangga saya sering saling ___.",
+      "yue": "我同我鄰居成日互相幫忙。",
+      "options": ["membantu", "dibantu", "bantuan"],
+      "answer": "membantu"
+    },
+    {
+      "id": "L2-08-1-x6",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Saya mau ___ tetangga baru saya.",
+      "yue": "我想認識下我嘅新鄰居。（用 meng- 形式，詞根 kenal）",
+      "answer": "mengenal"
+    },
+    {
+      "id": "L2-08-1-x7",
+      "type": "order",
+      "focus": "saling",
+      "yue": "嗰兩個記者互相認識咗好耐。",
+      "tokens": ["dua", "jurnalis", "itu", "sudah", "lama", "saling", "mengenal"],
+      "answer": "Dua jurnalis itu sudah lama saling mengenal.",
+      "accept": ["Dua jurnalis itu sudah saling mengenal lama.", "Sudah lama dua jurnalis itu saling mengenal."]
+    },
+    {
+      "id": "L2-08-1-x8",
+      "type": "order",
+      "focus": "ber-verb",
+      "yue": "佢哋喺公司分享資料。",
+      "tokens": ["mereka", "berbagi", "informasi", "di", "kantor"],
+      "answer": "Mereka berbagi informasi di kantor.",
+      "accept": ["Di kantor mereka berbagi informasi.", "Mereka di kantor berbagi informasi."]
+    },
+    {
+      "id": "L2-08-1-x9",
+      "type": "translate",
+      "focus": "saling",
+      "yue": "我哋（唔包括你）成日互相幫忙。",
+      "answer": "Kami sering saling membantu.",
+      "accept": [
+        "Kami selalu saling membantu.",
+        "Kami sering saling bantu.",
+        "Kami selalu saling bantu.",
+        "Kami sering bantu-membantu.",
+        "Kami selalu bantu-membantu."
+      ]
+    },
+    {
+      "id": "L2-08-1-x10",
+      "type": "translate",
+      "focus": "ber-verb",
+      "yue": "我想加入呢個社群。（用 ber- 形式，詞根 gabung）",
+      "answer": "Saya mau bergabung dengan komunitas ini.",
+      "accept": [
+        "Saya mau bergabung di komunitas ini.",
+        "Saya mau bergabung dalam komunitas ini.",
+        "Saya mau bergabung ke komunitas ini.",
+        "Saya ingin bergabung dengan komunitas ini.",
+        "Saya ingin bergabung di komunitas ini.",
+        "Saya ingin bergabung dalam komunitas ini.",
+        "Saya ingin bergabung ke komunitas ini.",
+        "Aku mau bergabung dengan komunitas ini.",
+        "Aku mau bergabung di komunitas ini.",
+        "Aku mau bergabung dalam komunitas ini.",
+        "Aku mau bergabung ke komunitas ini.",
+        "Aku ingin bergabung dengan komunitas ini.",
+        "Aku ingin bergabung di komunitas ini.",
+        "Aku ingin bergabung dalam komunitas ini.",
+        "Aku ingin bergabung ke komunitas ini."
+      ]
+    },
+    {
+      "id": "L2-08-1-x11",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "我嘅鄰居好友善。",
+      "answer": "Tetangga saya sangat ramah.",
+      "accept": [
+        "Tetangga saya ramah sekali.",
+        "Tetangga saya ramah.",
+        "Tetanggaku sangat ramah.",
+        "Tetanggaku ramah sekali.",
+        "Tetanggaku ramah.",
+        "Tetangga-tetangga saya sangat ramah.",
+        "Tetangga-tetangga saya ramah sekali.",
+        "Para tetangga saya sangat ramah."
+      ]
+    },
+    {
+      "id": "L2-08-1-x12",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Kami mau berbagi cerita dengan warga baru.",
+      "yue": "我哋（唔包括你）想同新居民分享故事。"
+    }
+  ]
+}

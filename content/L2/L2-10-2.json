@@ -1,0 +1,256 @@
+{
+  "id": "L2-10-2",
+  "unit": "L2-10",
+  "title": "疑犯同證據",
+  "words": [
+    {
+      "id": "kasus",
+      "text": "kasus",
+      "pos": "名詞",
+      "yue": "案件、個案",
+      "en": "case",
+      "example": { "id": "Polisi sedang mengecek kasus itu.", "yue": "警察查緊嗰單案。" },
+      "enBridge": "case → kasus。"
+    },
+    {
+      "id": "saksi",
+      "text": "saksi",
+      "pos": "名詞",
+      "yue": "證人",
+      "en": "witness",
+      "example": { "id": "Saksi itu tidak mau menjawab pertanyaan.", "yue": "嗰個證人唔想答問題。" }
+    },
+    {
+      "id": "bukti",
+      "text": "bukti",
+      "pos": "名詞",
+      "yue": "證據",
+      "en": "evidence, proof",
+      "example": { "id": "Kami belum punya bukti.", "yue": "我哋（唔包括你）仲未有證據。" }
+    },
+    {
+      "id": "hukum",
+      "text": "hukum",
+      "pos": "名詞",
+      "yue": "法律",
+      "en": "law",
+      "example": { "id": "Dia belajar hukum di kampus.", "yue": "佢喺大學讀法律。" }
+    },
+    {
+      "id": "tersangka",
+      "text": "tersangka",
+      "pron": "têrsangka",
+      "pos": "名詞",
+      "yue": "疑犯",
+      "en": "suspect",
+      "root": "sangka",
+      "example": { "id": "Polisi sudah menangkap tersangka.", "yue": "警察已經拉咗個疑犯。" },
+      "trap": "tersangka 是涉嫌的人，不等於已定罪。"
+    },
+    {
+      "id": "pengadilan",
+      "text": "pengadilan",
+      "pron": "pêngadilan",
+      "pos": "名詞",
+      "yue": "法院",
+      "en": "court",
+      "root": "adil",
+      "example": { "id": "Kasus itu akan dibawa ke pengadilan.", "yue": "嗰單案會帶上法院。" }
+    },
+    {
+      "id": "menangkap",
+      "text": "menangkap",
+      "pron": "mênangkap",
+      "pos": "動詞",
+      "yue": "拘捕、捉",
+      "en": "to arrest, catch",
+      "root": "tangkap",
+      "example": { "id": "Polisi menangkap tiga orang kemarin.", "yue": "警察尋日拉咗三個人。" },
+      "trap": "menangkap 的詞根是 tangkap：加 men- 後 t 消失。"
+    },
+    {
+      "id": "diduga",
+      "text": "diduga",
+      "pos": "動詞",
+      "yue": "懷疑、據稱",
+      "en": "suspected, allegedly",
+      "root": "duga",
+      "example": { "id": "Kecelakaan itu diduga terjadi karena hujan.", "yue": "嗰場意外懷疑係落雨引起。" }
+    }
+  ],
+  "forms": [
+    { "text": "dikabarkan", "yue": "據報" },
+    { "text": "tangkap", "yue": "捉（詞根）" },
+    { "text": "mencuri", "pron": "mêncuri", "yue": "偷" }
+  ],
+  "contrasts": [["k", "g"], ["p", "b"], ["d", "t"]],
+  "grammar": {
+    "point": "diduga／dikabarkan：未證實的說法",
+    "focus": "diduga",
+    "explain": "新聞裏未經證實的事，不能寫成事實。diduga 表示「懷疑、據稱」，相當於 allegedly、is suspected：Dia diduga mencuri dompet。dikabarkan 表示「據報」：Menteri itu dikabarkan sakit。\n\n兩個詞通常放在主語後面、動作前面。後面的動詞照用原本需要的形式。\n\n警方正式列為疑犯的人稱為 tersangka，但這不等於已經定罪。\n\n詞根對照：duga → diduga；tangkap → menangkap（拘捕）→ ditangkap（被拘捕）；curi → mencuri（偷）。",
+    "examples": [
+      { "id": "Dia diduga mencuri sepeda motor.", "yue": "佢涉嫌偷電單車。", "gloss": "他／被懷疑／偷／電單車" },
+      { "id": "Saksi itu dikabarkan sakit.", "yue": "據報嗰個證人病咗。", "gloss": "證人／那／據報／生病" },
+      {
+        "id": "Banjir itu diduga terjadi karena sampah di sungai.",
+        "yue": "嗰次水浸懷疑係河入面啲垃圾引起。",
+        "gloss": "水災／那／被懷疑／發生／因為／垃圾／在／河"
+      },
+      { "id": "Menteri itu dikabarkan akan datang ke Medan.", "yue": "據報嗰個部長會嚟棉蘭。", "gloss": "部長／那／據報／將會／來／到／棉蘭" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dewi", "id": "Joko, ada kasus apa hari ini?", "yue": "Joko，今日有咩案？" },
+    {
+      "speaker": "Joko",
+      "id": "Polisi menangkap seorang laki-laki. Dia diduga mencuri sepeda motor.",
+      "yue": "警察拉咗個男人。佢涉嫌偷電單車。"
+    },
+    { "speaker": "Dewi", "id": "Apakah ada saksi?", "yue": "有冇證人？" },
+    { "speaker": "Joko", "id": "Ada. Seorang penjual melihat dia di dekat pasar.", "yue": "有。有個檔主喺街市附近見到佢。" },
+    {
+      "speaker": "Dewi",
+      "id": "Menurut hukum, dia masih tersangka. Jangan tulis bahwa dia mencuri.",
+      "yue": "根據法律，佢仲只係疑犯。唔好寫話佢偷嘢。"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Baik. Saya akan menulis “tersangka” dan “diduga” di artikel.",
+      "yue": "好。我喺篇文度會寫「tersangka」同「diduga」。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-10-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kaya", "yue": "有錢" }, { "text": "gaya", "yue": "風格" }],
+      "answer": "gaya"
+    },
+    {
+      "id": "L2-10-2-x2",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "talam", "yue": "托盤" }, { "text": "dalam", "yue": "入面、深" }],
+      "answer": "dalam"
+    },
+    {
+      "id": "L2-10-2-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Polisi masih mencari bukti.",
+      "yue": "警察仲搵緊證據。"
+    },
+    {
+      "id": "L2-10-2-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Tersangka itu diduga mencuri dompet.",
+      "yue": "嗰個疑犯涉嫌偷銀包。"
+    },
+    {
+      "id": "L2-10-2-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Laki-laki itu ___ polisi kemarin.",
+      "yue": "嗰個男人尋日俾警察拉咗。",
+      "options": ["ditangkap", "menangkap", "tangkap"],
+      "answer": "ditangkap"
+    },
+    {
+      "id": "L2-10-2-x6",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Polisi belum ___ tersangka itu.",
+      "yue": "警察仲未拉到嗰個疑犯。（用 men- 形式，詞根 tangkap）",
+      "answer": "menangkap"
+    },
+    {
+      "id": "L2-10-2-x7",
+      "type": "order",
+      "focus": "news",
+      "yue": "法院聽日會宣布決定。",
+      "tokens": ["pengadilan", "akan", "mengumumkan", "keputusan", "besok"],
+      "answer": "Pengadilan akan mengumumkan keputusan besok.",
+      "accept": ["Besok pengadilan akan mengumumkan keputusan.", "Pengadilan besok akan mengumumkan keputusan."]
+    },
+    {
+      "id": "L2-10-2-x8",
+      "type": "order",
+      "focus": "di-verb",
+      "yue": "嗰單案已經帶上咗法院。",
+      "tokens": ["kasus", "itu", "sudah", "dibawa", "ke", "pengadilan"],
+      "answer": "Kasus itu sudah dibawa ke pengadilan."
+    },
+    {
+      "id": "L2-10-2-x9",
+      "type": "translate",
+      "focus": "diduga",
+      "yue": "嗰個男人涉嫌偷咗部相機。",
+      "answer": "Laki-laki itu diduga mencuri kamera.",
+      "accept": [
+        "Laki-laki itu diduga mencuri sebuah kamera.",
+        "Laki-laki itu diduga sudah mencuri kamera.",
+        "Laki-laki itu diduga sudah mencuri sebuah kamera.",
+        "Laki-laki itu diduga telah mencuri kamera.",
+        "Laki-laki itu diduga telah mencuri sebuah kamera.",
+        "Pria itu diduga mencuri kamera.",
+        "Pria itu diduga mencuri sebuah kamera.",
+        "Pria itu diduga sudah mencuri kamera.",
+        "Pria itu diduga sudah mencuri sebuah kamera.",
+        "Pria itu diduga telah mencuri kamera.",
+        "Pria itu diduga telah mencuri sebuah kamera.",
+        "Orang laki-laki itu diduga mencuri kamera.",
+        "Orang laki-laki itu diduga mencuri sebuah kamera.",
+        "Orang laki-laki itu diduga sudah mencuri kamera.",
+        "Orang laki-laki itu diduga sudah mencuri sebuah kamera.",
+        "Orang laki-laki itu diduga telah mencuri kamera.",
+        "Orang laki-laki itu diduga telah mencuri sebuah kamera.",
+        "Lelaki itu diduga mencuri kamera.",
+        "Lelaki itu diduga mencuri sebuah kamera.",
+        "Lelaki itu diduga sudah mencuri kamera.",
+        "Lelaki itu diduga sudah mencuri sebuah kamera.",
+        "Lelaki itu diduga telah mencuri kamera.",
+        "Lelaki itu diduga telah mencuri sebuah kamera."
+      ]
+    },
+    {
+      "id": "L2-10-2-x10",
+      "type": "translate",
+      "focus": "diduga",
+      "yue": "據報嗰個疑犯已經俾人拉咗。",
+      "answer": "Tersangka itu dikabarkan sudah ditangkap.",
+      "accept": [
+        "Tersangka itu dikabarkan telah ditangkap.",
+        "Dikabarkan tersangka itu sudah ditangkap.",
+        "Dikabarkan bahwa tersangka itu sudah ditangkap.",
+        "Tersangka itu dikabarkan sudah ditangkap polisi.",
+        "Tersangka itu dikabarkan sudah ditangkap oleh polisi."
+      ]
+    },
+    {
+      "id": "L2-10-2-x11",
+      "type": "translate",
+      "focus": "punya",
+      "yue": "警方仲未有證據。",
+      "answer": "Polisi belum punya bukti.",
+      "accept": [
+        "Pihak polisi belum punya bukti.",
+        "Polisi belum mempunyai bukti.",
+        "Polisi belum memiliki bukti.",
+        "Polisi masih belum punya bukti.",
+        "Polisi belum ada bukti.",
+        "Pihak polisi belum mempunyai bukti.",
+        "Pihak polisi belum memiliki bukti.",
+        "Pihak kepolisian belum punya bukti."
+      ]
+    },
+    {
+      "id": "L2-10-2-x12",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Saksi itu melihat tersangka di dekat pasar.",
+      "yue": "嗰個證人喺街市附近見到個疑犯。"
+    }
+  ]
+}

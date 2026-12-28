@@ -1,0 +1,216 @@
+{
+  "id": "L2-10-1",
+  "unit": "L2-10",
+  "title": "標題點樣讀",
+  "words": [
+    {
+      "id": "presiden",
+      "text": "presiden",
+      "pron": "présidén",
+      "pos": "名詞",
+      "yue": "總統",
+      "en": "president",
+      "example": { "id": "Presiden dipilih oleh rakyat.", "yue": "總統係由人民揀出嚟嘅。" }
+    },
+    {
+      "id": "gubernur",
+      "text": "gubernur",
+      "pron": "gubêrnur",
+      "pos": "名詞",
+      "yue": "省長",
+      "en": "governor",
+      "example": { "id": "Gubernur sudah datang ke lokasi banjir.", "yue": "省長已經嚟咗水浸現場。" }
+    },
+    {
+      "id": "wali-kota",
+      "text": "wali kota",
+      "pos": "名詞",
+      "yue": "市長",
+      "en": "mayor",
+      "example": { "id": "Wali kota akan bertemu warga besok.", "yue": "市長聽日會見居民。" }
+    },
+    {
+      "id": "rakyat",
+      "text": "rakyat",
+      "pos": "名詞",
+      "yue": "人民",
+      "en": "the people",
+      "example": { "id": "Pemerintah harus mendengar rakyat.", "yue": "政府要聽人民嘅聲音。" }
+    },
+    {
+      "id": "pemilihan",
+      "text": "pemilihan",
+      "pron": "pêmilihan",
+      "pos": "名詞",
+      "yue": "選舉、挑選",
+      "en": "election; selection",
+      "root": "pilih",
+      "example": { "id": "Pemilihan wali kota sudah selesai.", "yue": "市長選舉已經完咗。" }
+    },
+    {
+      "id": "partai",
+      "text": "partai",
+      "pos": "名詞",
+      "yue": "政黨",
+      "en": "political party",
+      "example": { "id": "Dia tidak mau bergabung dengan partai itu.", "yue": "佢唔想加入嗰個政黨。" }
+    },
+    {
+      "id": "anggota",
+      "text": "anggota",
+      "pos": "名詞",
+      "yue": "成員",
+      "en": "member",
+      "example": { "id": "Maya anggota komunitas jurnalis.", "yue": "Maya 係記者社群嘅成員。" }
+    },
+    {
+      "id": "judul",
+      "text": "judul",
+      "pos": "名詞",
+      "yue": "標題",
+      "en": "headline, title",
+      "example": { "id": "Apa judul artikel kamu?", "yue": "你篇文個標題係咩？" }
+    }
+  ],
+  "contrasts": [["p", "t"], ["k", "g"], ["r", "l"]],
+  "grammar": {
+    "point": "新聞標題的省略",
+    "focus": "headline",
+    "explain": "印尼語新聞標題為了簡短，常省去 me- 前綴、sudah、oleh 等。看到標題要還原成完整句：\n\nPresiden Cek Lokasi Banjir → Presiden mengecek lokasi banjir。\n\n詞根就是線索：tolak → menolak；terima → menerima；pilih → memilih。被動的 di- 通常保留：Jembatan Baru Dibuka。\n\n標題裏的實詞通常每個首字母大寫。省略只用於標題，寫正文時要用完整形式。",
+    "examples": [
+      { "id": "Menteri Bantu Warga Desa", "yue": "部長幫助村民", "gloss": "部長／幫助／居民／村" },
+      { "id": "Presiden Cek Lokasi Banjir", "yue": "總統視察水浸現場", "gloss": "總統／檢查／地點／水災" },
+      { "id": "Warga Terima Bantuan", "yue": "居民收到援助", "gloss": "居民／接收／援助" },
+      { "id": "Pasar Baru Dibuka", "yue": "新街市開張", "gloss": "市場／新／被開放" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Sari", "id": "Wayan, judul artikel kamu terlalu panjang.", "yue": "Wayan，你篇文個標題太長喇。" },
+    { "speaker": "Wayan", "id": "Bagaimana kalau “Gubernur Tolak Rencana Partai”?", "yue": "「省長拒絕政黨計劃」好唔好？" },
+    {
+      "speaker": "Sari",
+      "id": "Bagus. Tetapi di artikel, tulis “menolak”, bukan “tolak”.",
+      "yue": "好。不過喺正文度要寫「menolak」，唔係「tolak」。"
+    },
+    { "speaker": "Wayan", "id": "Baik. Bagaimana dengan berita pemilihan wali kota?", "yue": "好。咁市長選舉嗰單新聞呢？" },
+    {
+      "speaker": "Sari",
+      "id": "Tunggu data resmi. Anggota partai itu belum memberikan pernyataan.",
+      "yue": "等官方數據先。嗰個政黨嘅成員仲未發表聲明。"
+    },
+    { "speaker": "Wayan", "id": "Baik, saya akan menghubungi mereka.", "yue": "好，我會聯絡佢哋。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-10-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kilap", "yue": "光澤" }, { "text": "kilat", "yue": "閃電" }],
+      "answer": "kilat"
+    },
+    {
+      "id": "L2-10-1-x2",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kalah", "yue": "輸" }, { "text": "galah", "yue": "長竿" }],
+      "answer": "kalah"
+    },
+    {
+      "id": "L2-10-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Judul berita itu terlalu panjang.",
+      "yue": "嗰單新聞個標題太長。"
+    },
+    {
+      "id": "L2-10-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Rakyat akan memilih presiden baru.",
+      "yue": "人民會揀新總統。"
+    },
+    {
+      "id": "L2-10-1-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Gubernur itu ___ oleh rakyat.",
+      "yue": "嗰位省長係由人民揀出嚟嘅。",
+      "options": ["dipilih", "memilih", "pilih"],
+      "answer": "dipilih"
+    },
+    {
+      "id": "L2-10-1-x6",
+      "type": "fill",
+      "focus": "headline",
+      "sentence": "Gubernur ___ surat dari rakyat.",
+      "yue": "省長收到人民寄嚟嘅信。（標題寫「Gubernur Terima Surat Rakyat」，正文要填返完整動詞）",
+      "answer": "menerima",
+      "accept": ["sudah menerima", "telah menerima"]
+    },
+    {
+      "id": "L2-10-1-x7",
+      "type": "order",
+      "focus": "di-verb",
+      "yue": "新街市聽日會由市長開放。",
+      "tokens": ["pasar", "baru", "akan", "dibuka", "oleh", "wali", "kota", "besok"],
+      "answer": "Pasar baru akan dibuka oleh wali kota besok.",
+      "accept": [
+        "Besok pasar baru akan dibuka oleh wali kota.",
+        "Pasar baru besok akan dibuka oleh wali kota.",
+        "Pasar baru akan dibuka besok oleh wali kota."
+      ]
+    },
+    {
+      "id": "L2-10-1-x8",
+      "type": "order",
+      "focus": "headline",
+      "yue": "市長探訪水浸災民。（標題寫「Wali Kota Kunjungi Korban Banjir」，砌返正文嘅完整句）",
+      "tokens": ["wali", "kota", "mengunjungi", "korban", "banjir"],
+      "answer": "Wali kota mengunjungi korban banjir."
+    },
+    {
+      "id": "L2-10-1-x9",
+      "type": "translate",
+      "focus": "headline",
+      "yue": "省長拒絕咗嗰個計劃。（寫完整句，唔好用標題寫法；詞根 tolak）",
+      "answer": "Gubernur menolak rencana itu.",
+      "accept": [
+        "Gubernur sudah menolak rencana itu.",
+        "Gubernur itu menolak rencana itu.",
+        "Gubernur itu sudah menolak rencana itu.",
+        "Pak Gubernur menolak rencana itu.",
+        "Gubernur telah menolak rencana itu.",
+        "Gubernur menolak rencana tersebut.",
+        "Rencana itu ditolak oleh gubernur.",
+        "Rencana itu ditolak gubernur.",
+        "Rencana itu sudah ditolak oleh gubernur.",
+        "Rencana itu sudah ditolak gubernur.",
+        "Rencana itu telah ditolak oleh gubernur.",
+        "Rencana itu telah ditolak gubernur."
+      ]
+    },
+    {
+      "id": "L2-10-1-x10",
+      "type": "translate",
+      "focus": "me-men",
+      "yue": "市長仲等緊省長回應。",
+      "answer": "Wali kota masih menunggu tanggapan dari gubernur.",
+      "accept": [
+        "Wali kota masih menunggu tanggapan gubernur.",
+        "Wali kota itu masih menunggu tanggapan dari gubernur.",
+        "Pak Wali Kota masih menunggu tanggapan dari gubernur.",
+        "Wali kota masih menunggu jawaban dari gubernur.",
+        "Wali kota masih menunggu jawaban gubernur.",
+        "Wali kota itu masih menunggu tanggapan gubernur.",
+        "Wali kota masih menunggu respons dari gubernur."
+      ]
+    },
+    {
+      "id": "L2-10-1-x11",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Anggota partai itu menolak rencana wali kota.",
+      "yue": "嗰個政黨嘅成員反對市長嘅計劃。"
+    }
+  ]
+}

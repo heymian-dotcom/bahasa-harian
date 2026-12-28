@@ -61,7 +61,7 @@
 
 ## 附錄：全部標音
 
-以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata。
+以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata。
 
 看到不對的，直接圈出來。
 
@@ -104,3 +104,32 @@
 - L1-12-1：têrjadi
 - L1-12-2：oléh、jêmbatan、mêntêri、gêdung
 - L1-12-3：konfêrénsi pérs、mêngatakan、sumbêr、kêjadian
+- L2-01-1：mêmbêli、mêmbayar、mêmbawa、mêmêsan、mêmakai、mêmilih、mêmotong
+- L2-01-2：mênjual、mêncari、mêncoba、mênunggu、mênêrima、mêndapat、mênolak、mênjadi、têrima
+- L2-01-3：mêngambil、mêngirim、mêngubah、mêngundang、mênyéwa、mênyimpan、mêngêcék、mêmasak、séwa、cék
+- L2-02-1：pakét、kêmudian
+- L2-02-2：dokumén、sêgêra
+- L2-02-3：têrlambat、têrtinggal、têrbuka、têrtutup、têrkênal、têrtarik、têrsêdia
+- L2-03-2：pênulis、pêmbaca、pêkêrja、pêtani、pêmain、pênonton、pêngusaha、pêngêmudi
+- L2-03-3：pêndidikan、pêlayanan、pêmbangunan、pêrusahaan、pêrtêmuan、pêrjalanan、pêrubahan、pêrtandingan
+- L2-04-1：kêséhatan、kêbêrsihan、kêamanan、kêsêmpatan、kêhidupan、kêcêlakaan、kêputusan、kêsulitan、séhat
+- L2-04-2：kêhilangan、kêhujanan、kêdinginan、kêpanasan、kêtinggalan、kêbanjiran、kêsiangan、jakét
+- L2-04-3：doktêr、dêmam、apoték、pêrlu、pasién
+- L2-05-1：mênjêlaskan、mêmbêrsihkan、mênyiapkan、mênaikkan、mênurunkan、mêngêmbalikan、mênyêlêsaikan、mênggunakan、jêlas、kêmbali、jêlaskan、bêrsihkan
+- L2-05-2：mêmbêrikan、mêminjamkan、mênunjukkan、mêmbêlikan、mêmbuatkan、mêncarikan、mêminjam、mêmbêri、bêrikan、kêpada
+- L2-05-3：mêngunjungi、mênghubungi、mêngikuti、mênêmui、mêngêtahui、mêngalami、mênghadiri、mêmpêrbaiki、pêrbaiki
+- L2-06-1：têtap
+- L2-06-2：kêtika、sêjak、sêlama、bêrcêrita、cêrita
+- L2-06-3：mêskipun、sêhingga、bêrhasil
+- L2-07-1：rêndah、cêpat、populér、pênduduk、têrbêsar、têrtinggi、têrmahal、têrbaik、têrkêcil
+- L2-07-2：sêpêrti、bêrbéda、pêrsén、sêtinggi、sêmahal、sêbêsar
+- L2-07-3：sêmakin、mêningkat、mênurun、ékonomi
+- L2-08-1：mêngênal、bêrbagi、bêrgabung、bêrdiskusi、têtangga
+- L2-08-2：mênyatakan、mênanyakan、mênambahkan、mêngaku、mêmbantah、mêngumumkan、mêminta
+- L2-08-3：pêrnyataan、rêsmi
+- L2-09-1：macêt、sêpéda motor、kêndaraan、sêpi
+- L2-09-2：mêmbuang
+- L2-09-3：bêncana、gêmpa、pêtugas、mêngungsi、mêrupakan
+- L2-10-1：présidén、gubêrnur、pêmilihan
+- L2-10-2：têrsangka、pêngadilan、mênangkap、mêncuri
+- L2-10-3：mêlaporkan、mênyampaikan、bêrlangsung、sêkitar、sêjumlah、têrkait

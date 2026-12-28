@@ -1,0 +1,288 @@
+{
+  "id": "L2-02-2",
+  "unit": "L2-02",
+  "title": "份文件我睇咗",
+  "words": [
+    {
+      "id": "laporan",
+      "text": "laporan",
+      "pos": "名詞",
+      "yue": "報告",
+      "en": "report",
+      "root": "lapor",
+      "example": { "id": "Laporan itu ditulis oleh Sari.", "yue": "嗰份報告係 Sari 寫嘅。" }
+    },
+    {
+      "id": "dokumen",
+      "text": "dokumen",
+      "pron": "dokumén",
+      "pos": "名詞",
+      "yue": "文件",
+      "en": "document",
+      "example": { "id": "Dokumen penting itu ada di meja saya.", "yue": "嗰份重要文件喺我張枱度。" }
+    },
+    {
+      "id": "formulir",
+      "text": "formulir",
+      "pos": "名詞",
+      "yue": "表格",
+      "en": "form",
+      "example": { "id": "Formulir ini untuk mahasiswa baru.", "yue": "呢份表格係畀新嘅大學生嘅。" }
+    },
+    {
+      "id": "tugas",
+      "text": "tugas",
+      "pos": "名詞",
+      "yue": "任務、功課",
+      "en": "task, assignment",
+      "example": { "id": "Hari ini tugas saya banyak.", "yue": "今日我啲任務好多。" }
+    },
+    {
+      "id": "tanda-tangan",
+      "text": "tanda tangan",
+      "pos": "名詞",
+      "yue": "簽名",
+      "en": "signature",
+      "example": { "id": "Di surat itu ada tanda tangan menteri.", "yue": "嗰封信上面有部長嘅簽名。" }
+    },
+    {
+      "id": "isi",
+      "text": "isi",
+      "pos": "名詞",
+      "yue": "內容；填",
+      "en": "contents; to fill in",
+      "trap": "isi 作名詞是「內容」，作動詞是「填、裝入」，要看句子判斷。",
+      "example": { "id": "Tolong isi formulir ini.", "yue": "唔該填呢份表格。" }
+    },
+    {
+      "id": "segera",
+      "text": "segera",
+      "pron": "sêgêra",
+      "pos": "副詞",
+      "yue": "盡快、即刻",
+      "en": "immediately, soon",
+      "example": { "id": "Kami akan segera mengirim dokumen itu.", "yue": "我哋（唔包括你）會盡快寄嗰份文件。" }
+    },
+    {
+      "id": "atasan",
+      "text": "atasan",
+      "pos": "名詞",
+      "yue": "上司",
+      "en": "superior, boss",
+      "root": "atas",
+      "example": { "id": "Atasan saya sedang rapat.", "yue": "我上司開緊會。" }
+    }
+  ],
+  "contrasts": [["t", "d"], ["l", "r"], ["p", "b"]],
+  "grammar": {
+    "point": "被動句：物件 + 人稱 + 詞根",
+    "focus": "person-passive",
+    "explain": "上一課的 di- 句，做的人通常是第三者。如果做的人是「我、你、我們」，標準印尼語通常不說 dibaca oleh saya，而用另一種被動句：物件＋人稱＋詞根。\n\nSaya membaca laporan itu → Laporan itu saya baca。動詞只用詞根，不加 me-，也不加 di-。人稱和詞根要緊貼在一起，中間不可插入任何字。\n\nsudah、belum、akan、bisa、mau 等放在人稱前面：Laporan itu sudah saya baca（不是 saya sudah baca）。這個語序和「份報告我睇咗」很接近。\n\n做的人是第三者時，仍可用 di-：Laporan itu sudah dibaca Sari。",
+    "examples": [
+      { "id": "Laporan itu sudah saya baca.", "yue": "嗰份報告我睇咗喇。", "gloss": "報告／那份／已經／我／讀" },
+      { "id": "Dokumen ini akan kami kirim besok.", "yue": "呢份文件我哋（唔包括你）聽日會寄。", "gloss": "文件／這／將會／我們／寄／明天" },
+      { "id": "Formulir itu belum Anda isi.", "yue": "嗰份表格你仲未填。", "gloss": "表格／那份／還沒／您／填" },
+      { "id": "Buku ini mau kamu beli?", "yue": "呢本書你係咪想買？", "gloss": "書／這／想／你／買" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Andi, laporan itu sudah kamu baca?", "yue": "Andi，嗰份報告你睇咗未呀？" },
+    { "speaker": "Andi", "id": "Sudah, Bu. Sudah saya baca kemarin.", "yue": "睇咗喇，女士。我尋日睇咗。" },
+    { "speaker": "Rina", "id": "Dokumen untuk rapat besok sudah kamu kirim?", "yue": "聽日開會用嘅文件你寄咗未？" },
+    { "speaker": "Andi", "id": "Belum, Bu. Akan segera saya kirim.", "yue": "仲未呀，女士。我即刻寄。" },
+    { "speaker": "Rina", "id": "Baik. Tolong isi formulir ini juga, ya.", "yue": "好。唔該埋呢份表格都填咗佢啦。" },
+    {
+      "speaker": "Andi",
+      "id": "Baik, Bu. Setelah saya isi, akan saya bawa ke meja Ibu.",
+      "yue": "好嘅，女士。我填完之後，會攞去你張枱度。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-02-2-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
+      "answer": "dari"
+    },
+    {
+      "id": "L2-02-2-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "rapat", "yue": "開會" }, { "text": "rabat", "yue": "折扣" }],
+      "answer": "rapat"
+    },
+    {
+      "id": "L2-02-2-x3",
+      "type": "dictation",
+      "focus": "person-passive",
+      "text": "Dokumen itu sudah saya terima.",
+      "yue": "嗰份文件我收到喇。"
+    },
+    {
+      "id": "L2-02-2-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Tanda tangan Anda belum ada di formulir ini.",
+      "yue": "呢份表格上面仲未有你嘅簽名。"
+    },
+    {
+      "id": "L2-02-2-x5",
+      "type": "fill",
+      "focus": "person-passive",
+      "sentence": "Artikel itu belum kami ___.",
+      "yue": "嗰篇文章我哋（唔包括你）仲未睇。",
+      "options": ["baca", "membaca", "dibaca"],
+      "answer": "baca"
+    },
+    {
+      "id": "L2-02-2-x6",
+      "type": "fill",
+      "focus": "person-passive",
+      "sentence": "Uang itu akan saya ___ di tas.",
+      "yue": "嗰啲錢我會收喺袋度。（主動句用 menyimpan，呢度要變形）",
+      "answer": "simpan"
+    },
+    {
+      "id": "L2-02-2-x7",
+      "type": "order",
+      "focus": "person-passive",
+      "yue": "呢個任務我仲未睇。（物件放句首）",
+      "tokens": ["tugas", "ini", "belum", "saya", "lihat"],
+      "answer": "Tugas ini belum saya lihat.",
+      "accept": ["Belum saya lihat tugas ini."]
+    },
+    {
+      "id": "L2-02-2-x8",
+      "type": "order",
+      "focus": "person-passive",
+      "yue": "嗰份文件你聽日可以帶嚟。（物件放句首）",
+      "tokens": ["dokumen", "itu", "bisa", "Anda", "bawa", "besok"],
+      "answer": "Dokumen itu bisa Anda bawa besok.",
+      "accept": ["Dokumen itu besok bisa Anda bawa.", "Besok dokumen itu bisa Anda bawa."]
+    },
+    {
+      "id": "L2-02-2-x9",
+      "type": "translate",
+      "focus": "person-passive",
+      "yue": "嗰封信我寫咗喇。（物件放句首）",
+      "answer": "Surat itu sudah saya tulis.",
+      "accept": [
+        "Surat itu sudah aku tulis.",
+        "Surat itu sudah kutulis.",
+        "Surat itu telah saya tulis.",
+        "Surat itu telah aku tulis.",
+        "Surat itu telah kutulis.",
+        "Suratnya sudah saya tulis.",
+        "Suratnya sudah aku tulis.",
+        "Suratnya sudah kutulis.",
+        "Suratnya telah saya tulis.",
+        "Suratnya telah aku tulis.",
+        "Suratnya telah kutulis."
+      ]
+    },
+    {
+      "id": "L2-02-2-x10",
+      "type": "translate",
+      "focus": "person-passive",
+      "yue": "嗰份表格你填咗未呀？（物件放句首）",
+      "answer": "Formulir itu sudah Anda isi belum?",
+      "accept": [
+        "Formulir itu sudah Anda isi?",
+        "Apakah formulir itu sudah Anda isi?",
+        "Sudah Anda isi belum formulir itu?",
+        "Formulir itu sudah Anda isi atau belum?",
+        "Formulir itu sudah kamu isi belum?",
+        "Formulir itu sudah kamu isi?",
+        "Apakah formulir itu sudah kamu isi?",
+        "Sudah kamu isi belum formulir itu?",
+        "Formulir itu sudah kamu isi atau belum?",
+        "Formulir itu sudah kauisi belum?",
+        "Formulir itu sudah kauisi?",
+        "Apakah formulir itu sudah kauisi?",
+        "Sudah kauisi belum formulir itu?",
+        "Formulir itu sudah kauisi atau belum?",
+        "Formulir itu sudah Bapak isi belum?",
+        "Formulir itu sudah Bapak isi?",
+        "Apakah formulir itu sudah Bapak isi?",
+        "Sudah Bapak isi belum formulir itu?",
+        "Formulir itu sudah Bapak isi atau belum?",
+        "Formulir itu sudah Ibu isi belum?",
+        "Formulir itu sudah Ibu isi?",
+        "Apakah formulir itu sudah Ibu isi?",
+        "Sudah Ibu isi belum formulir itu?",
+        "Formulir itu sudah Ibu isi atau belum?",
+        "Formulirnya sudah Anda isi belum?",
+        "Formulirnya sudah Anda isi?",
+        "Apakah formulirnya sudah Anda isi?",
+        "Sudah Anda isi belum formulirnya?",
+        "Formulirnya sudah Anda isi atau belum?",
+        "Formulirnya sudah kamu isi belum?",
+        "Formulirnya sudah kamu isi?",
+        "Apakah formulirnya sudah kamu isi?",
+        "Sudah kamu isi belum formulirnya?",
+        "Formulirnya sudah kamu isi atau belum?",
+        "Formulirnya sudah kauisi belum?",
+        "Formulirnya sudah kauisi?",
+        "Apakah formulirnya sudah kauisi?",
+        "Sudah kauisi belum formulirnya?",
+        "Formulirnya sudah kauisi atau belum?",
+        "Formulirnya sudah Bapak isi belum?",
+        "Formulirnya sudah Bapak isi?",
+        "Apakah formulirnya sudah Bapak isi?",
+        "Sudah Bapak isi belum formulirnya?",
+        "Formulirnya sudah Bapak isi atau belum?",
+        "Formulirnya sudah Ibu isi belum?",
+        "Formulirnya sudah Ibu isi?",
+        "Apakah formulirnya sudah Ibu isi?",
+        "Sudah Ibu isi belum formulirnya?",
+        "Formulirnya sudah Ibu isi atau belum?",
+        "Apakah formulir itu sudah Anda isi atau belum?",
+        "Apakah formulir itu sudah kamu isi atau belum?",
+        "Apakah formulir itu sudah Bapak isi atau belum?",
+        "Apakah formulir itu sudah Ibu isi atau belum?",
+        "Apakah formulirnya sudah Anda isi atau belum?",
+        "Apakah formulirnya sudah kamu isi atau belum?",
+        "Apakah formulirnya sudah Bapak isi atau belum?",
+        "Apakah formulirnya sudah Ibu isi atau belum?"
+      ]
+    },
+    {
+      "id": "L2-02-2-x11",
+      "type": "translate",
+      "focus": "person-passive",
+      "yue": "嗰份文件我會盡快寄。（物件放句首）",
+      "answer": "Dokumen itu akan segera saya kirim.",
+      "accept": [
+        "Dokumen itu akan segera aku kirim.",
+        "Dokumen itu akan segera kukirim.",
+        "Dokumen itu segera akan saya kirim.",
+        "Dokumen itu segera saya kirim.",
+        "Dokumen itu akan saya kirim segera.",
+        "Dokumen itu akan aku kirim segera.",
+        "Dokumen itu akan kukirim segera.",
+        "Dokumennya akan segera saya kirim.",
+        "Dokumennya akan segera aku kirim.",
+        "Dokumennya akan segera kukirim.",
+        "Dokumennya segera akan saya kirim.",
+        "Dokumennya segera saya kirim.",
+        "Dokumennya akan saya kirim segera.",
+        "Dokumennya akan aku kirim segera.",
+        "Dokumennya akan kukirim segera.",
+        "Dokumen itu akan saya kirim secepatnya.",
+        "Dokumen itu akan aku kirim secepatnya.",
+        "Dokumen itu akan kukirim secepatnya.",
+        "Dokumennya akan saya kirim secepatnya.",
+        "Dokumennya akan aku kirim secepatnya.",
+        "Dokumennya akan kukirim secepatnya."
+      ]
+    },
+    {
+      "id": "L2-02-2-x12",
+      "type": "speak",
+      "focus": "person-passive",
+      "text": "Dokumen itu akan saya bawa ke atasan saya.",
+      "yue": "嗰份文件我會攞去畀我上司。"
+    }
+  ]
+}

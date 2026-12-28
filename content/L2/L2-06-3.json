@@ -1,0 +1,342 @@
+{
+  "id": "L2-06-3",
+  "unit": "L2-06",
+  "title": "雖然、但係、所以",
+  "words": [
+    {
+      "id": "meskipun",
+      "text": "meskipun",
+      "pron": "mêskipun",
+      "pos": "連詞",
+      "yue": "雖然",
+      "en": "although",
+      "example": { "id": "Meskipun hujan, mereka tetap datang.", "yue": "雖然落雨，佢哋照嚟。" }
+    },
+    {
+      "id": "namun",
+      "text": "namun",
+      "pos": "連詞",
+      "yue": "不過（正式）",
+      "en": "however",
+      "example": { "id": "Rumah itu bagus. Namun, harganya terlalu mahal.", "yue": "嗰間屋好靚。不過，價錢太貴喇。" }
+    },
+    {
+      "id": "sehingga",
+      "text": "sehingga",
+      "pron": "sêhingga",
+      "pos": "連詞",
+      "yue": "以致、所以",
+      "en": "so that, with the result that",
+      "example": { "id": "Hujan turun selama dua hari sehingga desa itu banjir.", "yue": "雨落咗兩日，搞到嗰條村水浸。" }
+    },
+    {
+      "id": "akibat",
+      "text": "akibat",
+      "pos": "名詞",
+      "yue": "後果；因為（壞事）",
+      "en": "consequence; because of (bad)",
+      "trap": "akibat 後面接名詞，用在壞事的原因。karena 好壞都可以用，好事就用 karena。",
+      "example": { "id": "Akibat banjir, sekolah ditutup.", "yue": "因為水浸，學校停課。" }
+    },
+    {
+      "id": "alasan",
+      "text": "alasan",
+      "pos": "名詞",
+      "yue": "理由",
+      "en": "reason",
+      "example": { "id": "Apa alasan Anda?", "yue": "你嘅理由係乜？" }
+    },
+    {
+      "id": "padahal",
+      "text": "padahal",
+      "pos": "連詞",
+      "yue": "其實（明明）",
+      "en": "even though in fact",
+      "example": { "id": "Dia belum datang, padahal rapat sudah mulai.", "yue": "佢仲未嚟，明明個會已經開始咗。" }
+    },
+    {
+      "id": "berhasil",
+      "text": "berhasil",
+      "pron": "bêrhasil",
+      "pos": "動詞",
+      "yue": "成功",
+      "en": "to succeed, manage to",
+      "root": "hasil",
+      "example": { "id": "Dia berhasil mendapat pekerjaan.", "yue": "佢成功搵到份工。" }
+    },
+    {
+      "id": "gagal",
+      "text": "gagal",
+      "pos": "動詞",
+      "yue": "失敗",
+      "en": "to fail",
+      "example": { "id": "Rencana itu gagal.", "yue": "嗰個計劃失敗咗。" }
+    }
+  ],
+  "contrasts": [["k", "g"], ["h", ""], ["n", "ng"]],
+  "grammar": {
+    "point": "轉折和結果：meskipun、namun、sehingga",
+    "focus": "meskipun",
+    "explain": "meskipun（雖然）引出一個擋不住結果的情況。後半通常不加 tetapi，但常加 tetap：Meskipun hujan, mereka tetap datang。\n\nnamun（不過）較正式，通常放在新一句的句首，後面加逗號。A1 學過的 tetapi 則放在句子中間。\n\nsehingga（以致）後面接結果：Hujan turun lama sehingga desa itu banjir。\n\nakibat 加名詞指壞事的原因：akibat banjir（因為水浸）。padahal 表示「明明」，指出事實和對方說的或預期的不一樣。\n\nberhasil（成功）和 gagal（失敗）後面可以直接接動詞：berhasil mendapat、gagal menghubungi。",
+    "examples": [
+      { "id": "Meskipun mahal, dia tetap membeli rumah itu.", "yue": "雖然好貴，佢照買咗嗰間屋。", "gloss": "雖然／貴／他／仍然／買／房子／那" },
+      {
+        "id": "Obat itu mahal. Namun, pasien tetap membelinya.",
+        "yue": "嗰隻藥好貴。不過，病人照買。",
+        "gloss": "藥／那／貴／然而／病人／仍然／買（它）"
+      },
+      {
+        "id": "Harga beras naik sehingga warga sulit membelinya.",
+        "yue": "米價升咗，搞到居民好難買得起。",
+        "gloss": "價格／米／上升／以致／居民／困難／買（它）"
+      },
+      {
+        "id": "Dia mengatakan bahwa dia sibuk, padahal dia sedang tidur.",
+        "yue": "佢話自己好忙，明明就瞓緊覺。",
+        "gloss": "他／說／（引句）／他／忙／其實／他／正在／睡覺"
+      }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Joko, apakah wawancara dengan menteri berhasil?", "yue": "Joko，同部長嗰個訪問得唔得呀？" },
+    {
+      "speaker": "Joko",
+      "id": "Tidak, gagal. Meskipun saya menunggu selama dua jam, dia tidak datang.",
+      "yue": "唔得，失敗咗。雖然我等咗兩個鐘，佢都冇嚟。"
+    },
+    { "speaker": "Rina", "id": "Apa alasannya?", "yue": "佢有乜理由？" },
+    {
+      "speaker": "Joko",
+      "id": "Menurut kantornya, dia sakit. Padahal saya melihat dia di restoran.",
+      "yue": "佢辦公室話佢病咗。明明我喺餐廳見到佢。"
+    },
+    { "speaker": "Rina", "id": "Kamu harus menghubungi kantornya lagi.", "yue": "你要再聯絡佢辦公室。" },
+    { "speaker": "Joko", "id": "Sudah. Namun, belum ada jawaban.", "yue": "聯絡咗喇。不過仲未有回覆。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-06-3-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kali", "yue": "次、河" }, { "text": "gali", "yue": "掘" }],
+      "answer": "kali"
+    },
+    {
+      "id": "L2-06-3-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "para", "yue": "各位（一班人）" }, { "text": "parah", "yue": "嚴重" }],
+      "answer": "parah"
+    },
+    {
+      "id": "L2-06-3-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Meskipun hujan, acara itu tidak batal.",
+      "yue": "雖然落雨，嗰個活動都冇取消。"
+    },
+    {
+      "id": "L2-06-3-x4",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Dia gagal karena tidak siap.",
+      "yue": "佢因為冇準備好而失敗咗。"
+    },
+    {
+      "id": "L2-06-3-x5",
+      "type": "fill",
+      "focus": "meskipun",
+      "sentence": "Dia tetap bekerja ___ dia sakit.",
+      "yue": "雖然佢病咗，但佢照返工。",
+      "options": ["meskipun", "sehingga", "namun"],
+      "answer": "meskipun"
+    },
+    {
+      "id": "L2-06-3-x6",
+      "type": "fill",
+      "focus": "meskipun",
+      "sentence": "___ hujan, jalan itu ditutup.",
+      "yue": "因為落雨，嗰條路封咗。",
+      "options": ["Akibat", "Sehingga", "Padahal"],
+      "answer": "Akibat"
+    },
+    {
+      "id": "L2-06-3-x7",
+      "type": "fill",
+      "focus": "i-verb",
+      "sentence": "Dia gagal ___ narasumber itu.",
+      "yue": "佢聯絡唔到嗰個受訪者。（用 meng-…-i 形式，詞根 hubung）",
+      "answer": "menghubungi"
+    },
+    {
+      "id": "L2-06-3-x8",
+      "type": "order",
+      "focus": "meskipun",
+      "yue": "嗰架巴士壞咗，搞到我哋（唔包括你）遲到。",
+      "tokens": ["bus", "itu", "rusak", "sehingga", "kami", "terlambat"],
+      "answer": "Bus itu rusak sehingga kami terlambat."
+    },
+    {
+      "id": "L2-06-3-x9",
+      "type": "order",
+      "focus": "meskipun",
+      "yue": "不過，我哋（唔包括你）仲未知道原因。",
+      "tokens": ["namun", "kami", "belum", "tahu", "alasannya"],
+      "answer": "Namun, kami belum tahu alasannya.",
+      "accept": ["Namun, alasannya kami belum tahu."]
+    },
+    {
+      "id": "L2-06-3-x10",
+      "type": "translate",
+      "focus": "meskipun",
+      "yue": "雖然好難，但佢成功咗。（用 meskipun）",
+      "answer": "Meskipun sulit, dia berhasil.",
+      "accept": [
+        "Meskipun sulit, dia tetap berhasil.",
+        "Meskipun sulit, dia sudah berhasil.",
+        "Meskipun sulit, dia akhirnya berhasil.",
+        "Meskipun sulit, ia berhasil.",
+        "Meskipun sulit, ia tetap berhasil.",
+        "Meskipun sulit, ia sudah berhasil.",
+        "Meskipun sulit, ia akhirnya berhasil.",
+        "Meskipun susah, dia berhasil.",
+        "Meskipun susah, dia tetap berhasil.",
+        "Meskipun susah, dia sudah berhasil.",
+        "Meskipun susah, dia akhirnya berhasil.",
+        "Meskipun susah, ia berhasil.",
+        "Meskipun susah, ia tetap berhasil.",
+        "Meskipun susah, ia sudah berhasil.",
+        "Meskipun susah, ia akhirnya berhasil.",
+        "Meskipun sangat sulit, dia berhasil.",
+        "Meskipun sangat sulit, dia tetap berhasil.",
+        "Meskipun sangat sulit, dia sudah berhasil.",
+        "Meskipun sangat sulit, dia akhirnya berhasil.",
+        "Meskipun sangat sulit, ia berhasil.",
+        "Meskipun sangat sulit, ia tetap berhasil.",
+        "Meskipun sangat sulit, ia sudah berhasil.",
+        "Meskipun sangat sulit, ia akhirnya berhasil.",
+        "Meskipun sangat susah, dia berhasil.",
+        "Meskipun sangat susah, dia tetap berhasil.",
+        "Meskipun sangat susah, dia sudah berhasil.",
+        "Meskipun sangat susah, dia akhirnya berhasil.",
+        "Meskipun sangat susah, ia berhasil.",
+        "Meskipun sangat susah, ia tetap berhasil.",
+        "Meskipun sangat susah, ia sudah berhasil.",
+        "Meskipun sangat susah, ia akhirnya berhasil.",
+        "Meskipun sulit sekali, dia berhasil.",
+        "Meskipun sulit sekali, dia tetap berhasil.",
+        "Meskipun sulit sekali, dia sudah berhasil.",
+        "Meskipun sulit sekali, dia akhirnya berhasil.",
+        "Meskipun sulit sekali, ia berhasil.",
+        "Meskipun sulit sekali, ia tetap berhasil.",
+        "Meskipun sulit sekali, ia sudah berhasil.",
+        "Meskipun sulit sekali, ia akhirnya berhasil.",
+        "Dia berhasil meskipun sulit.",
+        "Dia berhasil meskipun susah.",
+        "Dia berhasil meskipun sangat sulit.",
+        "Dia berhasil meskipun sangat susah.",
+        "Dia tetap berhasil meskipun sulit.",
+        "Dia tetap berhasil meskipun susah.",
+        "Dia tetap berhasil meskipun sangat sulit.",
+        "Dia tetap berhasil meskipun sangat susah.",
+        "Ia berhasil meskipun sulit.",
+        "Ia berhasil meskipun susah.",
+        "Ia berhasil meskipun sangat sulit.",
+        "Ia berhasil meskipun sangat susah.",
+        "Ia tetap berhasil meskipun sulit.",
+        "Ia tetap berhasil meskipun susah.",
+        "Ia tetap berhasil meskipun sangat sulit.",
+        "Ia tetap berhasil meskipun sangat susah."
+      ]
+    },
+    {
+      "id": "L2-06-3-x11",
+      "type": "translate",
+      "focus": "meskipun",
+      "yue": "佢個計劃成功咗。",
+      "answer": "Rencananya berhasil.",
+      "accept": ["Rencana dia berhasil.", "Rencananya sudah berhasil.", "Rencana dia sudah berhasil."]
+    },
+    {
+      "id": "L2-06-3-x12",
+      "type": "speak",
+      "focus": "final-h",
+      "text": "Dia belum tidur, padahal sudah pukul dua.",
+      "yue": "佢仲未瞓，明明已經兩點喇。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則水浸短訊（內容虛構）：注意原因和結果，再回答問題。",
+    "lines": [
+      { "id": "Hujan turun selama tiga hari di sebuah desa dekat Bogor.", "yue": "茂物附近一條村連續落咗三日雨。" },
+      { "id": "Akibat banjir, sekolah dan pasar ditutup.", "yue": "因為水浸，學校同街市都閂咗。" },
+      { "id": "Meskipun jalan rusak, warga berhasil membawa bantuan ke desa itu.", "yue": "雖然條路爛咗，居民都成功將援助物資帶到條村。" },
+      { "id": "Namun, jembatan lama belum bisa dipakai.", "yue": "不過，條舊橋仲未用得。" },
+      {
+        "id": "Menurut seorang warga, pemerintah belum memperbaikinya, padahal jembatan itu sudah lama rusak.",
+        "yue": "有居民話政府仲未整好條橋，明明條橋已經爛咗好耐。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L2-06-3-j1",
+        "type": "fill",
+        "focus": "meskipun",
+        "sentence": "Sekolah dan pasar ditutup akibat ___.",
+        "yue": "照新聞：學校同街市點解閂咗？",
+        "options": ["banjir", "kecelakaan", "pertandingan"],
+        "answer": "banjir"
+      },
+      {
+        "id": "L2-06-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Warga berhasil membawa ___ ke desa itu.",
+        "yue": "照新聞：居民成功帶咗啲乜入村？",
+        "options": ["bantuan", "obat", "beras"],
+        "answer": "bantuan"
+      },
+      {
+        "id": "L2-06-3-j3",
+        "type": "translate",
+        "focus": "di-verb",
+        "yue": "（照新聞寫）條舊橋仲未用得。",
+        "answer": "Jembatan lama belum bisa dipakai.",
+        "accept": [
+          "Jembatan lama belum bisa digunakan.",
+          "Jembatan lama belum dapat dipakai.",
+          "Jembatan lama belum dapat digunakan.",
+          "Jembatan lama masih belum bisa dipakai.",
+          "Jembatan lama masih belum bisa digunakan.",
+          "Jembatan lama masih belum dapat dipakai.",
+          "Jembatan lama masih belum dapat digunakan.",
+          "Jembatan lama itu belum bisa dipakai.",
+          "Jembatan lama itu belum bisa digunakan.",
+          "Jembatan lama itu belum dapat dipakai.",
+          "Jembatan lama itu belum dapat digunakan.",
+          "Jembatan lama itu masih belum bisa dipakai.",
+          "Jembatan lama itu masih belum bisa digunakan.",
+          "Jembatan lama itu masih belum dapat dipakai.",
+          "Jembatan lama itu masih belum dapat digunakan.",
+          "Jembatan yang lama belum bisa dipakai.",
+          "Jembatan yang lama belum bisa digunakan.",
+          "Jembatan yang lama belum dapat dipakai.",
+          "Jembatan yang lama belum dapat digunakan.",
+          "Jembatan yang lama masih belum bisa dipakai.",
+          "Jembatan yang lama masih belum bisa digunakan.",
+          "Jembatan yang lama masih belum dapat dipakai.",
+          "Jembatan yang lama masih belum dapat digunakan.",
+          "Jembatan yang lama itu belum bisa dipakai.",
+          "Jembatan yang lama itu belum bisa digunakan.",
+          "Jembatan yang lama itu belum dapat dipakai.",
+          "Jembatan yang lama itu belum dapat digunakan.",
+          "Jembatan yang lama itu masih belum bisa dipakai.",
+          "Jembatan yang lama itu masih belum bisa digunakan.",
+          "Jembatan yang lama itu masih belum dapat dipakai.",
+          "Jembatan yang lama itu masih belum dapat digunakan."
+        ]
+      }
+    ]
+  }
+}

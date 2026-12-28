@@ -1,0 +1,231 @@
+{
+  "id": "L2-09-2",
+  "unit": "L2-09",
+  "title": "垃圾同河",
+  "words": [
+    {
+      "id": "sampah",
+      "text": "sampah",
+      "pos": "名詞",
+      "yue": "垃圾",
+      "en": "rubbish",
+      "example": { "id": "Ada banyak sampah di pasar.", "yue": "街市有好多垃圾。" }
+    },
+    {
+      "id": "sungai",
+      "text": "sungai",
+      "pos": "名詞",
+      "yue": "河",
+      "en": "river",
+      "example": { "id": "Rumah saya dekat sungai.", "yue": "我屋企近條河。" }
+    },
+    {
+      "id": "hutan",
+      "text": "hutan",
+      "pos": "名詞",
+      "yue": "森林",
+      "en": "forest",
+      "example": { "id": "Hutan di Sumatra sangat luas.", "yue": "蘇門答臘嘅森林好大。" }
+    },
+    {
+      "id": "udara",
+      "text": "udara",
+      "pos": "名詞",
+      "yue": "空氣",
+      "en": "air",
+      "example": { "id": "Udara di desa itu masih bersih.", "yue": "嗰條村啲空氣仲好清新。" }
+    },
+    {
+      "id": "asap",
+      "text": "asap",
+      "pos": "名詞",
+      "yue": "煙",
+      "en": "smoke",
+      "example": { "id": "Asap dari rumah itu sangat hitam.", "yue": "嗰間屋啲煙好黑。" }
+    },
+    {
+      "id": "polusi",
+      "text": "polusi",
+      "pos": "名詞",
+      "yue": "污染",
+      "en": "pollution",
+      "example": { "id": "Polusi udara di kota itu meningkat.", "yue": "嗰個城市嘅空氣污染嚴重咗。" },
+      "enBridge": "pollution → polusi（-tion → -si）。"
+    },
+    {
+      "id": "lingkungan",
+      "text": "lingkungan",
+      "pos": "名詞",
+      "yue": "環境",
+      "en": "environment; neighbourhood",
+      "example": { "id": "Kita harus membersihkan lingkungan kita.", "yue": "我哋（包括你）要清潔我哋嘅環境。" }
+    },
+    {
+      "id": "membuang",
+      "text": "membuang",
+      "pron": "mêmbuang",
+      "pos": "動詞",
+      "yue": "掉（垃圾）",
+      "en": "to throw away",
+      "root": "buang",
+      "example": { "id": "Jangan membuang sampah di jalan.", "yue": "唔好喺街度掉垃圾。" },
+      "trap": "membuang 的詞根是 buang：b 開頭，加 mem- 後 b 保留。被動是 dibuang。"
+    }
+  ],
+  "forms": [{ "text": "buang", "yue": "掉（詞根）" }],
+  "contrasts": [["p", "b"], ["n", "ng"], ["h", ""]],
+  "grammar": {
+    "point": "yang + 被動：關係從句",
+    "focus": "yang-passive",
+    "explain": "yang 引出的從句描述前面的名詞，而這個名詞必須是從句的主語。如果名詞是動作的對象，從句就要用被動：sampah yang dibuang ke sungai（被掉進河裏的垃圾）。\n\n做事的人是「我／你／我們」時，通常用人稱被動：buku yang saya baca。不可以說 buku yang saya membaca。\n\n如果名詞是做事的人，才用 me- 動詞：orang yang membuang sampah（掉垃圾的人）。\n\n詞根對照：buang → membuang（主動）→ dibuang（被動）。",
+    "examples": [
+      {
+        "id": "Sampah yang dibuang di pasar sudah diambil.",
+        "yue": "掉喺街市嘅垃圾已經收走咗。",
+        "gloss": "垃圾／（的）／被丟棄／在／市場／已經／被拿走"
+      },
+      {
+        "id": "Orang yang membuang sampah itu warga desa ini.",
+        "yue": "掉嗰啲垃圾嘅人係呢條村嘅居民。",
+        "gloss": "人／（的）／丟棄／垃圾／那／居民／村／這"
+      },
+      { "id": "Hutan yang kami lihat sangat luas.", "yue": "我哋（唔包括你）見到嘅森林好大。", "gloss": "森林／（的）／我們／看見／很／廣闊" },
+      { "id": "Asap yang keluar dari mobil itu sangat hitam.", "yue": "嗰架車噴出嚟嘅煙好黑。", "gloss": "煙／（的）／出來／從／汽車／那／很／黑" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Lina", "id": "Pak Made, apa masalah lingkungan di desa ini?", "yue": "Made 先生，呢條村有咩環境問題？" },
+    { "speaker": "Made", "id": "Sungai kami. Banyak sampah yang dibuang ke sungai.", "yue": "係我哋條河。有好多垃圾畀人掉落河。" },
+    { "speaker": "Lina", "id": "Siapa yang membuang sampah itu?", "yue": "啲垃圾係邊個掉㗎？" },
+    { "speaker": "Made", "id": "Ada warga, dan juga restoran dekat pasar.", "yue": "有居民，仲有街市附近啲餐廳。" },
+    { "speaker": "Lina", "id": "Bagaimana udara di desa ini?", "yue": "呢條村啲空氣點呀？" },
+    {
+      "speaker": "Made",
+      "id": "Masih bersih karena hutan kami dekat. Polusi dari kota belum sampai.",
+      "yue": "仲好清新，因為我哋嘅森林好近。城市啲污染仲未到嚟。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-09-2-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
+      "answer": "asing"
+    },
+    {
+      "id": "L2-09-2-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "bawa", "yue": "帶、攞" }, { "text": "bawah", "yue": "下面" }],
+      "answer": "bawah"
+    },
+    {
+      "id": "L2-09-2-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Sampah itu dibuang di hutan.",
+      "yue": "嗰啲垃圾掉咗喺森林度。"
+    },
+    {
+      "id": "L2-09-2-x4",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Asap dari mobil membuat udara tidak bersih.",
+      "yue": "汽車啲煙令啲空氣唔清新。"
+    },
+    {
+      "id": "L2-09-2-x5",
+      "type": "fill",
+      "focus": "yang-passive",
+      "sentence": "Orang yang ___ sampah ke sungai harus membayar.",
+      "yue": "掉垃圾落河嘅人要畀錢。",
+      "options": ["membuang", "dibuang", "mengambil"],
+      "answer": "membuang"
+    },
+    {
+      "id": "L2-09-2-x6",
+      "type": "fill",
+      "focus": "person-passive",
+      "sentence": "Ini artikel yang saya ___ kemarin.",
+      "yue": "呢篇係我尋日讀嘅文章。（將 membaca 改成人稱被動）",
+      "answer": "baca"
+    },
+    {
+      "id": "L2-09-2-x7",
+      "type": "order",
+      "focus": "yang-passive",
+      "yue": "我寫嘅報告已經完成。",
+      "tokens": ["laporan", "yang", "saya", "tulis", "sudah", "selesai"],
+      "answer": "Laporan yang saya tulis sudah selesai.",
+      "accept": ["Sudah selesai laporan yang saya tulis."]
+    },
+    {
+      "id": "L2-09-2-x8",
+      "type": "order",
+      "focus": "jangan",
+      "yue": "唔好掉垃圾落河。",
+      "tokens": ["jangan", "membuang", "sampah", "ke", "sungai"],
+      "answer": "Jangan membuang sampah ke sungai."
+    },
+    {
+      "id": "L2-09-2-x9",
+      "type": "translate",
+      "focus": "yang-passive",
+      "yue": "掉落河嘅垃圾好多。",
+      "answer": "Sampah yang dibuang ke sungai sangat banyak.",
+      "accept": [
+        "Sampah yang dibuang ke sungai banyak sekali.",
+        "Sampah yang dibuang ke sungai banyak.",
+        "Sampah yang dibuang di sungai sangat banyak.",
+        "Sampah yang dibuang di sungai banyak sekali.",
+        "Sampah yang dibuang di sungai banyak.",
+        "Banyak sampah yang dibuang ke sungai.",
+        "Banyak sekali sampah yang dibuang ke sungai.",
+        "Banyak sampah yang dibuang di sungai.",
+        "Banyak sekali sampah yang dibuang di sungai.",
+        "Ada banyak sampah yang dibuang ke sungai.",
+        "Ada banyak sampah yang dibuang di sungai."
+      ]
+    },
+    {
+      "id": "L2-09-2-x10",
+      "type": "translate",
+      "focus": "yang-passive",
+      "yue": "嗰個記者寫嘅文章係關於污染嘅。（用 di- 句式）",
+      "answer": "Artikel yang ditulis jurnalis itu tentang polusi.",
+      "accept": [
+        "Artikel yang ditulis oleh jurnalis itu tentang polusi.",
+        "Artikel yang ditulis wartawan itu tentang polusi.",
+        "Artikel yang ditulis oleh wartawan itu tentang polusi.",
+        "Artikel yang ditulis jurnalis itu mengenai polusi.",
+        "Artikel yang ditulis oleh jurnalis itu mengenai polusi.",
+        "Artikel yang ditulis wartawan itu mengenai polusi.",
+        "Artikel yang ditulis oleh wartawan itu mengenai polusi."
+      ]
+    },
+    {
+      "id": "L2-09-2-x11",
+      "type": "translate",
+      "focus": "person-passive",
+      "yue": "呢份係我讀緊嘅報告。（用人稱被動）",
+      "answer": "Ini laporan yang sedang saya baca.",
+      "accept": [
+        "Ini adalah laporan yang sedang saya baca.",
+        "Ini laporan yang sedang aku baca.",
+        "Ini laporan yang sedang kubaca.",
+        "Ini laporan yang lagi saya baca.",
+        "Ini laporan yang lagi aku baca.",
+        "Ini adalah laporan yang sedang aku baca.",
+        "Ini adalah laporan yang sedang kubaca."
+      ]
+    },
+    {
+      "id": "L2-09-2-x12",
+      "type": "speak",
+      "focus": "yang-passive",
+      "text": "Banjir terjadi karena sampah yang dibuang ke sungai.",
+      "yue": "發生水浸係因為啲掉落河嘅垃圾。"
+    }
+  ]
+}

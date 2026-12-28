@@ -1,0 +1,248 @@
+{
+  "id": "L2-01-1",
+  "unit": "L2-01",
+  "title": "買、賣、付錢",
+  "words": [
+    {
+      "id": "membeli",
+      "text": "membeli",
+      "pron": "mêmbêli",
+      "pos": "動詞",
+      "yue": "買",
+      "en": "to buy",
+      "root": "beli",
+      "example": { "id": "Ibu saya membeli ikan di pasar.", "yue": "我阿媽喺街市買魚。" }
+    },
+    {
+      "id": "membayar",
+      "text": "membayar",
+      "pron": "mêmbayar",
+      "pos": "動詞",
+      "yue": "畀錢",
+      "en": "to pay",
+      "root": "bayar",
+      "example": { "id": "Dia sudah membayar kopinya.", "yue": "佢畀咗佢杯咖啡嘅錢。" }
+    },
+    {
+      "id": "membawa",
+      "text": "membawa",
+      "pron": "mêmbawa",
+      "pos": "動詞",
+      "yue": "帶、攞",
+      "en": "to bring, carry",
+      "root": "bawa",
+      "example": { "id": "Jurnalis itu membawa kamera.", "yue": "嗰個記者帶住部相機。" }
+    },
+    {
+      "id": "memesan",
+      "text": "memesan",
+      "pron": "mêmêsan",
+      "pos": "動詞",
+      "yue": "叫（嘢食）、訂",
+      "en": "to order, book",
+      "root": "pesan",
+      "trap": "memesan 的詞根是 pesan：加 mem- 後 p 消失，查字典要找 pesan。",
+      "example": { "id": "Kami memesan nasi goreng dan es teh.", "yue": "我哋（唔包括你）叫咗炒飯同凍茶。" }
+    },
+    {
+      "id": "memakai",
+      "text": "memakai",
+      "pron": "mêmakai",
+      "pos": "動詞",
+      "yue": "用、着",
+      "en": "to use, wear",
+      "root": "pakai",
+      "example": { "id": "Hari ini dia memakai baju merah.", "yue": "今日佢着紅色衫。" }
+    },
+    {
+      "id": "memilih",
+      "text": "memilih",
+      "pron": "mêmilih",
+      "pos": "動詞",
+      "yue": "揀",
+      "en": "to choose",
+      "root": "pilih",
+      "example": { "id": "Maya memilih sepatu hitam.", "yue": "Maya 揀咗對黑色鞋。" }
+    },
+    {
+      "id": "memotong",
+      "text": "memotong",
+      "pron": "mêmotong",
+      "pos": "動詞",
+      "yue": "切、剪",
+      "en": "to cut",
+      "root": "potong",
+      "example": { "id": "Ayah sedang memotong kue.", "yue": "爸爸切緊個蛋糕。" }
+    },
+    {
+      "id": "mudah",
+      "text": "mudah",
+      "pos": "形容詞",
+      "yue": "容易",
+      "en": "easy",
+      "trap": "mudah（容易）字尾有 h 音，muda（後生）沒有。",
+      "example": { "id": "Pekerjaan itu tidak mudah.", "yue": "嗰份工唔容易。" }
+    }
+  ],
+  "forms": [{ "text": "bawa", "yue": "帶（詞根）" }, { "text": "pilih", "yue": "揀（詞根）" }, { "text": "potong", "yue": "切（詞根）" }],
+  "contrasts": [["p", "b"], ["h", ""], ["r", "l"]],
+  "grammar": {
+    "point": "mem-：詞根以 b、p 開頭",
+    "focus": "me-mem",
+    "explain": "你在 A1 學過 beli、bayar、pesan、pakai，這些是詞根。這類後面直接接受詞的動詞，在書面語和正式場合的主動句裏通常加 me- 前綴：Saya membeli ikan。日常口語常只說詞根，兩種都要認得。\n\n詞根以 b 開頭，加 mem-，b 保留：beli → membeli；bayar → membayar；bawa → membawa。A1 學過的 membaca、membuat、membantu 也是這樣。\n\n詞根以 p 開頭，加 mem-，p 通常消失：pesan → memesan；pilih → memilih；potong → memotong；pakai → memakai。查字典時要倒推：看到 memilih，找 pilih。\n\n叫人做事時用詞根，不加 mem-：Tolong potong kue ini（唔該切開呢個蛋糕）。這和正式不正式無關，正式場合也是這樣說。",
+    "examples": [
+      { "id": "Rina membayar tiket bus.", "yue": "Rina 畀巴士飛錢。", "gloss": "Rina／支付／票／巴士" },
+      { "id": "Andi memesan taksi untuk kami.", "yue": "Andi 幫我哋（唔包括你）叫咗架的士。", "gloss": "Andi／預訂／的士／為／我們" },
+      { "id": "Bu Sari sedang memilih jeruk di pasar.", "yue": "Sari 女士喺街市揀緊橙。", "gloss": "女士／Sari／正在／挑選／橙／在／市場" },
+      { "id": "Tolong potong ayam ini, Mas.", "yue": "唔該幫我切開呢隻雞，大哥。", "gloss": "請／切／雞／這／大哥" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Sari", "id": "Andi, kamu mau membeli makan siang di mana?", "yue": "Andi，你想去邊度買晏晝飯？" },
+    {
+      "speaker": "Andi",
+      "id": "Di restoran dekat kantor. Saya akan memesan nasi ayam untuk rapat.",
+      "yue": "喺公司附近間餐廳。我會叫雞飯開會食。"
+    },
+    { "speaker": "Sari", "id": "Siapa yang akan membayar?", "yue": "邊個畀錢呀？" },
+    { "speaker": "Andi", "id": "Kantor yang akan membayar.", "yue": "公司畀。" },
+    { "speaker": "Sari", "id": "Bagus. Kamu bisa membawa semua itu sendiri?", "yue": "好喎。你自己一個攞唔攞得晒嗰啲嘢？" },
+    { "speaker": "Andi", "id": "Bisa, tetapi tidak mudah. Tolong bantu saya, ya.", "yue": "攞得，不過唔容易。唔該幫下我啦。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-01-1-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "peras", "pron": "pêras", "yue": "榨（汁）" }, { "text": "beras", "pron": "bêras", "yue": "米（未煮）" }],
+      "answer": "peras"
+    },
+    {
+      "id": "L2-01-1-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "muda", "yue": "後生" }, { "text": "mudah", "yue": "容易" }],
+      "answer": "mudah"
+    },
+    {
+      "id": "L2-01-1-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Dia memakai sepatu putih.",
+      "yue": "佢着住對白色鞋。"
+    },
+    {
+      "id": "L2-01-1-x4",
+      "type": "dictation",
+      "focus": "me-mem",
+      "text": "Ibu sedang memotong ayam di rumah.",
+      "yue": "阿媽喺屋企切緊雞。"
+    },
+    {
+      "id": "L2-01-1-x5",
+      "type": "fill",
+      "focus": "me-mem",
+      "sentence": "Tolong ___ kue ini, Bu.",
+      "yue": "唔該切開呢個蛋糕，女士。",
+      "options": ["potong", "memotong", "membawa"],
+      "answer": "potong"
+    },
+    {
+      "id": "L2-01-1-x6",
+      "type": "fill",
+      "focus": "me-mem",
+      "sentence": "Hari ini Rudi ___ kaus hitam.",
+      "yue": "今日 Rudi 着黑色 T 恤。（用 mem- 形式，詞根 pakai）",
+      "answer": "memakai"
+    },
+    {
+      "id": "L2-01-1-x7",
+      "type": "order",
+      "focus": "me-mem",
+      "yue": "我哋（唔包括你）叫雞湯做晚餐。",
+      "tokens": ["kami", "memesan", "sup", "ayam", "untuk", "makan", "malam"],
+      "answer": "Kami memesan sup ayam untuk makan malam.",
+      "accept": ["Untuk makan malam kami memesan sup ayam."]
+    },
+    {
+      "id": "L2-01-1-x8",
+      "type": "order",
+      "focus": "sudah-belum",
+      "yue": "佢仲未畀嗰張火車飛嘅錢。",
+      "tokens": ["dia", "belum", "membayar", "tiket", "kereta", "itu"],
+      "answer": "Dia belum membayar tiket kereta itu."
+    },
+    {
+      "id": "L2-01-1-x9",
+      "type": "translate",
+      "focus": "me-mem",
+      "yue": "佢揀咗件白色衫。",
+      "answer": "Dia memilih baju putih.",
+      "accept": [
+        "Dia sudah memilih baju putih.",
+        "Dia memilih baju warna putih.",
+        "Dia sudah memilih baju warna putih.",
+        "Dia pilih baju putih.",
+        "Dia sudah pilih baju putih.",
+        "Dia memilih sebuah baju putih.",
+        "Dia memilih baju yang putih.",
+        "Dia memilih baju berwarna putih."
+      ]
+    },
+    {
+      "id": "L2-01-1-x10",
+      "type": "translate",
+      "focus": "me-mem",
+      "yue": "你想叫啲乜嘢食？",
+      "answer": "Anda mau memesan apa?",
+      "accept": [
+        "Kamu mau memesan apa?",
+        "Mau memesan apa?",
+        "Anda mau pesan apa?",
+        "Kamu mau pesan apa?",
+        "Mau pesan apa?",
+        "Bapak mau memesan apa?",
+        "Ibu mau memesan apa?",
+        "Bapak mau pesan apa?",
+        "Ibu mau pesan apa?",
+        "Anda ingin memesan apa?",
+        "Anda mau memesan makanan apa?",
+        "Apa yang mau Anda pesan?",
+        "Apa yang mau kamu pesan?",
+        "Kamu ingin memesan apa?",
+        "Anda ingin pesan apa?",
+        "Kamu ingin pesan apa?",
+        "Kamu mau memesan makanan apa?",
+        "Anda mau pesan makanan apa?",
+        "Kamu mau pesan makanan apa?",
+        "Mau pesan makanan apa?",
+        "Apa yang ingin Anda pesan?",
+        "Apa yang ingin kamu pesan?",
+        "Apa yang mau Bapak pesan?",
+        "Apa yang mau Ibu pesan?"
+      ]
+    },
+    {
+      "id": "L2-01-1-x11",
+      "type": "translate",
+      "focus": "yang",
+      "yue": "邊個畀錢？",
+      "answer": "Siapa yang membayar?",
+      "accept": [
+        "Siapa yang bayar?",
+        "Siapa yang akan membayar?",
+        "Siapa yang akan bayar?",
+        "Siapa yang membayarnya?",
+        "Yang membayar siapa?",
+        "Yang bayar siapa?"
+      ]
+    },
+    {
+      "id": "L2-01-1-x12",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Rudi membeli beras dan jeruk di pasar.",
+      "yue": "Rudi 喺街市買咗米同橙。"
+    }
+  ]
+}

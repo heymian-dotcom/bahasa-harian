@@ -1,0 +1,223 @@
+{
+  "id": "L2-04-2",
+  "unit": "L2-04",
+  "title": "淋雨、搭唔到車",
+  "words": [
+    {
+      "id": "kehilangan",
+      "text": "kehilangan",
+      "pron": "kêhilangan",
+      "pos": "動詞",
+      "yue": "唔見咗、失去",
+      "en": "to lose",
+      "root": "hilang",
+      "example": { "id": "Saya kehilangan ponsel kemarin.", "yue": "我尋日唔見咗部手機。" }
+    },
+    {
+      "id": "kehujanan",
+      "text": "kehujanan",
+      "pron": "kêhujanan",
+      "pos": "動詞",
+      "yue": "淋雨",
+      "en": "to get caught in the rain",
+      "root": "hujan",
+      "example": { "id": "Kami kehujanan di jalan.", "yue": "我哋（唔包括你）喺路上淋到雨。" }
+    },
+    {
+      "id": "kedinginan",
+      "text": "kedinginan",
+      "pron": "kêdinginan",
+      "pos": "形容詞",
+      "yue": "凍親",
+      "en": "to feel too cold",
+      "root": "dingin",
+      "yueBridge": "kedinginan 可以對應「凍親」：受到寒冷影響而覺得難受，但不等於已經着涼感冒。",
+      "example": { "id": "Anak itu kedinginan.", "yue": "嗰個細路凍親喇。" }
+    },
+    {
+      "id": "kepanasan",
+      "text": "kepanasan",
+      "pron": "kêpanasan",
+      "pos": "形容詞",
+      "yue": "熱親",
+      "en": "to feel too hot",
+      "root": "panas",
+      "yueBridge": "kepanasan 可以對應「熱親」。",
+      "example": { "id": "Kami kepanasan di bus itu.", "yue": "我哋（唔包括你）喺架巴士度熱親。" }
+    },
+    {
+      "id": "ketinggalan",
+      "text": "ketinggalan",
+      "pron": "kêtinggalan",
+      "pos": "動詞",
+      "yue": "漏咗、趕唔到",
+      "en": "to miss; to leave behind",
+      "root": "tinggal",
+      "example": { "id": "Maya ketinggalan bus.", "yue": "Maya 趕唔到巴士。" }
+    },
+    {
+      "id": "kebanjiran",
+      "text": "kebanjiran",
+      "pron": "kêbanjiran",
+      "pos": "動詞",
+      "yue": "畀水浸",
+      "en": "to be flooded",
+      "root": "banjir",
+      "example": { "id": "Desa itu kebanjiran.", "yue": "嗰條村畀水浸。" }
+    },
+    {
+      "id": "kesiangan",
+      "text": "kesiangan",
+      "pron": "kêsiangan",
+      "pos": "動詞",
+      "yue": "起身起遲咗",
+      "en": "to oversleep",
+      "root": "siang",
+      "example": { "id": "Hari ini saya kesiangan.", "yue": "今日我起身起遲咗。" }
+    },
+    {
+      "id": "jaket",
+      "text": "jaket",
+      "pron": "jakét",
+      "pos": "名詞",
+      "yue": "外套",
+      "en": "jacket",
+      "example": { "id": "Pakai jaket itu, ya.", "yue": "著嗰件外套啦。" }
+    }
+  ],
+  "forms": [{ "text": "dingin", "yue": "凍" }],
+  "contrasts": [["n", "ng"], ["k", "g"], ["t", "k"]],
+  "grammar": {
+    "point": "ke-…-an：遇上不想發生的事",
+    "focus": "kean-adv",
+    "explain": "ke-…-an 還有另一個常見用法：遇上不想發生的事，受到影響。這時整個詞用作動詞或形容詞，和上一課的抽象名詞外形相同，意思不同。\n\nhujan（雨）→ kehujanan（淋到雨）；banjir（水浸）→ kebanjiran（遭水浸）；dingin（冷）→ kedinginan（冷得難受）；panas（熱）→ kepanasan（熱得難受）。\n\nhilang（不見了）→ kehilangan，後面直接接失去的東西：Saya kehilangan dompet。比較：Dompet saya hilang。\n\nketinggalan kereta 指趕不上火車；kesiangan 指睡過頭、起得太晚。",
+    "examples": [
+      { "id": "Rina kehilangan tasnya.", "yue": "Rina 唔見咗個袋。", "gloss": "Rina／失去／袋子（她的）" },
+      { "id": "Tas Rina hilang.", "yue": "Rina 個袋唔見咗。", "gloss": "袋子／Rina／不見了" },
+      { "id": "Rumah kami kebanjiran kemarin.", "yue": "我哋（唔包括你）屋企尋日水浸。", "gloss": "房子／我們的／遭水浸／昨天" },
+      {
+        "id": "Andi ketinggalan kereta karena kesiangan.",
+        "yue": "Andi 起身起遲咗，所以趕唔到火車。",
+        "gloss": "Andi／趕不上／火車／因為／睡過頭"
+      }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Andi, mengapa kamu terlambat?", "yue": "Andi，點解你遲到呀？" },
+    { "speaker": "Andi", "id": "Saya kesiangan, kemudian ketinggalan kereta.", "yue": "我起身起遲咗，跟住趕唔到火車。" },
+    { "speaker": "Rina", "id": "Kamu juga kehujanan?", "yue": "你仲淋到雨呀？" },
+    { "speaker": "Andi", "id": "Ya. Jaket saya tertinggal di rumah.", "yue": "係呀。我件外套漏咗喺屋企。" },
+    { "speaker": "Rina", "id": "Kantor ini dingin. Kamu bisa memakai jaket saya.", "yue": "公司好凍。你可以着我件外套。" },
+    { "speaker": "Andi", "id": "Terima kasih. Saya sangat kedinginan.", "yue": "多謝。我凍到頂唔順喇。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-04-2-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kerat", "pron": "kêrat", "yue": "（切開嘅）一截" }, { "text": "kerak", "pron": "kêrak", "yue": "飯焦" }],
+      "answer": "kerak"
+    },
+    {
+      "id": "L2-04-2-x2",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "tukan", "yue": "巨嘴鳥" }, { "text": "tukang", "yue": "師傅、工匠" }],
+      "answer": "tukang"
+    },
+    {
+      "id": "L2-04-2-x3",
+      "type": "dictation",
+      "focus": "kean-adv",
+      "text": "Penonton kepanasan di depan gedung itu.",
+      "yue": "啲觀眾喺嗰棟大廈門口熱親。"
+    },
+    {
+      "id": "L2-04-2-x4",
+      "type": "dictation",
+      "focus": "kean-adv",
+      "text": "Desa di dekat jembatan itu kebanjiran.",
+      "yue": "條橋附近嗰條村水浸。"
+    },
+    {
+      "id": "L2-04-2-x5",
+      "type": "fill",
+      "focus": "kean-adv",
+      "sentence": "Maya ___ dompetnya di pasar.",
+      "yue": "Maya 喺街市唔見咗銀包。",
+      "options": ["kehilangan", "hilang", "kehujanan"],
+      "answer": "kehilangan"
+    },
+    {
+      "id": "L2-04-2-x6",
+      "type": "fill",
+      "focus": "kean-adv",
+      "sentence": "Anak itu ___ karena tidak memakai jaket.",
+      "yue": "嗰個細路冇著外套，所以凍親。（用 ke-…-an 形式，詞根 dingin）",
+      "answer": "kedinginan"
+    },
+    {
+      "id": "L2-04-2-x7",
+      "type": "order",
+      "focus": "kean-adv",
+      "yue": "我嫲嫲屋企成日水浸。",
+      "tokens": ["rumah", "nenek", "saya", "sering", "kebanjiran"],
+      "answer": "Rumah nenek saya sering kebanjiran."
+    },
+    {
+      "id": "L2-04-2-x8",
+      "type": "order",
+      "focus": "kean-adv",
+      "yue": "我哋（唔包括你）趕唔到去茂物嗰班巴士。",
+      "tokens": ["kami", "ketinggalan", "bus", "ke", "Bogor"],
+      "answer": "Kami ketinggalan bus ke Bogor."
+    },
+    {
+      "id": "L2-04-2-x9",
+      "type": "translate",
+      "focus": "kean-adv",
+      "yue": "Andi 成日起身起遲。（用 ke-…-an 形式，詞根 siang）",
+      "answer": "Andi sering kesiangan.",
+      "accept": ["Andi selalu kesiangan.", "Andi sering bangun kesiangan.", "Andi selalu bangun kesiangan."]
+    },
+    {
+      "id": "L2-04-2-x10",
+      "type": "translate",
+      "focus": "kean-adv",
+      "yue": "你唔覺得好熱咩？（用 ke-…-an 形式，詞根 panas）",
+      "answer": "Kamu tidak kepanasan?",
+      "accept": [
+        "Anda tidak kepanasan?",
+        "Apakah Anda tidak kepanasan?",
+        "Apa Anda tidak kepanasan?",
+        "Tidakkah Anda kepanasan?",
+        "Apakah Anda tidak merasa kepanasan?",
+        "Apakah kamu tidak kepanasan?",
+        "Apa kamu tidak kepanasan?",
+        "Tidakkah kamu kepanasan?",
+        "Apakah kamu tidak merasa kepanasan?",
+        "Bapak tidak kepanasan?",
+        "Apakah Bapak tidak kepanasan?",
+        "Apa Bapak tidak kepanasan?",
+        "Tidakkah Bapak kepanasan?",
+        "Apakah Bapak tidak merasa kepanasan?",
+        "Ibu tidak kepanasan?",
+        "Apakah Ibu tidak kepanasan?",
+        "Apa Ibu tidak kepanasan?",
+        "Tidakkah Ibu kepanasan?",
+        "Apakah Ibu tidak merasa kepanasan?",
+        "Kamu tidak merasa kepanasan?",
+        "Anda tidak merasa kepanasan?",
+        "Bapak tidak merasa kepanasan?",
+        "Ibu tidak merasa kepanasan?"
+      ]
+    },
+    {
+      "id": "L2-04-2-x11",
+      "type": "speak",
+      "focus": "kean-adv",
+      "text": "Saya kehilangan kunci rumah.",
+      "yue": "我唔見咗屋企條鎖匙。"
+    }
+  ]
+}

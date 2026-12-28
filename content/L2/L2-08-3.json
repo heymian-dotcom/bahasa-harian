@@ -1,0 +1,313 @@
+{
+  "id": "L2-08-3",
+  "unit": "L2-08",
+  "title": "「…」佢話",
+  "words": [
+    {
+      "id": "kata",
+      "text": "kata",
+      "pos": "名詞",
+      "yue": "話；字",
+      "en": "word; said",
+      "example": { "id": "“Harga beras mahal,” kata penjual itu.", "yue": "「米價好貴。」嗰個檔主話。" }
+    },
+    {
+      "id": "ujar",
+      "text": "ujar",
+      "pos": "動詞",
+      "yue": "說（新聞用）",
+      "en": "said (journalistic)",
+      "example": { "id": "“Kami sudah siap,” ujar Pak Joko.", "yue": "「我哋準備好喇。」Joko 先生話。" },
+      "trap": "ujar 主要用在新聞和書面敘述，日常聊天很少說。"
+    },
+    {
+      "id": "pernyataan",
+      "text": "pernyataan",
+      "pron": "pêrnyataan",
+      "pos": "名詞",
+      "yue": "聲明",
+      "en": "statement",
+      "root": "nyata",
+      "example": { "id": "Menteri membuat pernyataan tentang banjir itu.", "yue": "部長就嗰場水浸發表聲明。" }
+    },
+    {
+      "id": "wartawan",
+      "text": "wartawan",
+      "pos": "名詞",
+      "yue": "記者",
+      "en": "reporter",
+      "example": { "id": "Wartawan itu sudah ada di lokasi.", "yue": "嗰個記者已經喺現場。" }
+    },
+    {
+      "id": "pihak",
+      "text": "pihak",
+      "pos": "名詞",
+      "yue": "…方、一方",
+      "en": "party, side",
+      "example": { "id": "Pihak sekolah belum memberikan informasi.", "yue": "校方仲未提供資料。" }
+    },
+    {
+      "id": "resmi",
+      "text": "resmi",
+      "pron": "rêsmi",
+      "pos": "形容詞",
+      "yue": "正式、官方",
+      "en": "official, formal",
+      "example": { "id": "Ini data resmi dari pemerintah.", "yue": "呢啲係政府嘅官方數據。" }
+    },
+    {
+      "id": "tanggapan",
+      "text": "tanggapan",
+      "pos": "名詞",
+      "yue": "回應",
+      "en": "response, comment",
+      "root": "tanggap",
+      "example": { "id": "Kami masih menunggu tanggapan dari polisi.", "yue": "我哋（唔包括你）仲等緊警方回應。" }
+    },
+    {
+      "id": "kutipan",
+      "text": "kutipan",
+      "pos": "名詞",
+      "yue": "引文",
+      "en": "quotation",
+      "root": "kutip",
+      "example": { "id": "Kutipan itu ada di artikel saya.", "yue": "嗰段引文喺我篇文入面。" }
+    }
+  ],
+  "contrasts": [["k", "g"], ["t", "d"], ["n", "ng"]],
+  "grammar": {
+    "point": "直接引述：“…,” kata／ujar + 說話人",
+    "focus": "quote",
+    "explain": "新聞直接引述的常見格式是：“引文,” kata + 說話人。逗號放在引號裏面，kata 或 ujar 後面直接接說話的人，次序是「說＋人」：kata Pak Budi、ujar juru bicara polisi。\n\nujar 和 kata 意思相近，ujar 較書面，多見於新聞。口語轉述也常把 kata 放在句首：Kata Pak Budi, …。\n\n相關名詞：nyata → pernyataan（聲明）；tanggap → tanggapan（回應）；kutip → kutipan（引文）。pihak 指「某一方」：pihak polisi（警方）、pihak sekolah（校方）。wartawan 和 jurnalis 都是記者。",
+    "examples": [
+      {
+        "id": "“Jalan itu sudah aman,” ujar juru bicara polisi.",
+        "yue": "「嗰條路已經安全。」警方發言人話。",
+        "gloss": "道路／那／已經／安全／說／發言人／警察"
+      },
+      { "id": "“Saya tidak tahu,” kata warga itu.", "yue": "「我唔知。」嗰個居民話。", "gloss": "我／不／知道／說／居民／那" },
+      {
+        "id": "Pihak sekolah akan memberikan pernyataan resmi besok.",
+        "yue": "校方聽日會發表正式聲明。",
+        "gloss": "方／學校／將會／給予／聲明／正式／明天"
+      },
+      { "id": "Menurut wartawan itu, kutipan ini benar.", "yue": "嗰個記者話，呢段引文係啱嘅。", "gloss": "依照／記者／那／引文／這／正確" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, sudah ada tanggapan dari pihak sekolah tentang gedung yang rusak itu?",
+      "yue": "Maya，嗰座爛咗嘅樓，校方有回應未？"
+    },
+    { "speaker": "Maya", "id": "Sudah. Juru bicara sekolah memberikan pernyataan resmi.", "yue": "有喇。學校發言人發表咗正式聲明。" },
+    { "speaker": "Budi", "id": "Apa katanya?", "yue": "佢點講？" },
+    {
+      "speaker": "Maya",
+      "id": "Katanya, “Kami akan memperbaiki gedung itu bulan Januari.”",
+      "yue": "佢話：「我哋會喺一月維修嗰座樓。」"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Bagus. Tulis kutipan itu di artikel, tetapi jangan ubah kata-katanya.",
+      "yue": "好。將嗰段引文寫入篇文，但唔好改佢啲字眼。"
+    },
+    { "speaker": "Maya", "id": "Baik, Pak. Saya akan mengecek kutipan itu lagi.", "yue": "好嘅，先生。我會再 check 一次段引文。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-08-3-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kaji", "yue": "研究" }, { "text": "gaji", "yue": "人工、薪水" }],
+      "answer": "gaji"
+    },
+    {
+      "id": "L2-08-3-x2",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
+      "answer": "dari"
+    },
+    {
+      "id": "L2-08-3-x3",
+      "type": "dictation",
+      "focus": "ny",
+      "text": "Itu bukan pernyataan resmi.",
+      "yue": "嗰個唔係正式聲明。"
+    },
+    {
+      "id": "L2-08-3-x4",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Wartawan itu menunggu tanggapan dari menteri.",
+      "yue": "嗰個記者等緊部長回應。"
+    },
+    {
+      "id": "L2-08-3-x5",
+      "type": "fill",
+      "focus": "pean-noun",
+      "sentence": "Menteri belum memberikan ___ tentang data itu.",
+      "yue": "部長仲未就嗰啲數據發表聲明。",
+      "options": ["pernyataan", "menyatakan", "menanyakan"],
+      "answer": "pernyataan"
+    },
+    {
+      "id": "L2-08-3-x6",
+      "type": "fill",
+      "focus": "an-noun",
+      "sentence": "Kami masih menunggu ___ dari pihak bandara.",
+      "yue": "我哋（唔包括你）仲等緊機場方面回應。（用 -an 名詞，詞根 tanggap）",
+      "answer": "tanggapan"
+    },
+    {
+      "id": "L2-08-3-x7",
+      "type": "order",
+      "focus": "pean-noun",
+      "yue": "校方仲未發表正式聲明。",
+      "tokens": ["pihak", "sekolah", "belum", "memberikan", "pernyataan", "resmi"],
+      "answer": "Pihak sekolah belum memberikan pernyataan resmi."
+    },
+    {
+      "id": "L2-08-3-x8",
+      "type": "order",
+      "focus": "quote",
+      "yue": "「呢條路仲未安全。」嗰個記者話。",
+      "tokens": ["jalan", "ini", "belum", "aman", "kata", "wartawan", "itu"],
+      "answer": "“Jalan ini belum aman,” kata wartawan itu.",
+      "accept": ["Kata wartawan itu, “Jalan ini belum aman.”"]
+    },
+    {
+      "id": "L2-08-3-x9",
+      "type": "translate",
+      "focus": "quote",
+      "yue": "「嗰條橋已經安全。」部長話。（用 kata 直接引述）",
+      "answer": "“Jembatan itu sudah aman,” kata menteri.",
+      "accept": [
+        "“Jembatan itu sudah aman,” kata menteri itu.",
+        "“Jembatan itu sudah aman,” kata Pak Menteri.",
+        "“Jembatan itu sudah aman,” kata Bapak Menteri.",
+        "Kata menteri, “Jembatan itu sudah aman.”",
+        "Kata menteri itu, “Jembatan itu sudah aman.”"
+      ]
+    },
+    {
+      "id": "L2-08-3-x10",
+      "type": "translate",
+      "focus": "an-noun",
+      "yue": "警方仲未畀回應。",
+      "answer": "Pihak polisi belum memberikan tanggapan.",
+      "accept": [
+        "Polisi belum memberikan tanggapan.",
+        "Pihak kepolisian belum memberikan tanggapan.",
+        "Pihak polisi belum memberi tanggapan.",
+        "Polisi belum memberi tanggapan.",
+        "Pihak polisi belum memberikan tanggapannya.",
+        "Belum ada tanggapan dari pihak polisi.",
+        "Belum ada tanggapan dari polisi.",
+        "Pihak polisi masih belum memberikan tanggapan.",
+        "Polisi masih belum memberikan tanggapan.",
+        "Pihak kepolisian belum memberi tanggapan.",
+        "Pihak polisi belum menanggapi.",
+        "Polisi belum menanggapi."
+      ]
+    },
+    {
+      "id": "L2-08-3-x11",
+      "type": "speak",
+      "focus": "quote",
+      "text": "“Kami akan datang besok,” ujar Pak Joko.",
+      "yue": "「我哋聽日會嚟。」Joko 先生話。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "學校有一座大樓損壞了。你是記者，向校方發言人問三個問題：有沒有正式聲明、對方有甚麼回應、甚麼時候維修。",
+    "exercises": [
+      {
+        "id": "L2-08-3-j1",
+        "type": "translate",
+        "focus": "interview",
+        "yue": "校方有冇正式聲明？",
+        "answer": "Apakah ada pernyataan resmi dari pihak sekolah?",
+        "accept": [
+          "Apakah pihak sekolah punya pernyataan resmi?",
+          "Apakah sudah ada pernyataan resmi dari pihak sekolah?",
+          "Sudah ada pernyataan resmi dari pihak sekolah?",
+          "Pihak sekolah punya pernyataan resmi?",
+          "Apakah pihak sekolah mempunyai pernyataan resmi?",
+          "Apakah pihak sekolah memiliki pernyataan resmi?",
+          "Apa pihak sekolah punya pernyataan resmi?",
+          "Ada pernyataan resmi dari pihak sekolah?",
+          "Apa ada pernyataan resmi dari pihak sekolah?",
+          "Apakah pihak sekolah ada pernyataan resmi?",
+          "Pihak sekolah ada pernyataan resmi?",
+          "Apakah sekolah punya pernyataan resmi?",
+          "Apakah ada pernyataan resmi dari sekolah?"
+        ]
+      },
+      {
+        "id": "L2-08-3-j2",
+        "type": "translate",
+        "focus": "interview",
+        "yue": "您對呢件事有咩回應？",
+        "answer": "Apa tanggapan Anda tentang kejadian ini?",
+        "accept": [
+          "Apa tanggapan Anda mengenai kejadian ini?",
+          "Apa tanggapan Anda terhadap kejadian ini?",
+          "Apa tanggapan Anda atas kejadian ini?",
+          "Apa tanggapan Bapak tentang kejadian ini?",
+          "Apa tanggapan Bapak mengenai kejadian ini?",
+          "Apa tanggapan Bapak terhadap kejadian ini?",
+          "Apa tanggapan Bapak atas kejadian ini?",
+          "Apa tanggapan Ibu tentang kejadian ini?",
+          "Apa tanggapan Ibu mengenai kejadian ini?",
+          "Apa tanggapan Ibu terhadap kejadian ini?",
+          "Apa tanggapan Ibu atas kejadian ini?",
+          "Bagaimana tanggapan Anda tentang kejadian ini?",
+          "Bagaimana tanggapan Anda mengenai kejadian ini?",
+          "Bagaimana tanggapan Anda terhadap kejadian ini?",
+          "Bagaimana tanggapan Anda atas kejadian ini?",
+          "Bagaimana tanggapan Bapak tentang kejadian ini?",
+          "Bagaimana tanggapan Bapak mengenai kejadian ini?",
+          "Bagaimana tanggapan Bapak terhadap kejadian ini?",
+          "Bagaimana tanggapan Bapak atas kejadian ini?",
+          "Bagaimana tanggapan Ibu tentang kejadian ini?",
+          "Bagaimana tanggapan Ibu mengenai kejadian ini?",
+          "Bagaimana tanggapan Ibu terhadap kejadian ini?",
+          "Bagaimana tanggapan Ibu atas kejadian ini?",
+          "Apa tanggapan Anda tentang hal ini?",
+          "Apa tanggapan Bapak tentang hal ini?",
+          "Apa tanggapan Ibu tentang hal ini?",
+          "Apa tanggapan Anda tentang masalah ini?",
+          "Apa tanggapan Bapak tentang masalah ini?",
+          "Apa tanggapan Ibu tentang masalah ini?",
+          "Bagaimana tanggapan Anda tentang masalah ini?",
+          "Bagaimana tanggapan Bapak tentang masalah ini?",
+          "Bagaimana tanggapan Ibu tentang masalah ini?",
+          "Bagaimana tanggapan Anda tentang hal ini?",
+          "Bagaimana tanggapan Bapak tentang hal ini?",
+          "Bagaimana tanggapan Ibu tentang hal ini?"
+        ]
+      },
+      {
+        "id": "L2-08-3-j3",
+        "type": "translate",
+        "focus": "5w1h",
+        "yue": "校方幾時會維修嗰座大樓？",
+        "answer": "Kapan pihak sekolah akan memperbaiki gedung itu?",
+        "accept": [
+          "Kapan sekolah akan memperbaiki gedung itu?",
+          "Pihak sekolah akan memperbaiki gedung itu kapan?",
+          "Sekolah akan memperbaiki gedung itu kapan?",
+          "Kapan gedung itu akan diperbaiki oleh pihak sekolah?",
+          "Kapan gedung itu akan diperbaiki pihak sekolah?",
+          "Kapan gedung itu akan diperbaiki oleh sekolah?",
+          "Kapankah pihak sekolah akan memperbaiki gedung itu?",
+          "Kapan pihak sekolah memperbaiki gedung itu?",
+          "Kapan pihak sekolah mau memperbaiki gedung itu?"
+        ]
+      }
+    ]
+  }
+}

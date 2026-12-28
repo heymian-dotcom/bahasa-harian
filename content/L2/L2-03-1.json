@@ -1,0 +1,246 @@
+{
+  "id": "L2-03-1",
+  "unit": "L2-03",
+  "title": "食物、衫褲、答案",
+  "words": [
+    {
+      "id": "makanan",
+      "text": "makanan",
+      "pos": "名詞",
+      "yue": "食物",
+      "en": "food",
+      "root": "makan",
+      "example": { "id": "Makanan di restoran itu enak sekali.", "yue": "嗰間餐廳啲嘢食好好味。" }
+    },
+    {
+      "id": "minuman",
+      "text": "minuman",
+      "pos": "名詞",
+      "yue": "飲品",
+      "en": "drink",
+      "root": "minum",
+      "example": { "id": "Minuman ini terlalu manis.", "yue": "呢杯嘢飲太甜。" }
+    },
+    {
+      "id": "pakaian",
+      "text": "pakaian",
+      "pos": "名詞",
+      "yue": "衫褲",
+      "en": "clothing",
+      "root": "pakai",
+      "example": { "id": "Pakaian itu masih baru.", "yue": "嗰啲衫褲仲係新嘅。" }
+    },
+    {
+      "id": "tulisan",
+      "text": "tulisan",
+      "pos": "名詞",
+      "yue": "文字、寫嘅嘢",
+      "en": "writing, piece of writing",
+      "root": "tulis",
+      "example": { "id": "Tulisan Anda sangat bagus.", "yue": "你寫嘅嘢好好。" }
+    },
+    {
+      "id": "pilihan",
+      "text": "pilihan",
+      "pos": "名詞",
+      "yue": "選擇",
+      "en": "choice",
+      "root": "pilih",
+      "example": { "id": "Di toko itu ada banyak pilihan.", "yue": "嗰間舖有好多選擇。" }
+    },
+    {
+      "id": "bantuan",
+      "text": "bantuan",
+      "pos": "名詞",
+      "yue": "幫助、援助",
+      "en": "help, aid",
+      "root": "bantu",
+      "trap": "「多謝你嘅幫助」正式的說法是 Terima kasih atas bantuan Anda；日常也常用 untuk 代替 atas。",
+      "example": { "id": "Warga desa menerima bantuan dari pemerintah.", "yue": "村民收到政府嘅援助。" }
+    },
+    {
+      "id": "jawaban",
+      "text": "jawaban",
+      "pos": "名詞",
+      "yue": "答案、回覆",
+      "en": "answer, reply",
+      "root": "jawab",
+      "example": { "id": "Jawaban Anda benar.", "yue": "你嘅答案啱。" }
+    },
+    {
+      "id": "tujuan",
+      "text": "tujuan",
+      "pos": "名詞",
+      "yue": "目的（地）",
+      "en": "destination; purpose",
+      "root": "tuju",
+      "trap": "tujuan 可以指「目的地」，也可以指「目的」，要看上下文。",
+      "example": { "id": "Tujuan kami hari ini Bali.", "yue": "我哋（唔包括你）今日嘅目的地係峇里。" }
+    }
+  ],
+  "contrasts": [["n", "ng"], ["n", "l"], ["t", "d"]],
+  "grammar": {
+    "point": "-an：動作的結果或對象",
+    "focus": "an-noun",
+    "explain": "詞根加 -an，多數會變成名詞，指動作的對象或結果。makan（吃）→ makanan（食物）；minum（喝）→ minuman（飲品）；pakai（穿、用）→ pakaian（衣服）；tulis（寫）→ tulisan（寫下的東西）。\n\n其他例子：pilih → pilihan（選擇）；bantu → bantuan（幫助）；jawab → jawaban（答案）。你學過的 laporan、atasan 也帶 -an。\n\n見到 -an 結尾的長詞，先拿走 -an 找詞根，再猜意思。注意不是所有 -an 結尾的詞都能這樣拆，例如 jalan、bulan 本身就是一個詞。",
+    "examples": [
+      { "id": "Kami membeli makanan dan minuman.", "yue": "我哋（唔包括你）買咗嘢食同嘢飲。", "gloss": "我們／買／食物／和／飲品" },
+      { "id": "Itu tulisan ayah saya.", "yue": "嗰啲係我爸爸寫嘅字。", "gloss": "那／文字／父親／我的" },
+      { "id": "Jawaban narasumber itu sangat panjang.", "yue": "嗰個受訪者嘅回覆好長。", "gloss": "回答／受訪者／那位／很／長" },
+      { "id": "Anda bisa minta bantuan di kantor desa.", "yue": "你可以去村公所搵人幫手。", "gloss": "您／可以／請求／幫助／在／辦公室／村" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Pak, apakah bantuan untuk korban banjir sudah sampai?", "yue": "先生，畀水浸災民嘅援助到咗未呀？" },
+    { "speaker": "Hasan", "id": "Sudah. Ada makanan, minuman, dan pakaian.", "yue": "到咗喇。有嘢食、嘢飲同衫褲。" },
+    { "speaker": "Maya", "id": "Apakah semua itu sudah cukup?", "yue": "嗰啲嘢夠晒未呀？" },
+    {
+      "speaker": "Hasan",
+      "id": "Makanan sudah cukup, tetapi pakaian untuk anak-anak masih kurang.",
+      "yue": "嘢食就夠喇，不過細路嘅衫褲仲唔夠。"
+    },
+    { "speaker": "Maya", "id": "Setelah ini, tujuan Bapak ke mana?", "yue": "之後先生你要去邊呀？" },
+    {
+      "speaker": "Hasan",
+      "id": "Ke desa di dekat jembatan. Warga di desa itu juga minta bantuan.",
+      "yue": "去條橋附近嗰條村。嗰邊啲村民都要求援助。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-03-1-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
+      "answer": "asing"
+    },
+    {
+      "id": "L2-03-1-x2",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
+      "answer": "lama"
+    },
+    {
+      "id": "L2-03-1-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Bantuan itu sudah diterima warga desa.",
+      "yue": "嗰批援助村民收到喇。"
+    },
+    {
+      "id": "L2-03-1-x4",
+      "type": "dictation",
+      "focus": "an-noun",
+      "text": "Jawaban Anda sangat penting.",
+      "yue": "你嘅答覆好重要。"
+    },
+    {
+      "id": "L2-03-1-x5",
+      "type": "fill",
+      "focus": "an-noun",
+      "sentence": "Warga membawa ___ untuk korban banjir.",
+      "yue": "市民帶咗衫褲畀水浸災民。",
+      "options": ["pakaian", "memakai", "dipakai"],
+      "answer": "pakaian"
+    },
+    {
+      "id": "L2-03-1-x6",
+      "type": "fill",
+      "focus": "an-noun",
+      "sentence": "Nenek tidak bisa membaca ___ kecil itu.",
+      "yue": "嫲嫲睇唔到嗰啲細字。（由 menulis 變 -an 名詞）",
+      "answer": "tulisan"
+    },
+    {
+      "id": "L2-03-1-x7",
+      "type": "order",
+      "focus": "an-noun",
+      "yue": "佢哋嘅目的地唔係萬隆。",
+      "tokens": ["tujuan", "mereka", "bukan", "Bandung"],
+      "answer": "Tujuan mereka bukan Bandung.",
+      "accept": ["Bandung bukan tujuan mereka."]
+    },
+    {
+      "id": "L2-03-1-x8",
+      "type": "order",
+      "focus": "an-noun",
+      "yue": "嗰間舖有好多衫褲選擇。",
+      "tokens": ["di", "toko", "itu", "ada", "banyak", "pilihan", "pakaian"],
+      "answer": "Di toko itu ada banyak pilihan pakaian.",
+      "accept": ["Ada banyak pilihan pakaian di toko itu.", "Pilihan pakaian di toko itu ada banyak."]
+    },
+    {
+      "id": "L2-03-1-x9",
+      "type": "translate",
+      "focus": "an-noun",
+      "yue": "你想要啲乜嘢飲品？（用 -an 形式，詞根 minum）",
+      "answer": "Anda mau minuman apa?",
+      "accept": [
+        "Mau minuman apa?",
+        "Anda ingin minuman apa?",
+        "Minuman apa yang Anda mau?",
+        "Apa minuman yang Anda mau?",
+        "Minuman apa yang Anda inginkan?",
+        "Kamu mau minuman apa?",
+        "Kamu ingin minuman apa?",
+        "Minuman apa yang kamu mau?",
+        "Apa minuman yang kamu mau?",
+        "Minuman apa yang kamu inginkan?",
+        "Bapak mau minuman apa?",
+        "Bapak ingin minuman apa?",
+        "Minuman apa yang Bapak mau?",
+        "Apa minuman yang Bapak mau?",
+        "Minuman apa yang Bapak inginkan?",
+        "Ibu mau minuman apa?",
+        "Ibu ingin minuman apa?",
+        "Minuman apa yang Ibu mau?",
+        "Apa minuman yang Ibu mau?",
+        "Minuman apa yang Ibu inginkan?"
+      ]
+    },
+    {
+      "id": "L2-03-1-x10",
+      "type": "translate",
+      "focus": "an-noun",
+      "yue": "多謝你嘅幫助。",
+      "answer": "Terima kasih untuk bantuan Anda.",
+      "accept": [
+        "Terima kasih atas bantuan Anda.",
+        "Terima kasih untuk bantuan kamu.",
+        "Terima kasih atas bantuan kamu.",
+        "Terima kasih untuk bantuan Bapak.",
+        "Terima kasih atas bantuan Bapak.",
+        "Terima kasih atas bantuannya, Pak.",
+        "Terima kasih untuk bantuan Ibu.",
+        "Terima kasih atas bantuan Ibu.",
+        "Terima kasih atas bantuannya, Bu.",
+        "Terima kasih atas bantuanmu.",
+        "Terima kasih untuk bantuanmu.",
+        "Terima kasih atas bantuannya.",
+        "Terima kasih untuk bantuannya."
+      ]
+    },
+    {
+      "id": "L2-03-1-x11",
+      "type": "translate",
+      "focus": "an-noun",
+      "yue": "佢嘅答覆唔啱。",
+      "answer": "Jawabannya tidak benar.",
+      "accept": [
+        "Jawabannya salah.",
+        "Jawaban dia tidak benar.",
+        "Jawaban dia salah.",
+        "Jawabannya tidak betul.",
+        "Jawaban dia tidak betul."
+      ]
+    },
+    {
+      "id": "L2-03-1-x12",
+      "type": "speak",
+      "focus": "an-noun",
+      "text": "Makanan dan minuman sudah tersedia.",
+      "yue": "嘢食同嘢飲準備好喇。"
+    }
+  ]
+}

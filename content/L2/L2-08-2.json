@@ -1,0 +1,250 @@
+{
+  "id": "L2-08-2",
+  "unit": "L2-08",
+  "title": "佢承認、佢否認",
+  "words": [
+    {
+      "id": "menyatakan",
+      "text": "menyatakan",
+      "pron": "mênyatakan",
+      "pos": "動詞",
+      "yue": "表示、聲明",
+      "en": "to state, declare",
+      "root": "nyata",
+      "example": { "id": "Menteri menyatakan bahwa data itu benar.", "yue": "部長表示嗰啲數據係啱嘅。" }
+    },
+    {
+      "id": "menanyakan",
+      "text": "menanyakan",
+      "pron": "mênanyakan",
+      "pos": "動詞",
+      "yue": "詢問",
+      "en": "to ask about",
+      "root": "tanya",
+      "example": { "id": "Jurnalis itu menanyakan harga beras.", "yue": "嗰個記者問米價。" },
+      "trap": "menanyakan 的詞根是 tanya：加 men- 後 t 消失。"
+    },
+    {
+      "id": "menambahkan",
+      "text": "menambahkan",
+      "pron": "mênambahkan",
+      "pos": "動詞",
+      "yue": "補充、加",
+      "en": "to add",
+      "root": "tambah",
+      "example": { "id": "Dokter itu menambahkan bahwa pasien itu sudah sehat.", "yue": "嗰個醫生補充話嗰個病人已經好返。" },
+      "trap": "menambahkan 的詞根是 tambah：t 消失。"
+    },
+    {
+      "id": "mengaku",
+      "text": "mengaku",
+      "pron": "mêngaku",
+      "pos": "動詞",
+      "yue": "承認、自稱",
+      "en": "to admit; to claim (to be)",
+      "root": "aku",
+      "example": { "id": "Dia mengaku bahwa dia lupa.", "yue": "佢承認佢唔記得咗。" },
+      "trap": "mengaku 可以指「承認」，也可以指「自稱」。Orang itu mengaku polisi 表示那人自稱是警察，說話的人未必相信。"
+    },
+    {
+      "id": "membantah",
+      "text": "membantah",
+      "pron": "mêmbantah",
+      "pos": "動詞",
+      "yue": "否認、反駁",
+      "en": "to deny, dispute",
+      "root": "bantah",
+      "example": { "id": "Polisi membantah berita itu.", "yue": "警方否認嗰單新聞。" }
+    },
+    {
+      "id": "mengumumkan",
+      "text": "mengumumkan",
+      "pron": "mêngumumkan",
+      "pos": "動詞",
+      "yue": "宣布",
+      "en": "to announce",
+      "root": "umum",
+      "example": { "id": "Sekolah sudah mengumumkan jadwal baru.", "yue": "學校公布咗新時間表。" }
+    },
+    {
+      "id": "meminta",
+      "text": "meminta",
+      "pron": "mêminta",
+      "pos": "動詞",
+      "yue": "要求、請",
+      "en": "to ask for, request",
+      "root": "minta",
+      "example": { "id": "Atasan saya meminta laporan itu hari ini.", "yue": "我上司今日要嗰份報告。" },
+      "trap": "meminta 的詞根是 A1 學過的 minta：m 開頭的詞根只加 me-。"
+    },
+    {
+      "id": "juru-bicara",
+      "text": "juru bicara",
+      "pos": "名詞",
+      "yue": "發言人",
+      "en": "spokesperson",
+      "example": { "id": "Dia juru bicara pemerintah.", "yue": "佢係政府發言人。" }
+    }
+  ],
+  "contrasts": [["m", "n"], ["h", ""], ["ny", "n"]],
+  "grammar": {
+    "point": "轉述：menyatakan bahwa／menanyakan apakah／疑問詞",
+    "focus": "reported",
+    "explain": "轉述陳述句用 bahwa：menyatakan bahwa …、mengaku bahwa …。轉述「是不是／有沒有」的問題用 apakah：menanyakan apakah …。原本的問題有疑問詞時，直接用那個疑問詞：menanyakan kapan …、menanyakan di mana …。\n\n動詞形式不用因為轉述而改變，不像英文要 backshift。時間仍靠 sudah、akan 等表示。\n\n請人做事的轉述用 meminta + 人 + 動作：Polisi meminta warga tetap di rumah。mengaku 有「承認」和「自稱」兩義；指「自稱」時，說話的人未必相信。\n\n詞根對照：nyata → menyatakan；tanya → menanyakan；tambah → menambahkan；bantah → membantah；umum → mengumumkan；minta → meminta。",
+    "examples": [
+      {
+        "id": "Juru bicara itu menyatakan bahwa bandara sudah dibuka.",
+        "yue": "嗰個發言人表示機場已經重開。",
+        "gloss": "發言人／那／表示／（內容）／機場／已經／被開放"
+      },
+      { "id": "Dia menanyakan apakah rapat sudah selesai.", "yue": "佢問會開完未。", "gloss": "他／詢問／是否／會議／已經／結束" },
+      {
+        "id": "Menteri mengumumkan bahwa jembatan baru akan dibuka besok.",
+        "yue": "部長宣布新橋聽日開通。",
+        "gloss": "部長／宣布／（內容）／橋／新／將會／被開放／明天"
+      },
+      { "id": "Polisi meminta warga tetap di rumah.", "yue": "警方要求居民留喺屋企。", "gloss": "警察／要求／居民／保持／在／家" },
+      { "id": "Data baru itu akan diumumkan besok.", "yue": "嗰啲新數據聽日會公布。", "gloss": "數據／新／那／將會／被公布／明天" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Andi, ada informasi dari polisi tentang banjir itu?", "yue": "Andi，嗰場水浸，警方有冇消息？" },
+    { "speaker": "Andi", "id": "Juru bicara polisi menyatakan bahwa tidak ada korban.", "yue": "警方發言人表示冇傷亡。" },
+    {
+      "speaker": "Rina",
+      "id": "Tetapi seorang warga membantah. Menurut dia, ada dua korban.",
+      "yue": "但係有個居民否認。佢話有兩個人傷亡。"
+    },
+    { "speaker": "Andi", "id": "Saya akan meminta juru bicara itu menjelaskan situasinya.", "yue": "我會請嗰個發言人解釋個情況。" },
+    { "speaker": "Rina", "id": "Apakah dia juga menambahkan informasi baru?", "yue": "佢仲有冇補充新資料？" },
+    {
+      "speaker": "Andi",
+      "id": "Ya. Dia mengatakan bahwa pemerintah akan mengumumkan data baru besok.",
+      "yue": "有。佢話政府聽日會公布新數據。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-08-2-x1",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [{ "text": "nyata", "yue": "真實" }, { "text": "nata", "yue": "椰果" }],
+      "answer": "nyata"
+    },
+    {
+      "id": "L2-08-2-x2",
+      "type": "minimalPair",
+      "focus": "m-n-ng",
+      "options": [{ "text": "makam", "yue": "墓" }, { "text": "makan", "yue": "食" }],
+      "answer": "makan"
+    },
+    {
+      "id": "L2-08-2-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Dokter meminta pasien itu menunggu.",
+      "yue": "醫生叫個病人等一等。"
+    },
+    {
+      "id": "L2-08-2-x4",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Menteri itu membantah berita kemarin.",
+      "yue": "嗰個部長否認尋日單新聞。"
+    },
+    {
+      "id": "L2-08-2-x5",
+      "type": "fill",
+      "focus": "me-verb",
+      "sentence": "Tolong ___ nomor telepon juru bicara itu.",
+      "yue": "唔該問人攞嗰個發言人嘅電話號碼。",
+      "options": ["minta", "meminta", "diminta"],
+      "answer": "minta"
+    },
+    {
+      "id": "L2-08-2-x6",
+      "type": "fill",
+      "focus": "reported",
+      "sentence": "Dia juga ___ bahwa jalan itu sudah aman.",
+      "yue": "佢仲補充話嗰條路已經安全。（用 men- -kan 形式，詞根 tambah）",
+      "answer": "menambahkan"
+    },
+    {
+      "id": "L2-08-2-x7",
+      "type": "order",
+      "focus": "reported",
+      "yue": "政府聽日會公布新時間表。",
+      "tokens": ["pemerintah", "akan", "mengumumkan", "jadwal", "baru", "besok"],
+      "answer": "Pemerintah akan mengumumkan jadwal baru besok.",
+      "accept": ["Besok pemerintah akan mengumumkan jadwal baru.", "Pemerintah besok akan mengumumkan jadwal baru."]
+    },
+    {
+      "id": "L2-08-2-x8",
+      "type": "order",
+      "focus": "reported",
+      "yue": "嗰個人自稱係記者。",
+      "tokens": ["orang", "itu", "mengaku", "jurnalis"],
+      "answer": "Orang itu mengaku jurnalis."
+    },
+    {
+      "id": "L2-08-2-x9",
+      "type": "translate",
+      "focus": "reported",
+      "yue": "警方發言人否認嗰單新聞。",
+      "answer": "Juru bicara polisi membantah berita itu.",
+      "accept": [
+        "Juru bicara polisi itu membantah berita itu.",
+        "Juru bicara kepolisian membantah berita itu.",
+        "Juru bicara dari polisi membantah berita itu.",
+        "Juru bicara polisi membantah berita tersebut."
+      ]
+    },
+    {
+      "id": "L2-08-2-x10",
+      "type": "translate",
+      "focus": "reported",
+      "yue": "部長承認佢錯咗。",
+      "answer": "Menteri mengaku bahwa dia salah.",
+      "accept": [
+        "Menteri itu mengaku bahwa dia salah.",
+        "Menteri mengaku bahwa ia salah.",
+        "Menteri mengaku dia salah.",
+        "Menteri mengaku ia salah.",
+        "Menteri mengakui bahwa dia salah.",
+        "Menteri mengakui bahwa ia salah.",
+        "Menteri mengakui dia salah.",
+        "Menteri mengakui ia salah.",
+        "Menteri mengaku salah.",
+        "Menteri mengaku bersalah.",
+        "Menteri mengakui kesalahannya.",
+        "Menteri itu mengaku bahwa ia salah.",
+        "Menteri itu mengaku dia salah.",
+        "Menteri itu mengaku salah.",
+        "Menteri itu mengakui bahwa dia salah.",
+        "Menteri mengaku bahwa dirinya salah.",
+        "Menteri itu mengaku bahwa dirinya salah."
+      ]
+    },
+    {
+      "id": "L2-08-2-x11",
+      "type": "translate",
+      "focus": "reported",
+      "yue": "嗰個記者問嗰條橋幾時會開通。（用 men- -kan 形式，詞根 tanya）",
+      "answer": "Jurnalis itu menanyakan kapan jembatan itu akan dibuka.",
+      "accept": [
+        "Jurnalis itu menanyakan kapan jembatan itu dibuka.",
+        "Wartawan itu menanyakan kapan jembatan itu akan dibuka.",
+        "Wartawan itu menanyakan kapan jembatan itu dibuka.",
+        "Jurnalis itu menanyakan kapan jembatan itu mau dibuka."
+      ]
+    },
+    {
+      "id": "L2-08-2-x12",
+      "type": "speak",
+      "focus": "ny",
+      "text": "Juru bicara itu menyatakan bahwa jembatan itu sudah aman.",
+      "yue": "嗰個發言人表示嗰條橋已經安全。"
+    }
+  ],
+  "forms": [{ "text": "umumkan", "yue": "宣布（詞根＋-kan）" }, { "text": "nyatakan", "yue": "表示（詞根＋-kan）" }]
+}

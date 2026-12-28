@@ -1,0 +1,296 @@
+{
+  "id": "L2-06-2",
+  "unit": "L2-06",
+  "title": "當時、一路…一路…",
+  "words": [
+    {
+      "id": "ketika",
+      "text": "ketika",
+      "pron": "kêtika",
+      "pos": "連詞",
+      "yue": "當…嗰陣",
+      "en": "when (past or general)",
+      "trap": "ketika 不用來發問。問「幾時」用 kapan。",
+      "example": { "id": "Ketika saya datang, dia sedang tidur.", "yue": "我嚟到嗰陣，佢瞓緊覺。" }
+    },
+    {
+      "id": "sambil",
+      "text": "sambil",
+      "pos": "連詞",
+      "yue": "一路…一路…",
+      "en": "while (doing)",
+      "yueBridge": "sambil 對應「一路……一路……」，前後是同一個人做兩件事。",
+      "example": { "id": "Ibu memasak sambil mendengar berita.", "yue": "阿媽一路煮飯一路聽新聞。" }
+    },
+    {
+      "id": "sejak",
+      "text": "sejak",
+      "pron": "sêjak",
+      "pos": "介詞",
+      "yue": "自從",
+      "en": "since",
+      "enBridge": "sejak ≈ since（起點）。",
+      "example": { "id": "Saya tinggal di Jakarta sejak Januari.", "yue": "我由一月開始住喺雅加達。" }
+    },
+    {
+      "id": "selama",
+      "text": "selama",
+      "pron": "sêlama",
+      "pos": "介詞",
+      "yue": "…期間；（歷時）…咁耐",
+      "en": "for, during",
+      "enBridge": "selama ≈ for / during（長度）。",
+      "example": { "id": "Kami menunggu selama dua jam.", "yue": "我哋（唔包括你）等咗兩個鐘。" }
+    },
+    {
+      "id": "lalu",
+      "text": "lalu",
+      "pos": "連詞",
+      "yue": "然後；上（個）",
+      "en": "then; last (week etc.)",
+      "trap": "放在時間詞後面是「上一個」：minggu lalu＝上星期。",
+      "example": { "id": "Dia makan, lalu pergi ke kantor.", "yue": "佢食完嘢，然後返公司。" }
+    },
+    {
+      "id": "akhirnya",
+      "text": "akhirnya",
+      "pos": "副詞",
+      "yue": "最後、終於",
+      "en": "finally, in the end",
+      "example": { "id": "Akhirnya paket itu sampai.", "yue": "個包裹終於到喇。" }
+    },
+    {
+      "id": "tiba-tiba",
+      "text": "tiba-tiba",
+      "pos": "副詞",
+      "yue": "突然",
+      "en": "suddenly",
+      "example": { "id": "Tiba-tiba hujan turun.", "yue": "突然落起雨嚟。" }
+    },
+    {
+      "id": "bercerita",
+      "text": "bercerita",
+      "pron": "bêrcêrita",
+      "pos": "動詞",
+      "yue": "講故事、講述",
+      "en": "to tell a story, recount",
+      "root": "cerita",
+      "example": { "id": "Nenek suka bercerita tentang desanya.", "yue": "嫲嫲／婆婆鍾意講佢條村嘅故事。" }
+    }
+  ],
+  "forms": [{ "text": "cerita", "pron": "cêrita", "yue": "故事" }],
+  "contrasts": [["k", ""], ["n", "l"], ["t", "d"]],
+  "grammar": {
+    "point": "時間連接：ketika、sambil、sejak、selama",
+    "focus": "ketika",
+    "explain": "ketika 是「當……嗰陣」，用於過去或一般情況：Ketika saya datang, dia sedang tidur。發問「幾時」仍然用 kapan。\n\nsambil 是「一路……一路……」，兩個動作由同一個人做：Dia bercerita sambil minum teh。\n\nsejak 後面接起點（自從）：sejak kemarin、sejak Januari。selama 後面接一段長度或期間：selama dua jam。可以對照英文的 since 和 for。\n\n講事情經過時常用 lalu（然後）、tiba-tiba（突然）、akhirnya（最後、終於）。lalu 放在時間詞後面另有意思：tahun lalu＝上年。\n\n詞形方面：cerita（故事）加 ber- 變成 bercerita（講述）。",
+    "examples": [
+      { "id": "Ketika hujan, kami tidak bisa pulang.", "yue": "落雨嗰陣，我哋（唔包括你）返唔到屋企。", "gloss": "當／下雨／我們／不／能／回家" },
+      { "id": "Dia bercerita sambil minum teh.", "yue": "佢一路飲茶一路講故事。", "gloss": "他／講述／一邊／喝／茶" },
+      {
+        "id": "Pak Agus bekerja di kantor itu sejak tahun lalu.",
+        "yue": "Agus 先生由上年開始喺嗰間公司做嘢。",
+        "gloss": "先生／Agus／工作／在／公司／那／自從／年／過去"
+      },
+      { "id": "Dia tinggal di Medan selama dua tahun.", "yue": "佢喺棉蘭住咗兩年。", "gloss": "他／居住／在／棉蘭／歷時／兩／年" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dewi", "id": "Ibu, bisa bercerita tentang kejadian itu?", "yue": "太太，可唔可以講下嗰件事？" },
+    { "speaker": "Wati", "id": "Bisa. Ketika banjir datang, saya sedang memasak.", "yue": "可以。水浸嚟嗰陣，我煮緊飯。" },
+    {
+      "speaker": "Wati",
+      "id": "Tiba-tiba air masuk ke rumah, lalu saya membawa anak saya ke sekolah.",
+      "yue": "突然啲水湧入屋企，跟住我帶咗我個細路去學校。"
+    },
+    { "speaker": "Dewi", "id": "Sejak kapan Ibu tinggal di sekolah itu?", "yue": "你由幾時開始住喺嗰間學校？" },
+    {
+      "speaker": "Wati",
+      "id": "Sejak hari Senin. Akhirnya kami bisa pulang hari ini.",
+      "yue": "由星期一開始。今日我哋（唔包括你）終於可以返屋企喇。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-06-2-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kota", "yue": "城市" }, { "text": "kotak", "yue": "盒" }],
+      "answer": "kotak"
+    },
+    {
+      "id": "L2-06-2-x2",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tua", "yue": "老、舊" }, { "text": "dua", "yue": "二" }],
+      "answer": "dua"
+    },
+    {
+      "id": "L2-06-2-x3",
+      "type": "dictation",
+      "focus": "n-l",
+      "text": "Dia sudah menunggu selama tiga jam.",
+      "yue": "佢已經等咗三個鐘。"
+    },
+    {
+      "id": "L2-06-2-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Ketika saya datang, rapat itu sudah mulai.",
+      "yue": "我嚟到嗰陣，個會已經開始咗。"
+    },
+    {
+      "id": "L2-06-2-x5",
+      "type": "fill",
+      "focus": "ketika",
+      "sentence": "Rina sudah tinggal di Bali ___ tahun lalu.",
+      "yue": "Rina 由上年開始住喺峇里。",
+      "options": ["sejak", "selama", "ketika"],
+      "answer": "sejak"
+    },
+    {
+      "id": "L2-06-2-x6",
+      "type": "fill",
+      "focus": "ketika",
+      "sentence": "Andi membaca berita ___ minum kopi.",
+      "yue": "Andi 一路飲咖啡一路睇新聞。",
+      "options": ["sambil", "sejak", "selama"],
+      "answer": "sambil"
+    },
+    {
+      "id": "L2-06-2-x7",
+      "type": "fill",
+      "focus": "ber-verb",
+      "sentence": "Nenek sedang ___ tentang desanya.",
+      "yue": "嫲嫲／婆婆講緊佢條村嘅故事。（用 ber- 形式，詞根 cerita）",
+      "answer": "bercerita"
+    },
+    {
+      "id": "L2-06-2-x8",
+      "type": "order",
+      "focus": "ketika",
+      "yue": "我哋（唔包括你）等醫生等咗兩個鐘。",
+      "tokens": ["kami", "menunggu", "dokter", "selama", "dua", "jam"],
+      "answer": "Kami menunggu dokter selama dua jam.",
+      "accept": ["Selama dua jam kami menunggu dokter."]
+    },
+    {
+      "id": "L2-06-2-x9",
+      "type": "order",
+      "focus": "ketika",
+      "yue": "佢終於可以返到佢條村。",
+      "tokens": ["akhirnya", "dia", "bisa", "pulang", "ke", "desanya"],
+      "answer": "Akhirnya dia bisa pulang ke desanya.",
+      "accept": ["Dia akhirnya bisa pulang ke desanya."]
+    },
+    {
+      "id": "L2-06-2-x10",
+      "type": "translate",
+      "focus": "ketika",
+      "yue": "我返到屋企嗰陣，佢瞓緊覺。（用 ketika）",
+      "answer": "Ketika saya pulang, dia sedang tidur.",
+      "accept": [
+        "Ketika saya pulang, dia tidur.",
+        "Ketika saya pulang, dia lagi tidur.",
+        "Dia sedang tidur ketika saya pulang.",
+        "Dia tidur ketika saya pulang.",
+        "Dia lagi tidur ketika saya pulang.",
+        "Ketika saya pulang, ia sedang tidur.",
+        "Ketika saya pulang, ia tidur.",
+        "Ketika saya pulang, ia lagi tidur.",
+        "Ia sedang tidur ketika saya pulang.",
+        "Ia tidur ketika saya pulang.",
+        "Ia lagi tidur ketika saya pulang.",
+        "Ketika saya pulang ke rumah, dia sedang tidur.",
+        "Ketika saya pulang ke rumah, dia tidur.",
+        "Ketika saya pulang ke rumah, dia lagi tidur.",
+        "Dia sedang tidur ketika saya pulang ke rumah.",
+        "Dia tidur ketika saya pulang ke rumah.",
+        "Dia lagi tidur ketika saya pulang ke rumah.",
+        "Ketika saya pulang ke rumah, ia sedang tidur.",
+        "Ketika saya pulang ke rumah, ia tidur.",
+        "Ketika saya pulang ke rumah, ia lagi tidur.",
+        "Ia sedang tidur ketika saya pulang ke rumah.",
+        "Ia tidur ketika saya pulang ke rumah.",
+        "Ia lagi tidur ketika saya pulang ke rumah.",
+        "Ketika saya sampai di rumah, dia sedang tidur.",
+        "Ketika saya sampai di rumah, dia tidur.",
+        "Ketika saya sampai di rumah, dia lagi tidur.",
+        "Dia sedang tidur ketika saya sampai di rumah.",
+        "Dia tidur ketika saya sampai di rumah.",
+        "Dia lagi tidur ketika saya sampai di rumah.",
+        "Ketika saya sampai di rumah, ia sedang tidur.",
+        "Ketika saya sampai di rumah, ia tidur.",
+        "Ketika saya sampai di rumah, ia lagi tidur.",
+        "Ia sedang tidur ketika saya sampai di rumah.",
+        "Ia tidur ketika saya sampai di rumah.",
+        "Ia lagi tidur ketika saya sampai di rumah.",
+        "Ketika aku pulang, dia sedang tidur.",
+        "Ketika aku pulang, dia tidur.",
+        "Ketika aku pulang, dia lagi tidur.",
+        "Dia sedang tidur ketika aku pulang.",
+        "Dia tidur ketika aku pulang.",
+        "Dia lagi tidur ketika aku pulang.",
+        "Ketika aku pulang, ia sedang tidur.",
+        "Ketika aku pulang, ia tidur.",
+        "Ketika aku pulang, ia lagi tidur.",
+        "Ia sedang tidur ketika aku pulang.",
+        "Ia tidur ketika aku pulang.",
+        "Ia lagi tidur ketika aku pulang.",
+        "Ketika aku pulang ke rumah, dia sedang tidur.",
+        "Ketika aku pulang ke rumah, dia tidur.",
+        "Ketika aku pulang ke rumah, dia lagi tidur.",
+        "Dia sedang tidur ketika aku pulang ke rumah.",
+        "Dia tidur ketika aku pulang ke rumah.",
+        "Dia lagi tidur ketika aku pulang ke rumah.",
+        "Ketika aku pulang ke rumah, ia sedang tidur.",
+        "Ketika aku pulang ke rumah, ia tidur.",
+        "Ketika aku pulang ke rumah, ia lagi tidur.",
+        "Ia sedang tidur ketika aku pulang ke rumah.",
+        "Ia tidur ketika aku pulang ke rumah.",
+        "Ia lagi tidur ketika aku pulang ke rumah.",
+        "Ketika aku sampai di rumah, dia sedang tidur.",
+        "Ketika aku sampai di rumah, dia tidur.",
+        "Ketika aku sampai di rumah, dia lagi tidur.",
+        "Dia sedang tidur ketika aku sampai di rumah.",
+        "Dia tidur ketika aku sampai di rumah.",
+        "Dia lagi tidur ketika aku sampai di rumah.",
+        "Ketika aku sampai di rumah, ia sedang tidur.",
+        "Ketika aku sampai di rumah, ia tidur.",
+        "Ketika aku sampai di rumah, ia lagi tidur.",
+        "Ia sedang tidur ketika aku sampai di rumah.",
+        "Ia tidur ketika aku sampai di rumah.",
+        "Ia lagi tidur ketika aku sampai di rumah.",
+        "Ketika saya tiba di rumah, dia sedang tidur.",
+        "Ketika saya tiba di rumah, ia sedang tidur.",
+        "Ketika aku tiba di rumah, dia sedang tidur.",
+        "Ketika aku tiba di rumah, ia sedang tidur."
+      ]
+    },
+    {
+      "id": "L2-06-2-x11",
+      "type": "translate",
+      "focus": "ketika",
+      "yue": "佢突然病咗。",
+      "answer": "Dia tiba-tiba sakit.",
+      "accept": [
+        "Tiba-tiba dia sakit.",
+        "Dia sakit tiba-tiba.",
+        "Dia tiba-tiba jatuh sakit.",
+        "Tiba-tiba dia jatuh sakit.",
+        "Ia tiba-tiba sakit.",
+        "Tiba-tiba ia sakit.",
+        "Dia mendadak sakit.",
+        "Dia tiba-tiba saja sakit.",
+        "Tiba-tiba saja dia sakit."
+      ]
+    },
+    {
+      "id": "L2-06-2-x12",
+      "type": "speak",
+      "focus": "n-l",
+      "text": "Dia bercerita selama satu jam, lalu pulang.",
+      "yue": "佢講咗一個鐘，然後返屋企。"
+    }
+  ]
+}

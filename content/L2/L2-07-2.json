@@ -1,0 +1,243 @@
+{
+  "id": "L2-07-2",
+  "unit": "L2-07",
+  "title": "一樣咁高、差唔多",
+  "words": [
+    {
+      "id": "sama",
+      "text": "sama",
+      "pos": "形容詞",
+      "yue": "一樣",
+      "en": "same",
+      "example": { "id": "Harga tas ini dan tas itu sama.", "yue": "呢個袋同嗰個袋價錢一樣。" }
+    },
+    {
+      "id": "seperti",
+      "text": "seperti",
+      "pron": "sêpêrti",
+      "pos": "介詞",
+      "yue": "好似",
+      "en": "like, as",
+      "example": { "id": "Rumahnya seperti hotel.", "yue": "佢間屋好似酒店噉。" }
+    },
+    {
+      "id": "mirip",
+      "text": "mirip",
+      "pos": "形容詞",
+      "yue": "似",
+      "en": "similar, resembling",
+      "example": { "id": "Anak itu mirip ayahnya.", "yue": "嗰個細路好似佢爸爸。" }
+    },
+    {
+      "id": "berbeda",
+      "text": "berbeda",
+      "pron": "bêrbéda",
+      "pos": "形容詞",
+      "yue": "唔同",
+      "en": "different",
+      "root": "beda",
+      "example": { "id": "Pendapat kami berbeda.", "yue": "我哋（唔包括你）嘅意見唔同。" }
+    },
+    {
+      "id": "hampir",
+      "text": "hampir",
+      "pos": "副詞",
+      "yue": "差唔多、幾乎",
+      "en": "almost, nearly",
+      "example": { "id": "Tugas itu hampir selesai.", "yue": "嗰份工作差唔多做完喇。" }
+    },
+    {
+      "id": "kira-kira",
+      "text": "kira-kira",
+      "pos": "副詞",
+      "yue": "大約",
+      "en": "approximately",
+      "example": { "id": "Kira-kira seratus orang datang.", "yue": "大約有一百個人嚟咗。" }
+    },
+    {
+      "id": "jumlah",
+      "text": "jumlah",
+      "pos": "名詞",
+      "yue": "數目、總數",
+      "en": "number, total",
+      "example": { "id": "Jumlah pasien di rumah sakit itu naik.", "yue": "嗰間醫院嘅病人數目增加咗。" }
+    },
+    {
+      "id": "persen",
+      "text": "persen",
+      "pron": "pêrsén",
+      "pos": "名詞",
+      "yue": "百分比、巴仙",
+      "en": "percent",
+      "enBridge": "percent → persen。",
+      "trap": "印尼文用逗號做小數點：lima koma lima persen 寫成數字是 5,5%。",
+      "example": { "id": "Harga beras naik sepuluh persen.", "yue": "米價升咗百分之十。" }
+    }
+  ],
+  "forms": [
+    { "text": "setinggi", "pron": "sêtinggi", "yue": "同…一樣高" },
+    { "text": "semahal", "pron": "sêmahal", "yue": "同…一樣貴" },
+    { "text": "sebesar", "pron": "sêbêsar", "yue": "同…一樣大；達（數額）" }
+  ],
+  "contrasts": [["m", "n"], ["p", "b"], ["r", "l"]],
+  "grammar": {
+    "point": "相同：sama … dengan；se- + 形容詞",
+    "focus": "sama",
+    "explain": "說兩樣東西「一樣……」有兩種方法。第一種：A sama + 形容詞-nya + dengan B。Tas ini sama mahalnya dengan sepatu itu。第二種：A se- + 形容詞 + B，se- 和形容詞黏在一起：Tas ini semahal sepatu itu。\n\ntinggi → setinggi；mahal → semahal；besar → sebesar。否定「不及……」用 tidak se-：Kota kami tidak sebesar Jakarta（沒有雅加達那麼大）。sebesar 在新聞中也用來引出數額，意思是「達」。\n\nberbeda（不同）後面用 dengan 或 dari 都可以。seperti 是「像……一樣」，mirip 是「外貌或樣子相似」。\n\n數據常用 kira-kira（大約）、hampir（差不多、將近）、jumlah（數目）和 persen（百分比）。",
+    "examples": [
+      { "id": "Tas ini sama mahalnya dengan sepatu itu.", "yue": "呢個袋同嗰對鞋一樣咁貴。", "gloss": "袋子／這／同樣／貴（其）／和／鞋／那" },
+      { "id": "Tas ini semahal sepatu itu.", "yue": "呢個袋同嗰對鞋一樣咁貴。", "gloss": "袋子／這／一樣貴／鞋／那" },
+      { "id": "Kota kami tidak sebesar Jakarta.", "yue": "我哋（唔包括你）個城市冇雅加達咁大。", "gloss": "城市／我們／不／一樣大／雅加達" },
+      { "id": "Jawaban saya berbeda dengan jawaban dia.", "yue": "我嘅答案同佢嘅唔同。", "gloss": "回答／我的／不同／和／回答／他的" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Lina", "id": "Rudi, berapa jumlah penduduk desa itu?", "yue": "Rudi，嗰條村有幾多人呀？" },
+    { "speaker": "Rudi", "id": "Kira-kira lima ribu orang. Hampir sama dengan desa kita.", "yue": "大約五千人。同我哋條村差唔多。" },
+    { "speaker": "Lina", "id": "Apakah harga beras di desa itu juga sama?", "yue": "嗰條村啲米價係咪都一樣？" },
+    { "speaker": "Rudi", "id": "Tidak. Di desa itu, harganya sepuluh persen lebih mahal.", "yue": "唔係。嗰條村貴百分之十。" },
+    { "speaker": "Lina", "id": "Mengapa harganya berbeda?", "yue": "點解價錢唔同呢？" },
+    {
+      "speaker": "Rudi",
+      "id": "Karena jalan ke desa itu rusak, seperti jalan ke pasar kita.",
+      "yue": "因為去嗰條村條路爛咗，好似我哋去街市嗰條路噉。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-07-2-x1",
+      "type": "minimalPair",
+      "focus": "m-n-ng",
+      "options": [{ "text": "makam", "yue": "墓" }, { "text": "makan", "yue": "食" }],
+      "answer": "makan"
+    },
+    {
+      "id": "L2-07-2-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "pola", "yue": "模式" }, { "text": "bola", "yue": "波" }],
+      "answer": "pola"
+    },
+    {
+      "id": "L2-07-2-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Kamar saya hampir sebesar kamar kakak.",
+      "yue": "我間房差唔多同哥哥／家姐間房一樣咁大。"
+    },
+    {
+      "id": "L2-07-2-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Jumlah mobil di kota itu naik lima persen.",
+      "yue": "嗰個城市嘅汽車數目增加咗百分之五。"
+    },
+    {
+      "id": "L2-07-2-x5",
+      "type": "fill",
+      "focus": "sama",
+      "sentence": "Rumah saya tidak ___ rumah itu.",
+      "yue": "我間屋冇嗰間屋咁貴。",
+      "options": ["semahal", "mahal", "termahal"],
+      "answer": "semahal"
+    },
+    {
+      "id": "L2-07-2-x6",
+      "type": "fill",
+      "focus": "sama",
+      "sentence": "Gedung ini ___ gedung itu.",
+      "yue": "呢座樓同嗰座樓一樣咁高。（用 se- 形式，詞根 tinggi）",
+      "answer": "setinggi"
+    },
+    {
+      "id": "L2-07-2-x7",
+      "type": "order",
+      "focus": "sama",
+      "yue": "呢個袋同嗰個袋一樣咁靚。",
+      "tokens": ["tas", "ini", "sama", "bagusnya", "dengan", "tas", "itu"],
+      "answer": "Tas ini sama bagusnya dengan tas itu.",
+      "accept": ["Tas itu sama bagusnya dengan tas ini."]
+    },
+    {
+      "id": "L2-07-2-x8",
+      "type": "order",
+      "focus": "sama",
+      "yue": "大學生嘅人數差唔多有兩千人。",
+      "tokens": ["jumlah", "mahasiswa", "hampir", "dua", "ribu", "orang"],
+      "answer": "Jumlah mahasiswa hampir dua ribu orang."
+    },
+    {
+      "id": "L2-07-2-x9",
+      "type": "translate",
+      "focus": "sama",
+      "yue": "我哋（唔包括你）等咗大約兩個鐘。",
+      "answer": "Kami menunggu kira-kira dua jam.",
+      "accept": [
+        "Kami menunggu sekitar dua jam.",
+        "Kami menunggu kurang lebih dua jam.",
+        "Kami menunggu selama kira-kira dua jam.",
+        "Kami menunggu selama sekitar dua jam.",
+        "Kami menunggu selama kurang lebih dua jam.",
+        "Kami sudah menunggu kira-kira dua jam.",
+        "Kami sudah menunggu sekitar dua jam.",
+        "Kami sudah menunggu kurang lebih dua jam.",
+        "Kami sudah menunggu selama kira-kira dua jam.",
+        "Kami sudah menunggu selama sekitar dua jam.",
+        "Kami sudah menunggu selama kurang lebih dua jam.",
+        "Kira-kira dua jam kami menunggu.",
+        "Kira-kira dua jam kami sudah menunggu.",
+        "Sekitar dua jam kami menunggu.",
+        "Sekitar dua jam kami sudah menunggu."
+      ]
+    },
+    {
+      "id": "L2-07-2-x10",
+      "type": "translate",
+      "focus": "sama",
+      "yue": "我嘅意見同佢嘅唔同。（用 berbeda）",
+      "answer": "Pendapat saya berbeda dengan pendapatnya.",
+      "accept": [
+        "Pendapat saya berbeda dengan pendapat dia.",
+        "Pendapat saya berbeda dari pendapatnya.",
+        "Pendapat saya berbeda dari pendapat dia.",
+        "Pendapatku berbeda dengan pendapatnya.",
+        "Pendapatku berbeda dengan pendapat dia.",
+        "Pendapatku berbeda dari pendapatnya.",
+        "Pendapatku berbeda dari pendapat dia.",
+        "Pendapat saya dan pendapatnya berbeda.",
+        "Pendapat saya dan pendapat dia berbeda.",
+        "Pendapat saya dan dia berbeda.",
+        "Pendapatku dan pendapatnya berbeda."
+      ]
+    },
+    {
+      "id": "L2-07-2-x11",
+      "type": "translate",
+      "focus": "sama",
+      "yue": "呢間屋好似我間屋。（用 mirip）",
+      "answer": "Rumah ini mirip dengan rumah saya.",
+      "accept": [
+        "Rumah ini mirip rumah saya.",
+        "Rumah ini mirip rumahku.",
+        "Rumah ini mirip rumah aku.",
+        "Rumah ini mirip dengan rumahku.",
+        "Rumah ini mirip dengan rumah aku.",
+        "Rumah ini sangat mirip rumah saya.",
+        "Rumah ini sangat mirip rumahku.",
+        "Rumah ini sangat mirip rumah aku.",
+        "Rumah ini sangat mirip dengan rumah saya.",
+        "Rumah ini sangat mirip dengan rumahku.",
+        "Rumah ini sangat mirip dengan rumah aku.",
+        "Rumah ini dan rumah saya mirip.",
+        "Rumah ini dan rumah saya sangat mirip."
+      ]
+    },
+    {
+      "id": "L2-07-2-x12",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Harga beras di pasar itu hampir sama.",
+      "yue": "嗰個街市啲米價差唔多一樣。"
+    }
+  ]
+}

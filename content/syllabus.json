@@ -1082,7 +1082,7 @@
           "forms": [
             {"text": "sehat", "pron": "séhat", "yue": "健康（形容詞）"},
             {"text": "aman", "yue": "安全（形容詞）"},
-            {"text": "hidup", "yue": "生活、活着"},
+            {"text": "hidup", "yue": "生活、在生"},
             {"text": "sulit", "yue": "難"}
           ],
           "contrasts": [["h", ""], ["k", "g"], ["p", "t"]]
@@ -1098,7 +1098,7 @@
             {"text": "kedinginan", "pron": "kêdinginan", "yue": "凍親"},
             {"text": "kepanasan", "pron": "kêpanasan", "yue": "熱親"},
             {"text": "ketinggalan", "pron": "kêtinggalan", "yue": "漏咗、趕唔到"},
-            {"text": "kebanjiran", "pron": "kêbanjiran", "yue": "俾水浸"},
+            {"text": "kebanjiran", "pron": "kêbanjiran", "yue": "畀水浸"},
             {"text": "kesiangan", "pron": "kêsiangan", "yue": "起身起遲咗"},
             {"text": "jaket", "pron": "jakét", "yue": "外套"}
           ],
@@ -1153,7 +1153,11 @@
           "forms": [
             {"text": "jelas", "pron": "jêlas", "yue": "清楚"},
             {"text": "kembali", "pron": "kêmbali", "yue": "返嚟、返去"},
-            {"text": "guna", "yue": "用處（詞根）"}
+            {"text": "guna", "yue": "用處（詞根）"},
+            {"text": "jelaskan", "pron": "jêlaskan", "yue": "解釋（詞根＋-kan）"},
+            {"text": "bersihkan", "pron": "bêrsihkan", "yue": "清潔（詞根＋-kan）"},
+            {"text": "naikkan", "yue": "加、提高（詞根＋-kan）"},
+            {"text": "turunkan", "yue": "減、降低（詞根＋-kan）"}
           ],
           "contrasts": [["k", "g"], ["r", "l"], ["n", "l"]]
         },
@@ -1174,7 +1178,9 @@
           ],
           "forms": [
             {"text": "meminjam", "pron": "mêminjam", "yue": "借入"},
-            {"text": "memberi", "pron": "mêmbêri", "yue": "畀"}
+            {"text": "memberi", "pron": "mêmbêri", "yue": "畀"},
+            {"text": "berikan", "pron": "bêrikan", "yue": "畀（詞根＋-kan）"},
+            {"text": "kepada", "pron": "kêpada", "yue": "畀、向（某人）"}
           ],
           "contrasts": [["p", "b"], ["c", "j"], ["m", "n"]]
         },
@@ -1192,6 +1198,11 @@
             {"text": "mengalami", "pron": "mêngalami", "yue": "經歷、遭遇"},
             {"text": "menghadiri", "pron": "mênghadiri", "yue": "出席"},
             {"text": "memperbaiki", "pron": "mêmpêrbaiki", "yue": "整返好、改善"}
+          ],
+          "forms": [
+            {"text": "hubungi", "yue": "聯絡（詞根＋-i）"},
+            {"text": "kunjungi", "yue": "探訪（詞根＋-i）"},
+            {"text": "perbaiki", "pron": "pêrbaiki", "yue": "整返好（per-＋詞根＋-i）"}
           ],
           "contrasts": [["n", "ng"], ["h", ""], ["r", "l"]],
           "task": "ask"
@@ -1229,7 +1240,7 @@
             {"text": "ketika", "pron": "kêtika", "yue": "當…嗰陣"},
             {"text": "sambil", "yue": "一路…一路…"},
             {"text": "sejak", "pron": "sêjak", "yue": "自從"},
-            {"text": "selama", "pron": "sêlama", "yue": "…期間、足足"},
+            {"text": "selama", "pron": "sêlama", "yue": "…期間；（歷時）…咁耐"},
             {"text": "lalu", "yue": "然後；上（個）"},
             {"text": "akhirnya", "yue": "最後、終於"},
             {"text": "tiba-tiba", "yue": "突然"},
@@ -1367,6 +1378,10 @@
             {"text": "mengumumkan", "pron": "mêngumumkan", "yue": "宣布"},
             {"text": "meminta", "pron": "mêminta", "yue": "要求、請"},
             {"text": "juru bicara", "yue": "發言人"}
+          ],
+          "forms": [
+            {"text": "umumkan", "yue": "宣布（詞根＋-kan）"},
+            {"text": "nyatakan", "yue": "表示（詞根＋-kan）"}
           ],
           "contrasts": [["m", "n"], ["h", ""], ["ny", "n"]]
         },
@@ -1513,6 +1528,10 @@
             {"text": "para", "yue": "各位、一眾"},
             {"text": "kondisi", "yue": "狀況"},
             {"text": "terkait", "pron": "têrkait", "yue": "有關"}
+          ],
+          "forms": [
+            {"text": "laporkan", "yue": "報道、報告（詞根＋-kan）"},
+            {"text": "sampaikan", "yue": "傳達（詞根＋-kan）"}
           ],
           "contrasts": [["r", "l"], ["h", ""], ["p", "b"]],
           "task": "read"

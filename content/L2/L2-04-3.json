@@ -1,0 +1,278 @@
+{
+  "id": "L2-04-3",
+  "unit": "L2-04",
+  "title": "睇醫生",
+  "words": [
+    {
+      "id": "dokter",
+      "text": "dokter",
+      "pron": "doktêr",
+      "pos": "名詞",
+      "yue": "醫生",
+      "en": "doctor",
+      "example": { "id": "Dokter itu sangat sibuk.", "yue": "嗰個醫生好忙。" }
+    },
+    {
+      "id": "rumah-sakit",
+      "text": "rumah sakit",
+      "pos": "名詞",
+      "yue": "醫院",
+      "en": "hospital",
+      "trap": "字面是 rumah（屋）＋ sakit（病），整個詞就是「醫院」，不可拆開來解。",
+      "example": { "id": "Rumah sakit itu dekat stasiun.", "yue": "嗰間醫院喺車站附近。" }
+    },
+    {
+      "id": "obat",
+      "text": "obat",
+      "pos": "名詞",
+      "yue": "藥",
+      "en": "medicine",
+      "trap": "「食藥」通常說 minum obat（字面是「喝藥」），藥丸也一樣，不要直譯成 makan obat。",
+      "example": { "id": "Obat ini untuk ibu saya.", "yue": "呢啲藥係畀我阿媽嘅。" }
+    },
+    {
+      "id": "demam",
+      "text": "demam",
+      "pron": "dêmam",
+      "pos": "形容詞",
+      "yue": "發燒",
+      "en": "fever; to have a fever",
+      "example": { "id": "Adik saya demam.", "yue": "我細佬／細妹發燒。" }
+    },
+    {
+      "id": "pusing",
+      "text": "pusing",
+      "pos": "形容詞",
+      "yue": "頭暈、頭痛",
+      "en": "dizzy; headache",
+      "example": { "id": "Saya pusing dan mau tidur.", "yue": "我頭暈，想瞓覺。" }
+    },
+    {
+      "id": "apotek",
+      "text": "apotek",
+      "pron": "apoték",
+      "pos": "名詞",
+      "yue": "藥房",
+      "en": "pharmacy",
+      "example": { "id": "Apotek itu buka sampai malam.", "yue": "嗰間藥房開到夜晚。" }
+    },
+    {
+      "id": "harus",
+      "text": "harus",
+      "pos": "助詞",
+      "yue": "一定要",
+      "en": "must, have to",
+      "example": { "id": "Kamu harus beristirahat.", "yue": "你一定要休息。" }
+    },
+    {
+      "id": "perlu",
+      "text": "perlu",
+      "pron": "pêrlu",
+      "pos": "動詞",
+      "yue": "需要",
+      "en": "to need",
+      "trap": "「唔使」是 tidak perlu；tidak harus 是「唔一定要」。",
+      "example": { "id": "Saya perlu bantuan.", "yue": "我需要幫手。" }
+    }
+  ],
+  "forms": [{ "text": "pasien", "pron": "pasién", "yue": "病人" }],
+  "contrasts": [["r", "l"], ["h", ""], ["t", "k"]],
+  "grammar": {
+    "point": "harus（一定要）和 perlu（需要）",
+    "focus": "harus-perlu",
+    "explain": "harus 表示「一定要、必須」，語氣較強；perlu 表示「需要」。兩者都放在動詞前，動詞不用變形：Anda harus beristirahat；Anda perlu minum obat。perlu 後面也可以直接接名詞：Saya perlu obat。\n\n否定時在前面加 tidak：tidak perlu 是「不需要、不用」，相當於「唔使」；tidak harus 是「不一定要」。\n\n用上一單元學過的人稱被動時，harus 放在人稱前面：Obat ini harus Anda minum。第三人稱或不提做的人時用 di-：Obat ini harus diminum。",
+    "examples": [
+      { "id": "Pasien itu harus beristirahat.", "yue": "嗰個病人一定要休息。", "gloss": "病人／那位／必須／休息" },
+      { "id": "Anda tidak perlu pergi ke rumah sakit.", "yue": "你唔使去醫院。", "gloss": "您／不／需要／去／往／醫院" },
+      { "id": "Saya perlu obat untuk anak saya.", "yue": "我需要藥畀我個細路。", "gloss": "我／需要／藥／給／孩子／我的" },
+      { "id": "Obat ini harus Ibu minum setelah makan.", "yue": "呢啲藥女士你要食完飯先食。", "gloss": "藥／這／必須／您（女士）／喝／之後／吃飯" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dokter", "id": "Selamat pagi, Bu. Ibu sakit apa?", "yue": "早晨，女士。你邊度唔舒服？" },
+    { "speaker": "Wati", "id": "Kemarin malam saya demam, Dokter. Sekarang saya pusing.", "yue": "醫生，我尋晚發燒，而家頭暈。" },
+    { "speaker": "Dokter", "id": "Ibu perlu beristirahat di rumah.", "yue": "你需要喺屋企休息。" },
+    { "speaker": "Wati", "id": "Apakah saya harus pergi ke rumah sakit?", "yue": "我係咪一定要去醫院呀？" },
+    {
+      "speaker": "Dokter",
+      "id": "Tidak perlu, tetapi obat ini harus Ibu beli di apotek.",
+      "yue": "唔使，不過呢隻藥你一定要去藥房買。"
+    },
+    { "speaker": "Wati", "id": "Baik. Terima kasih, Dokter.", "yue": "好。多謝醫生。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-04-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "harus", "yue": "必須" }, { "text": "halus", "yue": "幼滑" }],
+      "answer": "harus"
+    },
+    {
+      "id": "L2-04-3-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "para", "yue": "各位（一班人）" }, { "text": "parah", "yue": "嚴重" }],
+      "answer": "parah"
+    },
+    {
+      "id": "L2-04-3-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Dia perlu obat dari apotek.",
+      "yue": "佢需要藥房嘅藥。"
+    },
+    {
+      "id": "L2-04-3-x4",
+      "type": "dictation",
+      "focus": "harus-perlu",
+      "text": "Pasien itu tidak perlu menunggu lama.",
+      "yue": "嗰個病人唔使等好耐。"
+    },
+    {
+      "id": "L2-04-3-x5",
+      "type": "fill",
+      "focus": "harus-perlu",
+      "sentence": "Hari ini kamu tidak ___ pergi ke kantor.",
+      "yue": "今日你唔使返公司。",
+      "options": ["perlu", "bisa", "mau"],
+      "answer": "perlu"
+    },
+    {
+      "id": "L2-04-3-x6",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Obat itu harus ___ di rumah sakit.",
+      "yue": "嗰隻藥一定要喺醫院攞。（由 mengambil 變 di- 形式）",
+      "answer": "diambil"
+    },
+    {
+      "id": "L2-04-3-x7",
+      "type": "order",
+      "focus": "harus-perlu",
+      "yue": "嗰個病人一定要喺藥房門口等。",
+      "tokens": ["pasien", "itu", "harus", "menunggu", "di", "depan", "apotek"],
+      "answer": "Pasien itu harus menunggu di depan apotek.",
+      "accept": ["Di depan apotek pasien itu harus menunggu."]
+    },
+    {
+      "id": "L2-04-3-x8",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰個醫生喺一間大醫院做嘢。",
+      "tokens": ["dokter", "itu", "bekerja", "di", "rumah", "sakit", "besar"],
+      "answer": "Dokter itu bekerja di rumah sakit besar.",
+      "accept": ["Di rumah sakit besar dokter itu bekerja."]
+    },
+    {
+      "id": "L2-04-3-x9",
+      "type": "translate",
+      "focus": "harus-perlu",
+      "yue": "我一定要食藥。",
+      "answer": "Saya harus minum obat.",
+      "accept": [
+        "Aku harus minum obat.",
+        "Saya harus meminum obat.",
+        "Aku harus meminum obat.",
+        "Saya mesti minum obat.",
+        "Aku mesti minum obat."
+      ]
+    },
+    {
+      "id": "L2-04-3-x10",
+      "type": "translate",
+      "focus": "harus-perlu",
+      "yue": "你唔使買藥。",
+      "answer": "Anda tidak perlu membeli obat.",
+      "accept": [
+        "Anda tidak perlu beli obat.",
+        "Anda tidak usah membeli obat.",
+        "Anda tidak usah beli obat.",
+        "Kamu tidak perlu membeli obat.",
+        "Kamu tidak perlu beli obat.",
+        "Kamu tidak usah membeli obat.",
+        "Kamu tidak usah beli obat.",
+        "Bapak tidak perlu membeli obat.",
+        "Bapak tidak perlu beli obat.",
+        "Bapak tidak usah membeli obat.",
+        "Bapak tidak usah beli obat.",
+        "Ibu tidak perlu membeli obat.",
+        "Ibu tidak perlu beli obat.",
+        "Ibu tidak usah membeli obat.",
+        "Ibu tidak usah beli obat."
+      ]
+    },
+    {
+      "id": "L2-04-3-x11",
+      "type": "speak",
+      "focus": "harus-perlu",
+      "text": "Saya harus membeli obat di apotek.",
+      "yue": "我一定要去藥房買藥。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你要在醫院訪問一位醫生，了解病人的情況。用印尼語寫出以下問題。",
+    "exercises": [
+      {
+        "id": "L2-04-3-x12",
+        "type": "translate",
+        "focus": "5w1h",
+        "yue": "今日有幾多個病人？",
+        "answer": "Ada berapa pasien hari ini?",
+        "accept": [
+          "Hari ini ada berapa pasien?",
+          "Ada berapa orang pasien hari ini?",
+          "Hari ini ada berapa orang pasien?",
+          "Berapa pasien hari ini?",
+          "Berapa jumlah pasien hari ini?",
+          "Pasien hari ini ada berapa?",
+          "Pasien hari ini ada berapa orang?",
+          "Hari ini pasiennya ada berapa?",
+          "Berapa orang pasien hari ini?",
+          "Berapa banyak pasien hari ini?",
+          "Hari ini berapa pasien?",
+          "Pasiennya ada berapa hari ini?"
+        ]
+      },
+      {
+        "id": "L2-04-3-x13",
+        "type": "translate",
+        "focus": "harus-perlu",
+        "yue": "嗰個病人需要啲乜嘢？",
+        "answer": "Pasien itu perlu apa?",
+        "accept": [
+          "Apa yang diperlukan pasien itu?",
+          "Pasien itu memerlukan apa?",
+          "Apa yang dibutuhkan pasien itu?",
+          "Pasien itu butuh apa?",
+          "Pasien itu membutuhkan apa?",
+          "Pasien itu perlu apa saja?",
+          "Apa yang diperlukan oleh pasien itu?",
+          "Apa yang dibutuhkan oleh pasien itu?",
+          "Pasien itu butuh apa saja?",
+          "Apa saja yang diperlukan pasien itu?",
+          "Apa saja yang dibutuhkan pasien itu?"
+        ]
+      },
+      {
+        "id": "L2-04-3-x14",
+        "type": "translate",
+        "focus": "harus-perlu",
+        "yue": "呢間醫院啲藥夠唔夠？",
+        "answer": "Apakah obat di rumah sakit ini cukup?",
+        "accept": [
+          "Apa obat di rumah sakit ini cukup?",
+          "Obat di rumah sakit ini cukup?",
+          "Cukupkah obat di rumah sakit ini?",
+          "Obat di rumah sakit ini cukup tidak?",
+          "Apakah obat di rumah sakit ini sudah cukup?",
+          "Obat di rumah sakit ini sudah cukup?",
+          "Sudah cukupkah obat di rumah sakit ini?",
+          "Apakah di rumah sakit ini obatnya cukup?",
+          "Apakah obat di rumah sakit ini cukup atau tidak?"
+        ]
+      }
+    ]
+  }
+}

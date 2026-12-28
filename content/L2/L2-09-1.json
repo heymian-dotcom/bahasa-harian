@@ -1,0 +1,260 @@
+{
+  "id": "L2-09-1",
+  "unit": "L2-09",
+  "title": "塞車",
+  "words": [
+    {
+      "id": "macet",
+      "text": "macet",
+      "pron": "macêt",
+      "pos": "形容詞",
+      "yue": "塞車",
+      "en": "congested, stuck in traffic",
+      "example": { "id": "Jalan di Jakarta sering macet.", "yue": "雅加達啲路成日塞車。" }
+    },
+    {
+      "id": "lalu-lintas",
+      "text": "lalu lintas",
+      "pos": "名詞",
+      "yue": "交通",
+      "en": "traffic",
+      "example": { "id": "Lalu lintas pagi ini sangat ramai.", "yue": "今朝交通好繁忙。" }
+    },
+    {
+      "id": "sepeda-motor",
+      "text": "sepeda motor",
+      "pron": "sêpéda motor",
+      "pos": "名詞",
+      "yue": "電單車",
+      "en": "motorcycle",
+      "example": { "id": "Kakak saya punya sepeda motor baru.", "yue": "我阿哥有架新電單車。" },
+      "trap": "sepeda 單獨用是「單車」，sepeda motor 才是「電單車」。口語常只說 motor。"
+    },
+    {
+      "id": "kendaraan",
+      "text": "kendaraan",
+      "pron": "kêndaraan",
+      "pos": "名詞",
+      "yue": "車輛",
+      "en": "vehicle",
+      "root": "kendara",
+      "example": { "id": "Ada banyak kendaraan di jalan itu.", "yue": "嗰條路有好多車。" }
+    },
+    {
+      "id": "jalan-tol",
+      "text": "jalan tol",
+      "pos": "名詞",
+      "yue": "高速公路",
+      "en": "toll road, expressway",
+      "example": { "id": "Jalan tol itu baru dibuka.", "yue": "嗰條高速公路啱啱開通。" }
+    },
+    {
+      "id": "parkir",
+      "text": "parkir",
+      "pos": "動詞",
+      "yue": "泊車",
+      "en": "to park",
+      "example": { "id": "Mobil saya parkir di belakang kantor.", "yue": "我架車泊咗喺公司後面。" },
+      "trap": "parkir 說車停在某處；正式寫作要說「停泊某輛車」時，用 memarkir mobil。口語也說 parkir mobil。"
+    },
+    {
+      "id": "ramai",
+      "text": "ramai",
+      "pos": "形容詞",
+      "yue": "熱鬧、多人",
+      "en": "busy, crowded, lively",
+      "example": { "id": "Pasar itu ramai setiap pagi.", "yue": "嗰個街市朝朝都好多人。" }
+    },
+    {
+      "id": "sepi",
+      "text": "sepi",
+      "pron": "sêpi",
+      "pos": "形容詞",
+      "yue": "靜、少人",
+      "en": "quiet, deserted",
+      "example": { "id": "Malam ini kantor sangat sepi.", "yue": "今晚公司好靜。" }
+    }
+  ],
+  "contrasts": [["p", "t"], ["r", "l"], ["c", "j"]],
+  "grammar": {
+    "point": "tidak … lagi（不再）；masih（仍然）",
+    "focus": "tidak-lagi",
+    "explain": "tidak … lagi 表示以前是這樣、現在不再：Jalan itu tidak macet lagi（那條路不再塞車）。要否定的詞放在 tidak 和 lagi 中間。常加 sudah：sudah tidak … lagi。\n\nmasih 表示仍然：Jalan itu masih macet。\n\n注意 lagi 的意思要看句子：A1 的「minta air lagi」是「再要」；在 tidak … lagi 裏是「不再」。名詞的否定照舊用 bukan：Dia bukan wartawan lagi。\n\n本課詞彙：kendaraan 是車輛的總稱；ramai 和 sepi 通常是一對反義詞。",
+    "examples": [
+      { "id": "Jalan itu tidak macet lagi.", "yue": "嗰條路冇再塞車喇。", "gloss": "道路／那／不／塞車／再" },
+      { "id": "Lalu lintas masih macet.", "yue": "交通仲係好塞。", "gloss": "交通／仍然／塞車" },
+      { "id": "Pasar itu sudah tidak ramai lagi.", "yue": "嗰個街市已經唔再熱鬧。", "gloss": "市場／那／已經／不／熱鬧／再" },
+      { "id": "Saya tidak naik sepeda motor lagi.", "yue": "我唔再揸電單車喇。", "gloss": "我／不／乘騎／電單車／再" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dian", "id": "Agus, mengapa kamu terlambat? Jalan tol macet?", "yue": "Agus，你點解遲到？高速公路塞車呀？" },
+    {
+      "speaker": "Agus",
+      "id": "Ya. Ada kecelakaan, sehingga banyak kendaraan tidak bisa lewat.",
+      "yue": "係呀。有意外，所以好多車都過唔到。"
+    },
+    { "speaker": "Dian", "id": "Sekarang masih macet?", "yue": "而家仲塞唔塞？" },
+    { "speaker": "Agus", "id": "Sudah tidak macet lagi. Jalan sudah dibuka.", "yue": "唔塞喇。條路已經開返。" },
+    { "speaker": "Dian", "id": "Kamu parkir di mana?", "yue": "你架車泊咗喺邊？" },
+    { "speaker": "Agus", "id": "Di belakang pasar. Jalan di depan kantor terlalu ramai.", "yue": "街市後面。公司門口條路太多人車。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-09-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "sikap", "yue": "態度" }, { "text": "sikat", "yue": "刷" }],
+      "answer": "sikat"
+    },
+    {
+      "id": "L2-09-1-x2",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [{ "text": "cari", "yue": "搵" }, { "text": "jari", "yue": "手指" }],
+      "answer": "jari"
+    },
+    {
+      "id": "L2-09-1-x3",
+      "type": "dictation",
+      "focus": "final-ptk",
+      "text": "Desa itu sudah tidak sepi lagi.",
+      "yue": "嗰條村已經唔再靜喇。"
+    },
+    {
+      "id": "L2-09-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Lalu lintas di kota itu masih ramai.",
+      "yue": "嗰個城市嘅交通仲好繁忙。"
+    },
+    {
+      "id": "L2-09-1-x5",
+      "type": "fill",
+      "focus": "me-mem",
+      "sentence": "Dia masih ___ sepeda motor ke kantor.",
+      "yue": "佢仲係揸電單車返公司。（用 mem- 形式，詞根 pakai）",
+      "answer": "memakai"
+    },
+    {
+      "id": "L2-09-1-x6",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Saya sedang ___ kunci sepeda motor saya.",
+      "yue": "我搵緊我架電單車條匙。",
+      "options": ["mencari", "dicari", "kehilangan"],
+      "answer": "mencari"
+    },
+    {
+      "id": "L2-09-1-x7",
+      "type": "order",
+      "focus": "tidak-lagi",
+      "yue": "呢條高速公路唔再靜喇。",
+      "tokens": ["jalan", "tol", "ini", "tidak", "sepi", "lagi"],
+      "answer": "Jalan tol ini tidak sepi lagi.",
+      "accept": ["Jalan tol ini tidak lagi sepi."]
+    },
+    {
+      "id": "L2-09-1-x8",
+      "type": "order",
+      "focus": "tidak-lagi",
+      "yue": "好多車仲喺嗰條路度。",
+      "tokens": ["banyak", "kendaraan", "masih", "ada", "di", "jalan", "itu"],
+      "answer": "Banyak kendaraan masih ada di jalan itu.",
+      "accept": [
+        "Masih ada banyak kendaraan di jalan itu.",
+        "Masih banyak kendaraan ada di jalan itu.",
+        "Di jalan itu masih ada banyak kendaraan."
+      ]
+    },
+    {
+      "id": "L2-09-1-x9",
+      "type": "translate",
+      "focus": "tidak-lagi",
+      "yue": "我唔再揸電單車返公司喇。",
+      "answer": "Saya tidak naik sepeda motor ke kantor lagi.",
+      "accept": [
+        "Saya tidak naik sepeda motor lagi ke kantor.",
+        "Saya tidak lagi naik sepeda motor ke kantor.",
+        "Saya sudah tidak naik sepeda motor ke kantor lagi.",
+        "Saya sudah tidak naik sepeda motor lagi ke kantor.",
+        "Saya sudah tidak lagi naik sepeda motor ke kantor.",
+        "Saya tidak naik motor ke kantor lagi.",
+        "Saya tidak naik motor lagi ke kantor.",
+        "Saya tidak lagi naik motor ke kantor.",
+        "Saya sudah tidak naik motor ke kantor lagi.",
+        "Saya sudah tidak naik motor lagi ke kantor.",
+        "Saya sudah tidak lagi naik motor ke kantor.",
+        "Saya tidak memakai sepeda motor ke kantor lagi.",
+        "Saya tidak memakai sepeda motor lagi ke kantor.",
+        "Saya tidak lagi memakai sepeda motor ke kantor.",
+        "Saya sudah tidak memakai sepeda motor ke kantor lagi.",
+        "Saya sudah tidak memakai sepeda motor lagi ke kantor.",
+        "Saya sudah tidak lagi memakai sepeda motor ke kantor.",
+        "Saya tidak pakai sepeda motor ke kantor lagi.",
+        "Saya tidak pakai sepeda motor lagi ke kantor.",
+        "Saya tidak lagi pakai sepeda motor ke kantor.",
+        "Saya sudah tidak pakai sepeda motor ke kantor lagi.",
+        "Saya sudah tidak pakai sepeda motor lagi ke kantor.",
+        "Saya sudah tidak lagi pakai sepeda motor ke kantor.",
+        "Saya tidak mengendarai sepeda motor ke kantor lagi.",
+        "Saya tidak mengendarai sepeda motor lagi ke kantor.",
+        "Saya tidak lagi mengendarai sepeda motor ke kantor.",
+        "Saya sudah tidak mengendarai sepeda motor ke kantor lagi.",
+        "Saya sudah tidak mengendarai sepeda motor lagi ke kantor.",
+        "Saya sudah tidak lagi mengendarai sepeda motor ke kantor.",
+        "Saya tidak pergi ke kantor naik sepeda motor lagi.",
+        "Saya tidak lagi pergi ke kantor naik sepeda motor.",
+        "Saya sudah tidak pergi ke kantor naik sepeda motor lagi.",
+        "Aku tidak naik sepeda motor ke kantor lagi.",
+        "Aku tidak naik sepeda motor lagi ke kantor.",
+        "Aku tidak lagi naik sepeda motor ke kantor.",
+        "Aku sudah tidak naik sepeda motor ke kantor lagi.",
+        "Aku sudah tidak naik sepeda motor lagi ke kantor.",
+        "Aku sudah tidak lagi naik sepeda motor ke kantor.",
+        "Aku tidak naik motor ke kantor lagi.",
+        "Aku tidak naik motor lagi ke kantor.",
+        "Aku tidak lagi naik motor ke kantor.",
+        "Aku sudah tidak naik motor ke kantor lagi.",
+        "Aku sudah tidak naik motor lagi ke kantor.",
+        "Aku sudah tidak lagi naik motor ke kantor.",
+        "Aku tidak memakai sepeda motor ke kantor lagi.",
+        "Aku tidak memakai sepeda motor lagi ke kantor.",
+        "Aku tidak lagi memakai sepeda motor ke kantor.",
+        "Aku sudah tidak memakai sepeda motor ke kantor lagi.",
+        "Aku sudah tidak memakai sepeda motor lagi ke kantor.",
+        "Aku sudah tidak lagi memakai sepeda motor ke kantor.",
+        "Aku tidak pakai sepeda motor ke kantor lagi.",
+        "Aku tidak pakai sepeda motor lagi ke kantor.",
+        "Aku tidak lagi pakai sepeda motor ke kantor.",
+        "Aku sudah tidak pakai sepeda motor ke kantor lagi.",
+        "Aku sudah tidak pakai sepeda motor lagi ke kantor.",
+        "Aku sudah tidak lagi pakai sepeda motor ke kantor.",
+        "Aku tidak mengendarai sepeda motor ke kantor lagi.",
+        "Aku tidak mengendarai sepeda motor lagi ke kantor.",
+        "Aku tidak lagi mengendarai sepeda motor ke kantor.",
+        "Aku sudah tidak mengendarai sepeda motor ke kantor lagi.",
+        "Aku sudah tidak mengendarai sepeda motor lagi ke kantor.",
+        "Aku sudah tidak lagi mengendarai sepeda motor ke kantor.",
+        "Aku tidak pergi ke kantor naik sepeda motor lagi.",
+        "Aku tidak lagi pergi ke kantor naik sepeda motor.",
+        "Aku sudah tidak pergi ke kantor naik sepeda motor lagi."
+      ]
+    },
+    {
+      "id": "L2-09-1-x10",
+      "type": "translate",
+      "focus": "tidak-lagi",
+      "yue": "嗰條高速公路仲塞緊車。",
+      "answer": "Jalan tol itu masih macet.",
+      "accept": ["Tol itu masih macet."]
+    },
+    {
+      "id": "L2-09-1-x11",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Banyak kendaraan parkir di dekat pasar.",
+      "yue": "好多車泊喺街市附近。"
+    }
+  ]
+}

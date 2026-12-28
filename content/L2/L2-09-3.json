@@ -1,0 +1,265 @@
+{
+  "id": "L2-09-3",
+  "unit": "L2-09",
+  "title": "地震、山泥傾瀉",
+  "words": [
+    {
+      "id": "bencana",
+      "text": "bencana",
+      "pron": "bêncana",
+      "pos": "名詞",
+      "yue": "災害",
+      "en": "disaster",
+      "example": { "id": "Banjir adalah bencana yang sering terjadi di kota itu.", "yue": "水浸係嗰個城市成日發生嘅災害。" }
+    },
+    {
+      "id": "gempa",
+      "text": "gempa",
+      "pron": "gêmpa",
+      "pos": "名詞",
+      "yue": "地震",
+      "en": "earthquake",
+      "example": { "id": "Gempa itu terjadi pukul dua pagi.", "yue": "嗰場地震喺凌晨兩點發生。" }
+    },
+    {
+      "id": "gunung-api",
+      "text": "gunung api",
+      "pos": "名詞",
+      "yue": "火山",
+      "en": "volcano",
+      "example": { "id": "Ada banyak gunung api di Jawa.", "yue": "爪哇有好多火山。" }
+    },
+    {
+      "id": "tanah-longsor",
+      "text": "tanah longsor",
+      "pos": "名詞",
+      "yue": "山泥傾瀉",
+      "en": "landslide",
+      "example": { "id": "Tanah longsor terjadi setelah hujan.", "yue": "落完雨之後發生山泥傾瀉。" }
+    },
+    {
+      "id": "angin",
+      "text": "angin",
+      "pos": "名詞",
+      "yue": "風",
+      "en": "wind",
+      "example": { "id": "Angin di pantai sangat dingin.", "yue": "沙灘啲風好凍。" }
+    },
+    {
+      "id": "petugas",
+      "text": "petugas",
+      "pron": "pêtugas",
+      "pos": "名詞",
+      "yue": "工作人員、人員",
+      "en": "officer, personnel",
+      "root": "tugas",
+      "example": { "id": "Petugas bandara sedang mengecek tas saya.", "yue": "機場職員 check 緊我個袋。" }
+    },
+    {
+      "id": "mengungsi",
+      "text": "mengungsi",
+      "pron": "mêngungsi",
+      "pos": "動詞",
+      "yue": "疏散、避難",
+      "en": "to evacuate, take refuge",
+      "root": "ungsi",
+      "example": { "id": "Warga desa itu harus mengungsi.", "yue": "嗰條村啲居民要疏散。" },
+      "trap": "mengungsi 是人自己離開去避難，後面不接「被疏散的人」作受詞。"
+    },
+    {
+      "id": "adalah",
+      "text": "adalah",
+      "pos": "動詞",
+      "yue": "係（正式定義）",
+      "en": "is (formal definition)",
+      "example": { "id": "Jakarta adalah kota yang sangat ramai.", "yue": "雅加達係一個好繁忙嘅城市。" },
+      "trap": "adalah 後面接名詞，不放在形容詞或動詞前：不說 Dia adalah baik。"
+    }
+  ],
+  "forms": [{ "text": "merupakan", "pron": "mêrupakan", "yue": "係、構成（正式）" }],
+  "contrasts": [["n", "ng"], ["m", "n"], ["l", "r"]],
+  "grammar": {
+    "point": "adalah／merupakan：正式的「係」",
+    "focus": "adalah",
+    "explain": "A1 學過，名詞句平常不用「係」：Dia guru。在新聞、定義和較長的名詞句裏，常用 adalah 把兩邊分清楚：Jakarta adalah kota yang sangat ramai。\n\nmerupakan 意思相近，更正式，也有「構成、算是」的語感。\n\n兩者後面通常接名詞短語，不放在形容詞或動詞前：說 Jalan itu rusak，不說 Jalan itu adalah rusak。否定時用 bukan：Itu bukan bencana。\n\n詞根對照：tugas（任務）→ petugas（執行任務的人員）；ungsi → mengungsi。",
+    "examples": [
+      {
+        "id": "Yogyakarta adalah kota yang punya banyak mahasiswa.",
+        "yue": "日惹係一個有好多大學生嘅城市。",
+        "gloss": "日惹／是／城市／（的）／擁有／很多／大學生"
+      },
+      {
+        "id": "Gempa merupakan bencana yang sering terjadi di Indonesia.",
+        "yue": "地震係印尼成日發生嘅災害。",
+        "gloss": "地震／是／災害／（的）／經常／發生／在／印尼"
+      },
+      {
+        "id": "Pak Joko adalah petugas yang membantu kami.",
+        "yue": "Joko 先生係幫我哋（唔包括你）嘅工作人員。",
+        "gloss": "先生／Joko／是／人員／（的）／幫助／我們"
+      },
+      { "id": "Itu bukan tanah longsor.", "yue": "嗰個唔係山泥傾瀉。", "gloss": "那／不是／土地／滑坡" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Budi", "id": "Rina, ada gempa di Lombok kemarin malam.", "yue": "Rina，尋晚龍目島地震。" },
+    { "speaker": "Rina", "id": "Apakah ada korban?", "yue": "有冇傷亡？" },
+    { "speaker": "Budi", "id": "Belum tahu. Petugas masih mengecek lokasi.", "yue": "仲未知。工作人員仲喺度查看現場。" },
+    { "speaker": "Rina", "id": "Warga sekarang di mana?", "yue": "啲居民而家喺邊？" },
+    {
+      "speaker": "Budi",
+      "id": "Mereka mengungsi ke sekolah. Sekarang hujan dan mereka kedinginan.",
+      "yue": "佢哋疏散咗去學校。而家落緊雨，佢哋覺得好凍。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Tanah longsor juga bisa terjadi. Kita harus menghubungi petugas lagi nanti.",
+      "yue": "都可能會有山泥傾瀉。我哋遲啲要再聯絡工作人員。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-09-3-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "dukun", "yue": "巫醫" }, { "text": "dukung", "yue": "支持" }],
+      "answer": "dukung"
+    },
+    {
+      "id": "L2-09-3-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "malah"
+    },
+    { "id": "L2-09-3-x3", "type": "dictation", "focus": "m-n-ng", "text": "Gempa adalah bencana.", "yue": "地震係一種災害。" },
+    {
+      "id": "L2-09-3-x4",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Angin dari laut sangat dingin.",
+      "yue": "海嚟嘅風好凍。"
+    },
+    {
+      "id": "L2-09-3-x5",
+      "type": "fill",
+      "focus": "adalah",
+      "sentence": "Gunung itu ___ gunung api.",
+      "yue": "嗰座山係一座火山。（正式定義）",
+      "options": ["adalah", "ada", "sangat"],
+      "answer": "adalah"
+    },
+    {
+      "id": "L2-09-3-x6",
+      "type": "fill",
+      "focus": "pe-noun",
+      "sentence": "___ sedang membantu warga di lokasi.",
+      "yue": "工作人員喺現場幫緊居民。（用 pe- 名詞，詞根 tugas）",
+      "answer": "Petugas"
+    },
+    {
+      "id": "L2-09-3-x7",
+      "type": "order",
+      "focus": "adalah",
+      "yue": "山泥傾瀉係一種成日喺落雨之後發生嘅災害。",
+      "tokens": ["tanah", "longsor", "adalah", "bencana", "yang", "sering", "terjadi", "setelah", "hujan"],
+      "answer": "Tanah longsor adalah bencana yang sering terjadi setelah hujan.",
+      "accept": ["Bencana yang sering terjadi setelah hujan adalah tanah longsor."]
+    },
+    {
+      "id": "L2-09-3-x8",
+      "type": "order",
+      "focus": "di-verb",
+      "yue": "嗰條路因為山泥傾瀉封咗。",
+      "tokens": ["jalan", "itu", "ditutup", "karena", "tanah", "longsor"],
+      "answer": "Jalan itu ditutup karena tanah longsor.",
+      "accept": ["Karena tanah longsor jalan itu ditutup."]
+    },
+    {
+      "id": "L2-09-3-x9",
+      "type": "translate",
+      "focus": "adalah",
+      "yue": "印尼係一個有好多火山嘅國家。（用 adalah）",
+      "answer": "Indonesia adalah negara yang punya banyak gunung api.",
+      "accept": [
+        "Indonesia adalah sebuah negara yang punya banyak gunung api.",
+        "Indonesia adalah negara yang mempunyai banyak gunung api.",
+        "Indonesia adalah negara yang memiliki banyak gunung api.",
+        "Indonesia adalah sebuah negara yang memiliki banyak gunung api.",
+        "Indonesia adalah negara dengan banyak gunung api.",
+        "Indonesia adalah negara yang banyak gunung apinya.",
+        "Indonesia adalah sebuah negara yang mempunyai banyak gunung api.",
+        "Indonesia adalah sebuah negara dengan banyak gunung api."
+      ]
+    },
+    {
+      "id": "L2-09-3-x10",
+      "type": "translate",
+      "focus": "me-meng",
+      "yue": "啲居民要疏散去學校。",
+      "answer": "Warga harus mengungsi ke sekolah.",
+      "accept": [
+        "Para warga harus mengungsi ke sekolah.",
+        "Warga perlu mengungsi ke sekolah.",
+        "Warga itu harus mengungsi ke sekolah.",
+        "Warga mesti mengungsi ke sekolah.",
+        "Penduduk harus mengungsi ke sekolah.",
+        "Para penduduk harus mengungsi ke sekolah."
+      ]
+    },
+    {
+      "id": "L2-09-3-x11",
+      "type": "speak",
+      "focus": "adalah",
+      "text": "Gempa itu merupakan bencana besar.",
+      "yue": "嗰場地震係一場大災難。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則地震短訊（內容虛構），然後回答。",
+    "lines": [
+      {
+        "id": "Kemarin pukul sembilan malam, gempa terjadi di dekat sebuah desa di Lombok.",
+        "yue": "尋晚九點，龍目島一條村附近發生地震。"
+      },
+      { "id": "Jalan ke desa itu ditutup karena tanah longsor.", "yue": "入村條路因為山泥傾瀉封咗。" },
+      { "id": "Seratus warga mengungsi ke sekolah.", "yue": "一百個居民疏散去咗學校。" },
+      { "id": "Petugas membantu mereka dan membawa makanan.", "yue": "工作人員幫佢哋，仲帶嚟嘢食。" },
+      { "id": "Juru bicara polisi menyatakan bahwa tidak ada korban.", "yue": "警方發言人表示冇傷亡。" }
+    ],
+    "exercises": [
+      {
+        "id": "L2-09-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Jalan ke desa itu ditutup karena ___.",
+        "yue": "入村條路點解封咗？照新聞填。",
+        "options": ["tanah longsor", "banjir", "kecelakaan"],
+        "answer": "tanah longsor"
+      },
+      {
+        "id": "L2-09-3-j2",
+        "type": "fill",
+        "focus": "numbers",
+        "sentence": "___ warga mengungsi ke sekolah.",
+        "yue": "有幾多居民疏散？照新聞填。",
+        "options": ["Sepuluh", "Seratus", "Seribu"],
+        "answer": "Seratus"
+      },
+      {
+        "id": "L2-09-3-j3",
+        "type": "translate",
+        "focus": "reported",
+        "yue": "（照新聞）警方發言人表示冇傷亡。",
+        "answer": "Juru bicara polisi menyatakan bahwa tidak ada korban.",
+        "accept": [
+          "Juru bicara polisi menyatakan tidak ada korban.",
+          "Juru bicara polisi mengatakan bahwa tidak ada korban.",
+          "Juru bicara polisi mengatakan tidak ada korban.",
+          "Menurut juru bicara polisi, tidak ada korban."
+        ]
+      }
+    ]
+  }
+}
