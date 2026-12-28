@@ -1,0 +1,110 @@
+{
+  "id": "L1-01-1",
+  "unit": "L1-01",
+  "title": "你好",
+  "words": [
+    {
+      "id": "selamat", "text": "selamat", "pron": "sêlamat", "pos": "形容詞",
+      "yue": "平安；（問候語開頭）", "en": "safe; (in greetings) good …",
+      "trap": "單獨說 selamat 不是「你好」，後面要加時段：selamat pagi、selamat malam。",
+      "example": { "id": "Selamat pagi, Bapak.", "yue": "早晨，先生。" }
+    },
+    {
+      "id": "siang", "text": "siang", "pos": "名詞", "yue": "晏晝（大約十一點到三點）", "en": "midday, early afternoon",
+      "example": { "id": "Selamat siang, Ibu Sari.", "yue": "午安，Sari 女士。" }
+    },
+    {
+      "id": "sore", "text": "sore", "pron": "soré", "pos": "名詞", "yue": "下晝（大約三點到日落）", "en": "late afternoon",
+      "trap": "和英文 sore 無關，讀 so-ré 兩個音節。",
+      "example": { "id": "Selamat sore, Budi.", "yue": "午安，Budi。" }
+    },
+    {
+      "id": "malam", "text": "malam", "pos": "名詞", "yue": "夜晚", "en": "evening, night",
+      "trap": "Selamat malam 是見面時說的 good evening，不只是臨睡前的「早唞」。",
+      "example": { "id": "Selamat malam, Ibu.", "yue": "晚上好，女士。" }
+    },
+    {
+      "id": "saya", "text": "saya", "pos": "代詞", "yue": "我", "en": "I, me, my", "informal": "aku",
+      "example": { "id": "Saya guru.", "yue": "我係老師。" }
+    },
+    {
+      "id": "ibu", "text": "ibu", "pos": "稱呼", "yue": "媽媽；女士（尊稱）", "en": "mother; ma'am, Mrs, Ms",
+      "example": { "id": "Ini ibu saya.", "yue": "呢位係我媽媽。" }
+    },
+    {
+      "id": "kabar", "text": "kabar", "pos": "名詞", "yue": "消息、近況", "en": "news, how things are",
+      "yueBridge": "Apa kabar? 直譯是「有咩消息？」，用法就是「最近點呀？」。",
+      "example": { "id": "Apa kabar?", "yue": "最近點呀？" }
+    },
+    {
+      "id": "terima-kasih", "text": "terima kasih", "pron": "têrima kasih", "pos": "短語", "yue": "多謝、唔該", "en": "thank you",
+      "informal": "makasih", "yueBridge": "「多謝」和「唔該」都用這一句，不用分。",
+      "example": { "id": "Baik, terima kasih.", "yue": "幾好，多謝。" }
+    }
+  ],
+  "contrasts": [["p", "b"], ["n", "l"], ["r", "l"]],
+  "grammar": {
+    "point": "名詞句不用「係」",
+    "explain": "粵語說「我係老師」，英文說 I am a teacher，中間都有一個動詞。印尼語直接把兩部分放在一起：Saya guru，字面是「我老師」。讀的時候在 saya 後面輕輕一停就可以。\n\n「我的名字」是 nama saya，「我」放在後面，和中文相反。所以自我介紹是 Nama saya Maya，字面是「名我 Maya」。\n\n正式文章會用 adalah 來連接，對話裏通常不說，現在認得就夠。",
+    "focus": "noun-sentence",
+    "examples": [
+      { "id": "Saya guru.", "yue": "我係老師。", "gloss": "我／老師" },
+      { "id": "Nama saya Maya.", "yue": "我個名叫 Maya。", "gloss": "名字／我／Maya" },
+      { "id": "Itu rumah saya.", "yue": "嗰間係我屋企。", "gloss": "那／房子／我" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Selamat siang. Nama saya Maya.", "yue": "午安，我叫 Maya。" },
+    { "speaker": "Sari", "id": "Selamat siang. Saya Sari. Saya guru.", "yue": "午安，我係 Sari，我係老師。" },
+    { "speaker": "Maya", "id": "Apa kabar, Ibu Sari?", "yue": "最近點呀，Sari 女士？" },
+    { "speaker": "Sari", "id": "Baik, terima kasih.", "yue": "幾好，多謝。" }
+  ],
+  "exercises": [
+    {
+      "id": "L1-01-1-x1", "type": "minimalPair", "focus": "n-l",
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
+      "answer": "nama"
+    },
+    {
+      "id": "L1-01-1-x2", "type": "minimalPair", "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "lupa"
+    },
+    { "id": "L1-01-1-x3", "type": "dictation", "focus": "p-b", "text": "Apa kabar?", "yue": "最近點呀？" },
+    { "id": "L1-01-1-x4", "type": "dictation", "focus": "r-l", "text": "Selamat sore, Ibu.", "yue": "午安，女士。" },
+    {
+      "id": "L1-01-1-x5", "type": "fill", "focus": "greeting",
+      "sentence": "Selamat ___, Ibu.", "yue": "（朝早八點）早晨，女士。",
+      "options": ["pagi", "siang", "malam"], "answer": "pagi"
+    },
+    {
+      "id": "L1-01-1-x6", "type": "fill", "focus": "noun-sentence",
+      "sentence": "Nama ___ Budi.", "yue": "我個名叫 Budi。", "answer": "saya", "accept": ["aku"]
+    },
+    {
+      "id": "L1-01-1-x7", "type": "order", "focus": "noun-sentence",
+      "yue": "我個名叫 Maya。", "tokens": ["nama", "saya", "Maya"], "answer": "Nama saya Maya."
+    },
+    {
+      "id": "L1-01-1-x8", "type": "order", "focus": "noun-sentence",
+      "yue": "嗰間係我老師屋企。", "tokens": ["itu", "rumah", "guru", "saya"], "answer": "Itu rumah guru saya."
+    },
+    {
+      "id": "L1-01-1-x9", "type": "translate", "focus": "noun-sentence",
+      "yue": "我係老師。", "answer": "Saya guru.",
+      "accept": ["Saya seorang guru", "Saya adalah guru", "Saya adalah seorang guru", "Aku guru"]
+    },
+    {
+      "id": "L1-01-1-x10", "type": "translate", "focus": "greeting",
+      "yue": "幾好，多謝。", "answer": "Baik, terima kasih.",
+      "accept": ["Kabar baik, terima kasih", "Baik-baik saja, terima kasih", "Baik, makasih"]
+    },
+    {
+      "id": "L1-01-1-x11", "type": "speak", "focus": "n-l",
+      "text": "Selamat malam. Nama saya Maya.", "yue": "晚上好，我叫 Maya。"
+    }
+  ],
+  "needsReview": [
+    { "path": "words[1].yue", "reason": "siang 和 sore 的分界時間（約下午三點）各地習慣可能不同，請確認。" }
+  ]
+}

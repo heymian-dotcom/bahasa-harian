@@ -1,0 +1,33 @@
+import { Icon } from '../../ui/Icon.tsx'
+import { playKey, useAudio } from './AudioProvider.tsx'
+
+type Props = { text: string; audioFile?: string; size?: 'large' | 'small' }
+
+/** 正常和慢速兩個掣。沒有印尼語語音時不顯示，由 VoiceNotice 解釋。 */
+export function SpeakButtons({ text, audioFile, size = 'small' }: Props) {
+  const { canPlay, play, playing } = useAudio()
+  if (!canPlay({ text, audioFile })) return null
+  const normal = { text, audioFile }
+  const slow = { text, audioFile, slow: true }
+  const cls = (key: string) => `speak speak-${size}${playing === key ? ' is-playing' : ''}`
+  return (
+    <span className="speak-group">
+      <button
+        type="button"
+        className={cls(playKey(normal))}
+        onClick={() => void play(normal)}
+        aria-label={`播放：${text}`}
+      >
+        <Icon name="sound" />
+      </button>
+      <button
+        type="button"
+        className={`${cls(playKey(slow))} speak-slow`}
+        onClick={() => void play(slow)}
+        aria-label={`慢速播放：${text}`}
+      >
+        慢
+      </button>
+    </span>
+  )
+}

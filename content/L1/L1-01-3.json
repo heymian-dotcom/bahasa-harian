@@ -1,0 +1,128 @@
+{
+  "id": "L1-01-3",
+  "unit": "L1-01",
+  "title": "唔係，我係記者",
+  "words": [
+    {
+      "id": "bukan", "text": "bukan", "pos": "否定詞", "yue": "唔係", "en": "not (before a noun); no",
+      "yueBridge": "bukan ＝ 唔係，位置也一樣：我／唔係／老師。",
+      "example": { "id": "Saya bukan guru.", "yue": "我唔係老師。" }
+    },
+    {
+      "id": "ya", "text": "ya", "pos": "感歎詞", "yue": "係、係呀", "en": "yes",
+      "example": { "id": "Ya, saya jurnalis.", "yue": "係呀，我係記者。" }
+    },
+    {
+      "id": "maaf", "text": "maaf", "pos": "感歎詞", "yue": "唔好意思、對唔住", "en": "sorry, excuse me",
+      "trap": "兩個 a 分開讀：ma-af。",
+      "example": { "id": "Maaf, siapa nama Anda?", "yue": "唔好意思，你叫咩名？" }
+    },
+    {
+      "id": "negara", "text": "negara", "pron": "nêgara", "pos": "名詞", "yue": "國家", "en": "country, state",
+      "example": { "id": "Anda dari negara mana?", "yue": "你由邊個國家嚟？" }
+    },
+    {
+      "id": "bahasa", "text": "bahasa", "pos": "名詞", "yue": "語言", "en": "language",
+      "trap": "英文有人把印尼語叫 Bahasa，但 bahasa 只解「語言」；印尼語要說全名 bahasa Indonesia。",
+      "example": { "id": "Itu bahasa apa?", "yue": "嗰啲係咩語言？" }
+    },
+    {
+      "id": "mahasiswa", "text": "mahasiswa", "pos": "名詞", "yue": "大學生", "en": "university student",
+      "trap": "只指大學生，不是泛指學生。",
+      "example": { "id": "Teman saya mahasiswa.", "yue": "我朋友係大學生。" }
+    },
+    {
+      "id": "bertemu", "text": "bertemu", "pron": "bêrtêmu", "pos": "動詞", "yue": "見面、見到", "en": "to meet",
+      "root": "temu", "informal": "ketemu",
+      "example": { "id": "Saya bertemu dengan Ibu Sari.", "yue": "我同 Sari 女士見面。" }
+    },
+    {
+      "id": "senang", "text": "senang", "pron": "sênang", "pos": "形容詞", "yue": "開心", "en": "happy, glad",
+      "example": { "id": "Senang bertemu dengan Anda.", "yue": "好開心見到你。" }
+    }
+  ],
+  "contrasts": [["k", "g"], ["h", ""], ["n", "ng"]],
+  "grammar": {
+    "point": "bukan：否定名詞；是非問句靠語調",
+    "explain": "否定名詞用 bukan，和「唔係」的意思、位置都一樣：Saya bukan guru。\n\n問「係咪」最簡單的方法是語調向上，字序不變：Anda guru?（你係老師？）回答用 Ya 或 Bukan。\n\n你在發音單元學過的 tidak 是「唔」，否定動詞和形容詞，例如 tidak sakit（唔病）。名詞前面不能用 tidak，情況和「唔係」不能換成「唔」一樣。",
+    "focus": "bukan",
+    "examples": [
+      { "id": "Saya bukan mahasiswa.", "yue": "我唔係大學生。", "gloss": "我／不是／大學生" },
+      { "id": "Anda jurnalis?", "yue": "你係記者？", "gloss": "您／記者" },
+      { "id": "Bukan, saya guru.", "yue": "唔係，我係老師。", "gloss": "不是／我／老師" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Selamat sore. Maaf, Anda Bapak Hasan?", "yue": "午安。唔好意思，你係咪 Hasan 先生？" },
+    { "speaker": "Rudi", "id": "Bukan. Nama saya Rudi.", "yue": "唔係，我叫 Rudi。" },
+    { "speaker": "Maya", "id": "Maaf, Bapak Rudi. Saya Maya, jurnalis dari Australia.", "yue": "唔好意思，Rudi 先生。我係 Maya，由澳洲嚟嘅記者。" },
+    { "speaker": "Rudi", "id": "Senang bertemu dengan Anda.", "yue": "好開心見到你。" },
+    { "speaker": "Maya", "id": "Saya juga senang bertemu dengan Bapak.", "yue": "我都好開心見到你。" }
+  ],
+  "exercises": [
+    {
+      "id": "L1-01-3-x1", "type": "minimalPair", "focus": "final-h",
+      "options": [{ "text": "buru", "yue": "打獵、追捕" }, { "text": "buruh", "yue": "工人" }],
+      "answer": "buruh"
+    },
+    {
+      "id": "L1-01-3-x2", "type": "minimalPair", "focus": "n-ng",
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
+      "answer": "asing"
+    },
+    { "id": "L1-01-3-x3", "type": "dictation", "focus": "bukan", "text": "Saya bukan mahasiswa.", "yue": "我唔係大學生。" },
+    { "id": "L1-01-3-x4", "type": "dictation", "focus": "n-ng", "text": "Senang bertemu dengan Anda.", "yue": "好開心見到你。" },
+    {
+      "id": "L1-01-3-x5", "type": "fill", "focus": "bukan",
+      "sentence": "Saya ___ guru. Saya jurnalis.", "yue": "我唔係老師，我係記者。",
+      "options": ["bukan", "tidak", "juga"], "answer": "bukan"
+    },
+    {
+      "id": "L1-01-3-x6", "type": "fill", "focus": "noun-sentence",
+      "sentence": "Itu ___ Indonesia.", "yue": "嗰啲係印尼語。", "answer": "bahasa"
+    },
+    {
+      "id": "L1-01-3-x7", "type": "order", "focus": "apa-siapa",
+      "yue": "你由邊個國家嚟？", "tokens": ["Anda", "dari", "negara", "mana"],
+      "answer": "Anda dari negara mana?", "accept": ["Dari negara mana Anda?"]
+    },
+    {
+      "id": "L1-01-3-x8", "type": "order", "focus": "bukan",
+      "yue": "Budi 唔係我朋友。", "tokens": ["Budi", "bukan", "teman", "saya"], "answer": "Budi bukan teman saya."
+    },
+    {
+      "id": "L1-01-3-x9", "type": "translate", "focus": "bukan",
+      "yue": "唔好意思，我唔係老師。", "answer": "Maaf, saya bukan guru.",
+      "accept": ["Maaf, saya bukan seorang guru", "Maaf, aku bukan guru"]
+    },
+    {
+      "id": "L1-01-3-x10", "type": "translate", "focus": "noun-sentence",
+      "yue": "係呀，我朋友係大學生。", "answer": "Ya, teman saya mahasiswa.",
+      "accept": ["Ya, teman saya seorang mahasiswa", "Ya, teman saya adalah mahasiswa", "Ya, teman saya mahasiswi", "Ya, teman saya seorang mahasiswi"]
+    },
+    {
+      "id": "L1-01-3-x11", "type": "speak", "focus": "n-ng",
+      "text": "Senang bertemu dengan Anda.", "yue": "好開心見到你。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你在活動現場第一次見到一位受訪者。先弄清楚對方是誰、是不是大學生，再問旁邊那位是誰。",
+    "exercises": [
+      {
+        "id": "L1-01-3-j1", "type": "translate", "focus": "apa-siapa",
+        "yue": "唔好意思，你叫咩名？", "answer": "Maaf, siapa nama Anda?",
+        "accept": ["Maaf, nama Anda siapa?", "Maaf, siapa nama Bapak?", "Maaf, siapa nama Ibu?", "Maaf, nama Bapak siapa?", "Maaf, nama Ibu siapa?"]
+      },
+      {
+        "id": "L1-01-3-j2", "type": "translate", "focus": "question",
+        "yue": "你係大學生？", "answer": "Anda mahasiswa?",
+        "accept": ["Apakah Anda mahasiswa?", "Anda seorang mahasiswa?", "Apakah Anda seorang mahasiswa?", "Anda mahasiswi?", "Apakah Anda mahasiswi?"]
+      },
+      {
+        "id": "L1-01-3-j3", "type": "translate", "focus": "apa-siapa",
+        "yue": "嗰位係邊個？", "answer": "Siapa itu?", "accept": ["Itu siapa?"]
+      }
+    ]
+  }
+}

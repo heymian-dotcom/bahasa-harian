@@ -1,0 +1,109 @@
+{
+  "id": "L0-01-2",
+  "unit": "L0-01",
+  "title": "清音和濁音",
+  "words": [
+    {
+      "id": "pagi", "text": "pagi", "pos": "名詞", "yue": "朝早", "en": "morning",
+      "yueBridge": "p 不送氣，和「巴」baa1 的聲母一樣，不是「怕」。",
+      "example": { "id": "Pagi, Bapak!", "yue": "早晨呀，先生！" }
+    },
+    {
+      "id": "baik", "text": "baik", "pos": "形容詞", "yue": "好；（人）好好", "en": "good, kind",
+      "trap": "讀兩個音節 ba-ik，不是英文 bike。",
+      "example": { "id": "Itu guru baik.", "yue": "嗰位係好老師。" }
+    },
+    {
+      "id": "dua", "text": "dua", "pos": "數詞", "yue": "二、兩", "en": "two",
+      "trap": "d 要震動聲帶；讀成清音就變了 tua（老）。",
+      "example": { "id": "Dua kopi.", "yue": "兩杯咖啡。" }
+    },
+    {
+      "id": "tiga", "text": "tiga", "pos": "數詞", "yue": "三", "en": "three",
+      "example": { "id": "Tiga kue.", "yue": "三件糕。" }
+    },
+    {
+      "id": "tua", "text": "tua", "pos": "形容詞", "yue": "（人）老；（物）舊", "en": "old",
+      "yueBridge": "t 不送氣，和「打」daa2 的聲母一樣。",
+      "example": { "id": "Itu buku tua.", "yue": "嗰本係舊書。" }
+    },
+    {
+      "id": "kopi", "text": "kopi", "pos": "名詞", "yue": "咖啡", "en": "coffee",
+      "yueBridge": "k 不送氣，和「哥」go1 的聲母一樣，不是「卡」。",
+      "example": { "id": "Ini kopi.", "yue": "呢杯係咖啡。" }
+    },
+    {
+      "id": "guru", "text": "guru", "pos": "名詞", "yue": "老師", "en": "teacher",
+      "enBridge": "英文 guru（大師）和它同源，但印尼語的 guru 就是普通的老師。",
+      "example": { "id": "Itu guru.", "yue": "嗰位係老師。" }
+    },
+    {
+      "id": "bapak", "text": "bapak", "pos": "稱呼", "yue": "爸爸；先生（尊稱）", "en": "father; sir, Mr",
+      "trap": "一個詞裏有 b 又有 p：b 震動聲帶，p 不震動也不送氣。",
+      "example": { "id": "Itu Bapak Budi.", "yue": "嗰位係 Budi 先生。" }
+    }
+  ],
+  "contrasts": [["p", "b"], ["t", "d"], ["k", "g"]],
+  "grammar": {
+    "point": "p t k 對 b d g：分別在聲帶，不在送氣",
+    "explain": "粵語用「送氣」來分「怕」和「爸」，印尼語用「聲帶有沒有震動」來分 pagi 和 bagi。\n\n1. 印尼語的 p t k 不送氣，等於粵拼 b d g：「巴、打、哥」的聲母。把手放在嘴前，不應該感到一股氣。\n2. 印尼語的 b d g 是真正的濁音，發聲之前喉嚨已經在震。粵語沒有這組音。可以借英文 a-bout、a-do、a-go 中間的 b d g，再把前面的 a 收走。\n3. 練習方法：先哼 mmm 再開口讀 ba，哼 nnn 再讀 da，哼 ng 再讀 ga。用手指摸住喉嚨，b d g 要感到連續的震動。",
+    "focus": "p-b",
+    "examples": [
+      { "id": "Pagi, Bapak Budi.", "yue": "早晨，Budi 先生。", "gloss": "早上／先生／Budi" },
+      { "id": "Dua buku tua.", "yue": "兩本舊書。", "gloss": "二／書／舊" },
+      { "id": "Tiga guru.", "yue": "三位老師。", "gloss": "三／老師" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Pagi, Bapak.", "yue": "早晨，先生。" },
+    { "speaker": "Budi", "id": "Pagi. Ini apa?", "yue": "早晨。呢啲係乜嘢？" },
+    { "speaker": "Maya", "id": "Ini kopi. Itu kue.", "yue": "呢啲係咖啡，嗰啲係糕點。" },
+    { "speaker": "Budi", "id": "Baik. Dua kopi, tiga kue.", "yue": "好。兩杯咖啡，三件糕。" }
+  ],
+  "exercises": [
+    {
+      "id": "L0-01-2-x1", "type": "minimalPair", "focus": "p-b",
+      "options": [{ "text": "pagi", "yue": "朝早" }, { "text": "bagi", "yue": "分、為咗" }],
+      "answer": "pagi"
+    },
+    {
+      "id": "L0-01-2-x2", "type": "minimalPair", "focus": "t-d",
+      "options": [{ "text": "tua", "yue": "老、舊" }, { "text": "dua", "yue": "二" }],
+      "answer": "dua"
+    },
+    {
+      "id": "L0-01-2-x3", "type": "minimalPair", "focus": "k-g",
+      "options": [{ "text": "kali", "yue": "次、河" }, { "text": "gali", "yue": "掘" }],
+      "answer": "gali"
+    },
+    {
+      "id": "L0-01-2-x4", "type": "minimalPair", "focus": "k-g",
+      "options": [
+        { "text": "kelas", "pron": "kêlas", "yue": "班、課室" },
+        { "text": "gelas", "pron": "gêlas", "yue": "玻璃杯" }
+      ],
+      "answer": "kelas"
+    },
+    {
+      "id": "L0-01-2-x5", "type": "minimalPair", "focus": "p-b",
+      "options": [
+        { "text": "peras", "pron": "pêras", "yue": "榨（汁）" },
+        { "text": "beras", "pron": "bêras", "yue": "米（未煮）" }
+      ],
+      "answer": "beras"
+    },
+    {
+      "id": "L0-01-2-x6", "type": "fill", "focus": "p-b",
+      "sentence": "___agi, Bapak!", "yue": "早晨呀，先生！", "listen": "Pagi, Bapak!",
+      "options": ["P", "B"], "answer": "P"
+    },
+    { "id": "L0-01-2-x7", "type": "dictation", "focus": "t-d", "text": "Dua buku tua.", "yue": "兩本舊書。" },
+    { "id": "L0-01-2-x8", "type": "dictation", "focus": "k-g", "text": "Tiga guru.", "yue": "三位老師。" },
+    {
+      "id": "L0-01-2-x9", "type": "order", "focus": "t-d",
+      "yue": "呢啲係三本舊書。", "tokens": ["ini", "tiga", "buku", "tua"], "answer": "Ini tiga buku tua."
+    },
+    { "id": "L0-01-2-x10", "type": "translate", "focus": "k-g", "yue": "呢杯係咖啡。", "answer": "Ini kopi." },
+    { "id": "L0-01-2-x11", "type": "speak", "focus": "k-g", "text": "Dua kopi, tiga kue.", "yue": "兩杯咖啡，三件糕。" }
+  ]
+}

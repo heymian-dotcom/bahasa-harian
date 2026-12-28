@@ -1,0 +1,143 @@
+/** 內容 schema。意思以 SPEC.md 第 5 節為準，加入的欄位見 docs/PLAN.md。 */
+
+export type Sentence = { id: string; yue: string; audioFile?: string }
+
+export type Word = {
+  id: string
+  text: string
+  pron?: string
+  pos: string
+  yue: string
+  en: string
+  informal?: string
+  root?: string
+  yueBridge?: string
+  enBridge?: string
+  trap?: string
+  audioFile?: string
+  example: Sentence
+}
+
+/** 本課語法帶出的變化形：sebuah、-nya、月份。前或後有連字號的是詞綴。 */
+export type Form = { text: string; pron?: string; yue: string }
+
+/** 對立音。空字串表示「沒有這個音」，例如 ["h", ""]。 */
+export type Contrast = [string, string]
+
+type ExerciseBase = { id: string; focus: string }
+
+export type PairOption = { text: string; pron?: string; yue: string }
+
+export type MinimalPairExercise = ExerciseBase & {
+  type: 'minimalPair'
+  options: PairOption[]
+  answer: string
+}
+export type DictationExercise = ExerciseBase & {
+  type: 'dictation'
+  text: string
+  yue: string
+  accept?: string[]
+  audioFile?: string
+}
+export type OrderExercise = ExerciseBase & {
+  type: 'order'
+  yue: string
+  tokens: string[]
+  answer: string
+  accept?: string[]
+}
+export type FillExercise = ExerciseBase & {
+  type: 'fill'
+  /** 用 ___ 表示空格，每句一個。 */
+  sentence: string
+  yue: string
+  options?: string[]
+  answer: string
+  accept?: string[]
+  /** 有的話先播這段聲音才作答。 */
+  listen?: string
+}
+export type TranslateExercise = ExerciseBase & {
+  type: 'translate'
+  yue: string
+  answer: string
+  accept?: string[]
+  hint?: string
+}
+export type SpeakExercise = ExerciseBase & {
+  type: 'speak'
+  text: string
+  yue: string
+  audioFile?: string
+}
+
+export type Exercise =
+  | MinimalPairExercise
+  | DictationExercise
+  | OrderExercise
+  | FillExercise
+  | TranslateExercise
+  | SpeakExercise
+
+export type ExerciseType = Exercise['type']
+
+export type JournalistTask = {
+  kind: 'ask' | 'read'
+  brief: string
+  /** read：3–5 句原創微新聞。 */
+  lines?: Sentence[]
+  /** ask：用已學的詞寫採訪問題；read：讀後練習。 */
+  exercises: Exercise[]
+}
+
+export type Grammar = {
+  point: string
+  explain: string
+  focus: string
+  examples: (Sentence & { gloss: string })[]
+}
+
+export type Lesson = {
+  id: string
+  unit: string
+  title: string
+  words: Word[]
+  forms?: Form[]
+  contrasts: Contrast[]
+  grammar: Grammar
+  dialogue: { speaker: string; id: string; yue: string; audioFile?: string }[]
+  exercises: Exercise[]
+  journalistTask?: JournalistTask
+  needsReview?: { path: string; reason: string }[]
+}
+
+export type SyllabusWord = { text: string; pron?: string; yue: string }
+
+export type SyllabusLesson = {
+  id: string
+  title: string
+  grammar: string
+  words: SyllabusWord[]
+  forms?: Form[]
+  contrasts: Contrast[]
+  notes?: string
+}
+
+export type SyllabusUnit = {
+  id: string
+  level: string
+  title: string
+  lessons: SyllabusLesson[]
+}
+
+export type Syllabus = {
+  levels: { id: string; title: string }[]
+  units: SyllabusUnit[]
+}
+
+export type NameEntry = { text: string; pron?: string }
+
+export type PairEntry = { contrast: string; a: PairOption; b: PairOption }
+
+export type FocusMap = Record<string, { label: string; kind: 'sound' | 'grammar' }>

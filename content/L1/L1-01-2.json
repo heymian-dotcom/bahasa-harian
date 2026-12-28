@@ -1,0 +1,108 @@
+{
+  "id": "L1-01-2",
+  "unit": "L1-01",
+  "title": "你叫咩名？",
+  "words": [
+    {
+      "id": "siapa", "text": "siapa", "pos": "疑問詞", "yue": "邊個", "en": "who",
+      "trap": "問名字用 siapa，不用 apa。英文 what is your name 會誤導你。",
+      "example": { "id": "Siapa itu?", "yue": "嗰個係邊個？" }
+    },
+    {
+      "id": "anda", "text": "Anda", "pos": "代詞", "yue": "你（禮貌、中性）", "en": "you (polite, neutral)",
+      "trap": "書寫時 A 永遠大寫，像英文的 I。",
+      "example": { "id": "Siapa nama Anda?", "yue": "你叫咩名？" }
+    },
+    {
+      "id": "dari", "text": "dari", "pos": "介詞", "yue": "由、嚟自", "en": "from",
+      "example": { "id": "Saya dari Australia.", "yue": "我由澳洲嚟。" }
+    },
+    {
+      "id": "mana", "text": "mana", "pos": "疑問詞", "yue": "邊（度）", "en": "which, where",
+      "yueBridge": "疑問詞留在原位，語序和「你由邊度嚟？」一樣：你／由／邊度。",
+      "example": { "id": "Anda dari mana?", "yue": "你由邊度嚟？" }
+    },
+    {
+      "id": "jurnalis", "text": "jurnalis", "pos": "名詞", "yue": "記者", "en": "journalist",
+      "enBridge": "來自 journalist，字尾 -ist 變成 -is。",
+      "example": { "id": "Saya jurnalis.", "yue": "我係記者。" }
+    },
+    {
+      "id": "dan", "text": "dan", "pos": "連詞", "yue": "同、同埋", "en": "and",
+      "example": { "id": "Ini Maya dan Budi.", "yue": "呢兩位係 Maya 同 Budi。" }
+    },
+    {
+      "id": "juga", "text": "juga", "pos": "副詞", "yue": "都、亦都", "en": "also, too",
+      "yueBridge": "放在名詞前，位置和「我都係老師」的「都」一樣。",
+      "example": { "id": "Saya juga guru.", "yue": "我都係老師。" }
+    },
+    {
+      "id": "teman", "text": "teman", "pron": "têman", "pos": "名詞", "yue": "朋友", "en": "friend",
+      "trap": "ê 讀得很輕；讀成 a 就變了 taman（公園）。",
+      "example": { "id": "Budi teman saya.", "yue": "Budi 係我朋友。" }
+    }
+  ],
+  "contrasts": [["t", "d"], ["p", "b"], ["a", "e"]],
+  "grammar": {
+    "point": "apa 問物，siapa 問人",
+    "explain": "apa 是「甚麼」，siapa 是「誰」。印尼語把名字當成人的一部分，所以問名字用 siapa：Siapa nama Anda?\n\n疑問詞可以放句首，也可以留在原位：Siapa nama Anda? 和 Nama Anda siapa? 都對。後者的語序和中文「您的名字是誰」接近，對你來說最自然。\n\n這兩種問法都不用加「嗎」或助動詞，不必像英文那樣倒裝。",
+    "focus": "apa-siapa",
+    "examples": [
+      { "id": "Ini apa?", "yue": "呢個係乜嘢？", "gloss": "這／甚麼" },
+      { "id": "Nama Anda siapa?", "yue": "你叫咩名？", "gloss": "名字／您／誰" },
+      { "id": "Siapa guru Anda?", "yue": "你老師係邊個？", "gloss": "誰／老師／您" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Andi", "id": "Selamat pagi. Siapa nama Anda?", "yue": "早晨。你叫咩名？" },
+    { "speaker": "Maya", "id": "Nama saya Maya. Saya jurnalis.", "yue": "我叫 Maya，我係記者。" },
+    { "speaker": "Andi", "id": "Saya Andi. Saya juga jurnalis.", "yue": "我係 Andi，我都係記者。" },
+    { "speaker": "Maya", "id": "Anda dari mana?", "yue": "你由邊度嚟？" },
+    { "speaker": "Andi", "id": "Saya dari Bandung. Ini teman saya, Rina.", "yue": "我由萬隆嚟。呢位係我朋友 Rina。" }
+  ],
+  "exercises": [
+    {
+      "id": "L1-01-2-x1", "type": "minimalPair", "focus": "t-d",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
+      "answer": "dari"
+    },
+    {
+      "id": "L1-01-2-x2", "type": "minimalPair", "focus": "vowel",
+      "options": [{ "text": "taman", "yue": "公園" }, { "text": "teman", "pron": "têman", "yue": "朋友" }],
+      "answer": "teman"
+    },
+    { "id": "L1-01-2-x3", "type": "dictation", "focus": "t-d", "text": "Anda dari mana?", "yue": "你由邊度嚟？" },
+    { "id": "L1-01-2-x4", "type": "dictation", "focus": "p-b", "text": "Siapa teman Anda?", "yue": "你朋友係邊個？" },
+    {
+      "id": "L1-01-2-x5", "type": "fill", "focus": "apa-siapa",
+      "sentence": "___ nama Anda?", "yue": "你叫咩名？", "options": ["Apa", "Siapa", "Mana"], "answer": "Siapa"
+    },
+    {
+      "id": "L1-01-2-x6", "type": "fill", "focus": "apa-siapa",
+      "sentence": "Itu ___? Itu buku.", "yue": "嗰個係乜嘢？嗰本係書。", "options": ["apa", "siapa", "mana"], "answer": "apa"
+    },
+    {
+      "id": "L1-01-2-x7", "type": "order", "focus": "noun-sentence",
+      "yue": "我都係由澳洲嚟嘅記者。", "tokens": ["saya", "juga", "jurnalis", "dari", "Australia"],
+      "answer": "Saya juga jurnalis dari Australia.", "accept": ["Saya jurnalis dari Australia juga"]
+    },
+    {
+      "id": "L1-01-2-x8", "type": "order", "focus": "noun-sentence",
+      "yue": "我朋友個名叫 Budi。", "tokens": ["nama", "teman", "saya", "Budi"], "answer": "Nama teman saya Budi."
+    },
+    {
+      "id": "L1-01-2-x9", "type": "translate", "focus": "apa-siapa",
+      "yue": "你由邊度嚟？", "answer": "Anda dari mana?",
+      "accept": ["Dari mana Anda?", "Kamu dari mana?", "Dari mana kamu?", "Anda berasal dari mana?", "Dari mana asal Anda?", "Asal Anda dari mana?"]
+    },
+    {
+      "id": "L1-01-2-x10", "type": "translate", "focus": "noun-sentence",
+      "yue": "我都係老師。", "answer": "Saya juga guru.",
+      "accept": ["Saya guru juga", "Saya juga seorang guru", "Aku juga guru"]
+    },
+    {
+      "id": "L1-01-2-x11", "type": "speak", "focus": "t-d",
+      "text": "Nama saya Maya dan saya jurnalis dari Australia.", "yue": "我叫 Maya，係由澳洲嚟嘅記者。"
+    }
+  ]
+}

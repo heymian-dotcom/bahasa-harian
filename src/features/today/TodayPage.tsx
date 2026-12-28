@@ -1,0 +1,64 @@
+import { lessons } from '../../data/content.ts'
+import { db } from '../../data/db.ts'
+import { useLive } from '../../data/useLive.ts'
+import { go } from '../../ui/useRoute.ts'
+import { VoiceNotice } from '../audio/VoiceNotice.tsx'
+import { BackupReminder } from '../progress/BackupReminder.tsx'
+import { loadToday } from './loadToday.ts'
+
+const greeting = (hour: number): [string, string] => {
+  if (hour >= 4 && hour < 11) return ['Selamat pagi', '早晨']
+  if (hour >= 11 && hour < 15) return ['Selamat siang', '午安']
+  if (hour >= 15 && hour < 18) return ['Selamat sore', '午安']
+  return ['Selamat malam', '晚上好']
+}
+
+export function TodayPage() {
+  const today = useLive(() => loadToday(db, lessons, Date.now()))
+  const [hello, yue] = greeting(new Date().getHours())
+  if (!today) return null
+
+  const { plan, next, learnedToday, started } = today
+  const idle = plan.reviews === 0 && !plan.newLesson
+  return (
+    <div className="page today">
+      <header className="today-hello">
+        <p className="hello" lang="id">{hello}.</p>
+        <p className="hello-yue">{yue}</p>
+      </header>
+      <VoiceNotice compact />
+      <BackupReminder />
+      <section className="today-plan">
+        {idle ? (
+          <>
+            <h1>今日完成</h1>
+            <p>{next ? '明日再來複習。想多學一點，可以現在上下一課。' : '所有課都學完了，之後每日複習到期的卡就可以。'}</p>
+          </>
+        ) : (
+          <>
+            <h1>今日約 {plan.minutes} 分鐘</h1>
+            <ol className="today-steps">
+              {plan.reviews > 0 && <li>複習 {plan.reviews} 張卡</li>}
+              {plan.newLesson && next && <li>{started ? '繼續' : '新課'}：{next.title}</li>}
+            </ol>
+            {!plan.newLesson && next && !learnedToday && plan.reviews > 0 && (
+              <p className="hint">今日要複習的較多，先不學新課。</p>
+            )}
+          </>
+        )}
+      </section>
+      <div className="today-action">
+        {!idle && (
+          <button type="button" className="button button-wide button-start" onClick={() => go('session')}>
+            開始
+          </button>
+        )}
+        {idle && next && (
+          <button type="button" className="button button-wide button-quiet" onClick={() => go(`lesson/${next.id}`)}>
+            多學一課：{next.title}
+          </button>
+        )}
+      </div>
+    </div>
+  )
+}

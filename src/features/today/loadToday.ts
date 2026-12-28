@@ -1,0 +1,32 @@
+import type { AppDb } from '../../data/db.ts'
+import { planToday, type TodayPlan } from '../../lib/progress.ts'
+import { DAY_MS, dayEnd, type StoredCard } from '../../lib/srs.ts'
+import type { Lesson } from '../../lib/types.ts'
+
+export type Today = {
+  plan: TodayPlan
+  due: StoredCard[]
+  next: Lesson | undefined
+  /** 下一課已開始但未做完。 */
+  started: boolean
+  learnedToday: boolean
+}
+
+/** 今日要做甚麼：到期卡，加一課新課（今日已學過就不再排）。 */
+export async function loadToday(db: AppDb, lessons: Lesson[], now: number): Promise<Today> {
+  const end = dayEnd(now)
+  const [due, rows] = await Promise.all([
+    db.cards.where('due').below(end).sortBy('due'),
+    db.lessons.toArray(),
+  ])
+  const done = new Set(rows.filter((r) => r.completedAt !== undefined).map((r) => r.id))
+  const next = lessons.find((l) => !done.has(l.id))
+  const learnedToday = rows.some((r) => (r.completedAt ?? 0) >= end - DAY_MS)
+  return {
+    plan: planToday(due.length, next !== undefined && !learnedToday),
+    due,
+    next,
+    started: (rows.find((r) => r.id === next?.id)?.step ?? 0) > 0,
+    learnedToday,
+  }
+}

@@ -1,0 +1,60 @@
+/** 讀入 content/。加新單元只需加 JSON，這裏不用改。 */
+import type { Exercise, FocusMap, Lesson, NameEntry, Syllabus, Word } from '../lib/types.ts'
+import { addLessonEntries, emptyLexicon } from '../lib/lexicon.ts'
+import { normalize } from '../lib/text.ts'
+import syllabusJson from '../../content/syllabus.json'
+import namesJson from '../../content/names.json'
+import focusJson from '../../content/focus.json'
+
+const files = import.meta.glob<Lesson>('../../content/L*/*.json', { eager: true, import: 'default' })
+const byId = new Map(Object.values(files).map((l) => [l.id, l]))
+const syllabus = syllabusJson as unknown as Syllabus
+
+export type CourseUnit = { id: string; title: string; lessons: Lesson[] }
+export type CourseLevel = { id: string; title: string; units: CourseUnit[] }
+
+/** 課程次序由 syllabus.json 決定；未寫好的課不會出現。 */
+export const course: CourseLevel[] = syllabus.levels
+  .map((level) => ({
+    ...level,
+    units: syllabus.units
+      .filter((u) => u.level === level.id)
+      .map((u) => ({
+        id: u.id,
+        title: u.title,
+        lessons: u.lessons.flatMap((l) => byId.get(l.id) ?? []),
+      }))
+      .filter((u) => u.lessons.length > 0),
+  }))
+  .filter((level) => level.units.length > 0)
+
+export const lessons: Lesson[] = course.flatMap((l) => l.units.flatMap((u) => u.lessons))
+
+export const lessonById = (id: string): Lesson | undefined => byId.get(id)
+
+export const focusLabel = (id: string): string => (focusJson as FocusMap)[id]?.label ?? id
+
+/** 全課程的詞庫，用來推出句子的標音。 */
+export const lexicon = emptyLexicon(namesJson as NameEntry[])
+for (const lesson of lessons) addLessonEntries(lexicon, lesson)
+
+/** 判分時用來分辨「串錯」和「打成另一個詞」。 */
+export const knownWords: ReadonlySet<string> = new Set(
+  lessons.flatMap((l) => l.words.flatMap((w) => normalize(w.text).split(' '))),
+)
+
+const words = new Map<string, { word: Word; lesson: Lesson }>()
+const exercises = new Map<string, { exercise: Exercise; lesson: Lesson }>()
+for (const lesson of lessons) {
+  for (const word of lesson.words) words.set(word.id, { word, lesson })
+  const all = [...lesson.exercises, ...(lesson.journalistTask?.exercises ?? [])]
+  for (const exercise of all) exercises.set(exercise.id, { exercise, lesson })
+}
+
+export const wordById = (id: string) => words.get(id)
+export const exerciseById = (id: string) => exercises.get(id)
+
+/** 某個焦點最先在哪一課教，用來由「最弱」連回課文。 */
+export const lessonForFocus = (focus: string): Lesson | undefined =>
+  lessons.find((l) => l.grammar.focus === focus) ??
+  lessons.find((l) => l.exercises.some((x) => x.focus === focus))
