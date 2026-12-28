@@ -5,6 +5,7 @@ import { go } from '../../ui/useRoute.ts'
 import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { BackupReminder } from '../progress/BackupReminder.tsx'
 import { loadToday } from './loadToday.ts'
+import { UpdateNotice } from './UpdateNotice.tsx'
 
 const greeting = (hour: number): [string, string] => {
   if (hour >= 4 && hour < 11) return ['Selamat pagi', '早晨']
@@ -26,6 +27,7 @@ export function TodayPage() {
         <p className="hello" lang="id">{hello}.</p>
         <p className="hello-yue">{yue}</p>
       </header>
+      <UpdateNotice />
       <VoiceNotice compact />
       <BackupReminder />
       <section className="today-plan">

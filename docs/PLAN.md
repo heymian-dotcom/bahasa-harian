@@ -17,7 +17,6 @@ scripts/
   validate-content.ts  讀檔後交給 src/lib/validate/*
   collect-review.ts    匯總 needsReview → docs/REVIEW.md
   sw-plugin.ts         build 時產生離線用 service worker
-  make-icons.mjs       由 SVG 產生 PNG 圖示
 src/lib/               純函數，不碰 DOM、React、IndexedDB
 src/data/              content.ts（讀 content/）、db.ts（Dexie）、store.ts（寫入進度）
 src/features/          today / course / lesson / exercises / review / search / progress / audio

@@ -3,9 +3,9 @@
 ## 完成
 - A 計劃：目錄、資料流、schema 定案（`docs/PLAN.md`）。
 - B 樣板：lib、驗證器、L0-01-2、L1-01 三課；今日 → 上課 → 複習整條流程已在 390px 實際走過。
+- C 功能：查閱（印/中/英）、進度、匯出匯入、離線 service worker、圖示、深色模式，均已在真瀏覽器實測。
 
 ## 未完成
-- C 功能：查閱、進度、備份、離線、圖示。
 - D 內容、E 交付。
 
 ## 決定
@@ -17,4 +17,4 @@
 - `syllabus.json` 同時是課程目錄；未寫好的課不會出現在 App。
 
 ## 下一步
-- C：`features/search`、`features/progress`、`lib/backup.ts`、`scripts/sw-plugin.ts`、圖示。
+- D：先寫齊 `content/syllabus.json`、`docs/CONTENT-GUIDE.md`，主對話寫 L0 其餘 4 課，再開一個 workflow。

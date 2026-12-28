@@ -66,6 +66,8 @@ export function AudioProvider({ children }: { children: ReactNode }) {
 
   const play = useCallback(
     async (request: AudioRequest) => {
+      // 沒有印尼語語音就不出聲，畫面另有安裝說明。
+      if (!source.canPlay(request)) return
       const key = playKey(request)
       setPlaying(key)
       try {
