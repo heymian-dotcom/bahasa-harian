@@ -63,3 +63,47 @@
   - konferensi 第二個 e 標成 ê（konfêrénsi）；請按大印尼語詞典和日常讀法確認是 ê 還是 é。
   - 位置：`words[1].pron`
   - 核對結果：
+
+## 附錄：全部標音
+
+每個詞的 e 是 ê 還是 é。看到不對的，直接圈出來。
+
+- L0-01-1：kué、énak、bêsar、ênam
+- L0-01-4：dêngan、mêngantuk
+- L0-01-5：êmpat
+- L1-01-1：sêlamat、soré、têrima kasih
+- L1-01-2：têman
+- L1-01-3：nêgara、bêrtêmu、sênang
+- L1-02-1：dêlapan、sêmbilan、sêpuluh、télépon、bêrapa
+- L1-02-2：sêbêlas、bêlas
+- L1-02-3：ékor、sêorang、sêékor、sêbuah、sêratus
+- L1-03-1：méja、kêcil、péndék
+- L1-03-2：mérah、sêpatu、bêrsih
+- L1-03-3：dompét、kaméra、ponsél
+- L1-04-1：kêluarga
+- L1-04-2：pêrêmpuan、mênikah
+- L1-04-3：mêréka、nénék、kakék、bêrsama
+- L1-05-1：goréng
+- L1-05-2：téh、és、gêlas、sêgêlas、sêbotol
+- L1-05-3：pêdas、réstoran、pêsan
+- L1-06-1：sêtêngah、léwat、mênit、sêlêsai
+- L1-06-2：bêlum、kêmarin、bésok、sêkarang
+- L1-06-3：Sênin、Sêlasa、Fébruari、Marêt、Méi、Séptémbêr、Oktobêr、Novémbêr、Désémbêr
+- L1-07-1：hotél、dêkat、sêbêlah、dêpan、bêlakang
+- L1-07-2：kê、pêrgi、kêréta、tikét
+- L1-07-3：pêrmisi、bélok、têrus
+- L1-08-1：bêli、sêribu、sêjuta
+- L1-08-2：lêbih、têrlalu、boléh、sêkali
+- L1-08-3：bêras、jêruk、pênjual、pêmbêli、sêmua、sêkilo
+- L1-09-1：bêkêrja、bêlajar、bêrbicara、bêrangkat
+- L1-09-2：sêdang、bêrmain、bêristirahat、sêkolah、sêndiri
+- L1-09-3：rêncana、sêtiap、sêlalu、sêring、sêbêlum、sêtêlah
+- L1-10-1：tau、mêngêrti、bênar、sêtuju、pêrcaya、bêrita、têtapi
+- L1-10-2：pêrnah、désa、luar nêgêri
+- L1-10-3：kêluar、mêrokok
+- L1-11-1：mêngapa、karêna、narasumbêr、pêkêrjaan、pêrtanyaan
+- L1-11-2：mênulis、mêmbaca、mêlihat、mêndêngar、mênjawab、mêmbuat、mêmbantu、artikêl、dêngar
+- L1-11-3：têntang、pêndapat、mênurut、pênting、pêmêrintah、mêrêkam
+- L1-12-1：têrjadi
+- L1-12-2：oléh、jêmbatan、mêntêri、gêdung
+- L1-12-3：konfêrénsi pérs、mêngatakan、sumbêr、kêjadian

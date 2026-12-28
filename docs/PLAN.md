@@ -9,12 +9,14 @@ content/
   syllabus.json        課程次序 + 每課詞彙分配表（App 的課程目錄也由它產生）
   focus.json           練習焦點（音、語法點）的代號和名稱，用來算「最弱 3 項」
   names.json           可在例句出現的人名地名（不算「未教先用」）
+  notes.json           每課的教學重點，給寫內容的人看，App 不讀取
   pairs.json           已核對的最小對立詞庫，聽辨題只可由這裡取
   L0/<lessonId>.json   一課一檔
   L1/<lessonId>.json
 scripts/
   check.mjs            型別 + 測試 + 內容，成功一行，失敗頭 30 個錯誤
   validate-content.ts  讀檔後交給 src/lib/validate/*
+  known-words.ts       列出直到某課可以用的詞
   collect-review.ts    匯總 needsReview → docs/REVIEW.md
   sw-plugin.ts         build 時產生離線用 service worker
 src/lib/               純函數，不碰 DOM、React、IndexedDB

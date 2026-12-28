@@ -7,6 +7,7 @@
 - `npm run dev` / `npm run build` / `npm run preview`
 - `npm run check`：型別 + 測試 + 內容驗證，成功只有一行
 - `npm run validate:content`：只驗內容
+- `node scripts/known-words.ts <課號>`：列出直到該課可用的詞
 - `node scripts/collect-review.ts`：重新產生 `docs/REVIEW.md`
 
 ## 目錄
