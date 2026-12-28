@@ -31,10 +31,8 @@ export function AudioProvider({ children }: { children: ReactNode }) {
   const voice = useRef<SpeechSynthesisVoice | undefined>(undefined)
   const [status, setStatus] = useState<VoiceStatus>('loading')
   const [playing, setPlaying] = useState<string>()
-  const source = useMemo(
-    () => new FirstAvailable(new FileSource(), new TtsSource(() => voice.current)),
-    [],
-  )
+  const tts = useMemo(() => new TtsSource(() => voice.current), [])
+  const source = useMemo(() => new FirstAvailable(new FileSource(), tts), [tts])
 
   useEffect(() => {
     if (!('speechSynthesis' in window)) {
@@ -63,6 +61,13 @@ export function AudioProvider({ children }: { children: ReactNode }) {
       document.removeEventListener('visibilitychange', onVisible)
     }
   }, [])
+
+  useEffect(() => {
+    if (status !== 'ready') return
+    const unlock = () => tts.unlock()
+    document.addEventListener('click', unlock, { once: true, capture: true })
+    return () => document.removeEventListener('click', unlock, { capture: true })
+  }, [status, tts])
 
   const play = useCallback(
     async (request: AudioRequest) => {

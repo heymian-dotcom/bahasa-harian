@@ -1,0 +1,45 @@
+/** 匯總全部課程的 needsReview，寫成 docs/REVIEW.md，給印尼語母語者逐條核對。 */
+import { writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import type { Lesson } from '../src/lib/types.ts'
+import { resolvePath } from '../src/lib/validate/lesson.ts'
+import { readContent } from './read-content.ts'
+
+const lessons = Object.values(readContent().lessons) as Lesson[]
+const items = lessons.flatMap((l) => (l.needsReview ?? []).map((r) => ({ lesson: l, ...r })))
+
+/** 指住的那一處現在寫甚麼；太長就截短，物件就取印尼語部分。 */
+function current(lesson: Lesson, path: string): string {
+  const value = resolvePath(lesson, path)
+  const word = path.match(/^words\[(\d+)\]/)?.[1]
+  const label = word ? `**${lesson.words[Number(word)]?.text}** — ` : ''
+  const record = typeof value === 'object' && value !== null ? (value as Record<string, unknown>) : undefined
+  const text =
+    typeof value === 'string' ? value : String(record?.['text'] ?? record?.['answer'] ?? record?.['id'] ?? JSON.stringify(value))
+  const flat = text.replace(/\s+/g, ' ').replaceAll('|', '\\|')
+  return label + (flat.length > 120 ? `${flat.slice(0, 120)}…` : flat)
+}
+
+const sections = lessons
+  .filter((l) => l.needsReview?.length)
+  .map((l) => {
+    const rows = items
+      .filter((i) => i.lesson.id === l.id)
+      .map((i) => `- [ ] ${current(l, i.path)}\n  - ${i.reason}\n  - 位置：\`${i.path}\`\n  - 核對結果：`)
+    return `## ${l.id}　${l.title}\n\n${rows.join('\n')}`
+  })
+
+const text = `# 待核對清單
+
+給印尼語母語者。以下 ${items.length} 項是課程中沒有十足把握的地方，分布在 ${sections.length} 課。請逐條剔選，並在「核對結果」寫「正確」或寫出應有的寫法。
+
+*Untuk penutur asli bahasa Indonesia: mohon periksa setiap butir di bawah ini. Tandai kotaknya, lalu tulis "benar" atau tuliskan bentuk yang tepat di "核對結果".*
+
+標音符號：ê ＝ /ə/（besar），é ＝ /e/ 或 /ɛ/（enak）。
+
+核對後，改 \`content/<級>/<課號>.json\` 相應的位置（標音錯的話，\`content/syllabus.json\` 也要改），刪走該條 \`needsReview\`，跑 \`npm run check\`，再跑 \`node scripts/collect-review.ts\` 更新本檔。
+
+${sections.join('\n\n')}
+`
+writeFileSync(join(import.meta.dirname, '..', 'docs', 'REVIEW.md'), text)
+console.log(`docs/REVIEW.md：${items.length} 項`)

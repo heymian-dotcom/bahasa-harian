@@ -18,7 +18,7 @@ const word = obj(
 const form = obj({ text: str, yue: str }, { pron: str })
 const contrasts = arr(pair(anyString))
 const base = { id: str, focus: str, type: any }
-const pairOption = obj({ text: str, yue: str }, { pron: str })
+const pairOption = obj({ text: str, yue: str }, { pron: str, audioFile: str })
 
 const exercise = union({
   minimalPair: obj({ ...base, options: arr(pairOption, 2), answer: str }),

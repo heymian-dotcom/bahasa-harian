@@ -3,15 +3,16 @@ import { db } from '../../data/db.ts'
 import { useLive } from '../../data/useLive.ts'
 import { weakest } from '../../lib/progress.ts'
 import { dayEnd } from '../../lib/srs.ts'
+import { useNow } from '../../ui/useNow.ts'
 import { go } from '../../ui/useRoute.ts'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { VoiceSteps } from '../audio/VoiceSteps.tsx'
 import { BackupPanel } from './BackupPanel.tsx'
 
-const load = async () => {
+const load = async (now: number) => {
   const [words, due, done, attempts] = await Promise.all([
     db.cards.filter((c) => c.kind === 'word').count(),
-    db.cards.where('due').below(dayEnd(Date.now())).count(),
+    db.cards.where('due').below(dayEnd(now)).count(),
     db.lessons.filter((l) => l.completedAt !== undefined).count(),
     db.attempts.toArray(),
   ])
@@ -19,7 +20,8 @@ const load = async () => {
 }
 
 export function ProgressPage() {
-  const data = useLive(load)
+  const now = useNow()
+  const data = useLive(() => load(now), [now])
   const { status } = useAudio()
   if (!data) return null
   return (

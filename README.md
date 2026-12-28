@@ -1,0 +1,52 @@
+# 印尼語日課
+
+給粵語母語者的印尼語學習 PWA，由發音到 A1，共 41 課。沒有後端、沒有登入，進度只存在使用者的裝置；可離線使用。
+
+## 本機執行
+
+需要 Node.js 22.18 或以上。
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run check      # 型別 + 測試 + 內容驗證
+npm run build      # 產生 dist/
+npm run preview    # http://localhost:4173，試離線和安裝要用這個
+```
+
+用手機試：電腦和手機連同一個 Wi-Fi，跑 `npm run preview -- --host`，手機打開終端機顯示的網址。這樣可以試介面和發音，但離線、加到主畫面後的獨立視窗和錄音需要 HTTPS，要部署後才試得到。
+
+## 部署到靜態網站
+
+`dist/` 就是整個網站，放到任何提供 **HTTPS** 的靜態空間都可以，放在子目錄也不用改設定（路徑全部是相對的，路由用 `#`，不需要伺服器改寫規則）。
+
+1. `npm ci && npm run check && npm run build`
+2. 把 `dist/` 裏面的所有檔案上載。
+   - Netlify、Cloudflare Pages、Vercel：build 指令填 `npm run build`，輸出目錄填 `dist`，Node 版本選 22。
+   - GitHub Pages：把 `dist/` 的內容推到用作 Pages 的分支，或用 Actions 上載 `dist/`。
+   - 自己的伺服器：複製到網站目錄。
+3. 若可以設定快取，令 `sw.js` 和 `index.html` 不被長期快取（`Cache-Control: no-cache`），`assets/` 可長期快取。
+4. 用手機打開網址，確認「進度」頁顯示印尼語語音已安裝，再加到主畫面，開飛行模式重開一次。
+
+更新版本：重新 build 和上載。使用者下次打開時會見到「有新版本」，按一下就更新，進度不受影響。
+
+**網址定了就不要換。** 進度跟着網址儲存，換網域等於由零開始，要先匯出備份，再到新網址匯入。
+
+## 交給使用者
+
+- `docs/CLIENT-GUIDE.md`：加到主畫面、安裝語音、備份。
+- `docs/REVIEW.md`：交付前最好先請印尼語母語者逐條核對。
+
+## 修改內容
+
+內容全部在 `content/`，加新單元不用改程式：
+
+1. 在 `content/syllabus.json` 加單元和課的詞彙分配。
+2. 按 `docs/CONTENT-GUIDE.md` 寫 `content/<級>/<課號>.json`。
+3. `npm run validate:content` 到零錯誤，再 `node scripts/collect-review.ts` 更新待核對清單。
+
+已發布的課號、詞 id、題目 id 不要改，學習進度靠它們對應。
+
+換真人錄音：把音檔放進 `public/audio/`，在該詞或句加 `"audioFile": "audio/檔名.mp3"`，有檔案就播檔案，沒有才用裝置語音。
+
+架構見 `docs/PLAN.md`，規格見 `SPEC.md`。

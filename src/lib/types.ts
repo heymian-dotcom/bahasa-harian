@@ -26,7 +26,7 @@ export type Contrast = [string, string]
 
 type ExerciseBase = { id: string; focus: string }
 
-export type PairOption = { text: string; pron?: string; yue: string }
+export type PairOption = { text: string; pron?: string; yue: string; audioFile?: string }
 
 export type MinimalPairExercise = ExerciseBase & {
   type: 'minimalPair'

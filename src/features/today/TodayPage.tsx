@@ -1,9 +1,11 @@
 import { lessons } from '../../data/content.ts'
 import { db } from '../../data/db.ts'
 import { useLive } from '../../data/useLive.ts'
+import { useNow } from '../../ui/useNow.ts'
 import { go } from '../../ui/useRoute.ts'
 import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { BackupReminder } from '../progress/BackupReminder.tsx'
+import { InstallNotice } from './InstallNotice.tsx'
 import { loadToday } from './loadToday.ts'
 import { UpdateNotice } from './UpdateNotice.tsx'
 
@@ -15,8 +17,9 @@ const greeting = (hour: number): [string, string] => {
 }
 
 export function TodayPage() {
-  const today = useLive(() => loadToday(db, lessons, Date.now()))
-  const [hello, yue] = greeting(new Date().getHours())
+  const now = useNow()
+  const today = useLive(() => loadToday(db, lessons, now), [now])
+  const [hello, yue] = greeting(new Date(now).getHours())
   if (!today) return null
 
   const { plan, next, learnedToday, started } = today
@@ -27,6 +30,7 @@ export function TodayPage() {
         <p className="hello" lang="id">{hello}.</p>
         <p className="hello-yue">{yue}</p>
       </header>
+      <InstallNotice />
       <UpdateNotice />
       <VoiceNotice compact />
       <BackupReminder />

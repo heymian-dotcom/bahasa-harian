@@ -71,8 +71,19 @@ export class TtsSource implements AudioSource {
   }
 
   stop() {
-    if (this.current) speechSynthesis.cancel()
+    // 沒有在讀就不要 cancel：部分瀏覽器會連緊接着的 speak 也一併取消。
+    if (this.current && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel()
     this.current = undefined
+  }
+
+  /** iOS 要由用戶的觸碰觸發過一次，之後才容許自動播放。 */
+  unlock() {
+    const voice = this.getVoice()
+    if (!voice || this.current) return
+    const u = new SpeechSynthesisUtterance(' ')
+    u.voice = voice
+    u.volume = 0
+    speechSynthesis.speak(u)
   }
 }
 

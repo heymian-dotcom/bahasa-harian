@@ -8,12 +8,15 @@ import type { ViewProps } from './types.ts'
 
 export function MinimalPair({ exercise, result, onAnswer }: ViewProps<MinimalPairExercise>) {
   const { play } = useAudio()
-  useEffect(() => void play({ text: exercise.answer }), [exercise, play])
+  const target = exercise.options.find((o) => o.text === exercise.answer)
+  const text = exercise.answer
+  const audioFile = target?.audioFile
+  useEffect(() => void play({ text, audioFile }), [text, audioFile, play])
 
   return (
     <>
       <div className="listen-stage">
-        <SpeakButtons text={exercise.answer} size="large" />
+        <SpeakButtons text={text} audioFile={audioFile} size="large" />
       </div>
       <div className="choices choices-pair">
         {exercise.options.map((o) => {
@@ -37,7 +40,7 @@ export function MinimalPair({ exercise, result, onAnswer }: ViewProps<MinimalPai
         <div className="compare-pair">
           {exercise.options.map((o) => (
             <span key={o.text}>
-              <SpeakButtons text={o.text} /> <span lang="id">{o.text}</span>
+              <SpeakButtons text={o.text} audioFile={o.audioFile} /> <span lang="id">{o.text}</span>
             </span>
           ))}
         </div>
