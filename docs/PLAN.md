@@ -1,0 +1,74 @@
+# 計劃
+
+規格在 `SPEC.md`，本檔只記錄實作上的定案。
+
+## 目錄
+
+```
+content/
+  syllabus.json        課程次序 + 每課詞彙分配表（App 的課程目錄也由它產生）
+  focus.json           練習焦點（音、語法點）的代號和名稱，用來算「最弱 3 項」
+  names.json           可在例句出現的人名地名（不算「未教先用」）
+  pairs.json           已核對的最小對立詞庫，聽辨題只可由這裡取
+  L0/<lessonId>.json   一課一檔
+  L1/<lessonId>.json
+scripts/
+  check.mjs            型別 + 測試 + 內容，成功一行，失敗頭 30 個錯誤
+  validate-content.ts  讀檔後交給 src/lib/validate/*
+  collect-review.ts    匯總 needsReview → docs/REVIEW.md
+  sw-plugin.ts         build 時產生離線用 service worker
+  make-icons.mjs       由 SVG 產生 PNG 圖示
+src/lib/               純函數，不碰 DOM、React、IndexedDB
+src/data/              content.ts（讀 content/）、db.ts（Dexie）、store.ts（寫入進度）
+src/features/          today / course / lesson / exercises / review / search / progress / audio
+src/ui/                共用小元件和樣式
+```
+
+課號：`L0-01-2`、`L1-03-1`（級-單元-課）。練習 id：`<課號>-x3`；記者任務：`<課號>-j1`。
+
+## 資料流
+
+```
+content/**/*.json ──import.meta.glob──> data/content.ts ──> 課程、詞庫、焦點
+                                                 │
+今日：到期卡（review）→ 下一課（lesson）           │
+  作答 → lib/grade → data/store.recordAnswer ──> Dexie: attempts
+                         └ 答錯 ─────────────────> Dexie: cards（練習卡）
+  完成一課 ─────────────> Dexie: lessons + cards（每個新詞一張詞卡）
+  複習 → lib/srs（ts-fsrs）→ Dexie: cards
+進度 = attempts + cards + lessons；備份 = 四張表整份匯出，匯入先驗證後整份取代
+```
+
+Dexie 表：`cards`、`lessons`、`attempts`、`meta`。
+
+## schema（`src/lib/types.ts`）
+
+以規格第 5 節為本，只加不改意思：
+
+| 加了什麼 | 原因 |
+|---|---|
+| `Lesson.contrasts: [string, string][]` | 判分要知道「本課對立音」；`["h",""]` 表示漏讀／多加 h |
+| `Lesson.forms` | 本課語法帶出的變化形（sebuah、-nya、月份），之後才可在例句出現 |
+| `Lesson.grammar.focus`、`Exercise.focus` | 統計最弱的音或語法點 |
+| `audioFile?`（詞、句子） | 日後換真人錄音 |
+| `JournalistTask.exercises` | 沿用 6 種題型，不另開第 7 種 |
+
+6 種題型：`minimalPair`、`dictation`、`order`、`fill`、`translate`、`speak`，用 `type` 區分。
+
+句子的 ê/é 標音不逐句手寫：由詞庫的 `pron` 逐詞推出（`lib/lexicon.ts`），所以同一個詞在全 App 標音必定一致。
+
+## 判分
+
+正確化（小寫、去標點、連字號當空格）→ 完全相同＝對 → 剛好等於把答案某處的對立音換成對方＝錯 →
+打成了另一個教過的詞（kami/kamu）＝錯 → 相差一個字母＝「差少少」（算過關，FSRS 記 Hard）→ 其餘＝錯。
+
+## 複習
+
+- `ts-fsrs`，關閉短期步驟（一日一次的用法不需要分鐘級重覆）；當日答錯的卡在同一節內重問，直到答對。
+- 一日的分界是本地時間凌晨 4 點；新卡次日到期。
+- 詞卡單數次「印→粵」、雙數次「粵→印」，自評；練習卡重做原題，自動評分。
+
+## 依賴
+
+除規格列明的之外，只多了 `fake-indexeddb`（dev only）：備份匯入要在真的 Dexie 上測試「匯出再匯入後一致」。
+離線不用 `vite-plugin-pwa`，自寫約 60 行外掛，少一個依賴。
