@@ -2,6 +2,10 @@
 
 給粵語母語者的印尼語學習 PWA，由發音到 A1，共 41 課。沒有後端、沒有登入，進度只存在使用者的裝置；可離線使用。
 
+網址：https://heymian-dotcom.github.io/bahasa-harian/
+
+推送到 `main` 就會自動檢查、build 和部署（`.github/workflows/deploy.yml`）；檢查不通過就不會上線。
+
 ## 本機執行
 
 需要 Node.js 22.18 或以上。
@@ -16,14 +20,13 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 
 用手機試：電腦和手機連同一個 Wi-Fi，跑 `npm run preview -- --host`，手機打開終端機顯示的網址。這樣可以試介面和發音，但離線、加到主畫面後的獨立視窗和錄音需要 HTTPS，要部署後才試得到。
 
-## 部署到靜態網站
+## 部署到其他靜態網站
 
 `dist/` 就是整個網站，放到任何提供 **HTTPS** 的靜態空間都可以，放在子目錄也不用改設定（路徑全部是相對的，路由用 `#`，不需要伺服器改寫規則）。
 
 1. `npm ci && npm run check && npm run build`
 2. 把 `dist/` 裏面的所有檔案上載。
    - Netlify、Cloudflare Pages、Vercel：build 指令填 `npm run build`，輸出目錄填 `dist`，Node 版本選 22。
-   - GitHub Pages：把 `dist/` 的內容推到用作 Pages 的分支，或用 Actions 上載 `dist/`。
    - 自己的伺服器：複製到網站目錄。
 3. 若可以設定快取，令 `sw.js` 和 `index.html` 不被長期快取（`Cache-Control: no-cache`），`assets/` 可長期快取。
 4. 用手機打開網址，確認「進度」頁顯示印尼語語音已安裝，再加到主畫面，開飛行模式重開一次。

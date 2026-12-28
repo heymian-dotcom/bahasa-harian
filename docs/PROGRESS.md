@@ -6,6 +6,7 @@
 - C 功能：查閱、進度、匯出匯入、離線、版本更新、深色模式，均在真瀏覽器實測。
 - D 內容：L0 5 課 + L1 12 單元，共 41 課 328 詞；驗證器零錯誤，每課都在真瀏覽器由頭到尾走通。單元 1–12 和 L0 各經審校 agent 看過一輪。
 - E 交付：`README.md`、`docs/CLIENT-GUIDE.md`、`docs/REVIEW.md`，build 成功。
+- F 上線：公開倉庫 `heymian-dotcom/bahasa-harian`，推送 `main` 自動部署到 GitHub Pages。
 
 ## 未完成
 - 標音（ê/é）已逐詞和 Wiktionary 資料比對，有條目的 171 個全部吻合；10 個無條目，KBBI 連不上。見 `docs/REVIEW.md` 附錄。
@@ -25,5 +26,6 @@
 - iPhone 未加到主畫面時，「今日」會提示先加，因為瀏覽器和主畫面版本的進度分開儲存。
 
 ## 下一步
-- 請印尼語母語者核對 `docs/REVIEW.md`，改好後部署。
+- 用真手機試發音、錄音、加到主畫面，按結果修正。
+- 請印尼語母語者核對 `docs/REVIEW.md`，改好後推送。
 - L2 開始時：在 `syllabus.json` 加 level 和 unit，照 `docs/CONTENT-GUIDE.md` 寫。
