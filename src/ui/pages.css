@@ -17,7 +17,7 @@
 
 /* 今日：動作放在拇指位置。 */
 .today {
-  min-height: 100dvh; display: flex; flex-direction: column; gap: 20px;
+  min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; gap: 20px;
 }
 .today-hello { padding-top: 6vh; }
 .hello { font-size: clamp(2.4rem, 11.5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.01em; }
@@ -45,7 +45,7 @@
 
 /* 完成 */
 .done {
-  min-height: 100dvh; display: flex; flex-direction: column; gap: 12px;
+  min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; gap: 12px;
   padding: 18vh var(--gutter) calc(24px + var(--safe-bottom));
 }
 .done-word { font: 400 3.2rem/1.1 var(--indo); color: var(--accent); }
