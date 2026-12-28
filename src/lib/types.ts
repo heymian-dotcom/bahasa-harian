@@ -118,10 +118,12 @@ export type SyllabusLesson = {
   id: string
   title: string
   grammar: string
+  /** 語法點在 focus.json 的代號 */
+  focus: string
   words: SyllabusWord[]
   forms?: Form[]
   contrasts: Contrast[]
-  notes?: string
+  task?: JournalistTask['kind']
 }
 
 export type SyllabusUnit = {

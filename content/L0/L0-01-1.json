@@ -1,0 +1,179 @@
+{
+  "id": "L0-01-1",
+  "unit": "L0-01",
+  "title": "五個母音，兩種 e",
+  "words": [
+    {
+      "id": "apa",
+      "text": "apa",
+      "pos": "疑問詞",
+      "yue": "乜嘢",
+      "en": "what",
+      "yueBridge": "疑問詞留在原位，次序和「呢個係乜嘢」一樣，只是不用「係」。",
+      "example": { "id": "Ini apa?", "yue": "呢個係乜嘢？" }
+    },
+    {
+      "id": "ini",
+      "text": "ini",
+      "pos": "代詞",
+      "yue": "呢個",
+      "en": "this",
+      "example": { "id": "Ini buku.", "yue": "呢本係書。" }
+    },
+    {
+      "id": "itu",
+      "text": "itu",
+      "pos": "代詞",
+      "yue": "嗰個",
+      "en": "that",
+      "trap": "ini 是近的「這」，itu 是遠的「那」，只差中間一個音。",
+      "example": { "id": "Itu apa?", "yue": "嗰個係乜嘢？" }
+    },
+    {
+      "id": "buku",
+      "text": "buku",
+      "pos": "名詞",
+      "yue": "書",
+      "en": "book",
+      "enBridge": "和 book 同源，由荷蘭語 boek 傳入。",
+      "example": { "id": "Itu buku besar.", "yue": "嗰本係大書。" }
+    },
+    {
+      "id": "kue",
+      "text": "kue",
+      "pron": "kué",
+      "pos": "名詞",
+      "yue": "糕點、蛋糕",
+      "en": "cake, pastry",
+      "yueBridge": "來自閩南話的「粿」，泛指各種糕餅。",
+      "example": { "id": "Ini kue.", "yue": "呢件係糕點。" }
+    },
+    {
+      "id": "enak",
+      "text": "enak",
+      "pron": "énak",
+      "pos": "形容詞",
+      "yue": "好食、好味",
+      "en": "tasty",
+      "trap": "開頭是 é，嘴角向兩邊；字尾的 k 收在喉嚨，不要讀出來。",
+      "example": { "id": "Ini kue enak.", "yue": "呢啲係好好食嘅糕點。" }
+    },
+    {
+      "id": "besar",
+      "text": "besar",
+      "pron": "bêsar",
+      "pos": "形容詞",
+      "yue": "大",
+      "en": "big",
+      "trap": "ê 很輕很短，重心在後面的 sar。",
+      "example": { "id": "Ini besar.", "yue": "呢個好大。" }
+    },
+    {
+      "id": "enam",
+      "text": "enam",
+      "pron": "ênam",
+      "pos": "數詞",
+      "yue": "六",
+      "en": "six",
+      "trap": "和 enak 拼寫相似，但開頭是 ê，不是 é。",
+      "example": { "id": "Enam buku.", "yue": "六本書。" }
+    }
+  ],
+  "contrasts": [["a", "e"], ["i", "e"]],
+  "grammar": {
+    "point": "五個母音字母，e 有兩種讀法",
+    "explain": "印尼語的拼寫很老實，看到甚麼就讀甚麼。a、i、u、o 各只有一個讀法：a 近似「爸」的韻母，i 近似「衣」，u 近似「烏」，o 近似「哥」的韻母。無論在哪裏都讀足，不會像英文那樣在非重讀音節變得含糊。\n\n唯一要小心的是 e，它有兩類讀音，拼寫卻不分：\nê：嘴巴放鬆，像英文 about 開頭的 a。粵語沒有這個音。例：besar、enam。\né：像「寫」的韻母，嘴角向兩邊。例：enak、kue。\n\n日常的印尼文不會寫出這兩個符號，字典才會標。這個 App 會在正式拼寫下面用顏色標出來，幫你記住每個詞用哪一種。\n\n印尼語沒有聲調。粵語人容易給每個音節配一個調，請把整個詞用平穩的語氣讀出來。",
+    "focus": "e-schwa",
+    "examples": [
+      { "id": "Itu apa?", "yue": "嗰個係乜嘢？", "gloss": "那／甚麼" },
+      { "id": "Ini kue enak.", "yue": "呢啲係好好食嘅糕點。", "gloss": "這／糕點／好吃" },
+      { "id": "Enam buku besar.", "yue": "六本大書。", "gloss": "六／書／大" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Ini apa?", "yue": "呢個係乜嘢？" },
+    { "speaker": "Sari", "id": "Ini kue.", "yue": "呢啲係糕點。" },
+    { "speaker": "Maya", "id": "Enak! Itu apa?", "yue": "好好食！嗰個係乜嘢？" },
+    { "speaker": "Sari", "id": "Itu buku.", "yue": "嗰本係書。" },
+    { "speaker": "Maya", "id": "Besar!", "yue": "好大本！" }
+  ],
+  "exercises": [
+    {
+      "id": "L0-01-1-x1",
+      "type": "minimalPair",
+      "focus": "vowel",
+      "options": [{ "text": "taman", "yue": "公園" }, { "text": "teman", "pron": "têman", "yue": "朋友" }],
+      "answer": "teman"
+    },
+    {
+      "id": "L0-01-1-x2",
+      "type": "minimalPair",
+      "focus": "vowel",
+      "options": [{ "text": "barat", "yue": "西" }, { "text": "berat", "pron": "bêrat", "yue": "重" }],
+      "answer": "berat"
+    },
+    {
+      "id": "L0-01-1-x3",
+      "type": "minimalPair",
+      "focus": "vowel",
+      "options": [{ "text": "tiga", "yue": "三" }, { "text": "tega", "pron": "téga", "yue": "忍心" }],
+      "answer": "tega"
+    },
+    {
+      "id": "L0-01-1-x4",
+      "type": "minimalPair",
+      "focus": "vowel",
+      "options": [{ "text": "salam", "yue": "問候" }, { "text": "selam", "pron": "sêlam", "yue": "潛水" }],
+      "answer": "salam"
+    },
+    {
+      "id": "L0-01-1-x5",
+      "type": "fill",
+      "focus": "e-schwa",
+      "sentence": "b___sar",
+      "yue": "大",
+      "listen": "besar",
+      "options": ["ê", "é"],
+      "answer": "ê"
+    },
+    {
+      "id": "L0-01-1-x6",
+      "type": "fill",
+      "focus": "e-schwa",
+      "sentence": "___nak",
+      "yue": "好食",
+      "listen": "enak",
+      "options": ["ê", "é"],
+      "answer": "é"
+    },
+    {
+      "id": "L0-01-1-x7",
+      "type": "fill",
+      "focus": "e-schwa",
+      "sentence": "___nam",
+      "yue": "六",
+      "listen": "enam",
+      "options": ["ê", "é"],
+      "answer": "ê"
+    },
+    { "id": "L0-01-1-x8", "type": "dictation", "focus": "vowel", "text": "Ini buku besar.", "yue": "呢本係大書。" },
+    { "id": "L0-01-1-x9", "type": "dictation", "focus": "e-schwa", "text": "Enam kue.", "yue": "六件糕。" },
+    {
+      "id": "L0-01-1-x10",
+      "type": "order",
+      "focus": "vowel",
+      "yue": "呢啲係六本大書。",
+      "tokens": ["ini", "enam", "buku", "besar"],
+      "answer": "Ini enam buku besar."
+    },
+    {
+      "id": "L0-01-1-x11",
+      "type": "translate",
+      "focus": "vowel",
+      "yue": "嗰本係書。",
+      "answer": "Itu buku.",
+      "accept": ["Itu sebuah buku", "Itu adalah buku", "Itu adalah sebuah buku"]
+    },
+    { "id": "L0-01-1-x12", "type": "speak", "focus": "e-schwa", "text": "Ini kue. Enak!", "yue": "呢啲係糕點，好好食！" }
+  ]
+}

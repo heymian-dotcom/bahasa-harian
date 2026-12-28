@@ -1,0 +1,164 @@
+{
+  "id": "L0-01-4",
+  "unit": "L0-01",
+  "title": "ng、ny、c、j",
+  "words": [
+    {
+      "id": "orang",
+      "text": "orang",
+      "pos": "名詞",
+      "yue": "人",
+      "en": "person, people",
+      "enBridge": "英文 orangutan 來自 orang hutan，字面是「森林的人」。",
+      "example": { "id": "Itu orang baik.", "yue": "嗰個係好人。" }
+    },
+    {
+      "id": "uang",
+      "text": "uang",
+      "pos": "名詞",
+      "yue": "錢",
+      "en": "money",
+      "example": { "id": "Ini uang baru.", "yue": "呢啲係新錢。" }
+    },
+    {
+      "id": "banyak",
+      "text": "banyak",
+      "pos": "形容詞",
+      "yue": "好多",
+      "en": "many, much",
+      "trap": "ny 是一個音，不要拆成 n 加 y：ba-nyak。",
+      "example": { "id": "Banyak orang!", "yue": "好多人呀！" }
+    },
+    {
+      "id": "nyamuk",
+      "text": "nyamuk",
+      "pos": "名詞",
+      "yue": "蚊",
+      "en": "mosquito",
+      "example": { "id": "Banyak nyamuk!", "yue": "好多蚊呀！" }
+    },
+    {
+      "id": "jalan",
+      "text": "jalan",
+      "pos": "名詞",
+      "yue": "路、街",
+      "en": "road, street",
+      "trap": "地址寫 Jalan 或縮寫 Jl.，後面接街名。",
+      "example": { "id": "Ini jalan besar.", "yue": "呢條係大路。" }
+    },
+    {
+      "id": "kucing",
+      "text": "kucing",
+      "pos": "名詞",
+      "yue": "貓",
+      "en": "cat",
+      "trap": "c 永遠讀 ch，不讀 k：ku-ching。",
+      "example": { "id": "Itu kucing besar.", "yue": "嗰隻係大貓。" }
+    },
+    {
+      "id": "dengan",
+      "text": "dengan",
+      "pron": "dêngan",
+      "pos": "介詞",
+      "yue": "同、配、用",
+      "en": "with",
+      "example": { "id": "Kopi dengan kue.", "yue": "咖啡配糕點。" }
+    },
+    {
+      "id": "mengantuk",
+      "text": "mengantuk",
+      "pron": "mêngantuk",
+      "pos": "動詞",
+      "yue": "眼瞓",
+      "en": "sleepy",
+      "root": "kantuk",
+      "informal": "ngantuk",
+      "example": { "id": "Banyak orang mengantuk.", "yue": "好多人眼瞓。" }
+    }
+  ],
+  "contrasts": [["n", "ng"], ["ny", "n"], ["c", "j"]],
+  "grammar": {
+    "point": "ng、ny 是一個音，c 不讀 k",
+    "explain": "ng：就是「我」ngo5、「牛」ngau4 開頭的音，也是「生」字尾的音。印尼語可以放在詞的開頭、中間和結尾。如果你平時把「我」讀成 o5，這裏要記得把 ng 讀回來。字尾 -n 和 -ng 就像「新」和「生」，混淆了意思會變：asin 是「鹹」，asing 是「外國的」。\n\nny：粵語沒有，像英文 canyon 中間的 ny，舌面貼住上顎，一口氣讀出。\n\nc：永遠讀英文 church 的 ch，但不送氣，介乎 ch 和「渣」的聲母之間。\n\nj：c 的濁音，像英文 jam 的 j，聲帶要震動。",
+    "focus": "n-ng",
+    "examples": [
+      { "id": "Banyak orang.", "yue": "好多人。", "gloss": "很多／人" },
+      { "id": "Orang dengan banyak uang.", "yue": "有好多錢嘅人。", "gloss": "人／有、帶着／很多／錢" },
+      { "id": "Itu kucing guru.", "yue": "嗰隻係老師隻貓。", "gloss": "那／貓／老師" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Ini jalan apa?", "yue": "呢條係咩路？" },
+    { "speaker": "Agus", "id": "Ini Jalan Jawa. Banyak orang.", "yue": "呢條係爪哇路，好多人。" },
+    { "speaker": "Rina", "id": "Banyak nyamuk! Itu kucing Bapak?", "yue": "好多蚊！嗰隻係你隻貓？" },
+    { "speaker": "Agus", "id": "Itu kucing guru.", "yue": "嗰隻係老師隻貓。" }
+  ],
+  "exercises": [
+    {
+      "id": "L0-01-4-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
+      "answer": "asing"
+    },
+    {
+      "id": "L0-01-4-x2",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "dukun", "yue": "巫醫" }, { "text": "dukung", "yue": "支持" }],
+      "answer": "dukun"
+    },
+    {
+      "id": "L0-01-4-x3",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [{ "text": "cari", "yue": "搵" }, { "text": "jari", "yue": "手指" }],
+      "answer": "cari"
+    },
+    {
+      "id": "L0-01-4-x4",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [{ "text": "baca", "yue": "讀" }, { "text": "baja", "yue": "鋼" }],
+      "answer": "baja"
+    },
+    {
+      "id": "L0-01-4-x5",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [{ "text": "kenyang", "pron": "kênyang", "yue": "飽" }, { "text": "kenang", "pron": "kênang", "yue": "懷念" }],
+      "answer": "kenyang"
+    },
+    {
+      "id": "L0-01-4-x6",
+      "type": "fill",
+      "focus": "ny",
+      "sentence": "Banyak ___amuk!",
+      "yue": "好多蚊！",
+      "listen": "Banyak nyamuk!",
+      "options": ["ny", "n", "ng"],
+      "answer": "ny"
+    },
+    { "id": "L0-01-4-x7", "type": "dictation", "focus": "n-ng", "text": "Banyak orang mengantuk.", "yue": "好多人眼瞓。" },
+    { "id": "L0-01-4-x8", "type": "dictation", "focus": "c-j", "text": "Ini jalan baru.", "yue": "呢條係新路。" },
+    {
+      "id": "L0-01-4-x9",
+      "type": "order",
+      "focus": "n-ng",
+      "yue": "五個人帶住六隻貓。",
+      "tokens": ["lima", "orang", "dengan", "enam", "kucing"],
+      "answer": "Lima orang dengan enam kucing."
+    },
+    { "id": "L0-01-4-x10", "type": "translate", "focus": "n-ng", "yue": "好多人。", "answer": "Banyak orang." },
+    {
+      "id": "L0-01-4-x11",
+      "type": "translate",
+      "focus": "n-ng",
+      "yue": "呢啲係新錢。",
+      "answer": "Ini uang baru.",
+      "accept": ["Ini adalah uang baru"]
+    },
+    { "id": "L0-01-4-x12", "type": "speak", "focus": "ny", "text": "Banyak orang, banyak nyamuk.", "yue": "好多人，好多蚊。" }
+  ],
+  "needsReview": [{ "path": "words[7].root", "reason": "mengantuk 的詞根按字典是 kantuk，請確認這樣標示是否合適。" }]
+}

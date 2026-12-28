@@ -1,0 +1,172 @@
+{
+  "id": "L0-01-5",
+  "unit": "L0-01",
+  "title": "字尾 p t k h 和重音",
+  "words": [
+    {
+      "id": "tidak",
+      "text": "tidak",
+      "pos": "否定詞",
+      "yue": "唔",
+      "en": "not (before verbs and adjectives); no",
+      "informal": "nggak",
+      "yueBridge": "tidak ＝ 唔，放在動詞和形容詞前面，位置一樣。",
+      "example": { "id": "Ini tidak enak.", "yue": "呢個唔好食。" }
+    },
+    {
+      "id": "sudah",
+      "text": "sudah",
+      "pos": "副詞",
+      "yue": "已經、咗",
+      "en": "already",
+      "informal": "udah",
+      "trap": "字尾 h 要呼氣：su-dah。",
+      "example": { "id": "Sudah cukup.", "yue": "已經夠喇。" }
+    },
+    {
+      "id": "anak",
+      "text": "anak",
+      "pos": "名詞",
+      "yue": "細路；仔女",
+      "en": "child",
+      "trap": "字尾 k 收在喉嚨就停，不要爆破。",
+      "example": { "id": "Itu anak baik.", "yue": "嗰個係乖細路。" }
+    },
+    {
+      "id": "empat",
+      "text": "empat",
+      "pron": "êmpat",
+      "pos": "數詞",
+      "yue": "四",
+      "en": "four",
+      "yueBridge": "字尾 t 只閉不放，和「八」baat3 的收尾一樣。",
+      "example": { "id": "Empat orang guru.", "yue": "四位老師。" }
+    },
+    {
+      "id": "tujuh",
+      "text": "tujuh",
+      "pos": "數詞",
+      "yue": "七",
+      "en": "seven",
+      "example": { "id": "Tujuh anak kucing.", "yue": "七隻貓仔。" }
+    },
+    {
+      "id": "sup",
+      "text": "sup",
+      "pos": "名詞",
+      "yue": "湯",
+      "en": "soup",
+      "enBridge": "和 soup 同源，讀音也接近。",
+      "yueBridge": "字尾 p 閉嘴就停，和「十」sap6 的收尾一樣。",
+      "example": { "id": "Ini sup enak.", "yue": "呢啲係好飲嘅湯。" }
+    },
+    {
+      "id": "sakit",
+      "text": "sakit",
+      "pos": "形容詞",
+      "yue": "病、痛",
+      "en": "ill; painful",
+      "example": { "id": "Banyak anak sakit.", "yue": "好多細路病咗。" }
+    },
+    {
+      "id": "cukup",
+      "text": "cukup",
+      "pos": "副詞",
+      "yue": "夠",
+      "en": "enough",
+      "example": { "id": "Lima cukup.", "yue": "五個夠喇。" }
+    }
+  ],
+  "contrasts": [["h", ""], ["k", ""], ["p", "t"], ["t", "k"], ["p", "k"]],
+  "grammar": {
+    "point": "字尾 p t k 不爆破，h 要呼氣，重音輕放",
+    "explain": "字尾 p、t、k 對你來說很容易，就是入聲：「十」、「八」、「百」的收尾。做好口形就停，不要像英文那樣放一口氣。字尾 k 多數讀成喉塞音，即是在喉嚨把聲音截斷，例如 anak、tidak。\n\n字尾 h 粵語沒有，最容易漏。讀完母音後輕輕呼一口氣：rumah、sudah。漏了意思會變：mudah 是「容易」，muda 是「年輕」。\n\n重音在倒數第二個音節，只是稍為加強，不是聲調：PA-gi、SU-dah。讀錯重音不會變成另一個詞，所以不用緊張。如果倒數第二個音節是 ê，重心通常落到最後一個：be-SAR、em-PAT。",
+    "focus": "final-ptk",
+    "examples": [
+      { "id": "Sudah cukup.", "yue": "已經夠喇。", "gloss": "已經／足夠" },
+      { "id": "Empat anak tidak sakit.", "yue": "四個細路冇病。", "gloss": "四／孩子／不／生病" },
+      { "id": "Empat rumah, tujuh orang.", "yue": "四間屋，七個人。", "gloss": "四／房子／七／人" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Wati", "id": "Ini sup. Cukup?", "yue": "呢啲係湯，夠唔夠？" },
+    { "speaker": "Joko", "id": "Tidak cukup. Tujuh orang!", "yue": "唔夠，有七個人喎！" },
+    { "speaker": "Wati", "id": "Empat sup, tiga kopi?", "yue": "四碗湯，三杯咖啡？" },
+    { "speaker": "Joko", "id": "Baik. Sudah cukup.", "yue": "好，夠喇。" }
+  ],
+  "exercises": [
+    {
+      "id": "L0-01-5-x1",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "muda", "yue": "後生" }, { "text": "mudah", "yue": "容易" }],
+      "answer": "mudah"
+    },
+    {
+      "id": "L0-01-5-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [{ "text": "bawa", "yue": "帶、攞" }, { "text": "bawah", "yue": "下面" }],
+      "answer": "bawa"
+    },
+    {
+      "id": "L0-01-5-x3",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "sikap", "yue": "態度" }, { "text": "sikat", "yue": "刷" }],
+      "answer": "sikat"
+    },
+    {
+      "id": "L0-01-5-x4",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kota", "yue": "城市" }, { "text": "kotak", "yue": "盒" }],
+      "answer": "kotak"
+    },
+    {
+      "id": "L0-01-5-x5",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kakap", "yue": "盲鰽、鱲魚類" }, { "text": "kakak", "yue": "哥哥、家姐" }],
+      "answer": "kakap"
+    },
+    {
+      "id": "L0-01-5-x6",
+      "type": "fill",
+      "focus": "final-h",
+      "sentence": "Tuju___ orang.",
+      "yue": "七個人。",
+      "listen": "Tujuh orang.",
+      "options": ["h", "k", "t"],
+      "answer": "h"
+    },
+    { "id": "L0-01-5-x7", "type": "dictation", "focus": "final-ptk", "text": "Empat anak sakit.", "yue": "四個細路病咗。" },
+    { "id": "L0-01-5-x8", "type": "dictation", "focus": "final-h", "text": "Sudah cukup, Bapak.", "yue": "夠喇，先生。" },
+    {
+      "id": "L0-01-5-x9",
+      "type": "order",
+      "focus": "final-ptk",
+      "yue": "七個細路冇病。",
+      "tokens": ["tujuh", "anak", "tidak", "sakit"],
+      "answer": "Tujuh anak tidak sakit."
+    },
+    {
+      "id": "L0-01-5-x10",
+      "type": "translate",
+      "focus": "final-ptk",
+      "yue": "呢個唔好食。",
+      "answer": "Ini tidak enak.",
+      "accept": ["Ini nggak enak", "Ini tak enak", "Ini gak enak"]
+    },
+    {
+      "id": "L0-01-5-x11",
+      "type": "translate",
+      "focus": "final-ptk",
+      "yue": "四個細路。",
+      "answer": "Empat anak.",
+      "accept": ["Empat orang anak", "Empat anak-anak"]
+    },
+    { "id": "L0-01-5-x12", "type": "speak", "focus": "final-ptk", "text": "Empat sup cukup.", "yue": "四碗湯夠喇。" }
+  ],
+  "needsReview": [{ "path": "grammar.explain", "reason": "重音規則（倒數第二音節；遇 ê 移到最後）是一般教學說法，實際因地區而異，請確認說法是否恰當。" }]
+}

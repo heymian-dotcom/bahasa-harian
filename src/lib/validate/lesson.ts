@@ -15,8 +15,6 @@ export type LessonContext = {
   focus: FocusMap
   pairBank: Set<string>
   plan?: SyllabusLesson
-  /** L1 每單元最後一課要有記者任務。 */
-  needsTask: boolean
 }
 
 const between = (n: number, [min, max]: readonly [number, number]) => n >= min && n <= max
@@ -30,7 +28,6 @@ export function lessonProblems(lesson: Lesson, ctx: LessonContext): Problem[] {
 
   counts(lesson, add)
   if (ctx.plan) matchesPlan(lesson, ctx.plan, add)
-  if (ctx.needsTask && !lesson.journalistTask) add('journalistTask', '每單元最後一課要有記者任務')
 
   lesson.words.forEach((w, i) => {
     add(`words[${i}].pron`, pronProblem(w.text, w.pron))
@@ -112,6 +109,10 @@ function matchesPlan(lesson: Lesson, plan: SyllabusLesson, add: Add) {
   }
   if (JSON.stringify(lesson.contrasts) !== JSON.stringify(plan.contrasts)) {
     add('contrasts', '和 syllabus.json 不符')
+  }
+  if (lesson.grammar.focus !== plan.focus) add('grammar.focus', `應該是「${plan.focus}」`)
+  if (lesson.journalistTask?.kind !== plan.task) {
+    add('journalistTask', plan.task ? `kind 應該是「${plan.task}」` : 'syllabus.json 沒有安排記者任務')
   }
 }
 

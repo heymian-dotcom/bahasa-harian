@@ -13,15 +13,16 @@
           "id": "L0-01-1",
           "title": "五個母音，兩種 e",
           "grammar": "母音 a i u e o；ê 和 é",
+          "focus": "e-schwa",
           "words": [
-            { "text": "apa", "yue": "乜嘢" },
-            { "text": "ini", "yue": "呢個" },
-            { "text": "itu", "yue": "嗰個" },
-            { "text": "buku", "yue": "書" },
-            { "text": "kue", "pron": "kué", "yue": "蛋糕、糕點" },
-            { "text": "enak", "pron": "énak", "yue": "好食" },
-            { "text": "besar", "pron": "bêsar", "yue": "大" },
-            { "text": "enam", "pron": "ênam", "yue": "六" }
+            {"text": "apa", "yue": "乜嘢"},
+            {"text": "ini", "yue": "呢個"},
+            {"text": "itu", "yue": "嗰個"},
+            {"text": "buku", "yue": "書"},
+            {"text": "kue", "pron": "kué", "yue": "蛋糕、糕點"},
+            {"text": "enak", "pron": "énak", "yue": "好食"},
+            {"text": "besar", "pron": "bêsar", "yue": "大"},
+            {"text": "enam", "pron": "ênam", "yue": "六"}
           ],
           "contrasts": [["a", "e"], ["i", "e"]]
         },
@@ -29,15 +30,16 @@
           "id": "L0-01-2",
           "title": "清音和濁音",
           "grammar": "p t k 對 b d g",
+          "focus": "p-b",
           "words": [
-            { "text": "pagi", "yue": "朝早" },
-            { "text": "baik", "yue": "好" },
-            { "text": "dua", "yue": "二" },
-            { "text": "tiga", "yue": "三" },
-            { "text": "tua", "yue": "老、舊" },
-            { "text": "kopi", "yue": "咖啡" },
-            { "text": "guru", "yue": "老師" },
-            { "text": "bapak", "yue": "爸爸、先生" }
+            {"text": "pagi", "yue": "朝早"},
+            {"text": "baik", "yue": "好"},
+            {"text": "dua", "yue": "二"},
+            {"text": "tiga", "yue": "三"},
+            {"text": "tua", "yue": "老、舊"},
+            {"text": "kopi", "yue": "咖啡"},
+            {"text": "guru", "yue": "老師"},
+            {"text": "bapak", "yue": "爸爸、先生"}
           ],
           "contrasts": [["p", "b"], ["t", "d"], ["k", "g"]]
         },
@@ -45,15 +47,16 @@
           "id": "L0-01-3",
           "title": "r、l、n 要分清",
           "grammar": "r / l / n",
+          "focus": "r-l",
           "words": [
-            { "text": "nama", "yue": "名" },
-            { "text": "lama", "yue": "耐、舊" },
-            { "text": "rumah", "yue": "屋企、屋" },
-            { "text": "lima", "yue": "五" },
-            { "text": "air", "yue": "水" },
-            { "text": "kiri", "yue": "左" },
-            { "text": "kanan", "yue": "右" },
-            { "text": "baru", "yue": "新" }
+            {"text": "nama", "yue": "名"},
+            {"text": "lama", "yue": "耐、舊"},
+            {"text": "rumah", "yue": "屋企、屋"},
+            {"text": "lima", "yue": "五"},
+            {"text": "air", "yue": "水"},
+            {"text": "kiri", "yue": "左"},
+            {"text": "kanan", "yue": "右"},
+            {"text": "baru", "yue": "新"}
           ],
           "contrasts": [["r", "l"], ["n", "l"]]
         },
@@ -61,15 +64,16 @@
           "id": "L0-01-4",
           "title": "ng、ny、c、j",
           "grammar": "ng、ny、c、j 四個音",
+          "focus": "n-ng",
           "words": [
-            { "text": "orang", "yue": "人" },
-            { "text": "uang", "yue": "錢" },
-            { "text": "banyak", "yue": "好多" },
-            { "text": "nyamuk", "yue": "蚊" },
-            { "text": "jalan", "yue": "路、街" },
-            { "text": "kucing", "yue": "貓" },
-            { "text": "dengan", "pron": "dêngan", "yue": "同埋、同" },
-            { "text": "mengantuk", "pron": "mêngantuk", "yue": "眼瞓" }
+            {"text": "orang", "yue": "人"},
+            {"text": "uang", "yue": "錢"},
+            {"text": "banyak", "yue": "好多"},
+            {"text": "nyamuk", "yue": "蚊"},
+            {"text": "jalan", "yue": "路、街"},
+            {"text": "kucing", "yue": "貓"},
+            {"text": "dengan", "pron": "dêngan", "yue": "同埋、同"},
+            {"text": "mengantuk", "pron": "mêngantuk", "yue": "眼瞓"}
           ],
           "contrasts": [["n", "ng"], ["ny", "n"], ["c", "j"]]
         },
@@ -77,15 +81,16 @@
           "id": "L0-01-5",
           "title": "字尾 p t k h 和重音",
           "grammar": "字尾 p t k 不爆破；字尾 h 要讀；重音在倒數第二個音節",
+          "focus": "final-ptk",
           "words": [
-            { "text": "tidak", "yue": "唔" },
-            { "text": "sudah", "yue": "已經、咗" },
-            { "text": "anak", "yue": "細路、仔女" },
-            { "text": "empat", "pron": "êmpat", "yue": "四" },
-            { "text": "tujuh", "yue": "七" },
-            { "text": "sup", "yue": "湯" },
-            { "text": "sakit", "yue": "病、痛" },
-            { "text": "cukup", "yue": "夠" }
+            {"text": "tidak", "yue": "唔"},
+            {"text": "sudah", "yue": "已經、咗"},
+            {"text": "anak", "yue": "細路、仔女"},
+            {"text": "empat", "pron": "êmpat", "yue": "四"},
+            {"text": "tujuh", "yue": "七"},
+            {"text": "sup", "yue": "湯"},
+            {"text": "sakit", "yue": "病、痛"},
+            {"text": "cukup", "yue": "夠"}
           ],
           "contrasts": [["h", ""], ["k", ""], ["p", "t"], ["t", "k"], ["p", "k"]]
         }
@@ -100,15 +105,16 @@
           "id": "L1-01-1",
           "title": "你好",
           "grammar": "名詞句不用「係」",
+          "focus": "noun-sentence",
           "words": [
-            { "text": "selamat", "pron": "sêlamat", "yue": "祝你…（問候語開頭）；平安" },
-            { "text": "siang", "yue": "晏晝" },
-            { "text": "sore", "pron": "soré", "yue": "下晝、黃昏前" },
-            { "text": "malam", "yue": "夜晚" },
-            { "text": "saya", "yue": "我" },
-            { "text": "ibu", "yue": "媽媽、女士" },
-            { "text": "kabar", "yue": "近況、消息" },
-            { "text": "terima kasih", "pron": "têrima kasih", "yue": "多謝、唔該" }
+            {"text": "selamat", "pron": "sêlamat", "yue": "祝你…（問候語開頭）；平安"},
+            {"text": "siang", "yue": "晏晝"},
+            {"text": "sore", "pron": "soré", "yue": "下晝、黃昏前"},
+            {"text": "malam", "yue": "夜晚"},
+            {"text": "saya", "yue": "我"},
+            {"text": "ibu", "yue": "媽媽、女士"},
+            {"text": "kabar", "yue": "近況、消息"},
+            {"text": "terima kasih", "pron": "têrima kasih", "yue": "多謝、唔該"}
           ],
           "contrasts": [["p", "b"], ["n", "l"], ["r", "l"]]
         },
@@ -116,15 +122,16 @@
           "id": "L1-01-2",
           "title": "你叫咩名？",
           "grammar": "apa / siapa",
+          "focus": "apa-siapa",
           "words": [
-            { "text": "siapa", "yue": "邊個" },
-            { "text": "Anda", "yue": "你（禮貌）" },
-            { "text": "dari", "yue": "由、嚟自" },
-            { "text": "mana", "yue": "邊、邊度" },
-            { "text": "jurnalis", "yue": "記者" },
-            { "text": "dan", "yue": "同埋" },
-            { "text": "juga", "yue": "都、亦都" },
-            { "text": "teman", "pron": "têman", "yue": "朋友" }
+            {"text": "siapa", "yue": "邊個"},
+            {"text": "Anda", "yue": "你（禮貌）"},
+            {"text": "dari", "yue": "由、嚟自"},
+            {"text": "mana", "yue": "邊、邊度"},
+            {"text": "jurnalis", "yue": "記者"},
+            {"text": "dan", "yue": "同埋"},
+            {"text": "juga", "yue": "都、亦都"},
+            {"text": "teman", "pron": "têman", "yue": "朋友"}
           ],
           "contrasts": [["t", "d"], ["p", "b"], ["a", "e"]]
         },
@@ -132,17 +139,719 @@
           "id": "L1-01-3",
           "title": "唔係，我係記者",
           "grammar": "bukan 否定名詞；是非問句",
+          "focus": "bukan",
           "words": [
-            { "text": "bukan", "yue": "唔係" },
-            { "text": "ya", "yue": "係呀" },
-            { "text": "maaf", "yue": "唔好意思、對唔住" },
-            { "text": "negara", "pron": "nêgara", "yue": "國家" },
-            { "text": "bahasa", "yue": "語言" },
-            { "text": "mahasiswa", "yue": "大學生" },
-            { "text": "bertemu", "pron": "bêrtêmu", "yue": "見面、見到" },
-            { "text": "senang", "pron": "sênang", "yue": "開心" }
+            {"text": "bukan", "yue": "唔係"},
+            {"text": "ya", "yue": "係呀"},
+            {"text": "maaf", "yue": "唔好意思、對唔住"},
+            {"text": "negara", "pron": "nêgara", "yue": "國家"},
+            {"text": "bahasa", "yue": "語言"},
+            {"text": "mahasiswa", "yue": "大學生"},
+            {"text": "bertemu", "pron": "bêrtêmu", "yue": "見面、見到"},
+            {"text": "senang", "pron": "sênang", "yue": "開心"}
           ],
-          "contrasts": [["k", "g"], ["h", ""], ["n", "ng"]]
+          "contrasts": [["k", "g"], ["h", ""], ["n", "ng"]],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "L1-02",
+      "level": "L1",
+      "title": "數字、年齡、電話",
+      "lessons": [
+        {
+          "id": "L1-02-1",
+          "title": "零到十",
+          "grammar": "berapa 問數目；電話號碼逐個數字讀",
+          "focus": "numbers",
+          "words": [
+            {"text": "nol", "yue": "零"},
+            {"text": "satu", "yue": "一"},
+            {"text": "delapan", "pron": "dêlapan", "yue": "八"},
+            {"text": "sembilan", "pron": "sêmbilan", "yue": "九"},
+            {"text": "sepuluh", "pron": "sêpuluh", "yue": "十"},
+            {"text": "nomor", "yue": "號碼"},
+            {"text": "telepon", "pron": "télépon", "yue": "電話"},
+            {"text": "berapa", "pron": "bêrapa", "yue": "幾多、幾"}
+          ],
+          "contrasts": [["p", "b"], ["t", "d"], ["n", "l"]]
+        },
+        {
+          "id": "L1-02-2",
+          "title": "你幾多歲？",
+          "grammar": "十一到九十九：belas 和 puluh",
+          "focus": "numbers",
+          "words": [
+            {"text": "sebelas", "pron": "sêbêlas", "yue": "十一"},
+            {"text": "belas", "pron": "bêlas", "yue": "十幾（十二至十九）"},
+            {"text": "puluh", "yue": "十（位數）"},
+            {"text": "umur", "yue": "年紀、歲數"},
+            {"text": "tahun", "yue": "年、歲"},
+            {"text": "dia", "yue": "佢"},
+            {"text": "masih", "yue": "仲、仍然"},
+            {"text": "muda", "yue": "後生"}
+          ],
+          "contrasts": [["r", "l"], ["h", ""], ["t", "d"]]
+        },
+        {
+          "id": "L1-02-3",
+          "title": "一個人，一隻貓",
+          "grammar": "數詞 + 量詞：orang / ekor / buah",
+          "focus": "classifiers",
+          "words": [
+            {"text": "buah", "yue": "個、件、架（物件量詞）"},
+            {"text": "ekor", "pron": "ékor", "yue": "隻（動物量詞）"},
+            {"text": "ada", "yue": "有、存在"},
+            {"text": "anjing", "yue": "狗"},
+            {"text": "ikan", "yue": "魚"},
+            {"text": "mobil", "yue": "車、私家車"},
+            {"text": "kursi", "yue": "櫈、椅"},
+            {"text": "ratus", "yue": "百"}
+          ],
+          "forms": [
+            {"text": "seorang", "pron": "sêorang", "yue": "一個（人）"},
+            {"text": "seekor", "pron": "sêékor", "yue": "一隻"},
+            {"text": "sebuah", "pron": "sêbuah", "yue": "一個、一件"},
+            {"text": "seratus", "pron": "sêratus", "yue": "一百"}
+          ],
+          "contrasts": [["k", "g"], ["n", "ng"], ["k", ""]],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "L1-03",
+      "level": "L1",
+      "title": "呢個、嗰個",
+      "lessons": [
+        {
+          "id": "L1-03-1",
+          "title": "呢本書、嗰張枱",
+          "grammar": "ini / itu 放在名詞前後，意思不同",
+          "focus": "ini-itu",
+          "words": [
+            {"text": "meja", "pron": "méja", "yue": "枱"},
+            {"text": "tas", "yue": "袋"},
+            {"text": "baju", "yue": "衫"},
+            {"text": "kamar", "yue": "房"},
+            {"text": "kecil", "pron": "kêcil", "yue": "細"},
+            {"text": "bagus", "yue": "靚、好"},
+            {"text": "panjang", "yue": "長"},
+            {"text": "pendek", "pron": "péndék", "yue": "短"}
+          ],
+          "contrasts": [["c", "j"], ["p", "b"], ["n", "ng"]]
+        },
+        {
+          "id": "L1-03-2",
+          "title": "紅色嗰對鞋",
+          "grammar": "名詞 + 形容詞 + ini / itu",
+          "focus": "adj-after",
+          "words": [
+            {"text": "warna", "yue": "顏色"},
+            {"text": "merah", "pron": "mérah", "yue": "紅色"},
+            {"text": "putih", "yue": "白色"},
+            {"text": "hitam", "yue": "黑色"},
+            {"text": "biru", "yue": "藍色"},
+            {"text": "sepatu", "pron": "sêpatu", "yue": "鞋"},
+            {"text": "sangat", "yue": "好、非常"},
+            {"text": "bersih", "pron": "bêrsih", "yue": "乾淨"}
+          ],
+          "contrasts": [["h", ""], ["r", "l"], ["p", "b"]]
+        },
+        {
+          "id": "L1-03-3",
+          "title": "呢個係邊個㗎？",
+          "grammar": "擁有：名詞 + 人；-nya；punya",
+          "focus": "punya",
+          "words": [
+            {"text": "punya", "yue": "有、擁有"},
+            {"text": "kunci", "yue": "鎖匙"},
+            {"text": "dompet", "pron": "dompét", "yue": "銀包"},
+            {"text": "kamera", "pron": "kaméra", "yue": "相機"},
+            {"text": "foto", "yue": "相"},
+            {"text": "ponsel", "pron": "ponsél", "yue": "手機"},
+            {"text": "rusak", "yue": "壞咗"},
+            {"text": "hilang", "yue": "唔見咗"}
+          ],
+          "forms": [
+            {"text": "-nya", "yue": "佢嘅"}
+          ],
+          "contrasts": [["k", ""], ["ny", "n"], ["k", "g"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L1-04",
+      "level": "L1",
+      "title": "家人與稱呼",
+      "lessons": [
+        {
+          "id": "L1-04-1",
+          "title": "Pak、Bu、Mas、Mbak",
+          "grammar": "稱呼：Pak / Bu / Mas / Mbak + 名字",
+          "focus": "address",
+          "words": [
+            {"text": "Pak", "yue": "先生、阿叔（稱呼）"},
+            {"text": "Bu", "yue": "女士、阿姨（稱呼）"},
+            {"text": "Mas", "yue": "哥（稱呼後生男士）"},
+            {"text": "Mbak", "yue": "姐（稱呼後生女士）"},
+            {"text": "keluarga", "pron": "kêluarga", "yue": "屋企人、家庭"},
+            {"text": "ayah", "yue": "爸爸（書面、禮貌）"},
+            {"text": "kakak", "yue": "哥哥、家姐"},
+            {"text": "adik", "yue": "細佬、細妹"}
+          ],
+          "contrasts": [["k", ""], ["p", "k"], ["p", "b"]]
+        },
+        {
+          "id": "L1-04-2",
+          "title": "你結咗婚未？",
+          "grammar": "Anda / kamu 怎樣選",
+          "focus": "anda-kamu",
+          "words": [
+            {"text": "kamu", "yue": "你（熟人）"},
+            {"text": "suami", "yue": "老公"},
+            {"text": "istri", "yue": "老婆"},
+            {"text": "laki-laki", "yue": "男人、男性"},
+            {"text": "perempuan", "pron": "pêrêmpuan", "yue": "女人、女性"},
+            {"text": "tinggal", "yue": "住"},
+            {"text": "di", "yue": "喺"},
+            {"text": "menikah", "pron": "mênikah", "yue": "結婚"}
+          ],
+          "forms": [
+            {"text": "apakah", "yue": "（正式）係咪…？"}
+          ],
+          "contrasts": [["t", "d"], ["k", "g"], ["h", ""]]
+        },
+        {
+          "id": "L1-04-3",
+          "title": "我哋",
+          "grammar": "kita（包括對方）和 kami（不包括對方）",
+          "focus": "kita-kami",
+          "words": [
+            {"text": "kita", "yue": "我哋（包括你）"},
+            {"text": "kami", "yue": "我哋（唔包括你）"},
+            {"text": "mereka", "pron": "mêréka", "yue": "佢哋"},
+            {"text": "nenek", "pron": "nénék", "yue": "婆婆、嫲嫲"},
+            {"text": "kakek", "pron": "kakék", "yue": "公公、爺爺"},
+            {"text": "kantor", "yue": "辦公室、公司"},
+            {"text": "rapat", "yue": "開會、會議"},
+            {"text": "bersama", "pron": "bêrsama", "yue": "一齊"}
+          ],
+          "contrasts": [["r", "l"], ["p", "b"], ["n", "l"]],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "L1-05",
+      "level": "L1",
+      "title": "食飯叫嘢",
+      "lessons": [
+        {
+          "id": "L1-05-1",
+          "title": "想食乜？",
+          "grammar": "mau + 動詞／名詞",
+          "focus": "mau",
+          "words": [
+            {"text": "makan", "yue": "食"},
+            {"text": "minum", "yue": "飲"},
+            {"text": "mau", "yue": "想、要"},
+            {"text": "nasi", "yue": "飯"},
+            {"text": "ayam", "yue": "雞"},
+            {"text": "goreng", "pron": "goréng", "yue": "炸、炒"},
+            {"text": "suka", "yue": "鍾意"},
+            {"text": "atau", "yue": "或者、定係"}
+          ],
+          "contrasts": [["m", "n"], ["r", "l"], ["n", "l"]]
+        },
+        {
+          "id": "L1-05-2",
+          "title": "唔該，一杯茶",
+          "grammar": "minta + 名詞；用容器做量詞",
+          "focus": "minta",
+          "words": [
+            {"text": "minta", "yue": "（請）畀我"},
+            {"text": "teh", "pron": "téh", "yue": "茶"},
+            {"text": "es", "pron": "és", "yue": "冰"},
+            {"text": "panas", "yue": "熱"},
+            {"text": "gelas", "pron": "gêlas", "yue": "玻璃杯、（一）杯"},
+            {"text": "botol", "yue": "樽"},
+            {"text": "lagi", "yue": "再、多"},
+            {"text": "untuk", "yue": "為咗、畀"}
+          ],
+          "forms": [
+            {"text": "segelas", "pron": "sêgêlas", "yue": "一杯"},
+            {"text": "sebotol", "pron": "sêbotol", "yue": "一樽"}
+          ],
+          "contrasts": [["k", "g"], ["t", "d"], ["h", ""]]
+        },
+        {
+          "id": "L1-05-3",
+          "title": "要辣，唔要糖",
+          "grammar": "pakai（加、用）和 tanpa（不加）",
+          "focus": "pakai-tanpa",
+          "words": [
+            {"text": "pakai", "yue": "用、加、着"},
+            {"text": "tanpa", "yue": "冇、唔加"},
+            {"text": "gula", "yue": "糖"},
+            {"text": "pedas", "pron": "pêdas", "yue": "辣"},
+            {"text": "sambal", "yue": "辣椒醬"},
+            {"text": "manis", "yue": "甜"},
+            {"text": "restoran", "pron": "réstoran", "yue": "餐廳"},
+            {"text": "pesan", "pron": "pêsan", "yue": "叫（嘢食）、訂"}
+          ],
+          "contrasts": [["n", "l"], ["p", "b"], ["n", "ng"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L1-06",
+      "level": "L1",
+      "title": "時間日期",
+      "lessons": [
+        {
+          "id": "L1-06-1",
+          "title": "幾點？",
+          "grammar": "jam + 數字；setengah 是下一個鐘頭減半",
+          "focus": "jam",
+          "words": [
+            {"text": "jam", "yue": "…點、鐘頭"},
+            {"text": "setengah", "pron": "sêtêngah", "yue": "半"},
+            {"text": "lewat", "pron": "léwat", "yue": "過（鐘數）"},
+            {"text": "kurang", "yue": "差、少"},
+            {"text": "menit", "pron": "mênit", "yue": "分鐘"},
+            {"text": "mulai", "yue": "開始"},
+            {"text": "selesai", "pron": "sêlêsai", "yue": "完、搞掂"},
+            {"text": "pukul", "yue": "…點（正式）"}
+          ],
+          "contrasts": [["c", "j"], ["k", "g"], ["n", "ng"]]
+        },
+        {
+          "id": "L1-06-2",
+          "title": "食咗飯未？",
+          "grammar": "sudah / belum：咗／未",
+          "focus": "sudah-belum",
+          "words": [
+            {"text": "belum", "pron": "bêlum", "yue": "未"},
+            {"text": "kemarin", "pron": "kêmarin", "yue": "尋日"},
+            {"text": "besok", "pron": "bésok", "yue": "聽日"},
+            {"text": "hari", "yue": "日"},
+            {"text": "bulan", "yue": "月、月亮"},
+            {"text": "sekarang", "pron": "sêkarang", "yue": "而家"},
+            {"text": "nanti", "yue": "等陣、遲啲"},
+            {"text": "datang", "yue": "嚟、到"}
+          ],
+          "contrasts": [["p", "b"], ["t", "d"], ["k", ""]]
+        },
+        {
+          "id": "L1-06-3",
+          "title": "星期幾，幾月幾號",
+          "grammar": "日期次序：星期、日、月、年",
+          "focus": "date",
+          "words": [
+            {"text": "Senin", "pron": "Sênin", "yue": "星期一"},
+            {"text": "Selasa", "pron": "Sêlasa", "yue": "星期二"},
+            {"text": "Rabu", "yue": "星期三"},
+            {"text": "Kamis", "yue": "星期四"},
+            {"text": "Jumat", "yue": "星期五"},
+            {"text": "Sabtu", "yue": "星期六"},
+            {"text": "Minggu", "yue": "星期日；（細楷 minggu）星期"},
+            {"text": "tanggal", "yue": "日期、…號"}
+          ],
+          "forms": [
+            {"text": "Januari", "yue": "一月"},
+            {"text": "Februari", "pron": "Fébruari", "yue": "二月"},
+            {"text": "Maret", "pron": "Marêt", "yue": "三月"},
+            {"text": "April", "yue": "四月"},
+            {"text": "Mei", "pron": "Méi", "yue": "五月"},
+            {"text": "Juni", "yue": "六月"},
+            {"text": "Juli", "yue": "七月"},
+            {"text": "Agustus", "yue": "八月"},
+            {"text": "September", "pron": "Séptémbêr", "yue": "九月"},
+            {"text": "Oktober", "pron": "Oktobêr", "yue": "十月"},
+            {"text": "November", "pron": "Novémbêr", "yue": "十一月"},
+            {"text": "Desember", "pron": "Désémbêr", "yue": "十二月"}
+          ],
+          "contrasts": [["p", "b"], ["k", "g"], ["n", "l"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L1-07",
+      "level": "L1",
+      "title": "交通問路",
+      "lessons": [
+        {
+          "id": "L1-07-1",
+          "title": "車站喺邊？",
+          "grammar": "di + 地點；di depan / di belakang / di sebelah",
+          "focus": "di",
+          "words": [
+            {"text": "stasiun", "yue": "火車站"},
+            {"text": "bandara", "yue": "機場"},
+            {"text": "hotel", "pron": "hotél", "yue": "酒店"},
+            {"text": "dekat", "pron": "dêkat", "yue": "近"},
+            {"text": "jauh", "yue": "遠"},
+            {"text": "sebelah", "pron": "sêbêlah", "yue": "隔籬、…邊"},
+            {"text": "depan", "pron": "dêpan", "yue": "前面"},
+            {"text": "belakang", "pron": "bêlakang", "yue": "後面"}
+          ],
+          "contrasts": [["t", "d"], ["h", ""], ["k", "g"]]
+        },
+        {
+          "id": "L1-07-2",
+          "title": "去機場",
+          "grammar": "ke（去）和 dari（由）",
+          "focus": "ke-dari",
+          "words": [
+            {"text": "ke", "pron": "kê", "yue": "去、到（方向）"},
+            {"text": "pergi", "pron": "pêrgi", "yue": "去"},
+            {"text": "naik", "yue": "搭、上"},
+            {"text": "turun", "yue": "落（車）、下跌"},
+            {"text": "kereta", "pron": "kêréta", "yue": "火車"},
+            {"text": "bus", "yue": "巴士"},
+            {"text": "taksi", "yue": "的士"},
+            {"text": "tiket", "pron": "tikét", "yue": "飛、車票"}
+          ],
+          "contrasts": [["k", "g"], ["p", "b"], ["t", "d"]]
+        },
+        {
+          "id": "L1-07-3",
+          "title": "直行，轉左",
+          "grammar": "指示方向：動詞原形；tolong 請人幫忙",
+          "focus": "directions",
+          "words": [
+            {"text": "permisi", "pron": "pêrmisi", "yue": "唔該借借、請問"},
+            {"text": "belok", "pron": "bélok", "yue": "轉彎"},
+            {"text": "lurus", "yue": "直"},
+            {"text": "terus", "pron": "têrus", "yue": "一直、繼續"},
+            {"text": "tolong", "yue": "唔該（請人幫手）"},
+            {"text": "bisa", "yue": "可以、識得"},
+            {"text": "lampu", "yue": "燈"},
+            {"text": "pasar", "yue": "街市"}
+          ],
+          "contrasts": [["r", "l"], ["p", "b"], ["n", "l"]],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "L1-08",
+      "level": "L1",
+      "title": "買嘢講價",
+      "lessons": [
+        {
+          "id": "L1-08-1",
+          "title": "幾多錢？",
+          "grammar": "價錢：數字 + ribu / juta + rupiah",
+          "focus": "price",
+          "words": [
+            {"text": "harga", "yue": "價錢"},
+            {"text": "ribu", "yue": "千"},
+            {"text": "rupiah", "yue": "印尼盾"},
+            {"text": "juta", "yue": "百萬"},
+            {"text": "beli", "pron": "bêli", "yue": "買"},
+            {"text": "jual", "yue": "賣"},
+            {"text": "toko", "yue": "舖頭"},
+            {"text": "kaus", "yue": "T 恤"}
+          ],
+          "forms": [
+            {"text": "seribu", "pron": "sêribu", "yue": "一千"},
+            {"text": "sejuta", "pron": "sêjuta", "yue": "一百萬"}
+          ],
+          "contrasts": [["r", "l"], ["c", "j"], ["p", "b"]]
+        },
+        {
+          "id": "L1-08-2",
+          "title": "平啲得唔得？",
+          "grammar": "lebih … daripada（比較）；terlalu（太）",
+          "focus": "lebih-terlalu",
+          "words": [
+            {"text": "mahal", "yue": "貴"},
+            {"text": "murah", "yue": "平"},
+            {"text": "lebih", "pron": "lêbih", "yue": "更、…啲"},
+            {"text": "terlalu", "pron": "têrlalu", "yue": "太"},
+            {"text": "daripada", "yue": "比、過"},
+            {"text": "boleh", "pron": "boléh", "yue": "可以、准"},
+            {"text": "coba", "yue": "試"},
+            {"text": "sekali", "pron": "sêkali", "yue": "好、非常（放後面）"}
+          ],
+          "contrasts": [["r", "l"], ["h", ""], ["n", "l"]]
+        },
+        {
+          "id": "L1-08-3",
+          "title": "街市",
+          "grammar": "單價和升跌：… sekilo；naik / turun",
+          "focus": "market",
+          "words": [
+            {"text": "beras", "pron": "bêras", "yue": "米（未煮）"},
+            {"text": "cabai", "yue": "辣椒"},
+            {"text": "jeruk", "pron": "jêruk", "yue": "橙、柑"},
+            {"text": "kilo", "yue": "公斤"},
+            {"text": "penjual", "pron": "pênjual", "yue": "賣嘢嘅人"},
+            {"text": "pembeli", "pron": "pêmbêli", "yue": "買嘢嘅人、客人"},
+            {"text": "bayar", "yue": "畀錢"},
+            {"text": "semua", "pron": "sêmua", "yue": "全部、所有"}
+          ],
+          "forms": [
+            {"text": "sekilo", "pron": "sêkilo", "yue": "一公斤"}
+          ],
+          "contrasts": [["r", "l"], ["p", "b"], ["c", "j"]],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "L1-09",
+      "level": "L1",
+      "title": "日常作息",
+      "lessons": [
+        {
+          "id": "L1-09-1",
+          "title": "每日做啲乜",
+          "grammar": "ber- 動詞",
+          "focus": "ber-verb",
+          "words": [
+            {"text": "bangun", "yue": "起身"},
+            {"text": "mandi", "yue": "沖涼"},
+            {"text": "tidur", "yue": "瞓覺"},
+            {"text": "bekerja", "pron": "bêkêrja", "yue": "返工、做嘢"},
+            {"text": "belajar", "pron": "bêlajar", "yue": "學、讀書"},
+            {"text": "berbicara", "pron": "bêrbicara", "yue": "講嘢"},
+            {"text": "berangkat", "pron": "bêrangkat", "yue": "出發"},
+            {"text": "pulang", "yue": "返屋企"}
+          ],
+          "contrasts": [["n", "ng"], ["r", "l"], ["p", "b"]]
+        },
+        {
+          "id": "L1-09-2",
+          "title": "做緊乜？",
+          "grammar": "sedang：緊",
+          "focus": "sedang",
+          "words": [
+            {"text": "sedang", "pron": "sêdang", "yue": "緊（進行中）"},
+            {"text": "sibuk", "yue": "忙"},
+            {"text": "hujan", "yue": "落雨"},
+            {"text": "bermain", "pron": "bêrmain", "yue": "玩"},
+            {"text": "beristirahat", "pron": "bêristirahat", "yue": "抖、休息"},
+            {"text": "sekolah", "pron": "sêkolah", "yue": "學校"},
+            {"text": "kampus", "yue": "大學校園"},
+            {"text": "sendiri", "pron": "sêndiri", "yue": "自己、一個人"}
+          ],
+          "contrasts": [["t", "d"], ["n", "ng"], ["p", "k"]]
+        },
+        {
+          "id": "L1-09-3",
+          "title": "聽日會做乜",
+          "grammar": "akan：會；頻率和先後",
+          "focus": "akan",
+          "words": [
+            {"text": "akan", "yue": "會、將會"},
+            {"text": "rencana", "pron": "rêncana", "yue": "計劃"},
+            {"text": "setiap", "pron": "sêtiap", "yue": "每（個）"},
+            {"text": "selalu", "pron": "sêlalu", "yue": "成日、總係"},
+            {"text": "sering", "pron": "sêring", "yue": "經常"},
+            {"text": "biasanya", "yue": "通常"},
+            {"text": "sebelum", "pron": "sêbêlum", "yue": "之前"},
+            {"text": "setelah", "pron": "sêtêlah", "yue": "之後"}
+          ],
+          "contrasts": [["p", "t"], ["h", ""], ["r", "l"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L1-10",
+      "level": "L1",
+      "title": "否定總整理",
+      "lessons": [
+        {
+          "id": "L1-10-1",
+          "title": "唔知、唔係",
+          "grammar": "tidak（唔）和 bukan（唔係）",
+          "focus": "tidak-bukan",
+          "words": [
+            {"text": "tahu", "pron": "tau", "yue": "知道"},
+            {"text": "mengerti", "pron": "mêngêrti", "yue": "明白"},
+            {"text": "benar", "pron": "bênar", "yue": "啱、真"},
+            {"text": "salah", "yue": "錯"},
+            {"text": "setuju", "pron": "sêtuju", "yue": "同意"},
+            {"text": "percaya", "pron": "pêrcaya", "yue": "信"},
+            {"text": "berita", "pron": "bêrita", "yue": "新聞"},
+            {"text": "tetapi", "pron": "têtapi", "yue": "但係"}
+          ],
+          "contrasts": [["t", "d"], ["r", "l"], ["p", "b"]]
+        },
+        {
+          "id": "L1-10-2",
+          "title": "去過未？",
+          "grammar": "belum pernah（未試過）和 tidak pernah（從來不）",
+          "focus": "belum-pernah",
+          "words": [
+            {"text": "pernah", "pron": "pêrnah", "yue": "試過、…過"},
+            {"text": "siap", "yue": "準備好"},
+            {"text": "kota", "yue": "城市"},
+            {"text": "desa", "pron": "désa", "yue": "鄉村"},
+            {"text": "luar negeri", "pron": "luar nêgêri", "yue": "外國、海外"},
+            {"text": "gunung", "yue": "山"},
+            {"text": "pantai", "yue": "海灘"},
+            {"text": "laut", "yue": "海"}
+          ],
+          "contrasts": [["h", ""], ["t", "d"], ["k", ""]]
+        },
+        {
+          "id": "L1-10-3",
+          "title": "咪入去",
+          "grammar": "jangan：咪",
+          "focus": "jangan",
+          "words": [
+            {"text": "jangan", "yue": "咪、唔好"},
+            {"text": "masuk", "yue": "入"},
+            {"text": "keluar", "pron": "kêluar", "yue": "出"},
+            {"text": "lupa", "yue": "唔記得"},
+            {"text": "takut", "yue": "驚"},
+            {"text": "merokok", "pron": "mêrokok", "yue": "食煙"},
+            {"text": "pintu", "yue": "門"},
+            {"text": "buka", "yue": "開"}
+          ],
+          "contrasts": [["n", "ng"], ["r", "l"], ["k", ""]],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "L1-11",
+      "level": "L1",
+      "title": "工作與採訪",
+      "lessons": [
+        {
+          "id": "L1-11-1",
+          "title": "點解、幾時、點樣",
+          "grammar": "5W1H 疑問詞",
+          "focus": "5w1h",
+          "words": [
+            {"text": "kapan", "yue": "幾時"},
+            {"text": "mengapa", "pron": "mêngapa", "yue": "點解"},
+            {"text": "bagaimana", "yue": "點樣、如何"},
+            {"text": "karena", "pron": "karêna", "yue": "因為"},
+            {"text": "wawancara", "yue": "採訪、訪問"},
+            {"text": "narasumber", "pron": "narasumbêr", "yue": "受訪者、消息來源"},
+            {"text": "pekerjaan", "pron": "pêkêrjaan", "yue": "工作、職業"},
+            {"text": "pertanyaan", "pron": "pêrtanyaan", "yue": "問題"}
+          ],
+          "contrasts": [["n", "ng"], ["r", "l"], ["p", "b"]]
+        },
+        {
+          "id": "L1-11-2",
+          "title": "寫、讀、睇、聽",
+          "grammar": "認識 me-：主動動詞",
+          "focus": "me-verb",
+          "words": [
+            {"text": "menulis", "pron": "mênulis", "yue": "寫"},
+            {"text": "membaca", "pron": "mêmbaca", "yue": "讀、睇（書）"},
+            {"text": "melihat", "pron": "mêlihat", "yue": "睇、見到"},
+            {"text": "mendengar", "pron": "mêndêngar", "yue": "聽"},
+            {"text": "menjawab", "pron": "mênjawab", "yue": "答"},
+            {"text": "membuat", "pron": "mêmbuat", "yue": "整、做"},
+            {"text": "membantu", "pron": "mêmbantu", "yue": "幫"},
+            {"text": "artikel", "pron": "artikêl", "yue": "文章"}
+          ],
+          "forms": [
+            {"text": "tulis", "yue": "寫（詞根）"},
+            {"text": "baca", "yue": "讀（詞根）"},
+            {"text": "lihat", "yue": "睇（詞根）"},
+            {"text": "dengar", "pron": "dêngar", "yue": "聽（詞根）"},
+            {"text": "jawab", "yue": "答（詞根）"},
+            {"text": "buat", "yue": "整、做（詞根）"},
+            {"text": "bantu", "yue": "幫（詞根）"}
+          ],
+          "contrasts": [["t", "d"], ["r", "l"], ["p", "b"]]
+        },
+        {
+          "id": "L1-11-3",
+          "title": "請問你點睇？",
+          "grammar": "採訪句式：Menurut Anda … / Bagaimana pendapat Anda tentang …?",
+          "focus": "interview",
+          "words": [
+            {"text": "tentang", "pron": "têntang", "yue": "關於"},
+            {"text": "pendapat", "pron": "pêndapat", "yue": "意見、睇法"},
+            {"text": "menurut", "pron": "mênurut", "yue": "根據、照…睇"},
+            {"text": "masalah", "yue": "問題（麻煩）"},
+            {"text": "penting", "pron": "pênting", "yue": "重要"},
+            {"text": "masyarakat", "yue": "民眾、社會"},
+            {"text": "pemerintah", "pron": "pêmêrintah", "yue": "政府"},
+            {"text": "merekam", "pron": "mêrêkam", "yue": "錄音、錄影"}
+          ],
+          "contrasts": [["n", "ng"], ["h", ""], ["p", "t"]],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "L1-12",
+      "level": "L1",
+      "title": "微新聞與總複習",
+      "lessons": [
+        {
+          "id": "L1-12-1",
+          "title": "住喺度嘅人",
+          "grammar": "yang：連接名詞和描述",
+          "focus": "yang",
+          "words": [
+            {"text": "yang", "yue": "嘅（連接描述）"},
+            {"text": "warga", "yue": "居民、市民"},
+            {"text": "banjir", "yue": "水浸"},
+            {"text": "korban", "yue": "傷亡者、受害人"},
+            {"text": "informasi", "yue": "資訊"},
+            {"text": "situasi", "yue": "情況"},
+            {"text": "polisi", "yue": "警察"},
+            {"text": "terjadi", "pron": "têrjadi", "yue": "發生"}
+          ],
+          "contrasts": [["n", "ng"], ["c", "j"], ["r", "l"]]
+        },
+        {
+          "id": "L1-12-2",
+          "title": "橋開咗",
+          "grammar": "認識 di- 被動",
+          "focus": "di-passive",
+          "words": [
+            {"text": "dibuka", "yue": "（被）打開、開幕"},
+            {"text": "ditutup", "yue": "（被）關閉、封閉"},
+            {"text": "dibangun", "yue": "（被）興建"},
+            {"text": "dibantu", "yue": "得到幫助"},
+            {"text": "oleh", "pron": "oléh", "yue": "由、被"},
+            {"text": "jembatan", "pron": "jêmbatan", "yue": "橋"},
+            {"text": "menteri", "pron": "mêntêri", "yue": "部長"},
+            {"text": "gedung", "pron": "gêdung", "yue": "大廈"}
+          ],
+          "forms": [
+            {"text": "ditulis", "yue": "（被）寫"},
+            {"text": "dibuat", "yue": "（被）做、製造"},
+            {"text": "tutup", "yue": "閂、關（詞根）"}
+          ],
+          "contrasts": [["t", "d"], ["p", "t"], ["n", "ng"]]
+        },
+        {
+          "id": "L1-12-3",
+          "title": "讀一段新聞",
+          "grammar": "… mengatakan bahwa …：某人說",
+          "focus": "news",
+          "words": [
+            {"text": "aktual", "yue": "最新嘅、當下嘅"},
+            {"text": "konferensi pers", "pron": "konférénsi pérs", "yue": "記者會"},
+            {"text": "mengatakan", "pron": "mêngatakan", "yue": "講、表示"},
+            {"text": "bahwa", "yue": "（話）…"},
+            {"text": "sumber", "pron": "sumbêr", "yue": "來源"},
+            {"text": "fakta", "yue": "事實"},
+            {"text": "lokasi", "yue": "地點"},
+            {"text": "kejadian", "pron": "kêjadian", "yue": "事件"}
+          ],
+          "contrasts": [["k", "g"], ["h", ""], ["p", "b"]],
+          "task": "read"
         }
       ]
     }

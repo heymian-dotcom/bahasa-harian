@@ -1,0 +1,174 @@
+{
+  "id": "L0-01-3",
+  "unit": "L0-01",
+  "title": "r、l、n 要分清",
+  "words": [
+    {
+      "id": "nama",
+      "text": "nama",
+      "pos": "名詞",
+      "yue": "名",
+      "en": "name",
+      "enBridge": "和 name 相似，意思也一樣，容易記。",
+      "example": { "id": "Ini nama guru.", "yue": "呢個係老師個名。" }
+    },
+    {
+      "id": "lama",
+      "text": "lama",
+      "pos": "形容詞",
+      "yue": "（時間）耐；舊、以前嘅",
+      "en": "long (in time); old, former",
+      "trap": "lama 是「時間久、以前的」；tua 是「年紀大、年代久遠」。",
+      "example": { "id": "Itu rumah lama.", "yue": "嗰間係舊屋。" }
+    },
+    {
+      "id": "rumah",
+      "text": "rumah",
+      "pos": "名詞",
+      "yue": "屋、屋企",
+      "en": "house, home",
+      "trap": "字尾的 h 要呼一口氣出來，不能漏。",
+      "example": { "id": "Ini rumah besar.", "yue": "呢間係大屋。" }
+    },
+    {
+      "id": "lima",
+      "text": "lima",
+      "pos": "數詞",
+      "yue": "五",
+      "en": "five",
+      "example": { "id": "Lima buku besar.", "yue": "五本大書。" }
+    },
+    {
+      "id": "air",
+      "text": "air",
+      "pos": "名詞",
+      "yue": "水",
+      "en": "water",
+      "trap": "讀 a-ir 兩個音節，和英文 air 沒有關係。",
+      "example": { "id": "Ini air, itu kopi.", "yue": "呢杯係水，嗰杯係咖啡。" }
+    },
+    {
+      "id": "kiri",
+      "text": "kiri",
+      "pos": "名詞",
+      "yue": "左、左邊",
+      "en": "left",
+      "example": { "id": "Kiri, Bapak.", "yue": "左邊呀，師傅。" }
+    },
+    {
+      "id": "kanan",
+      "text": "kanan",
+      "pos": "名詞",
+      "yue": "右、右邊",
+      "en": "right",
+      "trap": "兩個都是 n；讀成 l 就聽不明。",
+      "example": { "id": "Kanan, Bapak.", "yue": "右邊呀，師傅。" }
+    },
+    {
+      "id": "baru",
+      "text": "baru",
+      "pos": "形容詞",
+      "yue": "新",
+      "en": "new",
+      "example": { "id": "Itu buku baru.", "yue": "嗰本係新書。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["n", "l"]],
+  "grammar": {
+    "point": "r 要彈舌，n 走鼻，l 走兩邊",
+    "explain": "r：舌尖在上齒後面快速彈一下，或者連續顫動。粵語沒有這個音，美式英文 water 中間的 t 很接近。不要用 l 代替：marah 是「生氣」，malah 是「反而」。字尾的 r 也要讀，例如 besar、air。\n\nl：舌尖頂住上齒後面，氣由舌頭兩邊出，和「啦」的聲母一樣。\n\nn：舌的位置和 l 差不多，但氣由鼻出。粵語有人把「你」讀成「里」，在印尼語會變成另一個詞：nama 是「名」，lama 是「久」。\n\n檢查方法：捏住鼻讀。讀得到的是 l，讀不到的是 n。",
+    "focus": "r-l",
+    "examples": [
+      { "id": "Nama lama, nama baru.", "yue": "舊名，新名。", "gloss": "名字／舊／名字／新" },
+      { "id": "Ini rumah guru.", "yue": "呢間係老師屋企。", "gloss": "這／房子／老師" },
+      { "id": "Lima rumah besar.", "yue": "五間大屋。", "gloss": "五／房子／大" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Pagi, Bapak Budi. Ini rumah baru?", "yue": "早晨，Budi 先生。呢間係新屋？" },
+    { "speaker": "Budi", "id": "Ini rumah lama. Itu rumah baru.", "yue": "呢間係舊屋，嗰間先係新屋。" },
+    { "speaker": "Rina", "id": "Itu? Kiri?", "yue": "嗰間？左邊？" },
+    { "speaker": "Budi", "id": "Kanan.", "yue": "右邊。" },
+    { "speaker": "Rina", "id": "Besar!", "yue": "好大間呀！" }
+  ],
+  "exercises": [
+    {
+      "id": "L0-01-3-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
+      "answer": "lama"
+    },
+    {
+      "id": "L0-01-3-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rusa", "yue": "鹿" }, { "text": "lusa", "yue": "後日" }],
+      "answer": "rusa"
+    },
+    {
+      "id": "L0-01-3-x3",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "marah"
+    },
+    {
+      "id": "L0-01-3-x4",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "tali", "yue": "繩" }],
+      "answer": "tali"
+    },
+    {
+      "id": "L0-01-3-x5",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "guna", "yue": "用處" }, { "text": "gula", "yue": "糖" }],
+      "answer": "guna"
+    },
+    {
+      "id": "L0-01-3-x6",
+      "type": "fill",
+      "focus": "n-l",
+      "sentence": "___ima buku.",
+      "yue": "五本書。",
+      "listen": "Lima buku.",
+      "options": ["L", "N", "R"],
+      "answer": "L"
+    },
+    { "id": "L0-01-3-x7", "type": "dictation", "focus": "r-l", "text": "Lima rumah baru.", "yue": "五間新屋。" },
+    { "id": "L0-01-3-x8", "type": "dictation", "focus": "n-l", "text": "Ini nama lama.", "yue": "呢個係舊名。" },
+    {
+      "id": "L0-01-3-x9",
+      "type": "order",
+      "focus": "r-l",
+      "yue": "呢啲係五間大屋。",
+      "tokens": ["ini", "lima", "rumah", "besar"],
+      "answer": "Ini lima rumah besar."
+    },
+    {
+      "id": "L0-01-3-x10",
+      "type": "translate",
+      "focus": "r-l",
+      "yue": "嗰杯係水。",
+      "answer": "Itu air.",
+      "accept": ["Itu adalah air"]
+    },
+    {
+      "id": "L0-01-3-x11",
+      "type": "translate",
+      "focus": "r-l",
+      "yue": "呢間係新屋。",
+      "answer": "Ini rumah baru.",
+      "accept": ["Ini adalah rumah baru", "Ini sebuah rumah baru"]
+    },
+    {
+      "id": "L0-01-3-x12",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Kiri rumah lama, kanan rumah baru.",
+      "yue": "左邊係舊屋，右邊係新屋。"
+    }
+  ]
+}

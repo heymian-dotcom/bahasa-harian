@@ -66,7 +66,7 @@ export function validateCourse(raw: RawContent): Issue[] {
   const pairBank = pairKeys(pairs)
   const planned = new Set<string>()
   for (const unit of syllabus.units) {
-    unit.lessons.forEach((plan, i) => {
+    unit.lessons.forEach((plan) => {
       planned.add(plan.id)
       // 未寫好的課也按分配表計入，後面的課才可以先寫。
       addLessonEntries(lexicon, plan)
@@ -76,8 +76,7 @@ export function validateCourse(raw: RawContent): Issue[] {
       if (lesson.unit !== unit.id) {
         issues.push({ file, path: 'unit', message: `應該是「${unit.id}」` })
       }
-      const needsTask = unit.level !== 'L0' && i === unit.lessons.length - 1
-      issues.push(...at(file, lessonProblems(lesson, { lexicon, focus, pairBank, plan, needsTask })))
+      issues.push(...at(file, lessonProblems(lesson, { lexicon, focus, pairBank, plan })))
     })
   }
   for (const { file, lesson } of byId.values()) {
@@ -90,6 +89,12 @@ export function validateCourse(raw: RawContent): Issue[] {
 function syllabusIssues(syllabus: Syllabus): Issue[] {
   const seen = new Map<string, string>()
   const out: Issue[] = []
+  for (const unit of syllabus.units.filter((u) => u.level !== 'L0')) {
+    const last = unit.lessons.at(-1)
+    if (last && !last.task) {
+      out.push({ file: 'syllabus.json', path: last.id, message: '每單元最後一課要有記者任務' })
+    }
+  }
   for (const lesson of syllabus.units.flatMap((u) => u.lessons)) {
     for (const entry of [...lesson.words, ...(lesson.forms ?? [])]) {
       const key = entry.text.toLowerCase()

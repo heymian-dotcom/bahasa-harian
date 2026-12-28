@@ -26,7 +26,8 @@ export function taughtTexts(x: Exercise): { path: string; text: string }[] {
       return [{ path: 'answer', text: x.answer }]
     case 'fill': {
       const filled = stripMarks(x.sentence.replace(BLANK, x.answer))
-      const options = (x.options ?? []).filter((o) => o.length > 1)
+      // 空格在詞的中間（P/B、ny/n）時，選項是字母，不是詞。
+      const options = /\p{L}___|___\p{L}/u.test(x.sentence) ? [] : (x.options ?? [])
       return [
         { path: 'sentence', text: filled },
         ...options.map((text) => ({ path: 'options', text })),
