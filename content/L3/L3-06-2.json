@@ -1,0 +1,233 @@
+{
+  "id": "L3-06-2",
+  "unit": "L3-06",
+  "title": "法庭",
+  "words": [
+    {
+      "id": "hakim",
+      "text": "hakim",
+      "pos": "名詞",
+      "yue": "法官",
+      "en": "judge",
+      "example": { "id": "Hakim itu sudah bekerja selama sepuluh tahun.", "yue": "嗰位法官已經做咗十年。" }
+    },
+    {
+      "id": "jaksa",
+      "text": "jaksa",
+      "pos": "名詞",
+      "yue": "檢察官",
+      "en": "prosecutor",
+      "example": { "id": "Jaksa meminta saksi datang ke pengadilan.", "yue": "檢察官要求證人嚟法院。" }
+    },
+    {
+      "id": "terdakwa",
+      "text": "terdakwa",
+      "pron": "têrdakwa",
+      "pos": "名詞",
+      "yue": "被告",
+      "en": "defendant",
+      "root": "dakwa",
+      "trap": "tersangka 是疑犯（未被起訴），terdakwa 是已被起訴的被告；兩者不可混用。",
+      "example": { "id": "Terdakwa menjawab semua pertanyaan hakim.", "yue": "被告答晒法官嘅所有問題。" }
+    },
+    {
+      "id": "sidang",
+      "text": "sidang",
+      "pos": "名詞",
+      "yue": "聆訊",
+      "en": "court hearing, session",
+      "example": { "id": "Sidang itu berlangsung selama tiga jam.", "yue": "嗰次聆訊進行咗三個鐘。" }
+    },
+    {
+      "id": "hukuman",
+      "text": "hukuman",
+      "pos": "名詞",
+      "yue": "刑罰",
+      "en": "punishment, sentence",
+      "root": "hukum",
+      "example": { "id": "Hukuman untuk pelaku itu diumumkan kemarin.", "yue": "嗰個犯案者嘅刑罰尋日公布咗。" }
+    },
+    {
+      "id": "penjara",
+      "text": "penjara",
+      "pron": "pênjara",
+      "pos": "名詞",
+      "yue": "監獄",
+      "en": "prison",
+      "example": { "id": "Pelaku itu masih ada di penjara.", "yue": "嗰個犯案者仲喺監獄。" }
+    },
+    {
+      "id": "denda",
+      "text": "denda",
+      "pron": "dênda",
+      "pos": "名詞",
+      "yue": "罰款",
+      "en": "fine",
+      "example": { "id": "Dia harus membayar denda karena membuang sampah di sungai.", "yue": "佢因為掉垃圾落河，要交罰款。" }
+    },
+    {
+      "id": "putusan",
+      "text": "putusan",
+      "pos": "名詞",
+      "yue": "判決",
+      "en": "ruling, verdict",
+      "root": "putus",
+      "trap": "putusan 是法院的判決；keputusan 泛指各種決定。",
+      "example": { "id": "Warga menunggu putusan pengadilan.", "yue": "居民等緊法院判決。" }
+    }
+  ],
+  "forms": [
+    { "text": "jatuhi", "yue": "判處（詞根＋-i）" },
+    { "text": "dakwa", "yue": "起訴（詞根）" },
+    { "text": "tuntut", "yue": "要求；檢方求刑（詞根）" },
+    { "text": "terpidana", "pron": "têrpidana", "yue": "已定罪嘅人" }
+  ],
+  "contrasts": [["k", "g"], ["d", "t"], ["m", "n"]],
+  "grammar": {
+    "point": "法庭被動句：dijatuhi、didakwa",
+    "focus": "court-passive",
+    "explain": "dijatuhi hukuman 即是「被判刑」。詞根 jatuh（跌下）加 -i 成為 jatuhi；主語是被判刑的人：Terdakwa dijatuhi hukuman.\n\ndidakwa 是 di- 加 dakwa，表示「被控」，不是 -i 被動。dituntut 則是檢察官在庭上要求判某個刑期，仍未是判決。\n\n身份次序：tersangka（疑犯）→ terdakwa（被告，已被起訴）→ terpidana（已定罪的人）。新聞用錯身份可能有法律後果。",
+    "examples": [
+      { "id": "Pelaku itu dijatuhi hukuman dua tahun penjara.", "yue": "嗰個犯案者被判監兩年。", "gloss": "犯案者／那／被判／刑罰／兩／年／監獄" },
+      { "id": "Dia didakwa mencuri sepeda motor.", "yue": "佢被控偷電單車。", "gloss": "他／被控／偷／電單車" },
+      { "id": "Jaksa menuntut hukuman dua tahun penjara.", "yue": "檢察官要求判監兩年。", "gloss": "檢察官／要求／刑罰／兩／年／監獄" },
+      { "id": "Dia dijatuhi hukuman denda satu juta rupiah.", "yue": "佢被判罰款一百萬盾。", "gloss": "他／被判／刑罰／罰款／一／百萬／盾" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Andi, jam berapa sidang kasus pencurian itu mulai?", "yue": "Andi，嗰宗盜竊案幾點開庭？" },
+    { "speaker": "Andi", "id": "Pukul sepuluh. Terdakwanya sudah ada di pengadilan.", "yue": "十點。被告已經到咗法院。" },
+    { "speaker": "Maya", "id": "Jadi, dia bukan tersangka lagi?", "yue": "即係佢唔再係疑犯喇？" },
+    { "speaker": "Andi", "id": "Benar. Dia sudah didakwa, jadi sekarang dia terdakwa.", "yue": "係呀。佢已經被起訴，所以而家係被告。" },
+    { "speaker": "Maya", "id": "Kapan hakim akan memberikan putusan?", "yue": "法官幾時判決？" },
+    { "speaker": "Andi", "id": "Menurut jaksa, bulan depan.", "yue": "檢察官話下個月。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-06-2-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tahan", "yue": "頂住、扣留" }, { "text": "dahan", "yue": "樹枝" }],
+      "answer": "tahan"
+    },
+    {
+      "id": "L3-06-2-x2",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Dalam sidang itu, hakim meminta keterangan dari tiga saksi.",
+      "yue": "喺嗰次聆訊，法官向三個證人攞證供。"
+    },
+    {
+      "id": "L3-06-2-x3",
+      "type": "fill",
+      "focus": "court-passive",
+      "sentence": "Penjual itu ___ hukuman tiga tahun penjara.",
+      "yue": "嗰個商販被判監三年。",
+      "options": ["dijatuhi", "didakwa", "membayar"],
+      "answer": "dijatuhi"
+    },
+    {
+      "id": "L3-06-2-x4",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Karyawan itu ___ mencuri uang kantor.",
+      "yue": "嗰個員工被控偷公司錢。（用 di- 形式，詞根 dakwa）",
+      "answer": "didakwa"
+    },
+    {
+      "id": "L3-06-2-x5",
+      "type": "order",
+      "focus": "news",
+      "yue": "居民等緊法官嘅判決。",
+      "tokens": ["warga", "sedang", "menunggu", "putusan", "hakim"],
+      "answer": "Warga sedang menunggu putusan hakim."
+    },
+    {
+      "id": "L3-06-2-x6",
+      "type": "translate",
+      "focus": "court-passive",
+      "yue": "嗰個被告被法官判罰款。（用 dijatuhi hukuman，以被告做主語）",
+      "answer": "Terdakwa itu dijatuhi hukuman denda oleh hakim.",
+      "accept": ["Terdakwa tersebut dijatuhi hukuman denda oleh hakim.", "Oleh hakim, terdakwa itu dijatuhi hukuman denda."]
+    },
+    {
+      "id": "L3-06-2-x7",
+      "type": "translate",
+      "focus": "akan",
+      "yue": "嗰次聆訊下個星期舉行。（用 akan berlangsung）",
+      "answer": "Sidang itu akan berlangsung minggu depan.",
+      "accept": [
+        "Sidang tersebut akan berlangsung minggu depan.",
+        "Minggu depan sidang itu akan berlangsung.",
+        "Minggu depan, sidang tersebut akan berlangsung."
+      ]
+    },
+    {
+      "id": "L3-06-2-x8",
+      "type": "speak",
+      "focus": "t-d",
+      "text": "Terdakwa itu tidak datang ke sidang kemarin.",
+      "yue": "嗰個被告尋日冇出庭。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則貪污案判刑報道（內容虛構）。分清楚法官判了甚麼、檢察官原本要求甚麼。",
+    "lines": [
+      {
+        "id": "Seorang pejabat di Makassar dijatuhi hukuman empat tahun penjara dalam kasus korupsi, Rabu siang.",
+        "yue": "星期三中午，望加錫一名官員喺一宗貪污案中被判監四年。"
+      },
+      { "id": "Selain itu, dia juga harus membayar denda dua ratus juta rupiah.", "yue": "此外，佢仲要交兩億盾罰款。" },
+      { "id": "Dia didakwa memakai dana pembangunan jalan untuk membeli rumah dan mobil.", "yue": "佢被控用起路嘅款項買屋同買車。" },
+      { "id": "Hakim menyatakan bahwa bukti dan keterangan saksi sudah cukup.", "yue": "法官表示，證據同證人口供已經足夠。" },
+      {
+        "id": "“Terdakwa telah menyebabkan kerugian bagi negara dan masyarakat,” kata hakim dalam putusannya.",
+        "yue": "「被告令國家同社會蒙受損失。」法官喺判詞中話。"
+      },
+      { "id": "Sebelumnya, jaksa menuntut hukuman enam tahun penjara untuk terdakwa.", "yue": "之前，檢察官要求判被告監禁六年。" },
+      { "id": "Pihak terdakwa belum menyatakan apakah akan menerima putusan itu.", "yue": "被告方面仲未表明會唔會接受判決。" }
+    ],
+    "exercises": [
+      {
+        "id": "L3-06-2-j1",
+        "type": "fill",
+        "focus": "court-passive",
+        "sentence": "Pejabat itu dijatuhi hukuman ___ tahun penjara.",
+        "yue": "嗰個官員實際判監幾多年？照新聞填。",
+        "options": ["empat", "enam", "dua"],
+        "answer": "empat"
+      },
+      {
+        "id": "L3-06-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ menuntut hukuman enam tahun penjara.",
+        "yue": "邊個要求判六年？照新聞填。",
+        "options": ["Jaksa", "Hakim", "Terdakwa"],
+        "answer": "Jaksa"
+      },
+      {
+        "id": "L3-06-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Dana yang dipakai adalah dana pembangunan ___.",
+        "yue": "佢被控挪用起乜嘢嘅款項？照新聞填。",
+        "options": ["jalan", "rumah", "sekolah"],
+        "answer": "jalan"
+      },
+      {
+        "id": "L3-06-2-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞）被告方面仲未表明會唔會接受判決。",
+        "answer": "Pihak terdakwa belum menyatakan apakah akan menerima putusan itu.",
+        "accept": [
+          "Pihak terdakwa belum menyatakan apakah mereka akan menerima putusan itu.",
+          "Pihak terdakwa belum menyatakan apakah akan menerima putusan tersebut.",
+          "Pihak terdakwa masih belum menyatakan apakah akan menerima putusan itu."
+        ]
+      }
+    ]
+  }
+}

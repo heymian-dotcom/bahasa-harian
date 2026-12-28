@@ -1,0 +1,405 @@
+{
+  "id": "L3-02-3",
+  "unit": "L3-02",
+  "title": "原因同後果",
+  "words": [
+    {
+      "id": "sebab",
+      "text": "sebab",
+      "pron": "sêbab",
+      "pos": "連詞",
+      "yue": "因為；原因",
+      "en": "because; cause",
+      "example": {
+        "id": "Dia tidak datang sebab sakit.",
+        "yue": "佢因為病咗所以冇嚟。"
+      },
+      "trap": "sebab 當連詞和 karena 相同；當名詞指「原因」。"
+    },
+    {
+      "id": "oleh-sebab-itu",
+      "text": "oleh sebab itu",
+      "pron": "oléh sêbab itu",
+      "pos": "連詞",
+      "yue": "因此",
+      "en": "therefore",
+      "example": {
+        "id": "Jalan itu rusak. Oleh sebab itu, bus tidak bisa lewat.",
+        "yue": "嗰條路爛咗，因此巴士過唔到。"
+      },
+      "trap": "放在新句子開頭，後面加逗號。"
+    },
+    {
+      "id": "dengan-demikian",
+      "text": "dengan demikian",
+      "pron": "dêngan dêmikian",
+      "pos": "連詞",
+      "yue": "噉樣一來",
+      "en": "thus, consequently",
+      "example": {
+        "id": "Formulir sudah diisi. Dengan demikian, kami bisa mengirimnya.",
+        "yue": "表格填好咗，噉我哋就可以寄出。"
+      }
+    },
+    {
+      "id": "sebaliknya",
+      "text": "sebaliknya",
+      "pron": "sêbaliknya",
+      "pos": "副詞",
+      "yue": "相反",
+      "en": "on the contrary, conversely",
+      "root": "balik",
+      "example": {
+        "id": "Harga beras naik. Sebaliknya, harga cabai turun.",
+        "yue": "米價升咗；相反，辣椒價錢跌咗。"
+      }
+    },
+    {
+      "id": "dampak",
+      "text": "dampak",
+      "pos": "名詞",
+      "yue": "影響、衝擊",
+      "en": "impact",
+      "example": {
+        "id": "Dampak polusi udara terhadap kesehatan sangat besar.",
+        "yue": "空氣污染對健康嘅影響非常大。"
+      }
+    },
+    {
+      "id": "faktor",
+      "text": "faktor",
+      "pos": "名詞",
+      "yue": "因素",
+      "en": "factor",
+      "example": {
+        "id": "Biaya adalah faktor penting dalam keputusan itu.",
+        "yue": "費用係嗰個決定入面嘅重要因素。"
+      }
+    },
+    {
+      "id": "menyebabkan",
+      "text": "menyebabkan",
+      "pron": "mênyêbabkan",
+      "pos": "動詞",
+      "yue": "導致",
+      "en": "to cause",
+      "root": "sebab",
+      "example": {
+        "id": "Kecelakaan itu menyebabkan jalan tol macet.",
+        "yue": "嗰宗意外搞到高速公路塞車。"
+      },
+      "trap": "詞根 sebab：s 在 meny- 後消失。"
+    },
+    {
+      "id": "mencegah",
+      "text": "mencegah",
+      "pron": "mêncêgah",
+      "pos": "動詞",
+      "yue": "防止",
+      "en": "to prevent",
+      "root": "cegah",
+      "example": {
+        "id": "Obat ini bisa mencegah demam.",
+        "yue": "呢隻藥可以預防發燒。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "c",
+      "j"
+    ],
+    [
+      "k",
+      ""
+    ],
+    [
+      "t",
+      "k"
+    ]
+  ],
+  "grammar": {
+    "point": "原因和後果：sebab、oleh sebab itu、dengan demikian",
+    "focus": "cause-effect",
+    "explain": "sebab 表示「因為」，用法和 karena 相同，放在原因前面：batal sebab hujan。它也可以當名詞，指「原因」。\n\noleh sebab itu 表示「因此」，引出後果，通常放在新一句開頭，後面加逗號。dengan demikian 表示「這樣一來、由此」，多用來引出前面情況帶來的結果或結論。sebaliknya 表示「相反」（conversely），引出對比。\n\nmenyebabkan 是動詞「導致」，後面接結果：menyebabkan banjir。詞根是 sebab。反過來說「由……引起」時，新聞常用被動的 disebabkan oleh：Banjir itu disebabkan oleh hujan.\n\nmencegah（防止）後面接想避免的事：mencegah kecelakaan。",
+    "examples": [
+      {
+        "id": "Rapat itu batal sebab menteri sakit.",
+        "yue": "因為部長病咗，嗰個會取消咗。",
+        "gloss": "會議／那／取消／因為／部長／生病"
+      },
+      {
+        "id": "Hujan turun sejak pagi. Oleh sebab itu, acara itu batal.",
+        "yue": "由朝早開始落雨，因此嗰個活動取消咗。",
+        "gloss": "雨／下／自從／早上／因此／活動／那／取消"
+      },
+      {
+        "id": "Jembatan itu sudah diperbaiki. Dengan demikian, perjalanan warga lebih mudah.",
+        "yue": "嗰條橋整好咗，噉啲居民出入就方便啲。",
+        "gloss": "橋／那／已經／被修理／這樣一來／路程／居民／更／容易"
+      },
+      {
+        "id": "Gempa itu menyebabkan sejumlah rumah rusak.",
+        "yue": "嗰場地震令到有啲屋損毀。",
+        "gloss": "地震／那／導致／若干／房屋／損壞"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Agus",
+      "id": "Putri, mengapa laporan tentang kecelakaan di jalan tol itu belum selesai?",
+      "yue": "Putri，高速公路嗰宗車禍嘅報道點解仲未寫完？"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Sebab polisi belum memberikan data. Oleh sebab itu, saya masih menunggu.",
+      "yue": "因為警方仲未畀資料，所以我仲等緊。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Apakah hujan menjadi faktor dalam kecelakaan itu?",
+      "yue": "落雨係咪嗰宗車禍嘅其中一個因素？"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Tidak. Sebaliknya, menurut saksi, cuaca sangat bagus.",
+      "yue": "唔係。相反，目擊者話當時天氣好好。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Baik. Tolong kirim laporannya sebelum pukul lima. Dengan demikian, kita bisa mengecek fakta lagi.",
+      "yue": "好。五點前傳份稿嚟，噉我哋就可以再核實一次。"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Siap. Saya akan menghubungi polisi sekarang.",
+      "yue": "收到。我而家就聯絡警方。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-02-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kota",
+          "yue": "城市"
+        },
+        {
+          "text": "kotak",
+          "yue": "盒"
+        }
+      ],
+      "answer": "kotak"
+    },
+    {
+      "id": "L3-02-3-x2",
+      "type": "dictation",
+      "focus": "c-j",
+      "text": "Cuaca juga menjadi faktor penting dalam perjalanan itu.",
+      "yue": "天氣亦係嗰次行程嘅一個重要因素。"
+    },
+    {
+      "id": "L3-02-3-x3",
+      "type": "dictation",
+      "focus": "final-ptk",
+      "text": "Petugas sedang mengecek dampak banjir itu.",
+      "yue": "工作人員檢查緊嗰場水浸嘅影響。"
+    },
+    {
+      "id": "L3-02-3-x4",
+      "type": "fill",
+      "focus": "cause-effect",
+      "sentence": "Jalan tol ditutup. ___, bus kami lewat jalan desa.",
+      "yue": "高速公路封咗，因此我哋架巴士行鄉村路。",
+      "options": [
+        "Oleh sebab itu",
+        "Sebaliknya",
+        "Padahal"
+      ],
+      "answer": "Oleh sebab itu"
+    },
+    {
+      "id": "L3-02-3-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Asap itu ___ banyak warga sakit.",
+      "yue": "嗰啲煙搞到好多居民病咗。（用 meny- -kan 形式，詞根 sebab）",
+      "answer": "menyebabkan"
+    },
+    {
+      "id": "L3-02-3-x6",
+      "type": "order",
+      "focus": "cause-effect",
+      "yue": "水閘打開咗，用嚟防止水浸。",
+      "tokens": [
+        "pintu",
+        "air",
+        "dibuka",
+        "untuk",
+        "mencegah",
+        "banjir"
+      ],
+      "answer": "Pintu air dibuka untuk mencegah banjir.",
+      "accept": [
+        "Untuk mencegah banjir, pintu air dibuka."
+      ]
+    },
+    {
+      "id": "L3-02-3-x7",
+      "type": "translate",
+      "focus": "cause-effect",
+      "yue": "嗰架巴士遲到，因為條路好塞。（用 sebab）",
+      "answer": "Bus itu terlambat sebab jalan sangat macet.",
+      "accept": [
+        "Bus itu terlambat sebab jalan macet sekali.",
+        "Bus itu terlambat sebab jalannya sangat macet.",
+        "Bus itu terlambat sebab jalannya macet sekali.",
+        "Bus itu terlambat sebab jalan itu sangat macet.",
+        "Bus itu terlambat sebab jalan itu macet sekali.",
+        "Busnya terlambat sebab jalan sangat macet.",
+        "Busnya terlambat sebab jalan macet sekali.",
+        "Busnya terlambat sebab jalannya sangat macet.",
+        "Busnya terlambat sebab jalannya macet sekali.",
+        "Busnya terlambat sebab jalan itu sangat macet.",
+        "Busnya terlambat sebab jalan itu macet sekali.",
+        "Sebab jalan sangat macet, bus itu terlambat.",
+        "Sebab jalan sangat macet, busnya terlambat.",
+        "Sebab jalan macet sekali, bus itu terlambat.",
+        "Sebab jalan macet sekali, busnya terlambat.",
+        "Sebab jalannya sangat macet, bus itu terlambat.",
+        "Sebab jalannya sangat macet, busnya terlambat.",
+        "Sebab jalannya macet sekali, bus itu terlambat.",
+        "Sebab jalannya macet sekali, busnya terlambat.",
+        "Sebab jalan itu sangat macet, bus itu terlambat.",
+        "Sebab jalan itu sangat macet, busnya terlambat.",
+        "Sebab jalan itu macet sekali, bus itu terlambat.",
+        "Sebab jalan itu macet sekali, busnya terlambat."
+      ]
+    },
+    {
+      "id": "L3-02-3-x8",
+      "type": "translate",
+      "focus": "cause-effect",
+      "yue": "嗰個政策嘅影響好大。（用 dampak）",
+      "answer": "Dampak kebijakan itu sangat besar.",
+      "accept": [
+        "Dampak kebijakan itu besar sekali.",
+        "Dampak kebijakannya sangat besar.",
+        "Dampak kebijakannya besar sekali.",
+        "Dampak dari kebijakan itu sangat besar.",
+        "Dampak dari kebijakan itu besar sekali.",
+        "Dampak dari kebijakannya sangat besar.",
+        "Dampak dari kebijakannya besar sekali."
+      ]
+    },
+    {
+      "id": "L3-02-3-x9",
+      "type": "speak",
+      "focus": "c-j",
+      "text": "Kita harus mencegah kecelakaan di jalan.",
+      "yue": "我哋一定要預防道路意外。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則水浸報道（人物和事件都是虛構）。找出原因、後果和下一步，分清哪些話有消息來源。",
+    "lines": [
+      {
+        "id": "Banjir menimpa sebuah wilayah di Medan pada hari Selasa setelah hujan turun selama lima jam.",
+        "yue": "連落五個鐘雨之後，棉蘭一個地區星期二發生水浸。"
+      },
+      {
+        "id": "Sekitar seratus rumah kebanjiran, dan dua sekolah ditutup oleh pemerintah setempat.",
+        "yue": "大約一百間屋水浸，兩間學校畀當地政府關閉。"
+      },
+      {
+        "id": "Menurut Kepala Dinas Lingkungan, Wayan Hasan, hujan hanya salah satu faktor.",
+        "yue": "環境局局長 Wayan Hasan 話，落雨只係其中一個因素。"
+      },
+      {
+        "id": "“Sampah di sungai juga menyebabkan air naik dengan cepat,” ujarnya.",
+        "yue": "佢話：「河入面嘅垃圾亦令水位升得好快。」"
+      },
+      {
+        "id": "Menurutnya, dampak banjir itu cukup besar sebab banyak warga tidak bisa pergi bekerja.",
+        "yue": "佢表示，因為好多居民返唔到工，今次水浸影響都幾大。"
+      },
+      {
+        "id": "Oleh sebab itu, pemerintah setempat menyatakan akan membersihkan sungai itu mulai hari Senin.",
+        "yue": "因此，當地政府表示會由星期一開始清理嗰條河。"
+      },
+      {
+        "id": "“Kami juga meminta warga tidak membuang sampah ke sungai untuk mencegah banjir,” kata Wayan.",
+        "yue": "Wayan 話：「我哋亦要求居民唔好掉垃圾落河，以防水浸。」"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-02-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Wayan Hasan, ___ di sungai juga menyebabkan air naik dengan cepat.",
+        "yue": "Wayan Hasan 話河入面嘅乜嘢令水位升得快？照新聞填。",
+        "options": [
+          "sampah",
+          "rumah",
+          "sekolah"
+        ],
+        "answer": "sampah"
+      },
+      {
+        "id": "L3-02-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Hujan turun selama ___ jam.",
+        "yue": "場雨落咗幾多個鐘？照新聞填。",
+        "options": [
+          "lima",
+          "dua",
+          "seratus"
+        ],
+        "answer": "lima"
+      },
+      {
+        "id": "L3-02-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Mulai hari Senin, pemerintah setempat akan membersihkan ___.",
+        "yue": "由星期一開始，當地政府會清理乜？照新聞填。",
+        "options": [
+          "sungai itu",
+          "sekolah itu",
+          "rumah itu"
+        ],
+        "answer": "sungai itu"
+      },
+      {
+        "id": "L3-02-3-j4",
+        "type": "translate",
+        "focus": "cause-effect",
+        "yue": "（照局長嘅講法）嗰場水浸影響都幾大，因為好多居民返唔到工。（用 dampak 同 sebab）",
+        "answer": "Dampak banjir itu cukup besar sebab banyak warga tidak bisa pergi bekerja.",
+        "accept": [
+          "Dampak banjir itu cukup besar sebab banyak warga tidak bisa bekerja.",
+          "Dampak banjir itu cukup besar sebab banyak warga tidak dapat pergi bekerja.",
+          "Dampak banjir itu cukup besar sebab banyak warga tidak dapat bekerja.",
+          "Dampak banjirnya cukup besar sebab banyak warga tidak bisa pergi bekerja.",
+          "Dampak banjirnya cukup besar sebab banyak warga tidak bisa bekerja.",
+          "Dampak banjirnya cukup besar sebab banyak warga tidak dapat pergi bekerja.",
+          "Dampak banjirnya cukup besar sebab banyak warga tidak dapat bekerja.",
+          "Sebab banyak warga tidak bisa pergi bekerja, dampak banjir itu cukup besar.",
+          "Sebab banyak warga tidak bisa pergi bekerja, dampak banjirnya cukup besar.",
+          "Sebab banyak warga tidak bisa bekerja, dampak banjir itu cukup besar.",
+          "Sebab banyak warga tidak bisa bekerja, dampak banjirnya cukup besar.",
+          "Sebab banyak warga tidak dapat pergi bekerja, dampak banjir itu cukup besar.",
+          "Sebab banyak warga tidak dapat pergi bekerja, dampak banjirnya cukup besar.",
+          "Sebab banyak warga tidak dapat bekerja, dampak banjir itu cukup besar.",
+          "Sebab banyak warga tidak dapat bekerja, dampak banjirnya cukup besar."
+        ]
+      }
+    ]
+  }
+}

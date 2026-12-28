@@ -1,0 +1,389 @@
+{
+  "id": "L3-09-3",
+  "unit": "L3-09",
+  "title": "電影同藝術",
+  "words": [
+    {
+      "id": "sebagai",
+      "text": "sebagai",
+      "pron": "sêbagai",
+      "pos": "介詞",
+      "yue": "作為",
+      "en": "as (in the role of)",
+      "enBridge": "as → sebagai（表示身份時）。",
+      "example": {
+        "id": "Dia bekerja sebagai jurnalis.",
+        "yue": "佢做記者。"
+      }
+    },
+    {
+      "id": "seni",
+      "text": "seni",
+      "pron": "sêni",
+      "pos": "名詞",
+      "yue": "藝術",
+      "en": "art",
+      "example": {
+        "id": "Adik saya belajar seni di universitas itu.",
+        "yue": "我細妹喺嗰間大學讀藝術。"
+      }
+    },
+    {
+      "id": "film",
+      "text": "film",
+      "pos": "名詞",
+      "yue": "電影",
+      "en": "film",
+      "enBridge": "film → film（拼寫相同）。",
+      "example": {
+        "id": "Film itu mulai pukul tujuh malam.",
+        "yue": "嗰套戲夜晚七點開場。"
+      }
+    },
+    {
+      "id": "sutradara",
+      "text": "sutradara",
+      "pos": "名詞",
+      "yue": "導演",
+      "en": "film director",
+      "example": {
+        "id": "Sutradara itu sedang mencari pemain baru.",
+        "yue": "嗰位導演搵緊新演員。"
+      }
+    },
+    {
+      "id": "penyanyi",
+      "text": "penyanyi",
+      "pron": "pênyanyi",
+      "pos": "名詞",
+      "yue": "歌手",
+      "en": "singer",
+      "root": "nyanyi",
+      "example": {
+        "id": "Penyanyi itu sangat populer di Indonesia.",
+        "yue": "嗰位歌手喺印尼好受歡迎。"
+      }
+    },
+    {
+      "id": "karya",
+      "text": "karya",
+      "pos": "名詞",
+      "yue": "作品",
+      "en": "work (of art)",
+      "example": {
+        "id": "Buku itu adalah karya seorang guru.",
+        "yue": "嗰本書係一位老師嘅作品。"
+      }
+    },
+    {
+      "id": "pameran",
+      "text": "pameran",
+      "pron": "paméran",
+      "pos": "名詞",
+      "yue": "展覽",
+      "en": "exhibition",
+      "root": "pamer",
+      "example": {
+        "id": "Pameran itu dibuka hingga hari Minggu.",
+        "yue": "嗰個展覽開到星期日。"
+      }
+    },
+    {
+      "id": "penghargaan",
+      "text": "penghargaan",
+      "pron": "pênghargaan",
+      "pos": "名詞",
+      "yue": "獎項、讚賞",
+      "en": "award, appreciation",
+      "root": "harga",
+      "example": {
+        "id": "Film itu sudah mendapat banyak penghargaan.",
+        "yue": "嗰套戲已經攞咗好多獎。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "m",
+      "n"
+    ],
+    [
+      "ny",
+      "n"
+    ],
+    [
+      "k",
+      "g"
+    ]
+  ],
+  "grammar": {
+    "point": "sebagai：作為",
+    "focus": "sebagai",
+    "explain": "sebagai 表示身份或角色，即「作為、以……身份」，後面通常直接接名詞：bekerja sebagai sutradara（任職導演）、sebagai jurnalis（身為記者）。\n\ndikenal sebagai 即「以……身份為人熟悉」。dikenal 是 di- 加詞根 kenal（認識）。dipilih sebagai 即「獲選為」。\n\n不要和 seperti（像）混淆：sebagai guru 是真的當老師，seperti guru 只是像老師。詞根提示：penyanyi → nyanyi；pameran → pamer；penghargaan → harga。",
+    "examples": [
+      {
+        "id": "Ibu Lina bekerja sebagai kurir.",
+        "yue": "Lina 女士做速遞員。",
+        "gloss": "女士／Lina／工作／作為／速遞員"
+      },
+      {
+        "id": "Kota itu dikenal sebagai kota seni.",
+        "yue": "嗰個城市以藝術之城聞名。",
+        "gloss": "城市／那／被認識／作為／城市／藝術"
+      },
+      {
+        "id": "Sebagai jurnalis, saya harus mengecek fakta.",
+        "yue": "身為記者，我一定要核實事實。",
+        "gloss": "作為／記者／我／必須／查核／事實"
+      },
+      {
+        "id": "Dia dipilih sebagai kepala sekolah.",
+        "yue": "佢獲選做校長。",
+        "gloss": "他／被選／作為／主管／學校"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Lina",
+      "id": "Joko, kamu sudah melihat pameran seni di Bandung?",
+      "yue": "Joko，你睇咗萬隆嗰個藝術展未？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Sudah, hari Minggu kemarin.",
+      "yue": "睇咗，上個星期日睇嘅。"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Karya siapa yang kamu suka?",
+      "yue": "你鍾意邊個嘅作品？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Karya Made. Dia bekerja sebagai guru, tetapi karyanya sangat bagus.",
+      "yue": "Made 嘅作品。佢係做老師嘅，不過啲作品好好。"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Apakah kita bisa wawancara dengan dia?",
+      "yue": "我哋可唔可以訪問佢？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Bisa. Saya punya nomor teleponnya.",
+      "yue": "可以。我有佢電話號碼。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-09-3-x1",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [
+        {
+          "text": "kenyang",
+          "pron": "kênyang",
+          "yue": "飽"
+        },
+        {
+          "text": "kenang",
+          "pron": "kênang",
+          "yue": "懷念"
+        }
+      ],
+      "answer": "kenyang"
+    },
+    {
+      "id": "L3-09-3-x2",
+      "type": "dictation",
+      "focus": "ny",
+      "text": "Penyanyi itu menerima dua penghargaan.",
+      "yue": "嗰位歌手攞咗兩個獎。"
+    },
+    {
+      "id": "L3-09-3-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Banyak warga mengunjungi pameran itu.",
+      "yue": "好多居民去睇嗰個展覽。"
+    },
+    {
+      "id": "L3-09-3-x4",
+      "type": "fill",
+      "focus": "sebagai",
+      "sentence": "Rina dikenal ___ penyanyi.",
+      "yue": "大家都知 Rina 係歌手。",
+      "options": [
+        "sebagai",
+        "yaitu",
+        "seperti"
+      ],
+      "answer": "sebagai"
+    },
+    {
+      "id": "L3-09-3-x5",
+      "type": "fill",
+      "focus": "pean-noun",
+      "sentence": "Sekolah kami menerima ___ dari wali kota.",
+      "yue": "我哋學校獲市長頒發獎項。（用 peng- -an 形式，詞根 harga）",
+      "answer": "penghargaan"
+    },
+    {
+      "id": "L3-09-3-x6",
+      "type": "order",
+      "focus": "sebagai",
+      "yue": "佢以嘉賓身份出席嗰個展覽。",
+      "tokens": [
+        "dia",
+        "datang",
+        "ke",
+        "pameran",
+        "itu",
+        "sebagai",
+        "tamu"
+      ],
+      "answer": "Dia datang ke pameran itu sebagai tamu.",
+      "accept": [
+        "Sebagai tamu, dia datang ke pameran itu.",
+        "Dia datang sebagai tamu ke pameran itu."
+      ]
+    },
+    {
+      "id": "L3-09-3-x7",
+      "type": "translate",
+      "focus": "sebagai",
+      "yue": "我爸爸係做導演嘅。（用 bekerja sebagai）",
+      "answer": "Ayah saya bekerja sebagai sutradara.",
+      "accept": [
+        "Bapak saya bekerja sebagai sutradara.",
+        "Ayahku bekerja sebagai sutradara.",
+        "Bapakku bekerja sebagai sutradara.",
+        "Ayah saya bekerja sebagai seorang sutradara.",
+        "Bapak saya bekerja sebagai seorang sutradara.",
+        "Ayahku bekerja sebagai seorang sutradara.",
+        "Bapakku bekerja sebagai seorang sutradara."
+      ]
+    },
+    {
+      "id": "L3-09-3-x8",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "嗰套戲係一個後生導演拍嘅。（用 di- 句式）",
+      "answer": "Film itu dibuat oleh seorang sutradara muda.",
+      "accept": [
+        "Film itu dibuat seorang sutradara muda.",
+        "Film itu dibuat oleh sutradara muda.",
+        "Film tersebut dibuat oleh seorang sutradara muda.",
+        "Film tersebut dibuat seorang sutradara muda.",
+        "Film itu dibuat sutradara muda."
+      ]
+    },
+    {
+      "id": "L3-09-3-x9",
+      "type": "speak",
+      "focus": "m-n-ng",
+      "text": "Pameran seni itu dibuka untuk umum.",
+      "yue": "嗰個藝術展開放畀公眾參觀。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則文化報道（導演、電影和展覽全部虛構）。留意各人的身份，以及 sebagai 帶出的是哪個角色。",
+    "lines": [
+      {
+        "id": "Dian, seorang sutradara muda dari Makassar, menerima penghargaan untuk film pertamanya di Jakarta, Sabtu malam.",
+        "yue": "望加錫年輕導演 Dian，星期六晚喺雅加達憑首部電影獲獎。"
+      },
+      {
+        "id": "Film itu bercerita tentang seorang perempuan yang merantau ke kota.",
+        "yue": "套戲講述一個女人離鄉去城市謀生。"
+      },
+      {
+        "id": "Sebelum menjadi sutradara, Dian bekerja sebagai guru seni selama tiga tahun.",
+        "yue": "做導演之前，Dian 做咗三年藝術老師。"
+      },
+      {
+        "id": "“Penghargaan ini untuk ibu saya, yang selalu membantu saya,” kata Dian.",
+        "yue": "「呢個獎係送畀我媽媽，佢一直幫我。」Dian 話。"
+      },
+      {
+        "id": "Sari, pemain dalam film itu, juga dikenal sebagai penyanyi.",
+        "yue": "套戲嘅演員 Sari，亦都係為人熟悉嘅歌手。"
+      },
+      {
+        "id": "Film itu dipilih dari dua puluh karya sutradara muda.",
+        "yue": "套戲係由二十部年輕導演嘅作品入面揀出嚟嘅。"
+      },
+      {
+        "id": "Menurut Dian, sebuah pameran tentang film itu akan dibuka di Makassar bulan depan.",
+        "yue": "Dian 話，有關套戲嘅展覽下個月會喺望加錫開幕。"
+      },
+      {
+        "id": "Di pameran itu, warga bisa melihat foto, pakaian, dan surat yang dipakai dalam film itu.",
+        "yue": "喺展覽度，市民可以睇到套戲入面用過嘅相、衫同信。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-09-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sebelum menjadi sutradara, Dian bekerja sebagai ___.",
+        "yue": "做導演之前，Dian 做咩工作？照新聞填。",
+        "options": [
+          "guru seni",
+          "penyanyi",
+          "pemain film"
+        ],
+        "answer": "guru seni"
+      },
+      {
+        "id": "L3-09-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ juga dikenal sebagai penyanyi.",
+        "yue": "邊個亦都係歌手？照新聞填。",
+        "options": [
+          "Sari",
+          "Dian",
+          "Ibu Dian"
+        ],
+        "answer": "Sari"
+      },
+      {
+        "id": "L3-09-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Pameran tentang film itu akan dibuka di ___.",
+        "yue": "有關套戲嘅展覽會喺邊度開？照新聞填。",
+        "options": [
+          "Makassar",
+          "Jakarta",
+          "Bandung"
+        ],
+        "answer": "Makassar"
+      },
+      {
+        "id": "L3-09-3-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）呢個獎係送畀我媽媽，佢一直幫我。",
+        "answer": "Penghargaan ini untuk ibu saya, yang selalu membantu saya.",
+        "accept": [
+          "Penghargaan ini untuk ibuku, yang selalu membantu saya.",
+          "Penghargaan ini untuk ibuku yang selalu membantuku.",
+          "Penghargaan ini untuk ibu saya, yang selalu membantuku.",
+          "Penghargaan ini untuk ibu saya. Dia selalu membantu saya."
+        ]
+      }
+    ]
+  },
+  "forms": [
+    {
+      "text": "kenal",
+      "pron": "kênal",
+      "yue": "認識（詞根）"
+    }
+  ]
+}

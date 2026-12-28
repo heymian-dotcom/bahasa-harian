@@ -1,0 +1,291 @@
+{
+  "id": "L3-08-2",
+  "unit": "L3-08",
+  "title": "研究發現",
+  "words": [
+    {
+      "id": "mungkin",
+      "text": "mungkin",
+      "pos": "副詞",
+      "yue": "可能",
+      "en": "maybe, possibly",
+      "trap": "mungkin 只表示有可能，把握程度比 kemungkinan besar 和 pasti 低；寫稿時不要把它說成「一定」。",
+      "example": { "id": "Penyakit itu mungkin sudah lama ada di desa ini.", "yue": "嗰種病可能喺呢條村存在咗好耐。" }
+    },
+    {
+      "id": "pasti",
+      "text": "pasti",
+      "pos": "形容詞",
+      "yue": "一定、肯定",
+      "en": "certain, definitely",
+      "example": { "id": "Dia pasti datang ke konferensi pers itu.", "yue": "佢一定會嚟嗰個記者會。" }
+    },
+    {
+      "id": "kemungkinan",
+      "text": "kemungkinan",
+      "pron": "kêmungkinan",
+      "pos": "名詞",
+      "yue": "可能性",
+      "en": "possibility",
+      "root": "mungkin",
+      "trap": "kemungkinan besar 即「很可能」，把握程度高於 mungkin，但仍然不是 pasti。",
+      "example": { "id": "Ada kemungkinan rapat itu batal.", "yue": "嗰個會有可能取消。" }
+    },
+    {
+      "id": "penelitian",
+      "text": "penelitian",
+      "pron": "pênêlitian",
+      "pos": "名詞",
+      "yue": "研究",
+      "en": "research, study",
+      "root": "teliti",
+      "trap": "penelitian 是研究這件事，peneliti 是做研究的人。",
+      "example": { "id": "Penelitian itu berlangsung selama dua tahun.", "yue": "嗰項研究進行咗兩年。" }
+    },
+    {
+      "id": "peneliti",
+      "text": "peneliti",
+      "pron": "pênêliti",
+      "pos": "名詞",
+      "yue": "研究員",
+      "en": "researcher",
+      "root": "teliti",
+      "example": { "id": "Para peneliti sedang mengecek data.", "yue": "啲研究員核對緊數據。" }
+    },
+    {
+      "id": "hasil",
+      "text": "hasil",
+      "pos": "名詞",
+      "yue": "結果",
+      "en": "result",
+      "example": { "id": "Kapan hasil ujian itu akan diumumkan?", "yue": "嗰次考試嘅結果幾時公佈？" }
+    },
+    {
+      "id": "teknologi",
+      "text": "teknologi",
+      "pron": "téknologi",
+      "pos": "名詞",
+      "yue": "科技",
+      "en": "technology",
+      "enBridge": "technology → teknologi。",
+      "example": { "id": "Sekolah itu sudah memakai teknologi baru.", "yue": "嗰間學校已經用緊新科技。" }
+    },
+    {
+      "id": "membuktikan",
+      "text": "membuktikan",
+      "pron": "mêmbuktikan",
+      "pos": "動詞",
+      "yue": "證明",
+      "en": "to prove",
+      "root": "bukti",
+      "trap": "menunjukkan 是「顯示」，membuktikan 是「證明」。研究結果通常只是 menunjukkan，不要在稿中誇大。",
+      "example": { "id": "Polisi belum bisa membuktikan bahwa dia mencuri uang itu.", "yue": "警方仲未證明到佢偷咗嗰筆錢。" }
+    }
+  ],
+  "contrasts": [["n", "l"], ["p", "b"], ["k", "g"]],
+  "grammar": {
+    "point": "可能程度：mungkin、kemungkinan、pasti",
+    "focus": "certainty",
+    "explain": "表示把握程度，由低至高：mungkin（可能）→ kemungkinan besar（很可能）→ pasti（肯定）。mungkin 和 pasti 通常放在動詞前面，也可以放在句首；kemungkinan besar 常放在主語後面或句首。\n\n詞根提示：kemungkinan → mungkin（ke-…-an 名詞）；penelitian、peneliti → teliti（t 在 peN- 後消失）；membuktikan → bukti。\n\n記者要分清兩個動詞：menunjukkan（顯示）只說資料指向某個方向；membuktikan（證明）表示已經確立。研究未有定論時，寫 belum membuktikan，並用 menurut 或 kata 交代是誰的判斷。",
+    "examples": [
+      { "id": "Kemungkinan besar hujan akan turun sore ini.", "yue": "今日下晝好大機會落雨。", "gloss": "可能性／大／雨／將／下／下午／這" },
+      { "id": "Informasi itu mungkin tidak benar.", "yue": "嗰個消息可能唔啱。", "gloss": "資訊／那／可能／不／正確" },
+      { "id": "Warga pasti senang dengan keputusan itu.", "yue": "居民一定會滿意嗰個決定。", "gloss": "居民／肯定／高興／對／決定／那" },
+      {
+        "id": "Data itu menunjukkan bahwa ada masalah, tetapi belum membuktikan sebabnya.",
+        "yue": "嗰啲數據顯示有問題，但係仲未證明到原因。",
+        "gloss": "數據／那／顯示／（連接詞）／有／問題／但是／尚未／證明／其原因"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Andi, kamu menulis bahwa penelitian itu membuktikan kopi baik untuk kesehatan.",
+      "yue": "Andi，你寫話嗰項研究證明咖啡對健康有益。"
+    },
+    { "speaker": "Andi", "id": "Benar. Apakah ada masalah?", "yue": "係呀。有問題咩？" },
+    { "speaker": "Maya", "id": "Peneliti hanya mengatakan bahwa kopi mungkin baik.", "yue": "研究員只係話咖啡可能有益。" },
+    { "speaker": "Andi", "id": "Jadi, saya harus memakai kata apa?", "yue": "咁我應該用咩字？" },
+    { "speaker": "Maya", "id": "Pakai kata “mungkin”. Hasilnya belum pasti.", "yue": "用「可能」呢個詞。個結果仲未肯定。" },
+    {
+      "speaker": "Andi",
+      "id": "Baik. Saya juga akan menghubungi peneliti itu sekali lagi.",
+      "yue": "好。我亦會再聯絡嗰位研究員一次。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-08-2-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "nada", "yue": "音調、語氣" }, { "text": "lada", "yue": "胡椒" }],
+      "answer": "lada"
+    },
+    {
+      "id": "L3-08-2-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Peneliti belum bisa memberikan jawaban pasti.",
+      "yue": "研究員仲未畀到肯定嘅答案。"
+    },
+    {
+      "id": "L3-08-2-x3",
+      "type": "dictation",
+      "focus": "n-l",
+      "text": "Para peneliti bekerja di lima negara.",
+      "yue": "啲研究員喺五個國家工作。"
+    },
+    {
+      "id": "L3-08-2-x4",
+      "type": "fill",
+      "focus": "certainty",
+      "sentence": "___ besar dia akan datang besok.",
+      "yue": "佢好大機會聽日嚟。",
+      "options": ["Kemungkinan", "Mungkin", "Pasti"],
+      "answer": "Kemungkinan"
+    },
+    {
+      "id": "L3-08-2-x5",
+      "type": "fill",
+      "focus": "me-mem",
+      "sentence": "Data ini belum ___ bahwa teknologi itu aman.",
+      "yue": "呢啲數據仲未證明到嗰項科技安全。（用 mem- -kan 形式，詞根 bukti）",
+      "answer": "membuktikan"
+    },
+    {
+      "id": "L3-08-2-x6",
+      "type": "order",
+      "focus": "certainty",
+      "yue": "嗰項研究嘅結果可能下個月公佈。",
+      "tokens": ["hasil", "penelitian", "itu", "mungkin", "diumumkan", "bulan", "depan"],
+      "answer": "Hasil penelitian itu mungkin diumumkan bulan depan.",
+      "accept": [
+        "Mungkin hasil penelitian itu diumumkan bulan depan.",
+        "Bulan depan hasil penelitian itu mungkin diumumkan.",
+        "Mungkin bulan depan hasil penelitian itu diumumkan.",
+        "Hasil penelitian itu bulan depan mungkin diumumkan.",
+        "Hasil penelitian itu mungkin bulan depan diumumkan.",
+        "Bulan depan mungkin hasil penelitian itu diumumkan."
+      ]
+    },
+    {
+      "id": "L3-08-2-x7",
+      "type": "translate",
+      "focus": "certainty",
+      "yue": "嗰啲研究員一定答到呢條問題。",
+      "answer": "Para peneliti itu pasti bisa menjawab pertanyaan ini.",
+      "accept": [
+        "Peneliti-peneliti itu pasti bisa menjawab pertanyaan ini.",
+        "Para peneliti itu pasti dapat menjawab pertanyaan ini.",
+        "Peneliti-peneliti itu pasti dapat menjawab pertanyaan ini.",
+        "Pertanyaan ini pasti bisa dijawab oleh para peneliti itu.",
+        "Pertanyaan ini pasti bisa dijawab para peneliti itu.",
+        "Pertanyaan ini pasti dapat dijawab oleh para peneliti itu.",
+        "Para peneliti tersebut pasti bisa menjawab pertanyaan ini."
+      ]
+    },
+    {
+      "id": "L3-08-2-x8",
+      "type": "translate",
+      "focus": "certainty",
+      "yue": "呢項科技可能幫到農民。",
+      "answer": "Teknologi ini mungkin bisa membantu petani.",
+      "accept": [
+        "Teknologi ini mungkin bisa membantu para petani.",
+        "Teknologi ini mungkin dapat membantu petani.",
+        "Teknologi ini mungkin dapat membantu para petani.",
+        "Mungkin teknologi ini bisa membantu petani.",
+        "Mungkin teknologi ini bisa membantu para petani.",
+        "Mungkin teknologi ini dapat membantu petani.",
+        "Mungkin teknologi ini dapat membantu para petani."
+      ]
+    },
+    {
+      "id": "L3-08-2-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Hasil penelitian itu belum pasti.",
+      "yue": "嗰項研究嘅結果仲未肯定。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則研究報道（大學、研究員和研究內容全部虛構）。留意哪些事情研究「顯示」了，哪些仍未「證明」。",
+    "lines": [
+      {
+        "id": "Peneliti dari sebuah universitas di Yogyakarta telah membuat teknologi baru untuk membersihkan air sungai.",
+        "yue": "日惹一間大學嘅研究員研發咗一項清潔河水嘅新科技。"
+      },
+      {
+        "id": "Dalam penelitian itu, air dari tiga sungai dicek selama enam bulan.",
+        "yue": "喺嗰項研究入面，三條河嘅水接受咗六個月嘅檢測。"
+      },
+      {
+        "id": "Hasilnya menunjukkan bahwa air menjadi lebih bersih setelah teknologi itu dipakai.",
+        "yue": "結果顯示，用咗嗰項科技之後，啲水乾淨咗。"
+      },
+      {
+        "id": "“Teknologi ini mungkin bisa membantu warga desa,” kata Dewi, salah satu peneliti.",
+        "yue": "「呢項科技可能幫到村民。」其中一位研究員 Dewi 話。"
+      },
+      { "id": "Namun, dia mengatakan bahwa air itu belum pasti aman untuk diminum.", "yue": "不過佢話，仲未肯定啲水可以安全飲用。" },
+      {
+        "id": "Menurut dia, hasil itu belum membuktikan bahwa semua virus sudah hilang.",
+        "yue": "佢話，嗰個結果仲未證明到所有病毒都冇晒。"
+      },
+      { "id": "Hingga sekarang, sejumlah warga masih memakai air sungai untuk mandi.", "yue": "到而家，仍然有啲居民用河水沖涼。" },
+      {
+        "id": "Menurut Dewi, tim peneliti kemungkinan besar akan mulai bekerja di Bogor tahun depan.",
+        "yue": "Dewi 話，研究團隊好大機會下年開始喺茂物工作。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-08-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Air dari ___ sungai dicek dalam penelitian itu.",
+        "yue": "研究檢測咗幾多條河嘅水？照新聞填。",
+        "options": ["tiga", "enam", "satu"],
+        "answer": "tiga"
+      },
+      {
+        "id": "L3-08-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Dewi, air itu belum pasti aman untuk ___.",
+        "yue": "Dewi 話，仲未肯定啲水可以安全噉用嚟做咩？照新聞填。",
+        "options": ["diminum", "mandi", "memasak"],
+        "answer": "diminum"
+      },
+      {
+        "id": "L3-08-2-j3",
+        "type": "fill",
+        "focus": "certainty",
+        "sentence": "Tim peneliti ___ akan mulai bekerja di Bogor tahun depan.",
+        "yue": "研究團隊下年喺茂物開工嘅把握有幾大？照新聞填。",
+        "options": ["kemungkinan besar", "mungkin", "pasti"],
+        "answer": "kemungkinan besar"
+      },
+      {
+        "id": "L3-08-2-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞）嗰個結果仲未證明到所有病毒都冇晒。",
+        "answer": "Hasil itu belum membuktikan bahwa semua virus sudah hilang.",
+        "accept": [
+          "Hasil tersebut belum membuktikan bahwa semua virus sudah hilang.",
+          "Hasil tersebut belum membuktikan semua virus sudah hilang.",
+          "Hasil itu belum membuktikan semua virus sudah hilang.",
+          "Hasil tersebut belum membuktikan bahwa semua virus telah hilang.",
+          "Hasil itu belum membuktikan bahwa semua virus telah hilang.",
+          "Hasilnya belum membuktikan bahwa semua virus sudah hilang.",
+          "Hasilnya belum membuktikan semua virus sudah hilang.",
+          "Hasil itu belum membuktikan semua virus telah hilang."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "terbukti", "pron": "têrbukti", "yue": "證實咗" }]
+}

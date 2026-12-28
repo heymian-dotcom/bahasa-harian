@@ -1,0 +1,208 @@
+{
+  "id": "L2-11-2",
+  "unit": "L2-11",
+  "title": "進行、計劃、地區",
+  "words": [
+    {
+      "id": "melakukan",
+      "text": "melakukan",
+      "pron": "mêlakukan",
+      "pos": "動詞",
+      "yue": "進行、做",
+      "en": "to do, to carry out, to conduct",
+      "root": "laku",
+      "enBridge": "用法像 conduct 或 carry out：後面接一個表示動作的名詞。",
+      "example": { "id": "Perusahaan itu akan melakukan perubahan.", "yue": "嗰間公司會作出改變。" }
+    },
+    {
+      "id": "proses",
+      "text": "proses",
+      "pron": "prosés",
+      "pos": "名詞",
+      "yue": "過程、程序",
+      "en": "process",
+      "enBridge": "來自 process。",
+      "example": { "id": "Proses pemilihan masih berlangsung.", "yue": "選舉過程仲進行緊。" }
+    },
+    {
+      "id": "cara",
+      "text": "cara",
+      "pos": "名詞",
+      "yue": "方法",
+      "en": "way, method",
+      "example": { "id": "Ini cara membersihkan kamera.", "yue": "呢個係清潔相機嘅方法。" }
+    },
+    {
+      "id": "kegiatan",
+      "text": "kegiatan",
+      "pron": "kêgiatan",
+      "pos": "名詞",
+      "yue": "活動",
+      "en": "activity",
+      "root": "giat",
+      "trap": "acara 是有節目流程的一次活動；kegiatan 範圍較闊，也可指日常進行的事。",
+      "example": { "id": "Kegiatan sekolah dimulai pukul tujuh.", "yue": "學校活動七點開始。" }
+    },
+    {
+      "id": "program",
+      "text": "program",
+      "pos": "名詞",
+      "yue": "計劃、項目",
+      "en": "programme",
+      "enBridge": "來自 programme，指政府或機構的計劃。",
+      "example": { "id": "Program itu membantu para petani.", "yue": "嗰個計劃幫助一眾農民。" }
+    },
+    {
+      "id": "daerah",
+      "text": "daerah",
+      "pron": "daérah",
+      "pos": "名詞",
+      "yue": "地區",
+      "en": "area, region",
+      "example": { "id": "Daerah itu sering kebanjiran.", "yue": "嗰區經常水浸。" }
+    },
+    {
+      "id": "pusat",
+      "text": "pusat",
+      "pos": "名詞",
+      "yue": "中心",
+      "en": "centre",
+      "example": { "id": "Hotel itu ada di pusat kota.", "yue": "嗰間酒店喺市中心。" }
+    },
+    {
+      "id": "bagian",
+      "text": "bagian",
+      "pos": "名詞",
+      "yue": "部分；部門",
+      "en": "part; department",
+      "root": "bagi",
+      "example": { "id": "Bagian ini belum selesai.", "yue": "呢部分仲未完成。" }
+    }
+  ],
+  "forms": [{ "text": "lakukan", "yue": "進行（詞根＋-kan）" }],
+  "contrasts": [["k", "g"], ["r", "l"], ["p", "b"]],
+  "grammar": {
+    "point": "melakukan＋名詞：進行、作出",
+    "explain": "melakukan 本身意思很輕，重點在後面的名詞：melakukan perubahan 是「作出改變」，melakukan perjalanan 是「出行」。中文新聞的「進行調查」、「作出改變」正是同一種寫法。\n\n新聞更常用被動 dilakukan：Perubahan itu dilakukan oleh pemerintah kota。做的人不重要時，連 oleh 也可以省去。\n\n有現成動詞的時候，直接用動詞更簡潔：說 berdiskusi 就可以，不用 melakukan diskusi。",
+    "focus": "melakukan",
+    "examples": [
+      { "id": "Pemerintah melakukan perubahan besar.", "yue": "政府作出咗大改變。", "gloss": "政府／進行／改變／大" },
+      { "id": "Perubahan itu dilakukan oleh pemerintah kota.", "yue": "嗰啲改變由市政府作出。", "gloss": "改變／那／被進行／由／政府／城市" },
+      { "id": "Kegiatan itu dilakukan setiap hari Minggu.", "yue": "嗰個活動逢星期日進行。", "gloss": "活動／那／被進行／每／日／星期日" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Hasan, program apa yang sedang dilakukan di desa ini?",
+      "yue": "Hasan 先生，呢條村而家做緊咩計劃？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Program kebersihan. Kegiatannya dilakukan setiap Minggu pagi.",
+      "yue": "清潔計劃。活動逢星期日朝早進行。"
+    },
+    { "speaker": "Maya", "id": "Bagaimana cara bergabung?", "yue": "點樣可以加入？" },
+    { "speaker": "Hasan", "id": "Mudah. Datang ke kantor desa dan isi formulir.", "yue": "好容易。嚟村公所填表就得。" },
+    { "speaker": "Maya", "id": "Apakah daerah lain juga punya program seperti ini?", "yue": "其他地區係咪都有噉嘅計劃？" },
+    { "speaker": "Hasan", "id": "Belum, tetapi prosesnya sudah dimulai.", "yue": "仲未有，不過程序已經開始咗。" }
+  ],
+  "exercises": [
+    {
+      "id": "L2-11-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "laku", "yue": "好賣、有銷路" }, { "text": "lagu", "yue": "歌" }],
+      "answer": "laku"
+    },
+    {
+      "id": "L2-11-2-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rawan", "yue": "高危、易出事" }, { "text": "lawan", "yue": "對手" }],
+      "answer": "rawan"
+    },
+    {
+      "id": "L2-11-2-x3",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Kegiatan itu dilakukan di pusat kota.",
+      "yue": "嗰個活動喺市中心進行。"
+    },
+    {
+      "id": "L2-11-2-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Daerah itu jauh dari laut.",
+      "yue": "嗰區離海好遠。"
+    },
+    {
+      "id": "L2-11-2-x5",
+      "type": "fill",
+      "focus": "melakukan",
+      "sentence": "Perubahan itu ___ oleh pemerintah.",
+      "yue": "嗰啲改變由政府作出。",
+      "options": ["dilakukan", "melakukan", "lakukan"],
+      "answer": "dilakukan"
+    },
+    {
+      "id": "L2-11-2-x6",
+      "type": "fill",
+      "focus": "melakukan",
+      "sentence": "Perusahaan itu akan ___ perubahan besar.",
+      "yue": "嗰間公司會作出大改變。（用 me-…-kan 形式，詞根 laku）",
+      "answer": "melakukan"
+    },
+    {
+      "id": "L2-11-2-x7",
+      "type": "order",
+      "focus": "person-passive",
+      "yue": "呢部分我仲未寫。（物件放句首）",
+      "tokens": ["bagian", "ini", "belum", "saya", "tulis"],
+      "answer": "Bagian ini belum saya tulis."
+    },
+    {
+      "id": "L2-11-2-x8",
+      "type": "order",
+      "focus": "melakukan",
+      "yue": "嗰個計劃幫助呢區嘅農民。",
+      "tokens": ["program", "itu", "membantu", "petani", "di", "daerah", "ini"],
+      "answer": "Program itu membantu petani di daerah ini."
+    },
+    {
+      "id": "L2-11-2-x9",
+      "type": "translate",
+      "focus": "melakukan",
+      "yue": "點樣可以加入？（用 cara）",
+      "answer": "Bagaimana cara bergabung?",
+      "accept": [
+        "Bagaimana caranya bergabung?",
+        "Bagaimana cara untuk bergabung?",
+        "Bagaimana caranya untuk bergabung?",
+        "Bagaimana cara saya bergabung?"
+      ]
+    },
+    {
+      "id": "L2-11-2-x10",
+      "type": "translate",
+      "focus": "di",
+      "yue": "嗰間酒店喺市中心。",
+      "answer": "Hotel itu ada di pusat kota.",
+      "accept": [
+        "Hotel itu di pusat kota",
+        "Hotel itu terletak di pusat kota",
+        "Hotel itu berada di pusat kota",
+        "Hotel tersebut ada di pusat kota",
+        "Hotel tersebut terletak di pusat kota",
+        "Hotel tersebut berada di pusat kota"
+      ]
+    },
+    {
+      "id": "L2-11-2-x11",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Perubahan itu dilakukan di seluruh daerah.",
+      "yue": "嗰啲改變喺所有地區進行。"
+    }
+  ]
+}

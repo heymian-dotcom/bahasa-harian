@@ -1,0 +1,255 @@
+{
+  "id": "L3-06-3",
+  "unit": "L3-06",
+  "title": "假新聞同騙案",
+  "words": [
+    {
+      "id": "sebaiknya",
+      "text": "sebaiknya",
+      "pron": "sêbaiknya",
+      "pos": "副詞",
+      "yue": "最好",
+      "en": "had better, it is advisable",
+      "root": "baik",
+      "example": { "id": "Sebaiknya Anda beristirahat di rumah.", "yue": "你最好喺屋企休息。" }
+    },
+    {
+      "id": "penipuan",
+      "text": "penipuan",
+      "pron": "pênipuan",
+      "pos": "名詞",
+      "yue": "詐騙",
+      "en": "fraud, scam",
+      "root": "tipu",
+      "example": { "id": "Dia menjadi korban penipuan.", "yue": "佢成為騙案受害人。" }
+    },
+    {
+      "id": "hoaks",
+      "text": "hoaks",
+      "pos": "名詞",
+      "yue": "假消息",
+      "en": "hoax, fake news",
+      "enBridge": "hoax → hoaks。",
+      "example": { "id": "Polisi menyatakan bahwa berita itu hoaks.", "yue": "警方表示嗰單新聞係假消息。" }
+    },
+    {
+      "id": "media-sosial",
+      "text": "media sosial",
+      "pron": "média sosial",
+      "pos": "名詞",
+      "yue": "社交媒體",
+      "en": "social media",
+      "enBridge": "social media → media sosial（次序相反）。",
+      "example": { "id": "Banyak anak muda menggunakan media sosial setiap hari.", "yue": "好多年輕人日日用社交媒體。" }
+    },
+    {
+      "id": "akun",
+      "text": "akun",
+      "pos": "名詞",
+      "yue": "帳戶",
+      "en": "(online) account",
+      "enBridge": "account → akun。",
+      "example": { "id": "Akun saya tidak bisa dibuka.", "yue": "我個帳戶開唔到。" }
+    },
+    {
+      "id": "menyebarkan",
+      "text": "menyebarkan",
+      "pron": "mênyêbarkan",
+      "pos": "動詞",
+      "yue": "散播",
+      "en": "to spread",
+      "root": "sebar",
+      "example": { "id": "Jangan menyebarkan foto pribadi teman Anda.", "yue": "唔好散播你朋友嘅私人相。" }
+    },
+    {
+      "id": "pribadi",
+      "text": "pribadi",
+      "pos": "形容詞",
+      "yue": "私人、個人",
+      "en": "private, personal",
+      "example": { "id": "Dia tidak mau menjawab pertanyaan pribadi.", "yue": "佢唔肯答私人問題。" }
+    },
+    {
+      "id": "keliru",
+      "text": "keliru",
+      "pron": "kêliru",
+      "pos": "形容詞",
+      "yue": "錯、搞錯",
+      "en": "mistaken",
+      "example": { "id": "Maaf, saya keliru.", "yue": "唔好意思，我搞錯咗。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["p", "b"], ["k", "g"]],
+  "grammar": {
+    "point": "建議：sebaiknya、jangan sampai",
+    "focus": "sebaiknya",
+    "explain": "sebaiknya 加在句首或動詞前，表示「最好……」，是客氣的建議：Sebaiknya Anda menunggu（您最好等一等）。\n\njangan sampai 表示「千萬不要弄到……」，用來提醒避免不好的結果，結構和粵語「千祈唔好搞到……」很接近。\n\n記者查證消息叫 cek fakta（事實查核）。詞根提示：penipuan → tipu；menyebarkan → sebar。",
+    "examples": [
+      { "id": "Sebaiknya Anda membawa payung.", "yue": "你最好帶遮。", "gloss": "最好／您／帶／雨傘" },
+      { "id": "Jangan sampai kita terlambat.", "yue": "我哋千祈唔好遲到。", "gloss": "不要／弄到／我們／遲到" },
+      { "id": "Sebaiknya kita mengecek fakta itu.", "yue": "我哋最好核實嗰件事。", "gloss": "最好／我們／查核／事實／那" },
+      { "id": "Jangan sampai data pribadi Anda hilang.", "yue": "千祈唔好搞到你嘅個人資料唔見咗。", "gloss": "不要／弄到／資料／個人／您／遺失" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Rudi, apakah kamu sudah melihat berita tentang jembatan itu di media sosial?",
+      "yue": "Rudi，你有冇睇到社交媒體上面關於嗰條橋嘅消息？"
+    },
+    { "speaker": "Rudi", "id": "Sudah. Katanya jembatan itu akan ditutup selama satu bulan.", "yue": "睇咗。聽講條橋會封一個月。" },
+    { "speaker": "Dewi", "id": "Sebaiknya kita mengecek faktanya sebelum menulis.", "yue": "我哋最好寫之前先核實清楚。" },
+    { "speaker": "Rudi", "id": "Benar. Jangan sampai kita menyebarkan hoaks.", "yue": "係呀。千祈唔好搞到我哋散播假消息。" },
+    { "speaker": "Dewi", "id": "Saya akan menghubungi dinas terkait.", "yue": "我會聯絡有關部門。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-06-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rawan", "yue": "高危、易出事" }, { "text": "lawan", "yue": "對手" }],
+      "answer": "rawan"
+    },
+    {
+      "id": "L3-06-3-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Banyak warga sudah menjadi korban penipuan.",
+      "yue": "好多居民已經成為騙案受害人。"
+    },
+    {
+      "id": "L3-06-3-x3",
+      "type": "fill",
+      "focus": "sebaiknya",
+      "sentence": "Hujan sudah mulai turun. ___ kita naik taksi.",
+      "yue": "開始落雨喇。我哋最好搭的士。",
+      "options": ["Sebaiknya", "Jangan sampai", "Padahal"],
+      "answer": "Sebaiknya"
+    },
+    {
+      "id": "L3-06-3-x4",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Jangan ___ berita yang belum dicek.",
+      "yue": "唔好散播未核實嘅消息。（用 meny- -kan 形式，詞根 sebar）",
+      "answer": "menyebarkan"
+    },
+    {
+      "id": "L3-06-3-x5",
+      "type": "order",
+      "focus": "sebaiknya",
+      "yue": "市民最好唔好傳送個人資料。",
+      "tokens": ["sebaiknya", "warga", "tidak", "mengirim", "data", "pribadi"],
+      "answer": "Sebaiknya warga tidak mengirim data pribadi.",
+      "accept": ["Warga sebaiknya tidak mengirim data pribadi."]
+    },
+    {
+      "id": "L3-06-3-x6",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "嗰單新聞係假消息。",
+      "answer": "Berita itu hoaks.",
+      "accept": [
+        "Berita itu adalah hoaks.",
+        "Berita itu merupakan hoaks.",
+        "Berita tersebut hoaks.",
+        "Berita tersebut adalah hoaks.",
+        "Berita tersebut merupakan hoaks."
+      ]
+    },
+    {
+      "id": "L3-06-3-x7",
+      "type": "translate",
+      "focus": "sebaiknya",
+      "yue": "你千祈唔好搞錯。（用 jangan sampai）",
+      "answer": "Jangan sampai Anda keliru.",
+      "accept": [
+        "Jangan sampai kamu keliru.",
+        "Anda jangan sampai keliru.",
+        "Kamu jangan sampai keliru.",
+        "Jangan sampai Anda salah.",
+        "Jangan sampai kamu salah."
+      ]
+    },
+    {
+      "id": "L3-06-3-x8",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Kami mengecek akun itu sebelum menulis berita.",
+      "yue": "我哋寫新聞之前核實咗嗰個帳戶。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則求職騙案報道（內容虛構）。留意騙徒的手法、受害人的話和警方的建議。",
+    "lines": [
+      {
+        "id": "Polisi di Bandung meminta warga tidak mudah percaya pada lowongan kerja di media sosial.",
+        "yue": "萬隆警方呼籲市民唔好輕易相信社交媒體上嘅招聘廣告。"
+      },
+      {
+        "id": "Sejak bulan lalu, sekitar dua puluh orang telah melaporkan kasus penipuan lowongan kerja kepada polisi.",
+        "yue": "由上個月起，大約有二十個人向警方舉報咗招聘騙案。"
+      },
+      { "id": "Pelaku diduga menggunakan akun dengan nama sebuah perusahaan terkenal.", "yue": "懷疑犯案者用一間知名公司嘅名開帳戶。" },
+      {
+        "id": "Orang yang melamar kemudian diminta mengirim data pribadi dan sejumlah uang.",
+        "yue": "應徵嘅人之後被要求傳送個人資料同一筆錢。"
+      },
+      {
+        "id": "“Saya percaya bahwa akun itu resmi, tetapi saya keliru,” kata Rina, salah satu korban.",
+        "yue": "「我相信嗰個帳戶係官方嘅，但係我搞錯咗。」其中一名受害人 Rina 話。"
+      },
+      {
+        "id": "Menurut polisi, warga sebaiknya menghubungi perusahaan itu sebelum mengirim data apa pun.",
+        "yue": "警方話，市民傳送任何資料之前，最好先聯絡嗰間公司。"
+      },
+      {
+        "id": "Masyarakat juga diminta tidak menyebarkan informasi lowongan yang belum dicek.",
+        "yue": "警方亦呼籲公眾唔好散播未核實嘅招聘消息。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-06-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekitar ___ orang telah melaporkan kasus penipuan itu.",
+        "yue": "有幾多人舉報？照新聞填。",
+        "options": ["dua puluh", "dua belas", "dua ratus"],
+        "answer": "dua puluh"
+      },
+      {
+        "id": "L3-06-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Pelaku diduga menggunakan akun dengan nama ___.",
+        "yue": "懷疑犯案者用邊個嘅名開帳戶？照新聞填。",
+        "options": ["sebuah perusahaan terkenal", "polisi Bandung", "salah satu korban"],
+        "answer": "sebuah perusahaan terkenal"
+      },
+      {
+        "id": "L3-06-3-j3",
+        "type": "fill",
+        "focus": "sebaiknya",
+        "sentence": "Sebelum mengirim data, warga sebaiknya ___.",
+        "yue": "傳資料之前，市民最好做乜？照新聞填。",
+        "options": ["menghubungi perusahaan itu", "mengirim uang", "membuat akun"],
+        "answer": "menghubungi perusahaan itu"
+      },
+      {
+        "id": "L3-06-3-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）我相信嗰個帳戶係官方嘅，但係我搞錯咗。（用 percaya bahwa）",
+        "answer": "Saya percaya bahwa akun itu resmi, tetapi saya keliru.",
+        "accept": [
+          "Saya percaya bahwa akun itu resmi, tapi saya keliru.",
+          "Saya percaya bahwa akun itu resmi, namun saya keliru.",
+          "Saya percaya bahwa akun tersebut resmi, tetapi saya keliru."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "sebarkan", "pron": "sêbarkan", "yue": "散播（詞根＋-kan）" }]
+}

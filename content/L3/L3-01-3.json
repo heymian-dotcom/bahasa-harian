@@ -1,0 +1,434 @@
+{
+  "id": "L3-01-3",
+  "unit": "L3-01",
+  "title": "消息邊度嚟",
+  "words": [
+    {
+      "id": "keterangan",
+      "text": "keterangan",
+      "pron": "kêtêrangan",
+      "pos": "名詞",
+      "yue": "說明、口供",
+      "en": "statement, explanation; testimony",
+      "root": "terang",
+      "trap": "詞根 terang 是「明亮、清楚」。警方 meminta keterangan 是向人了解情況、錄口供，不等於那個人有嫌疑。",
+      "example": {
+        "id": "Polisi meminta keterangan dari saksi.",
+        "yue": "警方向證人攞口供。"
+      }
+    },
+    {
+      "id": "membenarkan",
+      "text": "membenarkan",
+      "pron": "mêmbênarkan",
+      "pos": "動詞",
+      "yue": "證實",
+      "en": "to confirm",
+      "root": "benar",
+      "trap": "詞根 benar（對、真）：membenarkan 是確認一件事是真的。它也可以解「認為某種做法正當」，要看上文。",
+      "example": {
+        "id": "Polisi membenarkan kabar itu.",
+        "yue": "警方證實咗嗰個消息。"
+      }
+    },
+    {
+      "id": "menegaskan",
+      "text": "menegaskan",
+      "pron": "mênêgaskan",
+      "pos": "動詞",
+      "yue": "強調",
+      "en": "to stress, affirm",
+      "root": "tegas",
+      "example": {
+        "id": "Menteri itu menegaskan bahwa sekolah harus aman.",
+        "yue": "嗰位部長強調學校一定要安全。"
+      }
+    },
+    {
+      "id": "mengungkapkan",
+      "text": "mengungkapkan",
+      "pron": "mêngungkapkan",
+      "pos": "動詞",
+      "yue": "透露",
+      "en": "to reveal",
+      "root": "ungkap",
+      "trap": "印尼新聞有時也把 mengungkapkan 當作普通的「說」，不一定是秘密；要看內容是不是首次公開。",
+      "example": {
+        "id": "Saksi itu mengungkapkan fakta baru.",
+        "yue": "嗰個證人透露咗新嘅事實。"
+      }
+    },
+    {
+      "id": "memperkirakan",
+      "text": "memperkirakan",
+      "pron": "mêmpêrkirakan",
+      "pos": "動詞",
+      "yue": "估計",
+      "en": "to estimate, predict",
+      "root": "kira",
+      "example": {
+        "id": "Polisi memperkirakan jumlah korban akan meningkat.",
+        "yue": "警方估計傷亡人數會增加。"
+      }
+    },
+    {
+      "id": "menurutnya",
+      "text": "menurutnya",
+      "pron": "mênurutnya",
+      "pos": "短語",
+      "yue": "佢認為、據佢講",
+      "en": "according to him/her",
+      "root": "turut",
+      "example": {
+        "id": "Menurutnya, situasi sudah aman.",
+        "yue": "佢話情況已經安全。"
+      }
+    },
+    {
+      "id": "sementara-itu",
+      "text": "sementara itu",
+      "pron": "sêmêntara itu",
+      "pos": "連詞",
+      "yue": "與此同時",
+      "en": "meanwhile",
+      "trap": "sementara 單獨用時可以解「暫時」或「而」；加上 itu 放在句首，才是「與此同時」。",
+      "example": {
+        "id": "Sementara itu, warga masih menunggu bantuan.",
+        "yue": "與此同時，居民仲等緊援助。"
+      }
+    },
+    {
+      "id": "demikian",
+      "text": "demikian",
+      "pron": "dêmikian",
+      "pos": "代詞",
+      "yue": "如此、就係咁",
+      "en": "thus, such",
+      "trap": "新聞或報告結尾的 Demikian 意思是「以上就是」。",
+      "example": {
+        "id": "Demikian pernyataan dari pihak sekolah.",
+        "yue": "以上就係校方嘅聲明。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "m",
+      "n"
+    ],
+    [
+      "r",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "引述的分寸：mengungkapkan、menegaskan、membenarkan",
+    "focus": "source-verbs",
+    "explain": "引述動詞反映說話的人和那個消息的關係，記者不可隨便互換。mengatakan 和 menyatakan 比較中性（said／stated）；menegaskan 是強調立場或重點（stressed），詞根 tegas。\n\nmengungkapkan 是透露一些之前未公開的事（revealed），詞根 ungkap。membenarkan 是證實別人問起或已經流傳的說法（confirmed），詞根 benar；未有人證實的事，不可用它。memperkirakan 只是估計（estimated），詞根 kira。\n\n這些動詞後面可以接 bahwa 加整句內容。第二次提到同一個人時，常用 menurutnya（據他／她所說）或引文後的 ujarnya，避免重複姓名。",
+    "examples": [
+      {
+        "id": "Pihak hotel membenarkan kabar tentang kecelakaan itu.",
+        "yue": "酒店方面證實咗有關嗰宗意外嘅消息。",
+        "gloss": "方面／酒店／證實／消息／關於／意外／那"
+      },
+      {
+        "id": "Juru bicara itu menegaskan bahwa data warga aman.",
+        "yue": "嗰位發言人強調居民嘅資料係安全嘅。",
+        "gloss": "發言人／那／強調／（連接詞）／資料／居民／安全"
+      },
+      {
+        "id": "Dia mengungkapkan bahwa biaya acara itu sangat tinggi.",
+        "yue": "佢透露嗰個活動嘅費用非常高。",
+        "gloss": "他／透露／（連接詞）／費用／活動／那／非常／高"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Agus, apakah sudah ada keterangan dari polisi tentang kasus di pasar itu?",
+      "yue": "Agus，街市嗰單案，警方有冇交代過？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Sudah. Polisi membenarkan bahwa mereka telah menangkap seorang tersangka.",
+      "yue": "有。警方證實已經拘捕咗一名嫌疑人。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Apakah mereka mengungkapkan namanya?",
+      "yue": "佢哋有冇透露佢個名？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Tidak. Mereka menegaskan bahwa bukti masih dicek.",
+      "yue": "冇。佢哋強調啲證據仲核實緊。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Berapa uang yang hilang?",
+      "yue": "唔見咗幾多錢？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Korban memperkirakan sekitar lima juta rupiah.",
+      "yue": "受害人估計大約五百萬印尼盾。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-01-3-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "asin",
+          "yue": "鹹"
+        },
+        {
+          "text": "asing",
+          "yue": "外國、陌生"
+        }
+      ],
+      "answer": "asing"
+    },
+    {
+      "id": "L3-01-3-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Demikian laporan kami dari lokasi kejadian.",
+      "yue": "以上就係我哋喺事發現場嘅報道。"
+    },
+    {
+      "id": "L3-01-3-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Sementara itu, barang yang hilang masih dicari.",
+      "yue": "與此同時，唔見咗嘅嘢仲搵緊。"
+    },
+    {
+      "id": "L3-01-3-x4",
+      "type": "fill",
+      "focus": "source-verbs",
+      "sentence": "Kabar itu benar. Polisi sudah ___ kabar itu.",
+      "yue": "個消息係真嘅。警方已經證實咗。",
+      "options": [
+        "membenarkan",
+        "membantah",
+        "menanyakan"
+      ],
+      "answer": "membenarkan"
+    },
+    {
+      "id": "L3-01-3-x5",
+      "type": "fill",
+      "focus": "source-verbs",
+      "sentence": "Saksi itu akhirnya ___ nama tersangka.",
+      "yue": "嗰個證人終於透露咗嫌疑人個名。（用 meng- -kan 形式，詞根 ungkap）",
+      "answer": "mengungkapkan"
+    },
+    {
+      "id": "L3-01-3-x6",
+      "type": "order",
+      "focus": "source-verbs",
+      "yue": "政府估計費用會增加。",
+      "tokens": [
+        "pemerintah",
+        "memperkirakan",
+        "biaya",
+        "akan",
+        "meningkat"
+      ],
+      "answer": "Pemerintah memperkirakan biaya akan meningkat."
+    },
+    {
+      "id": "L3-01-3-x7",
+      "type": "translate",
+      "focus": "source-verbs",
+      "yue": "佢話呢間酒店太貴。（用 menurutnya）",
+      "answer": "Menurutnya, hotel ini terlalu mahal.",
+      "accept": [
+        "Hotel ini terlalu mahal, menurutnya.",
+        "Hotel ini menurutnya terlalu mahal."
+      ]
+    },
+    {
+      "id": "L3-01-3-x8",
+      "type": "translate",
+      "focus": "source-verbs",
+      "yue": "市長強調嗰條橋安全。（用 men- -kan 形式，詞根 tegas）",
+      "answer": "Wali kota menegaskan bahwa jembatan itu aman.",
+      "accept": [
+        "Wali kota menegaskan bahwa jembatannya aman.",
+        "Wali kota menegaskan jembatan itu aman.",
+        "Wali kota menegaskan jembatannya aman.",
+        "Wali kota telah menegaskan bahwa jembatan itu aman.",
+        "Wali kota telah menegaskan bahwa jembatannya aman.",
+        "Wali kota telah menegaskan jembatan itu aman.",
+        "Wali kota telah menegaskan jembatannya aman.",
+        "Wali kota sudah menegaskan bahwa jembatan itu aman.",
+        "Wali kota sudah menegaskan bahwa jembatannya aman.",
+        "Wali kota sudah menegaskan jembatan itu aman.",
+        "Wali kota sudah menegaskan jembatannya aman.",
+        "Wali kota itu menegaskan bahwa jembatan itu aman.",
+        "Wali kota itu menegaskan bahwa jembatannya aman.",
+        "Wali kota itu menegaskan jembatan itu aman.",
+        "Wali kota itu menegaskan jembatannya aman.",
+        "Wali kota itu telah menegaskan bahwa jembatan itu aman.",
+        "Wali kota itu telah menegaskan bahwa jembatannya aman.",
+        "Wali kota itu telah menegaskan jembatan itu aman.",
+        "Wali kota itu telah menegaskan jembatannya aman.",
+        "Wali kota itu sudah menegaskan bahwa jembatan itu aman.",
+        "Wali kota itu sudah menegaskan bahwa jembatannya aman.",
+        "Wali kota itu sudah menegaskan jembatan itu aman.",
+        "Wali kota itu sudah menegaskan jembatannya aman.",
+        "Pak Wali Kota menegaskan bahwa jembatan itu aman.",
+        "Pak Wali Kota menegaskan bahwa jembatannya aman.",
+        "Pak Wali Kota menegaskan jembatan itu aman.",
+        "Pak Wali Kota menegaskan jembatannya aman.",
+        "Pak Wali Kota telah menegaskan bahwa jembatan itu aman.",
+        "Pak Wali Kota telah menegaskan bahwa jembatannya aman.",
+        "Pak Wali Kota telah menegaskan jembatan itu aman.",
+        "Pak Wali Kota telah menegaskan jembatannya aman.",
+        "Pak Wali Kota sudah menegaskan bahwa jembatan itu aman.",
+        "Pak Wali Kota sudah menegaskan bahwa jembatannya aman.",
+        "Pak Wali Kota sudah menegaskan jembatan itu aman.",
+        "Pak Wali Kota sudah menegaskan jembatannya aman.",
+        "Bu Wali Kota menegaskan bahwa jembatan itu aman.",
+        "Bu Wali Kota menegaskan bahwa jembatannya aman.",
+        "Bu Wali Kota menegaskan jembatan itu aman.",
+        "Bu Wali Kota menegaskan jembatannya aman.",
+        "Bu Wali Kota telah menegaskan bahwa jembatan itu aman.",
+        "Bu Wali Kota telah menegaskan bahwa jembatannya aman.",
+        "Bu Wali Kota telah menegaskan jembatan itu aman.",
+        "Bu Wali Kota telah menegaskan jembatannya aman.",
+        "Bu Wali Kota sudah menegaskan bahwa jembatan itu aman.",
+        "Bu Wali Kota sudah menegaskan bahwa jembatannya aman.",
+        "Bu Wali Kota sudah menegaskan jembatan itu aman.",
+        "Bu Wali Kota sudah menegaskan jembatannya aman."
+      ]
+    },
+    {
+      "id": "L3-01-3-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Menurutnya, para warga sudah memberikan keterangan.",
+      "yue": "佢話啲居民已經落咗口供。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則封橋報道（人物和事件都是虛構）。每讀到一個引述動詞，想一想：是誰說的？他是在證實、強調、透露，還是只在估計？",
+    "lines": [
+      {
+        "id": "Sebuah jembatan di wilayah Padang telah ditutup sejak Jumat pagi karena rusak.",
+        "yue": "巴東地區一條橋因為損毀，由星期五朝早起已經封閉。"
+      },
+      {
+        "id": "Polisi setempat membenarkan bahwa jembatan itu rusak akibat banjir.",
+        "yue": "當地警方證實，條橋係因為水浸而損毀。"
+      },
+      {
+        "id": "Juru bicara pemerintah kota, Joko Hasan, menegaskan bahwa kendaraan tidak boleh lewat.",
+        "yue": "市政府發言人 Joko Hasan 強調，車輛唔可以通過。"
+      },
+      {
+        "id": "“Kami memperkirakan jembatan ini bisa dibuka lagi bulan depan,” ujarnya.",
+        "yue": "佢話：「我哋估計呢條橋下個月可以重開。」"
+      },
+      {
+        "id": "Dia juga mengungkapkan bahwa biaya untuk memperbaiki jembatan itu cukup tinggi.",
+        "yue": "佢亦透露，維修條橋嘅費用相當高。"
+      },
+      {
+        "id": "Sementara itu, para warga harus lewat jalan yang lebih jauh untuk pergi ke pasar.",
+        "yue": "與此同時，居民要行一條更遠嘅路去街市。"
+      },
+      {
+        "id": "Salah satu warga, Lina, meminta pemerintah segera memperbaiki jembatan itu.",
+        "yue": "其中一個居民 Lina 要求政府盡快整好條橋。"
+      },
+      {
+        "id": "Menurutnya, perjalanan anak-anak ke sekolah sekarang jauh lebih lama.",
+        "yue": "佢話，而家啲細路返學路上要用耐好多時間。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-01-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Jembatan itu rusak akibat ___.",
+        "yue": "條橋點解會損毀？照新聞填。",
+        "options": [
+          "banjir",
+          "gempa",
+          "kecelakaan"
+        ],
+        "answer": "banjir"
+      },
+      {
+        "id": "L3-01-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, biaya untuk memperbaiki jembatan itu cukup tinggi.",
+        "yue": "邊個透露維修費用相當高？照新聞填。",
+        "options": [
+          "Joko Hasan",
+          "Lina",
+          "polisi setempat"
+        ],
+        "answer": "Joko Hasan"
+      },
+      {
+        "id": "L3-01-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Lina meminta pemerintah segera ___ jembatan itu.",
+        "yue": "Lina 要求政府做乜？照新聞填。",
+        "options": [
+          "memperbaiki",
+          "membersihkan",
+          "mengecek"
+        ],
+        "answer": "memperbaiki"
+      },
+      {
+        "id": "L3-01-3-j4",
+        "type": "translate",
+        "focus": "source-verbs",
+        "yue": "（照新聞引述）我哋估計呢條橋下個月可以重開。（用 memper- -kan 形式，詞根 kira）",
+        "answer": "Kami memperkirakan jembatan ini bisa dibuka lagi bulan depan.",
+        "accept": [
+          "Kami memperkirakan jembatan ini bisa dibuka kembali bulan depan.",
+          "Kami memperkirakan jembatan ini dapat dibuka lagi bulan depan.",
+          "Kami memperkirakan jembatan ini dapat dibuka kembali bulan depan.",
+          "Kami memperkirakan jembatan ini akan bisa dibuka lagi bulan depan.",
+          "Kami memperkirakan jembatan ini akan bisa dibuka kembali bulan depan.",
+          "Kami memperkirakan jembatan ini akan dapat dibuka lagi bulan depan.",
+          "Kami memperkirakan jembatan ini akan dapat dibuka kembali bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini bisa dibuka lagi bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini bisa dibuka kembali bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini dapat dibuka lagi bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini dapat dibuka kembali bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini akan bisa dibuka lagi bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini akan bisa dibuka kembali bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini akan dapat dibuka lagi bulan depan.",
+          "Kami memperkirakan bahwa jembatan ini akan dapat dibuka kembali bulan depan.",
+          "Kami memperkirakan bulan depan jembatan ini bisa dibuka lagi.",
+          "Kami memperkirakan bulan depan jembatan ini bisa dibuka kembali.",
+          "Kami memperkirakan bulan depan jembatan ini dapat dibuka lagi.",
+          "Kami memperkirakan bulan depan jembatan ini dapat dibuka kembali.",
+          "Kami memperkirakan bahwa bulan depan jembatan ini bisa dibuka lagi.",
+          "Kami memperkirakan bahwa bulan depan jembatan ini bisa dibuka kembali.",
+          "Kami memperkirakan bahwa bulan depan jembatan ini dapat dibuka lagi.",
+          "Kami memperkirakan bahwa bulan depan jembatan ini dapat dibuka kembali."
+        ]
+      }
+    ]
+  }
+}

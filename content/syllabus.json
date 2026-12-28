@@ -1540,6 +1540,74 @@
       ]
     },
     {
+      "id": "L2-11",
+      "level": "L2",
+      "title": "報章高頻詞",
+      "lessons": [
+        {
+          "id": "L2-11-1",
+          "title": "該、一些、全部",
+          "grammar": "tersebut：書面的「該」",
+          "focus": "tersebut",
+          "words": [
+            {"text": "tersebut", "pron": "têrsêbut", "yue": "該、嗰個（書面）"},
+            {"text": "beberapa", "pron": "bêbêrapa", "yue": "幾個、一啲"},
+            {"text": "seluruh", "pron": "sêluruh", "yue": "全部、成個"},
+            {"text": "lain", "yue": "其他、另外"},
+            {"text": "sebagian", "pron": "sêbagian", "yue": "一部分"},
+            {"text": "hal", "yue": "事、事情"},
+            {"text": "saat", "yue": "…嗰陣、時刻"},
+            {"text": "waktu", "yue": "時間"}
+          ],
+          "contrasts": [["p", "b"], ["t", "d"], ["n", "ng"]]
+        },
+        {
+          "id": "L2-11-2",
+          "title": "進行、計劃、地區",
+          "grammar": "melakukan＋名詞：進行、作出",
+          "focus": "melakukan",
+          "words": [
+            {"text": "melakukan", "pron": "mêlakukan", "yue": "進行、做"},
+            {"text": "proses", "pron": "prosés", "yue": "過程、程序"},
+            {"text": "cara", "yue": "方法"},
+            {"text": "kegiatan", "pron": "kêgiatan", "yue": "活動"},
+            {"text": "program", "yue": "計劃、項目"},
+            {"text": "daerah", "pron": "daérah", "yue": "地區"},
+            {"text": "pusat", "yue": "中心"},
+            {"text": "bagian", "yue": "部分；部門"}
+          ],
+          "forms": [
+            {"text": "lakukan", "yue": "進行（詞根＋-kan）"}
+          ],
+          "contrasts": [["k", "g"], ["r", "l"], ["p", "b"]]
+        },
+        {
+          "id": "L2-11-3",
+          "title": "希望、確保、舉行",
+          "grammar": "ingin 和 berharap：想和希望",
+          "focus": "ingin-berharap",
+          "words": [
+            {"text": "ingin", "yue": "想（較正式）"},
+            {"text": "berharap", "pron": "bêrharap", "yue": "希望"},
+            {"text": "memastikan", "pron": "mêmastikan", "yue": "確保、確認"},
+            {"text": "mengadakan", "pron": "mêngadakan", "yue": "舉行、舉辦"},
+            {"text": "ikut", "yue": "跟住去、參加"},
+            {"text": "tiba", "yue": "到達"},
+            {"text": "melalui", "pron": "mêlalui", "yue": "透過；經過"},
+            {"text": "mengenai", "pron": "mêngênai", "yue": "關於（較正式）"}
+          ],
+          "forms": [
+            {"text": "membuka", "pron": "mêmbuka", "yue": "開；開設"},
+            {"text": "menutup", "pron": "mênutup", "yue": "閂、封閉"},
+            {"text": "membangun", "pron": "mêmbangun", "yue": "興建"},
+            {"text": "adakan", "yue": "舉行（詞根＋-kan）"}
+          ],
+          "contrasts": [["p", "b"], ["n", "ng"], ["m", "n"]],
+          "task": "read"
+        }
+      ]
+    },
+    {
       "id": "L3-01",
       "level": "L3",
       "title": "一段新聞怎樣砌",
@@ -1690,7 +1758,7 @@
           "grammar": "agar 和 demi：目的",
           "focus": "agar-demi",
           "words": [
-            {"text": "agar", "yue": "以便、希望"},
+            {"text": "agar", "yue": "以便、等"},
             {"text": "demi", "pron": "dêmi", "yue": "為咗（崇高目標）"},
             {"text": "demonstrasi", "pron": "démonstrasi", "yue": "示威"},
             {"text": "menuntut", "pron": "mênuntut", "yue": "要求（強烈）"},
@@ -1716,6 +1784,9 @@
             {"text": "anggaran", "yue": "預算"},
             {"text": "memeriksa", "pron": "mêmêriksa", "yue": "檢查、盤問"},
             {"text": "terlibat", "pron": "têrlibat", "yue": "牽涉在內"}
+          ],
+          "forms": [
+            {"text": "periksa", "pron": "pêriksa", "yue": "檢查、盤問（詞根）"}
           ],
           "contrasts": [["p", "b"], ["r", "l"], ["t", "k"]],
           "task": "read"
@@ -1751,7 +1822,7 @@
           "grammar": "memper-：令…更加",
           "focus": "memper-verb",
           "words": [
-            {"text": "pengangguran", "pron": "pêngangguran", "yue": "失業"},
+            {"text": "pengangguran", "pron": "pêngangguran", "yue": "失業；失業人士"},
             {"text": "upah", "yue": "工資"},
             {"text": "karyawan", "yue": "僱員"},
             {"text": "kontrak", "yue": "合約"},
@@ -1893,7 +1964,7 @@
         {
           "id": "L3-06-2",
           "title": "法庭",
-          "grammar": "-i 被動：dijatuhi、didakwa",
+          "grammar": "法庭被動句：dijatuhi、didakwa",
           "focus": "court-passive",
           "words": [
             {"text": "hakim", "yue": "法官"},
@@ -1907,7 +1978,9 @@
           ],
           "forms": [
             {"text": "jatuhi", "yue": "判處（詞根＋-i）"},
-            {"text": "dakwa", "yue": "起訴（詞根）"}
+            {"text": "dakwa", "yue": "起訴（詞根）"},
+            {"text": "tuntut", "yue": "要求；檢方求刑（詞根）"},
+            {"text": "terpidana", "pron": "têrpidana", "yue": "已定罪嘅人"}
           ],
           "contrasts": [["k", "g"], ["d", "t"], ["m", "n"]],
           "task": "read"
@@ -1927,6 +2000,9 @@
             {"text": "pribadi", "yue": "私人、個人"},
             {"text": "keliru", "pron": "kêliru", "yue": "錯、搞錯"}
           ],
+          "forms": [
+            {"text": "sebarkan", "pron": "sêbarkan", "yue": "散播（詞根＋-kan）"}
+          ],
           "contrasts": [["r", "l"], ["p", "b"], ["k", "g"]],
           "task": "read"
         }
@@ -1943,7 +2019,7 @@
           "grammar": "sebanyak：數量句",
           "focus": "sebanyak",
           "words": [
-            {"text": "sebanyak", "pron": "sêbanyak", "yue": "多達、共"},
+            {"text": "sebanyak", "pron": "sêbanyak", "yue": "共、數目為"},
             {"text": "letusan", "pron": "lêtusan", "yue": "爆發"},
             {"text": "pengungsi", "pron": "pêngungsi", "yue": "難民、災民"},
             {"text": "mengevakuasi", "pron": "mêngévakuasi", "yue": "撤離（人）"},
@@ -1974,6 +2050,9 @@
             {"text": "melindungi", "pron": "mêlindungi", "yue": "保護"},
             {"text": "berkelanjutan", "pron": "bêrkêlanjutan", "yue": "可持續"}
           ],
+          "forms": [
+            {"text": "lindungi", "yue": "保護（詞根＋-i）"}
+          ],
           "contrasts": [["l", "r"], ["n", "ng"], ["k", "g"]],
           "task": "read"
         },
@@ -1993,7 +2072,8 @@
             {"text": "ancaman", "yue": "威脅"}
           ],
           "forms": [
-            {"text": "kotor", "yue": "污糟"}
+            {"text": "kotor", "yue": "污糟"},
+            {"text": "kurangi", "yue": "減少（詞根＋-i）"}
           ],
           "contrasts": [["r", "l"], ["h", ""], ["n", "ng"]],
           "task": "read"
@@ -2020,6 +2100,9 @@
             {"text": "pencegahan", "pron": "pêncêgahan", "yue": "預防"},
             {"text": "menderita", "pron": "mêndêrita", "yue": "患有、受苦"}
           ],
+          "forms": [
+            {"text": "disebabkan", "pron": "disêbabkan", "yue": "由…引起"}
+          ],
           "contrasts": [["p", "b"], ["k", ""], ["r", "l"]],
           "task": "read"
         },
@@ -2038,6 +2121,9 @@
             {"text": "teknologi", "pron": "téknologi", "yue": "科技"},
             {"text": "membuktikan", "pron": "mêmbuktikan", "yue": "證明"}
           ],
+          "forms": [
+            {"text": "terbukti", "pron": "têrbukti", "yue": "證實咗"}
+          ],
           "contrasts": [["n", "l"], ["p", "b"], ["k", "g"]],
           "task": "read"
         },
@@ -2055,6 +2141,9 @@
             {"text": "kebiasaan", "pron": "kêbiasaan", "yue": "習慣"},
             {"text": "seimbang", "pron": "sêimbang", "yue": "平衡"},
             {"text": "merawat", "pron": "mêrawat", "yue": "照顧"}
+          ],
+          "forms": [
+            {"text": "berjalan kaki", "pron": "bêrjalan kaki", "yue": "行路"}
           ],
           "contrasts": [["r", "l"], ["b", "p"]],
           "task": "read"

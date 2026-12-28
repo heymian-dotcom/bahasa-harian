@@ -1,0 +1,259 @@
+{
+  "id": "L3-07-1",
+  "unit": "L3-07",
+  "title": "救災",
+  "words": [
+    {
+      "id": "sebanyak",
+      "text": "sebanyak",
+      "pron": "sêbanyak",
+      "pos": "副詞",
+      "yue": "共、數目為",
+      "en": "as many as, a total of",
+      "root": "banyak",
+      "trap": "sebanyak 本身是中性的「共有」，不一定帶有「很多」的意味；要表示「多達」用 hingga。",
+      "example": { "id": "Sebanyak lima puluh rumah rusak akibat gempa itu.", "yue": "嗰場地震共令五十間屋損毀。" }
+    },
+    {
+      "id": "letusan",
+      "text": "letusan",
+      "pron": "lêtusan",
+      "pos": "名詞",
+      "yue": "爆發",
+      "en": "eruption; explosion",
+      "root": "letus",
+      "example": { "id": "Letusan itu terjadi pada malam hari.", "yue": "嗰次爆發喺夜晚發生。" }
+    },
+    {
+      "id": "pengungsi",
+      "text": "pengungsi",
+      "pron": "pêngungsi",
+      "pos": "名詞",
+      "yue": "難民、災民",
+      "en": "evacuee, refugee",
+      "root": "ungsi",
+      "trap": "pengungsi 是離家避難的人，可指災民或難民；動詞是 mengungsi。",
+      "example": { "id": "Para pengungsi tidur di sekolah.", "yue": "啲災民喺學校瞓。" }
+    },
+    {
+      "id": "mengevakuasi",
+      "text": "mengevakuasi",
+      "pron": "mêngévakuasi",
+      "pos": "動詞",
+      "yue": "撤離（人）",
+      "en": "to evacuate (someone)",
+      "root": "evakuasi",
+      "enBridge": "evacuate → evakuasi。",
+      "trap": "mengevakuasi 是別人把人撤走；自己去避難用 mengungsi。",
+      "example": { "id": "Petugas sedang mengevakuasi warga dari desa itu.", "yue": "工作人員撤離緊嗰條村嘅居民。" }
+    },
+    {
+      "id": "luka",
+      "text": "luka",
+      "pos": "名詞",
+      "yue": "傷、受傷",
+      "en": "wound, injury; injured",
+      "trap": "luka ringan 是輕傷，luka berat 是重傷。",
+      "example": { "id": "Tidak ada warga yang mengalami luka.", "yue": "冇居民受傷。" }
+    },
+    {
+      "id": "tim",
+      "text": "tim",
+      "pos": "名詞",
+      "yue": "隊伍",
+      "en": "team",
+      "enBridge": "team → tim。",
+      "example": { "id": "Tim kami akan berangkat besok.", "yue": "我哋隊人聽日出發。" }
+    },
+    {
+      "id": "penyelamatan",
+      "text": "penyelamatan",
+      "pron": "pênyêlamatan",
+      "pos": "名詞",
+      "yue": "拯救",
+      "en": "rescue",
+      "root": "selamat",
+      "example": { "id": "Penyelamatan korban berlangsung selama dua hari.", "yue": "拯救受害人嘅行動持續咗兩日。" }
+    },
+    {
+      "id": "posko",
+      "text": "posko",
+      "pos": "名詞",
+      "yue": "救災站",
+      "en": "command post, relief post",
+      "trap": "posko 是 pos komando 的縮略詞，指救災或臨時指揮站。",
+      "example": { "id": "Posko itu terletak di dekat masjid.", "yue": "嗰個救災站喺清真寺附近。" }
+    }
+  ],
+  "forms": [{ "text": "ringan", "yue": "輕" }, { "text": "berat", "pron": "bêrat", "yue": "重" }],
+  "contrasts": [["p", "b"], ["n", "ng"], ["t", "k"]],
+  "grammar": {
+    "point": "sebanyak：數量句",
+    "focus": "sebanyak",
+    "explain": "新聞寫數目時常用 sebanyak 加數詞，意思是「共有」：Sebanyak dua ratus warga mengungsi。以數字開句時尤其常見。\n\nsebanyak 只報告數目，沒有「很多」的評價；「多達」用 hingga。估計的數目用 sekitar 或 kira-kira。\n\n它也可放在動詞後面：Pemerintah mengirim sebanyak sepuluh tim。詞根是 banyak。",
+    "examples": [
+      { "id": "Sebanyak dua ratus warga mengungsi.", "yue": "共有二百個居民疏散。", "gloss": "共／二／百／居民／疏散" },
+      { "id": "Sebanyak tiga jembatan rusak.", "yue": "共有三條橋損毀。", "gloss": "共／三／橋／損壞" },
+      { "id": "Pemerintah mengirim sebanyak sepuluh tim.", "yue": "政府共派出十支隊伍。", "gloss": "政府／派送／共／十／隊" },
+      { "id": "Sebanyak lima orang mengalami luka berat.", "yue": "共有五個人受重傷。", "gloss": "共／五／人／遭受／傷／重" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Budi, bagaimana situasi di lokasi gempa?", "yue": "Budi，地震現場情況點呀？" },
+    { "speaker": "Budi", "id": "Tim penyelamatan masih mencari warga yang hilang.", "yue": "拯救隊仲搵緊失蹤嘅居民。" },
+    { "speaker": "Maya", "id": "Berapa pengungsi yang ada di posko?", "yue": "救災站有幾多災民？" },
+    { "speaker": "Budi", "id": "Kira-kira seratus orang.", "yue": "大約一百個人。" },
+    { "speaker": "Maya", "id": "Apakah mereka sudah menerima bantuan?", "yue": "佢哋收到援助未？" },
+    { "speaker": "Budi", "id": "Sudah, tetapi mereka masih perlu pakaian dan obat.", "yue": "收到喇，不過仲需要衫同藥。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-07-1-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "kapur", "yue": "石灰、粉筆" }, { "text": "kabur", "yue": "走佬、逃走；朦" }],
+      "answer": "kabur"
+    },
+    {
+      "id": "L3-07-1-x2",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Tim penyelamatan datang pada malam hari.",
+      "yue": "拯救隊夜晚嚟到。"
+    },
+    {
+      "id": "L3-07-1-x3",
+      "type": "fill",
+      "focus": "sebanyak",
+      "sentence": "___ dua puluh petugas dikirim ke lokasi bencana.",
+      "yue": "共有二十個工作人員獲派去災難現場。",
+      "options": ["Sebanyak", "Setiap", "Para"],
+      "answer": "Sebanyak"
+    },
+    {
+      "id": "L3-07-1-x4",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Petugas harus ___ warga dari lokasi itu.",
+      "yue": "工作人員一定要將居民撤離現場。（用 meng- 形式，詞根 evakuasi）",
+      "answer": "mengevakuasi"
+    },
+    {
+      "id": "L3-07-1-x5",
+      "type": "order",
+      "focus": "news",
+      "yue": "啲災民喺救災站領取食物。",
+      "tokens": ["para", "pengungsi", "menerima", "makanan", "di", "posko"],
+      "answer": "Para pengungsi menerima makanan di posko.",
+      "accept": ["Di posko para pengungsi menerima makanan.", "Para pengungsi di posko menerima makanan."]
+    },
+    {
+      "id": "L3-07-1-x6",
+      "type": "translate",
+      "focus": "news",
+      "yue": "兩個居民受咗重傷。（用 mengalami luka）",
+      "answer": "Dua warga mengalami luka berat.",
+      "accept": [
+        "Dua orang warga mengalami luka berat.",
+        "Ada dua warga yang mengalami luka berat.",
+        "Ada dua orang warga yang mengalami luka berat.",
+        "Sebanyak dua warga mengalami luka berat.",
+        "Dua warga telah mengalami luka berat.",
+        "Dua warga sudah mengalami luka berat."
+      ]
+    },
+    {
+      "id": "L3-07-1-x7",
+      "type": "translate",
+      "focus": "sebanyak",
+      "yue": "共有四百個居民已經收到援助。（用 sebanyak 開頭，動詞用 menerima）",
+      "answer": "Sebanyak empat ratus warga telah menerima bantuan.",
+      "accept": [
+        "Sebanyak empat ratus warga sudah menerima bantuan.",
+        "Sebanyak empat ratus orang warga telah menerima bantuan.",
+        "Sebanyak empat ratus orang warga sudah menerima bantuan."
+      ]
+    },
+    {
+      "id": "L3-07-1-x8",
+      "type": "speak",
+      "focus": "final-ptk",
+      "text": "Tim penyelamatan berangkat setelah letusan itu.",
+      "yue": "拯救隊喺嗰次爆發之後出發。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則火山爆發報道（內容虛構）。留意各項數字指的是甚麼，再看引述。",
+    "lines": [
+      {
+        "id": "Letusan gunung api terjadi di sebuah wilayah di Jawa, Selasa dini hari.",
+        "yue": "星期二凌晨，爪哇一個地區發生火山爆發。"
+      },
+      {
+        "id": "Sebanyak delapan ratus warga dari tiga desa telah mengungsi ke sekolah dan gedung pemerintah.",
+        "yue": "三條村共有八百個居民已經疏散到學校同政府大樓。"
+      },
+      {
+        "id": "Tim penyelamatan juga mengevakuasi sejumlah warga yang sakit dan anak-anak dengan mobil.",
+        "yue": "拯救隊亦用車撤走咗一批有病嘅居民同細路。"
+      },
+      {
+        "id": "Dua belas warga mengalami luka ringan dan seorang warga mengalami luka berat.",
+        "yue": "十二個居民受輕傷，一個居民受重傷。"
+      },
+      { "id": "Posko kesehatan telah dibuka di depan salah satu sekolah.", "yue": "其中一間學校前面已經開設咗醫療站。" },
+      {
+        "id": "“Para pengungsi perlu air bersih, makanan, dan obat,” kata Lina, seorang petugas posko.",
+        "yue": "「災民需要乾淨嘅水、食物同藥。」救災站工作人員 Lina 話。"
+      },
+      {
+        "id": "Hingga Selasa sore, jalan ke dua desa masih ditutup demi keamanan warga.",
+        "yue": "截至星期二下晝，為咗居民安全，通往兩條村嘅路仲封閉緊。"
+      },
+      { "id": "Menurut pemerintah setempat, warga belum boleh kembali ke desa mereka.", "yue": "當地政府話，居民暫時未可以返村。" }
+    ],
+    "exercises": [
+      {
+        "id": "L3-07-1-j1",
+        "type": "fill",
+        "focus": "sebanyak",
+        "sentence": "Sebanyak ___ warga dari tiga desa mengungsi.",
+        "yue": "有幾多居民疏散？照新聞填。",
+        "options": ["delapan ratus", "delapan puluh", "delapan belas"],
+        "answer": "delapan ratus"
+      },
+      {
+        "id": "L3-07-1-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ warga mengalami luka ringan.",
+        "yue": "有幾多人受輕傷？照新聞填。",
+        "options": ["Dua belas", "Seorang", "Delapan ratus"],
+        "answer": "Dua belas"
+      },
+      {
+        "id": "L3-07-1-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Jalan ke dua desa masih ditutup demi ___ warga.",
+        "yue": "封路係為咗居民嘅乜嘢？照新聞填。",
+        "options": ["keamanan", "kebersihan", "kesehatan"],
+        "answer": "keamanan"
+      },
+      {
+        "id": "L3-07-1-j4",
+        "type": "translate",
+        "focus": "harus-perlu",
+        "yue": "（照新聞引述）災民需要乾淨嘅水、食物同藥。",
+        "answer": "Para pengungsi perlu air bersih, makanan, dan obat.",
+        "accept": [
+          "Pengungsi perlu air bersih, makanan, dan obat.",
+          "Para pengungsi memerlukan air bersih, makanan, dan obat.",
+          "Para pengungsi membutuhkan air bersih, makanan, dan obat.",
+          "Para pengungsi perlu air bersih, makanan, dan obat-obatan."
+        ]
+      }
+    ]
+  }
+}

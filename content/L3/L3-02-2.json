@@ -1,0 +1,403 @@
+{
+  "id": "L3-02-2",
+  "unit": "L3-02",
+  "title": "不但、而且",
+  "words": [
+    {
+      "id": "hanya",
+      "text": "hanya",
+      "pos": "副詞",
+      "yue": "只係",
+      "en": "only",
+      "example": {
+        "id": "Dia hanya minum air putih.",
+        "yue": "佢只係飲白開水。"
+      }
+    },
+    {
+      "id": "maupun",
+      "text": "maupun",
+      "pos": "連詞",
+      "yue": "同埋、以及",
+      "en": "as well as, nor",
+      "example": {
+        "id": "Baik ayah maupun ibu saya bekerja di rumah sakit.",
+        "yue": "我爸爸同媽媽都喺醫院做嘢。"
+      },
+      "trap": "maupun 通常和 baik 一起用：baik A maupun B。"
+    },
+    {
+      "id": "melainkan",
+      "text": "melainkan",
+      "pron": "mêlainkan",
+      "pos": "連詞",
+      "yue": "而係",
+      "en": "but rather",
+      "root": "lain",
+      "example": {
+        "id": "Dia bukan dokter, melainkan mahasiswa.",
+        "yue": "佢唔係醫生，而係大學生。"
+      }
+    },
+    {
+      "id": "serta",
+      "text": "serta",
+      "pron": "sêrta",
+      "pos": "連詞",
+      "yue": "以及",
+      "en": "and, along with",
+      "example": {
+        "id": "Polisi meminta nama serta alamat saksi.",
+        "yue": "警方要求證人提供姓名同地址。"
+      }
+    },
+    {
+      "id": "selain",
+      "text": "selain",
+      "pron": "sêlain",
+      "pos": "介詞",
+      "yue": "除咗",
+      "en": "besides, apart from",
+      "root": "lain",
+      "example": {
+        "id": "Selain bahasa Indonesia, dia juga belajar bahasa Jawa.",
+        "yue": "除咗印尼話，佢仲學埋爪哇話。"
+      }
+    },
+    {
+      "id": "bahkan",
+      "text": "bahkan",
+      "pos": "副詞",
+      "yue": "甚至",
+      "en": "even",
+      "example": {
+        "id": "Jalan itu sangat macet, bahkan pada malam hari.",
+        "yue": "嗰條路好塞，甚至夜晚都係。"
+      }
+    },
+    {
+      "id": "kelompok",
+      "text": "kelompok",
+      "pron": "kêlompok",
+      "pos": "名詞",
+      "yue": "組、集團",
+      "en": "group",
+      "example": {
+        "id": "Kami bekerja dalam kelompok kecil.",
+        "yue": "我哋分成小組做嘢。"
+      }
+    },
+    {
+      "id": "umum",
+      "text": "umum",
+      "pos": "形容詞",
+      "yue": "一般、公眾",
+      "en": "general, public",
+      "example": {
+        "id": "Gedung itu dibuka untuk umum.",
+        "yue": "嗰座大樓開放畀公眾。"
+      },
+      "trap": "untuk umum＝開放給公眾。"
+    }
+  ],
+  "contrasts": [
+    [
+      "m",
+      "n"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "n",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "成對連接詞：tidak hanya … tetapi juga、baik … maupun、bukan … melainkan",
+    "focus": "paired-conj",
+    "explain": "正式文章常用成對的連接詞，看到前半部分，就可以預計後半部分。tidak hanya A, tetapi juga B 表示「不但 A，還 B」，和粵語「唔止……仲……」相近。\n\nbaik A maupun B 表示「A 和 B 都」：baik guru maupun mahasiswa。這裏的 baik 不是「好」的意思。\n\nbukan A, melainkan B 表示「不是 A，而是 B」，是「bukan …, …」口語說法的正式版。\n\n另外，selain A 表示「除了 A」，後面常有 juga；serta 是較正式的「和」；bahkan 表示「甚至」。詞根提示：melainkan、selain → lain（其他）。",
+    "examples": [
+      {
+        "id": "Dia tidak hanya menulis artikel, tetapi juga membuat foto.",
+        "yue": "佢唔止寫文章，仲會影相。",
+        "gloss": "他／不／只／寫／文章／但／也／製作／照片"
+      },
+      {
+        "id": "Baik pemerintah maupun warga harus membantu korban banjir.",
+        "yue": "政府同居民都要幫水災災民。",
+        "gloss": "不論／政府／還是／居民／必須／幫助／災民／水災"
+      },
+      {
+        "id": "Masalahnya bukan uang, melainkan cuaca.",
+        "yue": "問題唔係錢，而係天氣。",
+        "gloss": "問題／不是／錢／而是／天氣"
+      },
+      {
+        "id": "Selain mahal, tiket itu juga sulit didapat.",
+        "yue": "嗰啲飛除咗貴，仲好難買到。",
+        "gloss": "除了／貴／票／那／也／難／被取得"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Joko, apakah konferensi pers besok terbuka untuk umum?",
+      "yue": "Joko，聽日個記者會係咪公開畀公眾㗎？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Tidak. Acara itu bukan untuk umum, melainkan hanya untuk wartawan.",
+      "yue": "唔係。嗰個活動唔係畀公眾，只係畀記者。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Siapa yang akan berbicara?",
+      "yue": "邊個會發言？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Baik menteri maupun gubernur akan berbicara.",
+      "yue": "部長同省長都會發言。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Selain mereka, siapa yang akan datang?",
+      "yue": "除咗佢哋，仲有邊個會嚟？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Kepala Dinas Kesehatan serta dua dokter. Bahkan, seorang pasien juga akan bercerita.",
+      "yue": "衛生局局長同兩位醫生。甚至有位病人都會分享經歷。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-02-2-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "nama",
+          "yue": "名"
+        },
+        {
+          "text": "lama",
+          "yue": "耐、舊"
+        }
+      ],
+      "answer": "lama"
+    },
+    {
+      "id": "L3-02-2-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Selain harga beras, harga cabai juga naik.",
+      "yue": "除咗米價，辣椒嘅價錢都升咗。"
+    },
+    {
+      "id": "L3-02-2-x3",
+      "type": "dictation",
+      "focus": "n-l",
+      "text": "Kelompok itu hanya punya lima orang anggota.",
+      "yue": "嗰個小組只係得五個成員。"
+    },
+    {
+      "id": "L3-02-2-x4",
+      "type": "fill",
+      "focus": "paired-conj",
+      "sentence": "Baik guru ___ mahasiswa boleh datang.",
+      "yue": "老師同大學生都可以嚟。",
+      "options": [
+        "maupun",
+        "melainkan",
+        "tetapi"
+      ],
+      "answer": "maupun"
+    },
+    {
+      "id": "L3-02-2-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Warga yang rumahnya rusak akan ___ oleh pemerintah.",
+      "yue": "屋企損毀嘅居民會得到政府幫助。（用 di- 形式，詞根 bantu）",
+      "answer": "dibantu"
+    },
+    {
+      "id": "L3-02-2-x6",
+      "type": "order",
+      "focus": "paired-conj",
+      "yue": "佢唔係記者，而係嗰單案嘅證人。",
+      "tokens": [
+        "dia",
+        "bukan",
+        "wartawan",
+        "melainkan",
+        "saksi",
+        "kasus",
+        "itu"
+      ],
+      "answer": "Dia bukan wartawan, melainkan saksi kasus itu."
+    },
+    {
+      "id": "L3-02-2-x7",
+      "type": "translate",
+      "focus": "paired-conj",
+      "yue": "佢唔止識講印尼話，仲識講爪哇話。（用 tidak hanya … tetapi juga，同 berbicara）",
+      "answer": "Dia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga bahasa Jawa.",
+      "accept": [
+        "Dia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga berbicara bahasa Jawa.",
+        "Dia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga bisa berbicara bahasa Jawa.",
+        "Dia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga dapat berbicara bahasa Jawa.",
+        "Dia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga bahasa Jawa.",
+        "Dia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga berbicara bahasa Jawa.",
+        "Dia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga bisa berbicara bahasa Jawa.",
+        "Dia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga dapat berbicara bahasa Jawa.",
+        "Ia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga bahasa Jawa.",
+        "Ia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga berbicara bahasa Jawa.",
+        "Ia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga bisa berbicara bahasa Jawa.",
+        "Ia tidak hanya bisa berbicara bahasa Indonesia, tetapi juga dapat berbicara bahasa Jawa.",
+        "Ia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga bahasa Jawa.",
+        "Ia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga berbicara bahasa Jawa.",
+        "Ia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga bisa berbicara bahasa Jawa.",
+        "Ia tidak hanya dapat berbicara bahasa Indonesia, tetapi juga dapat berbicara bahasa Jawa."
+      ]
+    },
+    {
+      "id": "L3-02-2-x8",
+      "type": "translate",
+      "focus": "paired-conj",
+      "yue": "除咗記者，啲居民亦出席咗嗰個記者會。（用 selain 同 menghadiri）",
+      "answer": "Selain wartawan, warga juga menghadiri konferensi pers itu.",
+      "accept": [
+        "Selain wartawan, warga juga sudah menghadiri konferensi pers itu.",
+        "Selain wartawan, warga juga telah menghadiri konferensi pers itu.",
+        "Selain wartawan, para warga juga menghadiri konferensi pers itu.",
+        "Selain wartawan, para warga juga sudah menghadiri konferensi pers itu.",
+        "Selain wartawan, para warga juga telah menghadiri konferensi pers itu.",
+        "Selain para wartawan, warga juga menghadiri konferensi pers itu.",
+        "Selain para wartawan, warga juga sudah menghadiri konferensi pers itu.",
+        "Selain para wartawan, warga juga telah menghadiri konferensi pers itu.",
+        "Selain para wartawan, para warga juga menghadiri konferensi pers itu.",
+        "Selain para wartawan, para warga juga sudah menghadiri konferensi pers itu.",
+        "Selain para wartawan, para warga juga telah menghadiri konferensi pers itu.",
+        "Selain jurnalis, warga juga menghadiri konferensi pers itu.",
+        "Selain jurnalis, warga juga sudah menghadiri konferensi pers itu.",
+        "Selain jurnalis, warga juga telah menghadiri konferensi pers itu.",
+        "Selain jurnalis, para warga juga menghadiri konferensi pers itu.",
+        "Selain jurnalis, para warga juga sudah menghadiri konferensi pers itu.",
+        "Selain jurnalis, para warga juga telah menghadiri konferensi pers itu.",
+        "Selain para jurnalis, warga juga menghadiri konferensi pers itu.",
+        "Selain para jurnalis, warga juga sudah menghadiri konferensi pers itu.",
+        "Selain para jurnalis, warga juga telah menghadiri konferensi pers itu.",
+        "Selain para jurnalis, para warga juga menghadiri konferensi pers itu.",
+        "Selain para jurnalis, para warga juga sudah menghadiri konferensi pers itu.",
+        "Selain para jurnalis, para warga juga telah menghadiri konferensi pers itu.",
+        "Warga juga menghadiri konferensi pers itu selain wartawan.",
+        "Warga juga menghadiri konferensi pers itu selain para wartawan.",
+        "Warga juga menghadiri konferensi pers itu selain jurnalis.",
+        "Warga juga menghadiri konferensi pers itu selain para jurnalis.",
+        "Para warga juga menghadiri konferensi pers itu selain wartawan.",
+        "Para warga juga menghadiri konferensi pers itu selain para wartawan.",
+        "Para warga juga menghadiri konferensi pers itu selain jurnalis.",
+        "Para warga juga menghadiri konferensi pers itu selain para jurnalis."
+      ]
+    },
+    {
+      "id": "L3-02-2-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Harga beras tidak hanya naik di kota, tetapi juga di desa.",
+      "yue": "米價唔止喺城市升，喺鄉村都升。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則社區清理河道的報道（人物和事件都是虛構）。留意三組成對連接詞各自連起了甚麼。",
+    "lines": [
+      {
+        "id": "Sejak bulan Januari, sebuah kelompok warga di Yogyakarta membersihkan sungai setempat setiap hari Minggu.",
+        "yue": "由一月起，日惹一個居民小組逢星期日清理當地一條河。"
+      },
+      {
+        "id": "Anggota kelompok itu tidak hanya mengambil sampah, tetapi juga berbicara dengan warga tentang kebersihan.",
+        "yue": "小組成員唔止執垃圾，仲會同居民傾衛生問題。"
+      },
+      {
+        "id": "Acara itu terbuka untuk umum, baik mahasiswa maupun pekerja.",
+        "yue": "呢個活動開放畀公眾，大學生同打工仔都可以參加。"
+      },
+      {
+        "id": "“Tujuan kami bukan mencari uang, melainkan membersihkan sungai ini,” kata Made, salah satu anggota.",
+        "yue": "「我哋嘅目的唔係搵錢，而係清理呢條河。」其中一個成員 Made 話。"
+      },
+      {
+        "id": "Selain itu, botol yang masih bagus disimpan, lalu dijual.",
+        "yue": "除此之外，仲好嘅樽會留起，然後賣出去。"
+      },
+      {
+        "id": "Uangnya dipakai untuk membeli makanan serta minuman bagi para anggota.",
+        "yue": "賣樽嘅錢就用嚟買嘢食同嘢飲畀成員。"
+      },
+      {
+        "id": "Menurut warga setempat, sungai itu sekarang lebih bersih, bahkan sejumlah anak mulai bermain di dekatnya.",
+        "yue": "當地居民話，條河而家乾淨咗，甚至有啲細路開始喺附近玩。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-02-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Anggota kelompok itu berbicara dengan warga tentang ___.",
+        "yue": "小組成員同居民傾咩話題？照新聞填。",
+        "options": [
+          "kebersihan",
+          "uang",
+          "makanan"
+        ],
+        "answer": "kebersihan"
+      },
+      {
+        "id": "L3-02-2-j2",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Botol yang masih bagus disimpan, lalu ___.",
+        "yue": "仲好嘅樽留起之後會點處理？照新聞填。",
+        "options": [
+          "dijual",
+          "dibuang",
+          "dikirim"
+        ],
+        "answer": "dijual"
+      },
+      {
+        "id": "L3-02-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Makanan dan minuman itu untuk para ___.",
+        "yue": "賣樽嘅錢買嘅嘢食同嘢飲係畀邊個？照新聞填。",
+        "options": [
+          "anggota",
+          "warga",
+          "mahasiswa"
+        ],
+        "answer": "anggota"
+      },
+      {
+        "id": "L3-02-2-j4",
+        "type": "translate",
+        "focus": "paired-conj",
+        "yue": "（照新聞引述）我哋嘅目的唔係搵錢，而係清理呢條河。（用 bukan … melainkan）",
+        "answer": "Tujuan kami bukan mencari uang, melainkan membersihkan sungai ini.",
+        "accept": [
+          "Tujuan kami bukan mencari uang, melainkan untuk membersihkan sungai ini.",
+          "Tujuan kami bukan untuk mencari uang, melainkan membersihkan sungai ini.",
+          "Tujuan kami bukan untuk mencari uang, melainkan untuk membersihkan sungai ini."
+        ]
+      }
+    ]
+  }
+}

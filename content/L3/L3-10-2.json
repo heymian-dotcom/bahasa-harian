@@ -1,0 +1,392 @@
+{
+  "id": "L3-10-2",
+  "unit": "L3-10",
+  "title": "人物專訪",
+  "words": [
+    {
+      "id": "dulu",
+      "text": "dulu",
+      "pos": "副詞",
+      "yue": "以前",
+      "en": "formerly, in the past",
+      "example": {
+        "id": "Dulu saya tinggal di Medan.",
+        "yue": "我以前住喺棉蘭。"
+      }
+    },
+    {
+      "id": "kini",
+      "text": "kini",
+      "pos": "副詞",
+      "yue": "而家（書面）",
+      "en": "now (formal)",
+      "trap": "kini 和 sekarang 意思相近，但 kini 較書面，常見於報道。",
+      "example": {
+        "id": "Kini harga beras sangat tinggi.",
+        "yue": "而家米價好高。"
+      }
+    },
+    {
+      "id": "tokoh",
+      "text": "tokoh",
+      "pos": "名詞",
+      "yue": "人物、名人",
+      "en": "figure, prominent person",
+      "example": {
+        "id": "Dia salah satu tokoh penting di kota ini.",
+        "yue": "佢係呢個城市其中一個重要人物。"
+      }
+    },
+    {
+      "id": "kisah",
+      "text": "kisah",
+      "pos": "名詞",
+      "yue": "故事",
+      "en": "story, account",
+      "example": {
+        "id": "Buku itu tentang kisah hidup seorang dokter.",
+        "yue": "嗰本書講一位醫生嘅人生故事。"
+      }
+    },
+    {
+      "id": "pengalaman",
+      "text": "pengalaman",
+      "pron": "pêngalaman",
+      "pos": "名詞",
+      "yue": "經驗",
+      "en": "experience",
+      "root": "alam",
+      "example": {
+        "id": "Saya belum punya pengalaman sebagai wartawan.",
+        "yue": "我仲未有做記者嘅經驗。"
+      },
+      "trap": "和 mengalami（經歷）同詞根；這個 alam 和解作「大自然」的 alam 只是同形。"
+    },
+    {
+      "id": "perjuangan",
+      "text": "perjuangan",
+      "pron": "pêrjuangan",
+      "pos": "名詞",
+      "yue": "奮鬥",
+      "en": "struggle",
+      "root": "juang",
+      "example": {
+        "id": "Perjuangan mereka belum selesai.",
+        "yue": "佢哋嘅奮鬥仲未完。"
+      }
+    },
+    {
+      "id": "sederhana",
+      "text": "sederhana",
+      "pron": "sêdêrhana",
+      "pos": "形容詞",
+      "yue": "簡單、樸素",
+      "en": "simple, modest",
+      "example": {
+        "id": "Mereka tinggal di rumah yang sederhana.",
+        "yue": "佢哋住喺一間簡樸嘅屋。"
+      }
+    },
+    {
+      "id": "mewujudkan",
+      "text": "mewujudkan",
+      "pron": "mêwujudkan",
+      "pos": "動詞",
+      "yue": "實現",
+      "en": "to realise, make happen",
+      "root": "wujud",
+      "example": {
+        "id": "Pemerintah akan mewujudkan rencana itu tahun depan.",
+        "yue": "政府下年會落實嗰個計劃。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "k",
+      "g"
+    ],
+    [
+      "h",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "dulu 和 kini：敘事時間",
+    "focus": "narrative-time",
+    "explain": "印尼語的動詞不隨時態變化，敘事靠時間詞交代先後。dulu 指「以前」，kini 指「現在」，兩者常常一起用來寫今昔對比：Dulu desa itu sepi, kini sangat ramai。\n\n其他常用的時間線索：ketika（當……時）帶出當時的情況；setelah（之後）帶出下一步；kemudian（然後）連接事件。\n\ndulu 和 kini 通常放在句首，也可以放在主語後面：Dia dulu seorang guru。詞根提示：perjuangan → juang；mewujudkan → wujud。",
+    "examples": [
+      {
+        "id": "Dulu desa itu sepi, kini sangat ramai.",
+        "yue": "以前嗰條村好靜，而家好熱鬧。",
+        "gloss": "以前／村／那／安靜／現在／很／熱鬧"
+      },
+      {
+        "id": "Dulu dia bekerja sebagai kurir.",
+        "yue": "佢以前做速遞員。",
+        "gloss": "以前／他／工作／作為／速遞員"
+      },
+      {
+        "id": "Setelah lulus, dia merantau ke Jakarta.",
+        "yue": "畢業之後，佢去咗雅加達闖。",
+        "gloss": "之後／畢業／他／離鄉／往／雅加達"
+      },
+      {
+        "id": "Kini dia tinggal bersama keluarganya.",
+        "yue": "而家佢同屋企人一齊住。",
+        "gloss": "現在／他／居住／一起／他的家人"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Andi, kamu sedang menulis tentang siapa?",
+      "yue": "Andi，你寫緊邊個？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Tentang seorang penyanyi. Dulu dia sangat terkenal.",
+      "yue": "寫緊一位歌手。佢以前好出名。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apa pekerjaannya sekarang?",
+      "yue": "佢而家做咩工作？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Sekarang dia guru di sebuah sekolah kecil.",
+      "yue": "佢而家喺一間細學校做老師。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya mau membaca kisahnya.",
+      "yue": "我想睇佢嘅故事。"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Boleh. Artikelnya selesai besok.",
+      "yue": "好呀。篇文聽日寫好。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-10-2-x1",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "muda",
+          "yue": "後生"
+        },
+        {
+          "text": "mudah",
+          "yue": "容易"
+        }
+      ],
+      "answer": "mudah"
+    },
+    {
+      "id": "L3-10-2-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Tokoh itu sudah lama tinggal di rumah sederhana.",
+      "yue": "嗰位人物喺一間簡樸嘅屋住咗好耐。"
+    },
+    {
+      "id": "L3-10-2-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Dulu rumah mereka sangat kecil.",
+      "yue": "佢哋間屋以前好細。"
+    },
+    {
+      "id": "L3-10-2-x4",
+      "type": "fill",
+      "focus": "narrative-time",
+      "sentence": "___ dia penjual ikan, tetapi sekarang dia pengusaha.",
+      "yue": "佢以前係魚販，而家係商人。",
+      "options": [
+        "Dulu",
+        "Nanti",
+        "Besok"
+      ],
+      "answer": "Dulu"
+    },
+    {
+      "id": "L3-10-2-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Dia mau ___ rencana itu.",
+      "yue": "佢想落實嗰個計劃。（用 me- -kan 形式，詞根 wujud）",
+      "answer": "mewujudkan"
+    },
+    {
+      "id": "L3-10-2-x6",
+      "type": "order",
+      "focus": "narrative-time",
+      "yue": "嗰條路以前好靜。",
+      "tokens": [
+        "dulu",
+        "jalan",
+        "itu",
+        "sangat",
+        "sepi"
+      ],
+      "answer": "Dulu jalan itu sangat sepi.",
+      "accept": [
+        "Jalan itu dulu sangat sepi.",
+        "Jalan itu sangat sepi dulu."
+      ]
+    },
+    {
+      "id": "L3-10-2-x7",
+      "type": "translate",
+      "focus": "narrative-time",
+      "yue": "佢而家係一個出名嘅導演。（用 kini）",
+      "answer": "Kini dia sutradara yang terkenal.",
+      "accept": [
+        "Dia kini sutradara yang terkenal.",
+        "Kini dia seorang sutradara yang terkenal.",
+        "Dia kini seorang sutradara yang terkenal.",
+        "Kini dia adalah seorang sutradara yang terkenal.",
+        "Dia kini adalah seorang sutradara yang terkenal.",
+        "Kini dia sutradara terkenal.",
+        "Dia kini sutradara terkenal.",
+        "Kini dia seorang sutradara terkenal.",
+        "Dia kini seorang sutradara terkenal.",
+        "Kini dia adalah sutradara yang terkenal.",
+        "Dia kini adalah sutradara yang terkenal.",
+        "Kini dia adalah sutradara terkenal.",
+        "Dia kini adalah sutradara terkenal.",
+        "Kini dia menjadi sutradara terkenal.",
+        "Kini dia menjadi sutradara yang terkenal."
+      ]
+    },
+    {
+      "id": "L3-10-2-x8",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "我仲未有好多經驗。",
+      "answer": "Saya belum punya banyak pengalaman.",
+      "accept": [
+        "Aku belum punya banyak pengalaman.",
+        "Saya belum memiliki banyak pengalaman.",
+        "Saya belum mempunyai banyak pengalaman.",
+        "Saya masih belum punya banyak pengalaman.",
+        "Aku masih belum punya banyak pengalaman.",
+        "Aku belum memiliki banyak pengalaman.",
+        "Aku belum mempunyai banyak pengalaman."
+      ]
+    },
+    {
+      "id": "L3-10-2-x9",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Perjuangan itu kini menjadi kisah penting bagi warga.",
+      "yue": "嗰段奮鬥而家成為對居民好重要嘅故事。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇人物專訪（人物、村子和學校全部虛構）。留意 dulu、kini、ketika、setelah 怎樣交代今昔先後。",
+    "lines": [
+      {
+        "id": "Dulu, Wati hanya seorang penjual makanan di sebuah desa di dekat Padang.",
+        "yue": "Wati 以前只係巴東附近一條村嘅熟食小販。"
+      },
+      {
+        "id": "Kini, dia dikenal sebagai tokoh pendidikan di desanya.",
+        "yue": "而家，佢係村入面為人熟悉嘅教育界人物。"
+      },
+      {
+        "id": "Perjuangannya dimulai sepuluh tahun lalu, ketika dia melihat banyak anak tidak bisa membaca.",
+        "yue": "佢嘅奮鬥由十年前開始，嗰陣佢見到好多細路唔識讀書識字。"
+      },
+      {
+        "id": "Dengan uang yang dia simpan, sebuah sekolah kecil dibuka di rumah Wati.",
+        "yue": "Wati 用自己儲落嘅錢，喺屋企開咗一間細細嘅學校。"
+      },
+      {
+        "id": "Ketika itu, sekolah sederhana itu hanya punya lima siswa dan satu meja.",
+        "yue": "嗰陣，呢間簡陋嘅學校只有五個學生同一張枱。"
+      },
+      {
+        "id": "“Saya tidak punya banyak uang, tetapi saya mau membantu mereka,” kata Wati.",
+        "yue": "「我冇好多錢，但係我想幫佢哋。」Wati 話。"
+      },
+      {
+        "id": "Setelah sejumlah tetangga membantu, sekolah itu kini punya lebih dari seratus siswa.",
+        "yue": "有啲鄰居幫手之後，學校而家有超過一百個學生。"
+      },
+      {
+        "id": "Menurut Wati, sebuah gedung baru akan dibangun untuk para siswa tahun depan.",
+        "yue": "Wati 話，下年會為啲學生起一座新樓。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-10-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Dulu, Wati bekerja sebagai ___.",
+        "yue": "Wati 以前做咩？照新聞填。",
+        "options": [
+          "penjual makanan",
+          "guru sekolah",
+          "kurir"
+        ],
+        "answer": "penjual makanan"
+      },
+      {
+        "id": "L3-10-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekolah kecil itu dibuka karena banyak anak tidak bisa ___.",
+        "yue": "Wati 辦學係因為好多細路唔識做咩？照新聞填。",
+        "options": [
+          "membaca",
+          "memasak",
+          "membayar"
+        ],
+        "answer": "membaca"
+      },
+      {
+        "id": "L3-10-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Ketika itu, sekolah itu hanya punya ___ siswa.",
+        "yue": "嗰陣學校得幾多個學生？照新聞填。",
+        "options": [
+          "lima",
+          "sepuluh",
+          "seratus"
+        ],
+        "answer": "lima"
+      },
+      {
+        "id": "L3-10-2-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）我冇好多錢，但係我想幫佢哋。",
+        "answer": "Saya tidak punya banyak uang, tetapi saya mau membantu mereka.",
+        "accept": [
+          "Saya tidak punya banyak uang, namun saya mau membantu mereka.",
+          "Saya tidak punya banyak uang, tetapi saya ingin membantu mereka.",
+          "Saya tidak punya banyak uang, namun saya ingin membantu mereka.",
+          "Aku tidak punya banyak uang, tetapi aku mau membantu mereka.",
+          "Saya tidak memiliki banyak uang, tetapi saya mau membantu mereka.",
+          "Saya tidak punya banyak uang, tetapi mau membantu mereka.",
+          "Saya tidak punya banyak uang, tapi saya mau membantu mereka.",
+          "Saya tidak mempunyai banyak uang, tetapi saya mau membantu mereka.",
+          "Aku tidak punya banyak uang, tetapi aku ingin membantu mereka."
+        ]
+      }
+    ]
+  }
+}

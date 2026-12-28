@@ -1,0 +1,399 @@
+{
+  "id": "L3-05-2",
+  "unit": "L3-05",
+  "title": "讀書同考試",
+  "words": [
+    {
+      "id": "siswa",
+      "text": "siswa",
+      "pos": "名詞",
+      "yue": "（中小學）學生",
+      "en": "school pupil, student",
+      "trap": "siswa 指中小學生；大學生用 mahasiswa。",
+      "example": {
+        "id": "Siswa di sekolah itu sangat ramah.",
+        "yue": "嗰間學校啲學生好友善。"
+      }
+    },
+    {
+      "id": "kurikulum",
+      "text": "kurikulum",
+      "pos": "名詞",
+      "yue": "課程",
+      "en": "curriculum",
+      "enBridge": "curriculum → kurikulum。",
+      "example": {
+        "id": "Sekolah kami memakai kurikulum baru.",
+        "yue": "我哋學校用緊新課程。"
+      }
+    },
+    {
+      "id": "ujian",
+      "text": "ujian",
+      "pos": "名詞",
+      "yue": "考試",
+      "en": "exam",
+      "root": "uji",
+      "example": {
+        "id": "Adik saya sedang belajar untuk ujian besok.",
+        "yue": "我細佬／細妹溫緊聽日嘅考試。"
+      }
+    },
+    {
+      "id": "beasiswa",
+      "text": "beasiswa",
+      "pron": "béasiswa",
+      "pos": "名詞",
+      "yue": "獎學金",
+      "en": "scholarship",
+      "example": {
+        "id": "Kakak saya mendapat beasiswa dari universitas itu.",
+        "yue": "我阿哥／家姐攞到嗰間大學嘅獎學金。"
+      }
+    },
+    {
+      "id": "lulus",
+      "text": "lulus",
+      "pos": "動詞",
+      "yue": "畢業、合格",
+      "en": "to pass; to graduate",
+      "trap": "lulus 可解「考試合格」，也可解「畢業」：lulus ujian、lulus dari universitas。",
+      "example": {
+        "id": "Hampir semua siswa di sekolah itu lulus.",
+        "yue": "嗰間學校差唔多全部學生都合格。"
+      }
+    },
+    {
+      "id": "universitas",
+      "text": "universitas",
+      "pron": "univêrsitas",
+      "pos": "名詞",
+      "yue": "大學",
+      "en": "university",
+      "enBridge": "university → universitas（-ty → -tas）。",
+      "example": {
+        "id": "Universitas itu terletak di dekat stasiun.",
+        "yue": "嗰間大學喺車站附近。"
+      }
+    },
+    {
+      "id": "kualitas",
+      "text": "kualitas",
+      "pos": "名詞",
+      "yue": "質素",
+      "en": "quality",
+      "enBridge": "quality → kualitas（-ty → -tas）。",
+      "example": {
+        "id": "Kualitas air sungai itu menurun.",
+        "yue": "嗰條河嘅水質差咗。"
+      }
+    },
+    {
+      "id": "meraih",
+      "text": "meraih",
+      "pron": "mêraih",
+      "pos": "動詞",
+      "yue": "取得",
+      "en": "to achieve, win",
+      "root": "raih",
+      "trap": "meraih 多用於經努力得到的成果（獎項、成績、獎學金），語氣比 mendapat 正式。",
+      "example": {
+        "id": "Dia meraih nilai tinggi dalam ujian itu.",
+        "yue": "佢喺嗰次考試攞到高分。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "berusia",
+      "pron": "bêrusia",
+      "yue": "年齡係"
+    },
+    {
+      "text": "berkualitas",
+      "pron": "bêrkualitas",
+      "yue": "有質素"
+    },
+    {
+      "text": "berpengalaman",
+      "pron": "bêrpêngalaman",
+      "yue": "有經驗"
+    }
+  ],
+  "contrasts": [
+    [
+      "l",
+      "r"
+    ],
+    [
+      "t",
+      "d"
+    ],
+    [
+      "h",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "ber-＋名詞：具有",
+    "focus": "ber-have",
+    "explain": "ber- 加名詞常表示「有、帶有」：usia（年齡）→ berusia（年齡是），kualitas → berkualitas（有質素），nama → bernama（名叫）。\n\nberpengalaman（有經驗）的詞根是 alam；先成為 pengalaman（經驗），再加 ber-。\n\n新聞介紹人物時常用 berusia：seorang anak berusia sepuluh tahun（一名十歲小孩）。\n\nber- 也可構成動作動詞（bekerja、berbicara），所以要看詞根和上文。英文橋：universitas、kualitas 的 -tas 通常對應英文的 -ty。",
+    "examples": [
+      {
+        "id": "Anaknya berusia sepuluh tahun.",
+        "yue": "佢個細路十歲。",
+        "gloss": "他的孩子／年齡是／十／年"
+      },
+      {
+        "id": "Dokter itu sangat berpengalaman.",
+        "yue": "嗰個醫生好有經驗。",
+        "gloss": "醫生／那／很／有經驗"
+      },
+      {
+        "id": "Kami perlu guru yang berkualitas.",
+        "yue": "我哋需要有質素嘅老師。",
+        "gloss": "我們／需要／老師／的／有質素"
+      },
+      {
+        "id": "Perusahaan itu mencari pekerja yang berpengalaman.",
+        "yue": "嗰間公司搵緊有經驗嘅員工。",
+        "gloss": "公司／那／尋找／員工／的／有經驗"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Pak Agus, apa perubahan dalam kurikulum baru?",
+      "yue": "Agus 先生，新課程有咩改變？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Siswa akan lebih sering berdiskusi, dan tidak akan ada lagi ujian setiap bulan.",
+      "yue": "學生會多啲討論，亦唔會再有每個月嘅考試。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Apakah para guru sudah siap?",
+      "yue": "啲老師準備好未？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Hampir semua guru sudah siap. Mereka juga sangat berpengalaman.",
+      "yue": "差唔多全部老師都準備好喇。佢哋亦都好有經驗。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Apakah kurikulum ini bisa membantu siswa meraih nilai yang lebih baik?",
+      "yue": "呢個課程可唔可以幫學生攞到更好嘅分數？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Bisa, tetapi kami masih perlu bantuan dari keluarga siswa.",
+      "yue": "可以，不過我哋仲需要學生屋企人幫手。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-05-2-x1",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "muda",
+          "yue": "後生"
+        },
+        {
+          "text": "mudah",
+          "yue": "容易"
+        }
+      ],
+      "answer": "mudah"
+    },
+    {
+      "id": "L3-05-2-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Dua siswa itu tidak lulus ujian.",
+      "yue": "嗰兩個學生考試唔合格。"
+    },
+    {
+      "id": "L3-05-2-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Sekolah kami sudah punya guru yang berkualitas.",
+      "yue": "我哋學校已經有有質素嘅老師。"
+    },
+    {
+      "id": "L3-05-2-x4",
+      "type": "fill",
+      "focus": "ber-have",
+      "sentence": "Adik Rina seorang anak ___ tujuh tahun.",
+      "yue": "Rina 個細佬／細妹係一個七歲嘅細路。",
+      "options": [
+        "berusia",
+        "berkualitas",
+        "bernama"
+      ],
+      "answer": "berusia"
+    },
+    {
+      "id": "L3-05-2-x5",
+      "type": "fill",
+      "focus": "ber-have",
+      "sentence": "Kami sedang mencari wartawan yang ___.",
+      "yue": "我哋搵緊有經驗嘅記者。（用 ber- 形式，詞根 pengalaman）",
+      "answer": "berpengalaman"
+    },
+    {
+      "id": "L3-05-2-x6",
+      "type": "order",
+      "focus": "akan",
+      "yue": "啲學生下個星期會參加考試。",
+      "tokens": [
+        "para",
+        "siswa",
+        "akan",
+        "mengikuti",
+        "ujian",
+        "minggu",
+        "depan"
+      ],
+      "answer": "Para siswa akan mengikuti ujian minggu depan.",
+      "accept": [
+        "Minggu depan para siswa akan mengikuti ujian.",
+        "Para siswa minggu depan akan mengikuti ujian."
+      ]
+    },
+    {
+      "id": "L3-05-2-x7",
+      "type": "translate",
+      "focus": "news",
+      "yue": "佢舊年喺嗰間大學畢業。（用 lulus dari）",
+      "answer": "Dia lulus dari universitas itu tahun lalu.",
+      "accept": [
+        "Tahun lalu dia lulus dari universitas itu.",
+        "Dia tahun lalu lulus dari universitas itu.",
+        "Ia lulus dari universitas itu tahun lalu.",
+        "Tahun lalu ia lulus dari universitas itu.",
+        "Dia sudah lulus dari universitas itu tahun lalu."
+      ]
+    },
+    {
+      "id": "L3-05-2-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "嗰間大學嘅質素非常好。（用 kualitas 開頭）",
+      "answer": "Kualitas universitas itu sangat baik.",
+      "accept": [
+        "Kualitas universitas itu sangat bagus.",
+        "Kualitas universitas itu baik sekali.",
+        "Kualitas universitas itu bagus sekali.",
+        "Kualitas dari universitas itu sangat baik.",
+        "Kualitas dari universitas itu sangat bagus."
+      ]
+    },
+    {
+      "id": "L3-05-2-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Kurikulum baru itu mulai dipakai tahun lalu.",
+      "yue": "嗰個新課程舊年開始使用。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則鄉村學生獲得獎學金的報道（內容虛構）。留意人物背景、被動句和引述。",
+    "lines": [
+      {
+        "id": "Seorang siswa berusia delapan belas tahun dari sebuah desa di Lombok meraih beasiswa untuk belajar di universitas.",
+        "yue": "龍目島一條村有個十八歲學生攞到獎學金入大學讀書。"
+      },
+      {
+        "id": "Siswa bernama Putri itu lulus ujian dengan nilai tertinggi di sekolahnya.",
+        "yue": "呢個叫 Putri 嘅學生以全校最高分通過考試。"
+      },
+      {
+        "id": "Rumahnya jauh dari sekolah, tetapi dia tidak pernah terlambat.",
+        "yue": "佢屋企離學校好遠，但係佢從來未遲到過。"
+      },
+      {
+        "id": "“Saya mau menjadi dokter dan membantu warga di desa saya,” kata Putri.",
+        "yue": "「我想做醫生，幫我條村啲人。」Putri 話。"
+      },
+      {
+        "id": "Beasiswa itu diberikan oleh pemerintah setempat selama empat tahun.",
+        "yue": "嗰份獎學金由當地政府提供，為期四年。"
+      },
+      {
+        "id": "Menurut kepala sekolah, Putri juga sering membantu teman-temannya belajar.",
+        "yue": "校長話，Putri 亦成日幫啲同學溫書。"
+      },
+      {
+        "id": "Kepala sekolah menegaskan bahwa siswa di desa juga bisa berhasil jika mendapat pendidikan berkualitas.",
+        "yue": "校長強調，鄉村學生如果得到有質素嘅教育，一樣可以成功。"
+      },
+      {
+        "id": "Putri mengatakan bahwa dia akan berangkat ke Surabaya pada bulan Agustus untuk mulai belajar.",
+        "yue": "Putri 話，佢會喺八月出發去泗水開始讀書。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-05-2-j1",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Beasiswa itu diberikan oleh ___.",
+        "yue": "獎學金係邊個提供？照新聞填。",
+        "options": [
+          "pemerintah setempat",
+          "kepala sekolah",
+          "warga desa"
+        ],
+        "answer": "pemerintah setempat"
+      },
+      {
+        "id": "L3-05-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Putri mau menjadi ___ dan membantu warga di desanya.",
+        "yue": "Putri 想做乜嘢？照新聞填。",
+        "options": [
+          "dokter",
+          "guru",
+          "wartawan"
+        ],
+        "answer": "dokter"
+      },
+      {
+        "id": "L3-05-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut kepala sekolah, Putri sering membantu ___ belajar.",
+        "yue": "校長話 Putri 成日幫邊個溫書？照新聞填。",
+        "options": [
+          "teman-temannya",
+          "adik-adiknya",
+          "guru-gurunya"
+        ],
+        "answer": "teman-temannya"
+      },
+      {
+        "id": "L3-05-2-j4",
+        "type": "translate",
+        "focus": "kalau",
+        "yue": "（照新聞引述校長嘅意思）如果得到有質素嘅教育，鄉村嘅學生都可以成功。（用 jika 開頭）",
+        "answer": "Jika mendapat pendidikan berkualitas, siswa di desa juga bisa berhasil.",
+        "accept": [
+          "Jika mendapat pendidikan yang berkualitas, siswa di desa juga bisa berhasil.",
+          "Jika mereka mendapat pendidikan berkualitas, siswa di desa juga bisa berhasil.",
+          "Jika siswa di desa mendapat pendidikan berkualitas, mereka juga bisa berhasil.",
+          "Jika siswa di desa mendapat pendidikan yang berkualitas, mereka juga bisa berhasil.",
+          "Jika mendapat pendidikan berkualitas, siswa desa juga bisa berhasil.",
+          "Jika mendapat pendidikan berkualitas, siswa di desa pun bisa berhasil.",
+          "Jika mendapat pendidikan berkualitas, siswa di desa juga dapat berhasil."
+        ]
+      }
+    ]
+  }
+}

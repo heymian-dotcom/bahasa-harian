@@ -1,0 +1,284 @@
+{
+  "id": "L3-03-3",
+  "unit": "L3-03",
+  "title": "公帑去咗邊",
+  "words": [
+    {
+      "id": "miliar",
+      "text": "miliar",
+      "pos": "數詞",
+      "yue": "十億",
+      "en": "billion",
+      "example": { "id": "Rumah itu dijual dengan harga tiga miliar rupiah.", "yue": "嗰間屋賣三十億印尼盾。" },
+      "trap": "miliar 是「十億」；中文的「一億」要說 seratus juta。"
+    },
+    {
+      "id": "triliun",
+      "text": "triliun",
+      "pos": "數詞",
+      "yue": "萬億",
+      "en": "trillion",
+      "example": { "id": "Biaya pembangunan bandara itu sekitar satu triliun rupiah.", "yue": "嗰個機場嘅建築費大約係一萬億印尼盾。" },
+      "trap": "triliun 是「萬億」，即一千個 miliar。"
+    },
+    {
+      "id": "korupsi",
+      "text": "korupsi",
+      "pos": "名詞",
+      "yue": "貪污",
+      "en": "corruption",
+      "example": { "id": "Korupsi adalah masalah besar.", "yue": "貪污係一個大問題。" }
+    },
+    {
+      "id": "pejabat",
+      "text": "pejabat",
+      "pron": "pêjabat",
+      "pos": "名詞",
+      "yue": "官員",
+      "en": "official",
+      "root": "jabat",
+      "example": { "id": "Para pejabat menghadiri rapat itu.", "yue": "啲官員出席咗嗰個會。" },
+      "trap": "詞根 jabat，和 jabatan（職位）同一家族。"
+    },
+    {
+      "id": "dana",
+      "text": "dana",
+      "pos": "名詞",
+      "yue": "資金",
+      "en": "funds",
+      "example": { "id": "Dana untuk korban banjir sudah dikirim.", "yue": "畀水災災民嘅款項已經匯出。" }
+    },
+    {
+      "id": "anggaran",
+      "text": "anggaran",
+      "pos": "名詞",
+      "yue": "預算",
+      "en": "budget",
+      "root": "anggar",
+      "example": { "id": "Anggaran kesehatan meningkat tahun ini.", "yue": "今年嘅衛生預算增加咗。" }
+    },
+    {
+      "id": "memeriksa",
+      "text": "memeriksa",
+      "pron": "mêmêriksa",
+      "pos": "動詞",
+      "yue": "檢查、盤問",
+      "en": "to examine, question",
+      "root": "periksa",
+      "example": { "id": "Dokter sedang memeriksa pasien.", "yue": "醫生檢查緊病人。" },
+      "trap": "詞根 periksa：p 在 mem- 後消失。"
+    },
+    {
+      "id": "terlibat",
+      "text": "terlibat",
+      "pron": "têrlibat",
+      "pos": "動詞",
+      "yue": "牽涉在內",
+      "en": "to be involved",
+      "root": "libat",
+      "example": { "id": "Dua orang terlibat dalam kecelakaan itu.", "yue": "有兩個人牽涉喺嗰宗意外入面。" },
+      "trap": "terlibat 不等於有罪；案件新聞常寫 diduga terlibat（涉嫌牽涉）。"
+    }
+  ],
+  "contrasts": [["p", "b"], ["r", "l"], ["t", "k"]],
+  "grammar": {
+    "point": "大數目：juta、miliar、triliun",
+    "focus": "big-numbers",
+    "explain": "中文以「萬、億」每四位分級，印尼語和英文一樣每三位分級：ribu（千）、juta（百萬）、miliar（十億，billion）、triliun（萬億，trillion）。\n\n換算時要特別小心：一千萬是 sepuluh juta，一億是 seratus juta，十億是 satu miliar，一萬億是 satu triliun。所以看到 lima belas miliar，要想到是「一百五十億」。\n\n新聞中常寫成「Rp5 miliar」，讀作 lima miliar rupiah：符號 Rp 寫在前面，讀出來時 rupiah 放在數目後面。\n\n案件報道中，未經法院定罪的人要用 diduga（據稱、涉嫌）。詞根提示：memeriksa → periksa；terlibat → libat。",
+    "examples": [
+      { "id": "Penduduk negara itu lima juta orang.", "yue": "嗰個國家有五百萬人口。", "gloss": "人口／國家／那／五／百萬／人" },
+      { "id": "Harga gedung itu seratus miliar rupiah.", "yue": "嗰座大樓價值一千億印尼盾。", "gloss": "價格／大樓／那／一百／十億／盾" },
+      {
+        "id": "Biaya itu naik dari satu triliun menjadi dua triliun rupiah.",
+        "yue": "嗰筆費用由一萬億升到兩萬億印尼盾。",
+        "gloss": "費用／那／上升／由／一／萬億／變成／二／萬億／盾"
+      },
+      {
+        "id": "Bantuan itu hanya dua ratus lima puluh juta rupiah.",
+        "yue": "嗰筆援助只有兩億五千萬印尼盾。",
+        "gloss": "援助／那／只／二／百／五／十／百萬／盾"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Lina",
+      "id": "Hasan, berapa anggaran pendidikan kota ini untuk tahun depan?",
+      "yue": "Hasan，呢個城市出年嘅教育預算係幾多？"
+    },
+    { "speaker": "Hasan", "id": "Dua triliun rupiah.", "yue": "兩萬億印尼盾。" },
+    {
+      "speaker": "Lina",
+      "id": "Dua triliun itu sama dengan dua ribu miliar, bukan?",
+      "yue": "兩個 triliun 即係兩千個 miliar，係咪？"
+    },
+    { "speaker": "Hasan", "id": "Benar. Satu miliar sama dengan seribu juta.", "yue": "啱。一個 miliar 即係一千個百萬。" },
+    { "speaker": "Lina", "id": "Dana itu dipakai untuk apa?", "yue": "筆錢用嚟做乜？" },
+    { "speaker": "Hasan", "id": "Untuk membayar gaji guru serta memperbaiki sekolah.", "yue": "用嚟畀人工老師，同埋維修學校。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-03-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "harus", "yue": "必須" }, { "text": "halus", "yue": "幼滑" }],
+      "answer": "harus"
+    },
+    {
+      "id": "L3-03-3-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Pejabat itu belum memberikan tanggapan.",
+      "yue": "嗰個官員仲未回應。"
+    },
+    {
+      "id": "L3-03-3-x3",
+      "type": "dictation",
+      "focus": "big-numbers",
+      "text": "Dana itu sekitar tiga triliun rupiah.",
+      "yue": "嗰筆資金大約三萬億印尼盾。"
+    },
+    {
+      "id": "L3-03-3-x4",
+      "type": "fill",
+      "focus": "big-numbers",
+      "sentence": "Harga mobil itu seratus ___ rupiah.",
+      "yue": "嗰架車嘅價錢係一億印尼盾。",
+      "options": ["juta", "miliar", "ribu"],
+      "answer": "juta"
+    },
+    {
+      "id": "L3-03-3-x5",
+      "type": "fill",
+      "focus": "me-mem",
+      "sentence": "Polisi akan ___ tiga saksi besok.",
+      "yue": "警方聽日會向三個證人問話。（用 me- 形式，詞根 periksa）",
+      "answer": "memeriksa"
+    },
+    {
+      "id": "L3-03-3-x6",
+      "type": "order",
+      "focus": "big-numbers",
+      "yue": "嗰間學校嘅預算係五億印尼盾。",
+      "tokens": ["anggaran", "sekolah", "itu", "lima", "ratus", "juta", "rupiah"],
+      "answer": "Anggaran sekolah itu lima ratus juta rupiah.",
+      "accept": ["Lima ratus juta rupiah anggaran sekolah itu."]
+    },
+    {
+      "id": "L3-03-3-x7",
+      "type": "translate",
+      "focus": "ter-verb",
+      "yue": "嗰個官員冇牽涉喺嗰單貪污案入面。（用 terlibat）",
+      "answer": "Pejabat itu tidak terlibat dalam kasus korupsi itu.",
+      "accept": [
+        "Pejabat itu tidak terlibat dalam kasus korupsi tersebut.",
+        "Pejabat itu tidak terlibat kasus korupsi itu.",
+        "Pejabat itu tidak terlibat kasus korupsi tersebut.",
+        "Pejabat tersebut tidak terlibat dalam kasus korupsi itu.",
+        "Pejabat tersebut tidak terlibat dalam kasus korupsi tersebut.",
+        "Pejabat tersebut tidak terlibat kasus korupsi itu.",
+        "Pejabat tersebut tidak terlibat kasus korupsi tersebut."
+      ]
+    },
+    {
+      "id": "L3-03-3-x8",
+      "type": "translate",
+      "focus": "big-numbers",
+      "yue": "嗰間新醫院需要二十億印尼盾嘅資金。（用 perlu 同 dana）",
+      "answer": "Rumah sakit baru itu perlu dana dua miliar rupiah.",
+      "accept": [
+        "Rumah sakit baru itu perlu dana sebesar dua miliar rupiah.",
+        "Rumah sakit baru itu perlu dana sebanyak dua miliar rupiah.",
+        "Rumah sakit yang baru itu perlu dana dua miliar rupiah.",
+        "Rumah sakit yang baru itu perlu dana sebesar dua miliar rupiah.",
+        "Rumah sakit yang baru itu perlu dana sebanyak dua miliar rupiah.",
+        "Rumah sakit baru tersebut perlu dana dua miliar rupiah.",
+        "Rumah sakit baru tersebut perlu dana sebesar dua miliar rupiah.",
+        "Rumah sakit baru tersebut perlu dana sebanyak dua miliar rupiah."
+      ]
+    },
+    {
+      "id": "L3-03-3-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Uang rakyat tidak boleh hilang karena korupsi.",
+      "yue": "人民嘅公帑唔可以因為貪污而冇咗。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則貪污調查報道（人物、機構和案件全部虛構，涉案者未經定罪）。把每個大數目換算成中文，並分清哪些是指控、哪些是否認。",
+    "lines": [
+      {
+        "id": "Polisi sedang memeriksa seorang pejabat di Makassar yang diduga terlibat dalam kasus korupsi.",
+        "yue": "警方正調查望加錫一名涉嫌牽涉貪污案嘅官員。"
+      },
+      { "id": "Kasus itu terkait dengan dana pembangunan tiga sekolah di kota itu.", "yue": "單案同嗰個城市三間學校嘅建設資金有關。" },
+      {
+        "id": "Menurut polisi, anggaran untuk pembangunan itu dua belas miliar rupiah.",
+        "yue": "警方指，嗰項工程嘅預算係一百二十億印尼盾。"
+      },
+      {
+        "id": "Namun, sekitar empat miliar rupiah diduga hilang dan pembangunan dua sekolah belum selesai.",
+        "yue": "不過，大約四十億印尼盾懷疑唔見咗，兩間學校嘅工程仲未完成。"
+      },
+      {
+        "id": "“Kami masih memeriksa dokumen serta meminta keterangan dari sejumlah saksi,” kata juru bicara polisi, Dian Putri.",
+        "yue": "警方發言人 Dian Putri 話：「我哋仲查緊文件，亦向多名證人了解情況。」"
+      },
+      {
+        "id": "Nama pejabat itu belum diumumkan karena polisi masih mengecek bukti.",
+        "yue": "由於警方仲核實緊證據，嗰名官員嘅姓名未有公佈。"
+      },
+      {
+        "id": "Sementara itu, pejabat itu membantah telah mengambil uang dari dana itu.",
+        "yue": "與此同時，嗰名官員否認自己拎過筆資金入面嘅錢。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-03-3-j1",
+        "type": "fill",
+        "focus": "big-numbers",
+        "sentence": "Menurut polisi, anggaran untuk tiga sekolah itu ___ miliar rupiah.",
+        "yue": "警方指三間學校嘅預算係幾多個 miliar？照新聞填。",
+        "options": ["dua belas", "empat", "dua puluh"],
+        "answer": "dua belas"
+      },
+      {
+        "id": "L3-03-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Pembangunan ___ sekolah belum selesai.",
+        "yue": "有幾多間學校嘅工程仲未完成？照新聞填。",
+        "options": ["dua", "tiga", "empat"],
+        "answer": "dua"
+      },
+      {
+        "id": "L3-03-3-j3",
+        "type": "fill",
+        "focus": "source-verbs",
+        "sentence": "___ itu membantah telah mengambil uang.",
+        "yue": "邊個否認拎過錢？照新聞填。",
+        "options": ["Pejabat", "Juru bicara", "Saksi"],
+        "answer": "Pejabat"
+      },
+      {
+        "id": "L3-03-3-j4",
+        "type": "translate",
+        "focus": "diduga",
+        "yue": "（照新聞）大約四十億印尼盾懷疑唔見咗。（用 diduga）",
+        "answer": "Sekitar empat miliar rupiah diduga hilang.",
+        "accept": [
+          "Uang sekitar empat miliar rupiah diduga hilang.",
+          "Dana sekitar empat miliar rupiah diduga hilang.",
+          "Sekitar empat miliar rupiah diduga telah hilang.",
+          "Sekitar empat miliar rupiah diduga sudah hilang.",
+          "Diduga sekitar empat miliar rupiah hilang.",
+          "Kira-kira empat miliar rupiah diduga hilang."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "periksa", "pron": "pêriksa", "yue": "檢查、盤問（詞根）" }]
+}

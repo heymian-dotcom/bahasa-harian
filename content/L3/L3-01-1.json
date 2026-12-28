@@ -1,0 +1,400 @@
+{
+  "id": "L3-01-1",
+  "unit": "L3-01",
+  "title": "導語：何時何地發生何事",
+  "words": [
+    {
+      "id": "telah",
+      "text": "telah",
+      "pron": "têlah",
+      "pos": "助詞",
+      "yue": "已經（正式）",
+      "en": "already (formal)",
+      "trap": "telah 主要用於書面和正式場合，不可單獨用來回答問題；「食咗喇」要說 Sudah。",
+      "example": {
+        "id": "Pemerintah telah mengumumkan keputusan itu.",
+        "yue": "政府已經公佈咗嗰個決定。"
+      }
+    },
+    {
+      "id": "hingga",
+      "text": "hingga",
+      "pos": "介詞",
+      "yue": "直到、多達",
+      "en": "until; up to",
+      "trap": "hingga 加時間放在句首，即是「截至」：Hingga Senin siang＝截至星期一中午。",
+      "example": {
+        "id": "Rapat itu berlangsung hingga malam.",
+        "yue": "嗰個會一直開到夜晚。"
+      }
+    },
+    {
+      "id": "peristiwa",
+      "text": "peristiwa",
+      "pron": "pêristiwa",
+      "pos": "名詞",
+      "yue": "事件",
+      "en": "event, incident",
+      "example": {
+        "id": "Peristiwa itu terjadi di dekat pasar.",
+        "yue": "嗰宗事件喺街市附近發生。"
+      }
+    },
+    {
+      "id": "wilayah",
+      "text": "wilayah",
+      "pos": "名詞",
+      "yue": "地區",
+      "en": "region, area",
+      "example": {
+        "id": "Banjir terjadi di sejumlah wilayah di Jakarta.",
+        "yue": "雅加達有多個地區水浸。"
+      }
+    },
+    {
+      "id": "setempat",
+      "text": "setempat",
+      "pron": "sêtêmpat",
+      "pos": "形容詞",
+      "yue": "當地",
+      "en": "local",
+      "root": "tempat",
+      "trap": "setempat 放在名詞後面：warga setempat（當地居民）。",
+      "example": {
+        "id": "Polisi setempat sedang mengecek lokasi.",
+        "yue": "當地警察檢查緊現場。"
+      }
+    },
+    {
+      "id": "menimpa",
+      "text": "menimpa",
+      "pron": "mênimpa",
+      "pos": "動詞",
+      "yue": "（災難）降臨、擊中",
+      "en": "to strike, befall",
+      "root": "timpa",
+      "trap": "主語通常是災害或不幸的事，後面直接接受影響的人或地方，不需要介詞；好事不用 menimpa。",
+      "example": {
+        "id": "Bencana itu menimpa sejumlah desa.",
+        "yue": "有多條村遭遇嗰場災害。"
+      }
+    },
+    {
+      "id": "terletak",
+      "text": "terletak",
+      "pron": "têrlêtak",
+      "pos": "動詞",
+      "yue": "位於",
+      "en": "to be located",
+      "root": "letak",
+      "example": {
+        "id": "Sekolah itu terletak di belakang pasar.",
+        "yue": "嗰間學校喺街市後面。"
+      }
+    },
+    {
+      "id": "dini-hari",
+      "text": "dini hari",
+      "pos": "名詞",
+      "yue": "凌晨",
+      "en": "early hours (after midnight)",
+      "trap": "Senin dini hari 是星期一零時之後、天亮之前，不是星期一晚上。",
+      "example": {
+        "id": "Gempa itu terjadi Senin dini hari.",
+        "yue": "嗰場地震喺星期一凌晨發生。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "h",
+      ""
+    ],
+    [
+      "p",
+      "t"
+    ]
+  ],
+  "grammar": {
+    "point": "telah 和 hingga：正式的「已」和「直到」",
+    "focus": "telah",
+    "explain": "telah 的意思和 sudah 相同，常見於新聞和正式文件，放在動詞前面：telah ditutup（已經關閉）。它不可單獨用來回答問題；相反的說法仍然是 belum。\n\nhingga 表示「直到」，和 sampai 相近，但語氣較書面：hingga Senin siang（直到星期一中午）。放在數量前面時可以表示「多達」：hingga seratus orang。\n\n新聞第一段（導語）通常用一句話交代何事、何地、何時，常見次序是「事件 + 動詞 + 地點, 時間」，句末的時間用逗號隔開。導語多數不加 telah；要強調事情已經完成時才用。\n\n詞根提示：terletak → letak；setempat → tempat；menimpa → timpa（t 在 men- 後通常消失）。",
+    "examples": [
+      {
+        "id": "Polisi telah menangkap tersangka itu.",
+        "yue": "警方已經拘捕咗嗰個嫌疑人。",
+        "gloss": "警方／已經／拘捕／嫌疑人／那"
+      },
+      {
+        "id": "Jalan itu ditutup hingga hari Jumat.",
+        "yue": "嗰條路封到星期五。",
+        "gloss": "道路／那／被關閉／直到／日／星期五"
+      },
+      {
+        "id": "Sekolah itu bisa menerima hingga seratus warga.",
+        "yue": "嗰間學校可以接收多達一百個居民。",
+        "gloss": "學校／那／可以／接收／多達／一百／居民"
+      },
+      {
+        "id": "Kecelakaan itu terjadi di jalan tol, Selasa malam.",
+        "yue": "嗰宗車禍星期二晚喺高速公路發生。",
+        "gloss": "車禍／那／發生／在／高速公路／星期二／晚上"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Andi, kapan banjir di Semarang itu terjadi?",
+      "yue": "Andi，三寶瓏嗰場水浸幾時發生㗎？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Hari Rabu, sekitar pukul dua dini hari.",
+      "yue": "星期三凌晨兩點左右。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Banjir itu menimpa wilayah mana?",
+      "yue": "場水浸影響邊個地區？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Wilayah yang terletak di dekat stasiun. Sejumlah toko juga kebanjiran.",
+      "yue": "位於車站附近嗰一帶。有啲舖頭都畀水浸咗。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apakah pemerintah setempat sudah mengumumkan jumlah korban?",
+      "yue": "當地政府公佈咗傷亡人數未呀？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Belum. Hingga sekarang, petugas masih mengecek data.",
+      "yue": "未。到而家，工作人員仲核對緊資料。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-01-1-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "pantai",
+          "yue": "沙灘"
+        },
+        {
+          "text": "pandai",
+          "yue": "叻、聰明"
+        }
+      ],
+      "answer": "pantai"
+    },
+    {
+      "id": "L3-01-1-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Sejumlah rumah di wilayah itu telah rusak.",
+      "yue": "嗰個地區有啲屋已經損毀。"
+    },
+    {
+      "id": "L3-01-1-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Petugas setempat datang ke desa itu.",
+      "yue": "當地工作人員嚟到嗰條村。"
+    },
+    {
+      "id": "L3-01-1-x4",
+      "type": "fill",
+      "focus": "telah",
+      "sentence": "Petugas akan bekerja ___ malam.",
+      "yue": "工作人員會一直做到夜晚。",
+      "options": [
+        "hingga",
+        "sejak",
+        "sebelum"
+      ],
+      "answer": "hingga"
+    },
+    {
+      "id": "L3-01-1-x5",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Desa itu ___ di dekat gunung.",
+      "yue": "嗰條村位於一座山附近。（用 ter- 形式，詞根 letak）",
+      "answer": "terletak"
+    },
+    {
+      "id": "L3-01-1-x6",
+      "type": "order",
+      "focus": "telah",
+      "yue": "嗰條路喺落雨之前已經封咗。",
+      "tokens": [
+        "jalan",
+        "itu",
+        "telah",
+        "ditutup",
+        "sebelum",
+        "hujan"
+      ],
+      "answer": "Jalan itu telah ditutup sebelum hujan.",
+      "accept": [
+        "Sebelum hujan, jalan itu telah ditutup."
+      ]
+    },
+    {
+      "id": "L3-01-1-x7",
+      "type": "translate",
+      "focus": "telah",
+      "yue": "居民已經報告咗嗰宗事件。（新聞寫法，用 telah 同 peristiwa）",
+      "answer": "Warga telah melaporkan peristiwa itu.",
+      "accept": [
+        "Para warga telah melaporkan peristiwa itu.",
+        "Warga telah melaporkan peristiwa tersebut.",
+        "Para warga telah melaporkan peristiwa tersebut.",
+        "Warga telah melaporkan peristiwanya.",
+        "Para warga telah melaporkan peristiwanya.",
+        "Peristiwa itu telah dilaporkan warga.",
+        "Peristiwa itu telah dilaporkan oleh warga.",
+        "Peristiwa itu telah dilaporkan para warga.",
+        "Peristiwa itu telah dilaporkan oleh para warga."
+      ]
+    },
+    {
+      "id": "L3-01-1-x8",
+      "type": "translate",
+      "focus": "telah",
+      "yue": "啲記者一直等到凌晨。（用 hingga）",
+      "answer": "Para wartawan menunggu hingga dini hari.",
+      "accept": [
+        "Para wartawan terus menunggu hingga dini hari.",
+        "Para wartawan telah menunggu hingga dini hari.",
+        "Para wartawan sudah menunggu hingga dini hari.",
+        "Wartawan menunggu hingga dini hari.",
+        "Wartawan terus menunggu hingga dini hari.",
+        "Wartawan telah menunggu hingga dini hari.",
+        "Wartawan sudah menunggu hingga dini hari.",
+        "Para jurnalis menunggu hingga dini hari.",
+        "Para jurnalis terus menunggu hingga dini hari.",
+        "Para jurnalis telah menunggu hingga dini hari.",
+        "Para jurnalis sudah menunggu hingga dini hari.",
+        "Jurnalis menunggu hingga dini hari.",
+        "Jurnalis terus menunggu hingga dini hari.",
+        "Jurnalis telah menunggu hingga dini hari.",
+        "Jurnalis sudah menunggu hingga dini hari."
+      ]
+    },
+    {
+      "id": "L3-01-1-x9",
+      "type": "speak",
+      "focus": "t-d",
+      "text": "Dua bencana telah menimpa desa itu tahun ini.",
+      "yue": "今年嗰條村已經遭遇咗兩場災害。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則山泥傾瀉報道（內容虛構）。先找出導語中的「何事、何地、何時」，再留意被動句和引述。",
+    "lines": [
+      {
+        "id": "Tanah longsor menimpa sebuah desa di wilayah Bogor, Senin dini hari.",
+        "yue": "星期一凌晨，茂物地區一條村發生山泥傾瀉。"
+      },
+      {
+        "id": "Desa itu terletak di dekat gunung dan jauh dari kota.",
+        "yue": "條村位於山邊，離市區好遠。"
+      },
+      {
+        "id": "Hujan turun sejak Minggu sore hingga peristiwa itu terjadi.",
+        "yue": "由星期日下晝開始，一直落雨落到事發嗰陣。"
+      },
+      {
+        "id": "Akibat peristiwa itu, lima rumah rusak dan jalan ke desa masih tertutup.",
+        "yue": "因為呢宗事件，五間屋損毀，入村條路仲未通。"
+      },
+      {
+        "id": "Hingga Senin siang, sekitar lima puluh warga telah mengungsi ke sekolah setempat.",
+        "yue": "截至星期一中午，大約五十個居民已經疏散到當地學校。"
+      },
+      {
+        "id": "Dua warga yang sakit juga telah dibawa ke rumah sakit oleh petugas.",
+        "yue": "兩個有病嘅居民亦已經由工作人員送咗去醫院。"
+      },
+      {
+        "id": "“Kami sedang tidur ketika tanah longsor itu terjadi,” kata Wati, seorang warga.",
+        "yue": "「山泥傾瀉嗰陣，我哋瞓緊覺。」居民 Wati 話。"
+      },
+      {
+        "id": "Menurut pemerintah setempat, jalan itu akan dibersihkan hari Selasa jika tidak hujan.",
+        "yue": "當地政府話，如果唔落雨，條路會喺星期二清理。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-01-1-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekitar ___ warga mengungsi.",
+        "yue": "有幾多居民疏散？照新聞填。",
+        "options": [
+          "lima puluh",
+          "lima belas",
+          "lima"
+        ],
+        "answer": "lima puluh"
+      },
+      {
+        "id": "L3-01-1-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Hujan mulai turun ___.",
+        "yue": "幾時開始落雨？照新聞填。",
+        "options": [
+          "Minggu sore",
+          "Senin dini hari",
+          "Senin siang"
+        ],
+        "answer": "Minggu sore"
+      },
+      {
+        "id": "L3-01-1-j3",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Warga yang sakit dibawa ke rumah sakit oleh ___.",
+        "yue": "邊個送有病嘅居民去醫院？照新聞填。",
+        "options": [
+          "petugas",
+          "Wati",
+          "tetangga"
+        ],
+        "answer": "petugas"
+      },
+      {
+        "id": "L3-01-1-j4",
+        "type": "translate",
+        "focus": "ketika",
+        "yue": "（照新聞引述）山泥傾瀉嗰陣，我哋瞓緊覺。",
+        "answer": "Kami sedang tidur ketika tanah longsor itu terjadi.",
+        "accept": [
+          "Ketika tanah longsor itu terjadi, kami sedang tidur.",
+          "Kami sedang tidur ketika tanah longsor terjadi.",
+          "Ketika tanah longsor terjadi, kami sedang tidur.",
+          "Kami sedang tidur waktu tanah longsor itu terjadi.",
+          "Waktu tanah longsor itu terjadi, kami sedang tidur.",
+          "Kami sedang tidur waktu tanah longsor terjadi.",
+          "Waktu tanah longsor terjadi, kami sedang tidur.",
+          "Kami sedang tidur saat tanah longsor itu terjadi.",
+          "Saat tanah longsor itu terjadi, kami sedang tidur.",
+          "Kami sedang tidur saat tanah longsor terjadi.",
+          "Saat tanah longsor terjadi, kami sedang tidur."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "L3-08-3",
+  "unit": "L3-08",
+  "title": "身心健康",
+  "words": [
+    {
+      "id": "mental",
+      "text": "mental",
+      "pron": "méntal",
+      "pos": "形容詞",
+      "yue": "心理",
+      "en": "mental",
+      "enBridge": "mental → mental（拼寫相同，e 讀 é）。",
+      "example": { "id": "Kesehatan mental para siswa juga penting.", "yue": "學生嘅心理健康都好重要。" }
+    },
+    {
+      "id": "stres",
+      "text": "stres",
+      "pron": "strés",
+      "pos": "名詞",
+      "yue": "壓力",
+      "en": "stress; stressed",
+      "enBridge": "stress → stres。",
+      "trap": "stres 可以直接放在主語後面表示「壓力大」：Saya stres，不用另加動詞。",
+      "example": { "id": "Dia stres karena ujian besok.", "yue": "聽日考試，佢好大壓力。" }
+    },
+    {
+      "id": "gaya-hidup",
+      "text": "gaya hidup",
+      "pos": "名詞",
+      "yue": "生活方式",
+      "en": "lifestyle",
+      "example": { "id": "Gaya hidup sehat bisa mencegah sejumlah penyakit.", "yue": "健康嘅生活方式可以預防一啲疾病。" }
+    },
+    {
+      "id": "olahraga",
+      "text": "olahraga",
+      "pos": "名詞",
+      "yue": "運動",
+      "en": "sport, exercise",
+      "trap": "olahraga 本身是名詞；標準語「做運動」的動詞是 berolahraga，口語常直接說 olahraga。",
+      "example": { "id": "Olahraga setiap pagi baik untuk kesehatan.", "yue": "每朝做運動對健康好。" }
+    },
+    {
+      "id": "tubuh",
+      "text": "tubuh",
+      "pos": "名詞",
+      "yue": "身體",
+      "en": "body",
+      "example": { "id": "Tubuh kita perlu banyak air.", "yue": "我哋個身體需要好多水。" }
+    },
+    {
+      "id": "kebiasaan",
+      "text": "kebiasaan",
+      "pron": "kêbiasaan",
+      "pos": "名詞",
+      "yue": "習慣",
+      "en": "habit",
+      "root": "biasa",
+      "example": { "id": "Merokok adalah kebiasaan yang tidak sehat.", "yue": "食煙係一個唔健康嘅習慣。" }
+    },
+    {
+      "id": "seimbang",
+      "text": "seimbang",
+      "pron": "sêimbang",
+      "pos": "形容詞",
+      "yue": "平衡",
+      "en": "balanced",
+      "root": "imbang",
+      "example": { "id": "Makanan yang seimbang penting untuk anak.", "yue": "均衡嘅飲食對細路好重要。" }
+    },
+    {
+      "id": "merawat",
+      "text": "merawat",
+      "pron": "mêrawat",
+      "pos": "動詞",
+      "yue": "照顧",
+      "en": "to care for, look after",
+      "root": "rawat",
+      "example": { "id": "Dia merawat ibunya yang sakit.", "yue": "佢照顧緊佢有病嘅媽媽。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["b", "p"]],
+  "grammar": {
+    "point": "lebih baik … daripada …：寧願、不如",
+    "focus": "lebih-baik",
+    "explain": "lebih baik A daripada B 表示「與其 B，不如 A」。A 和 B 通常是動詞短語：lebih baik naik sepeda daripada naik mobil。\n\n語序要注意：粵語說「踩單車好過坐車」，「好過」在中間；印尼語提建議時，多數把 lebih baik 放在最前面，daripada 才帶出被比下去的一方。也可以倒過來說：Daripada naik mobil, lebih baik naik sepeda。純粹比較兩件事時，可以說 A lebih baik daripada B，次序就和「好過」相近。\n\nlebih baik 後面可以加主語，例如 Lebih baik kamu pulang，是向對方提出建議。詞根提示：kebiasaan → biasa；merawat → rawat。",
+    "examples": [
+      { "id": "Lebih baik naik sepeda daripada naik mobil.", "yue": "踩單車好過坐車。", "gloss": "更／好／騎／自行車／比起／乘／汽車" },
+      {
+        "id": "Lebih baik naik sepeda motor daripada mobil karena jalan macet.",
+        "yue": "因為塞車，揸電單車好過揸車。",
+        "gloss": "更／好／騎／摩托車／比起／汽車／因為／道路／堵塞"
+      },
+      { "id": "Lebih baik kamu pergi ke dokter sekarang.", "yue": "你不如而家去睇醫生啦。", "gloss": "更／好／你／去／往／醫生／現在" },
+      {
+        "id": "Daripada minum teh manis, lebih baik minum air putih.",
+        "yue": "與其飲甜茶，不如飲清水。",
+        "gloss": "比起／喝／茶／甜／更／好／喝／水／白"
+      }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dewi", "id": "Budi, kamu masih di kantor? Sudah jam sembilan.", "yue": "Budi，你仲喺公司呀？九點喇。" },
+    { "speaker": "Budi", "id": "Artikel saya belum selesai. Saya stres.", "yue": "我篇文仲未寫完。我好大壓力。" },
+    {
+      "speaker": "Dewi",
+      "id": "Lebih baik kamu pulang dan tidur daripada bekerja sampai pagi.",
+      "yue": "你返屋企瞓覺好過做到天光啦。"
+    },
+    { "speaker": "Budi", "id": "Tetapi atasan saya menunggu artikel itu besok pagi.", "yue": "但係我上司聽朝等住要篇文。" },
+    {
+      "speaker": "Dewi",
+      "id": "Saya bisa membantu mengecek datanya. Kesehatan kamu juga penting.",
+      "yue": "我可以幫你核對啲數據。你嘅健康都好重要。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Terima kasih. Minggu depan saya akan mulai olahraga lagi.",
+      "yue": "唔該。下星期我會重新開始做運動。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-08-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "lupa"
+    },
+    {
+      "id": "L3-08-3-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Olahraga bisa membantu mengurangi stres.",
+      "yue": "做運動可以幫手減壓。"
+    },
+    {
+      "id": "L3-08-3-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Tubuh kita perlu tidur yang cukup.",
+      "yue": "我哋個身體需要瞓得夠。"
+    },
+    {
+      "id": "L3-08-3-x4",
+      "type": "fill",
+      "focus": "lebih-baik",
+      "sentence": "Lebih baik naik kereta ___ naik taksi.",
+      "yue": "搭火車好過搭的士。",
+      "options": ["daripada", "supaya", "sampai"],
+      "answer": "daripada"
+    },
+    {
+      "id": "L3-08-3-x5",
+      "type": "fill",
+      "focus": "me-verb",
+      "sentence": "Siapa yang akan ___ anjing kamu?",
+      "yue": "邊個會照顧你隻狗？（用 me- 形式，詞根 rawat）",
+      "answer": "merawat"
+    },
+    {
+      "id": "L3-08-3-x6",
+      "type": "order",
+      "focus": "lebih-baik",
+      "yue": "早啲起身好過瞓到晏晝。",
+      "tokens": ["lebih", "baik", "bangun", "pagi", "daripada", "tidur", "sampai", "siang"],
+      "answer": "Lebih baik bangun pagi daripada tidur sampai siang.",
+      "accept": ["Daripada tidur sampai siang, lebih baik bangun pagi.", "Bangun pagi lebih baik daripada tidur sampai siang."]
+    },
+    {
+      "id": "L3-08-3-x7",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "呢個習慣對身體唔好。",
+      "answer": "Kebiasaan ini tidak baik untuk tubuh.",
+      "accept": [
+        "Kebiasaan ini tidak baik bagi tubuh.",
+        "Kebiasaan ini tidak baik untuk badan.",
+        "Kebiasaan ini tidak baik bagi badan.",
+        "Kebiasaan ini tidak baik untuk tubuh kita.",
+        "Kebiasaan ini tidak baik bagi tubuh kita."
+      ]
+    },
+    {
+      "id": "L3-08-3-x8",
+      "type": "translate",
+      "focus": "lebih-baik",
+      "yue": "自己煮嘢食好過喺餐廳食。",
+      "answer": "Lebih baik memasak sendiri daripada makan di restoran.",
+      "accept": [
+        "Lebih baik masak sendiri daripada makan di restoran.",
+        "Daripada makan di restoran, lebih baik memasak sendiri.",
+        "Daripada makan di restoran, lebih baik masak sendiri.",
+        "Lebih baik memasak makanan sendiri daripada makan di restoran.",
+        "Lebih baik masak makanan sendiri daripada makan di restoran.",
+        "Memasak sendiri lebih baik daripada makan di restoran.",
+        "Masak sendiri lebih baik daripada makan di restoran.",
+        "Memasak makanan sendiri lebih baik daripada makan di restoran."
+      ]
+    },
+    {
+      "id": "L3-08-3-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Gaya hidup yang seimbang penting untuk kesehatan.",
+      "yue": "均衡嘅生活方式對健康好重要。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則社區健康活動報道（組織、人物和活動全部虛構）。留意活動的目的、參加者，以及誰說了甚麼。",
+    "lines": [
+      {
+        "id": "Untuk mengurangi stres, sebuah komunitas di Bandung mengundang warga mengikuti olahraga bersama setiap Minggu pagi.",
+        "yue": "為咗減壓，萬隆一個社區組織邀請居民逢星期日朝早一齊做運動。"
+      },
+      {
+        "id": "Sekitar seratus orang sekarang mengikuti acara yang dimulai pada bulan Januari itu.",
+        "yue": "而家大約有一百人參加呢個喺一月開始嘅活動。"
+      },
+      {
+        "id": "Banyak anggota komunitas itu adalah karyawan yang sibuk bekerja di kantor.",
+        "yue": "組織入面好多成員都係喺寫字樓返工、好忙嘅僱員。"
+      },
+      {
+        "id": "“Lebih baik olahraga bersama teman daripada bermain ponsel di rumah,” kata Lina, salah satu anggota.",
+        "yue": "「同朋友一齊做運動，好過喺屋企玩手機。」其中一位成員 Lina 話。"
+      },
+      { "id": "Menurut dia, kesehatan mental sama pentingnya dengan kesehatan tubuh.", "yue": "佢話，心理健康同身體健康一樣咁重要。" },
+      {
+        "id": "Rudi, seorang karyawan, mengaku sering stres karena pekerjaannya sebelum bergabung dengan komunitas itu.",
+        "yue": "僱員 Rudi 話，自己加入嗰個組織之前，成日因為工作而壓力大。"
+      },
+      { "id": "“Sekarang hidup saya lebih seimbang,” ujarnya.", "yue": "「而家我嘅生活平衡咗。」佢話。" },
+      {
+        "id": "Menurut Lina, bulan depan seorang dokter akan diundang untuk menjelaskan bagaimana merawat kesehatan mental.",
+        "yue": "Lina 話，下個月會邀請一位醫生嚟解釋點樣照顧心理健康。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-08-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekitar ___ orang mengikuti acara itu sekarang.",
+        "yue": "而家大約幾多人參加？照新聞填。",
+        "options": ["seratus", "sepuluh", "seribu"],
+        "answer": "seratus"
+      },
+      {
+        "id": "L3-08-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Rudi sering stres karena ___.",
+        "yue": "Rudi 以前成日因為咩而壓力大？照新聞填。",
+        "options": ["pekerjaannya", "ponselnya", "temannya"],
+        "answer": "pekerjaannya"
+      },
+      {
+        "id": "L3-08-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ mengatakan bahwa kesehatan mental sama pentingnya dengan kesehatan tubuh.",
+        "yue": "邊個話心理健康同身體健康一樣重要？照新聞填。",
+        "options": ["Lina", "Rudi", "Dokter itu"],
+        "answer": "Lina"
+      },
+      {
+        "id": "L3-08-3-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）而家我嘅生活平衡咗。",
+        "answer": "Sekarang hidup saya lebih seimbang.",
+        "accept": [
+          "Hidup saya sekarang lebih seimbang.",
+          "Hidup saya lebih seimbang sekarang.",
+          "Sekarang hidupku lebih seimbang.",
+          "Hidupku sekarang lebih seimbang.",
+          "Sekarang hidup saya sudah lebih seimbang.",
+          "Hidup saya sekarang sudah lebih seimbang.",
+          "Sekarang kehidupan saya lebih seimbang.",
+          "Kehidupan saya sekarang lebih seimbang."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "berjalan kaki", "pron": "bêrjalan kaki", "yue": "行路" }]
+}

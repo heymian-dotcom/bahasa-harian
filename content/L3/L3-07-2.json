@@ -1,0 +1,261 @@
+{
+  "id": "L3-07-2",
+  "unit": "L3-07",
+  "title": "氣候",
+  "words": [
+    {
+      "id": "apabila",
+      "text": "apabila",
+      "pos": "連詞",
+      "yue": "如果（正式）",
+      "en": "if, when (formal)",
+      "trap": "apabila 不用來發問；問「幾時」用 kapan。",
+      "example": { "id": "Apabila hujan, acara itu akan batal.", "yue": "如果落雨，活動就會取消。" }
+    },
+    {
+      "id": "iklim",
+      "text": "iklim",
+      "pos": "名詞",
+      "yue": "氣候",
+      "en": "climate",
+      "trap": "iklim 是長期的氣候；某一天的天氣用 cuaca。",
+      "example": { "id": "Iklim di wilayah itu panas.", "yue": "嗰個地區氣候炎熱。" }
+    },
+    {
+      "id": "pemanasan-global",
+      "text": "pemanasan global",
+      "pron": "pêmanasan global",
+      "pos": "名詞",
+      "yue": "全球暖化",
+      "en": "global warming",
+      "root": "panas",
+      "example": { "id": "Pemanasan global adalah masalah penting.", "yue": "全球暖化係重要問題。" }
+    },
+    {
+      "id": "energi",
+      "text": "energi",
+      "pron": "énérgi",
+      "pos": "名詞",
+      "yue": "能源",
+      "en": "energy",
+      "enBridge": "energy → energi。",
+      "example": { "id": "Kita perlu energi yang bersih.", "yue": "我哋需要潔淨能源。" }
+    },
+    {
+      "id": "listrik",
+      "text": "listrik",
+      "pos": "名詞",
+      "yue": "電",
+      "en": "electricity",
+      "example": { "id": "Harga listrik naik tahun ini.", "yue": "今年電費加咗。" }
+    },
+    {
+      "id": "kekeringan",
+      "text": "kekeringan",
+      "pron": "kêkêringan",
+      "pos": "名詞",
+      "yue": "旱災",
+      "en": "drought",
+      "root": "kering",
+      "example": { "id": "Kekeringan membuat banyak petani kesulitan.", "yue": "旱災令好多農民陷入困境。" }
+    },
+    {
+      "id": "melindungi",
+      "text": "melindungi",
+      "pron": "mêlindungi",
+      "pos": "動詞",
+      "yue": "保護",
+      "en": "to protect",
+      "root": "lindung",
+      "example": { "id": "Orang tua harus melindungi anak-anak.", "yue": "父母一定要保護子女。" }
+    },
+    {
+      "id": "berkelanjutan",
+      "text": "berkelanjutan",
+      "pron": "bêrkêlanjutan",
+      "pos": "形容詞",
+      "yue": "可持續",
+      "en": "sustainable",
+      "root": "lanjut",
+      "example": { "id": "Itu rencana pembangunan yang berkelanjutan.", "yue": "嗰個係可持續嘅發展計劃。" }
+    }
+  ],
+  "contrasts": [["l", "r"], ["n", "ng"], ["k", "g"]],
+  "grammar": {
+    "point": "apabila／bila：正式的「如果」",
+    "focus": "apabila",
+    "explain": "apabila 表示「如果、當……時」，多見於規條、公告和正式文章；意思接近 jika 和 kalau。\n\nbila 是較短、語氣較輕的形式。舊式或部分地區的說法中，bila 也可解「何時」；發問時仍用 A1 學過的 kapan。\n\n條件句可放前或放後：放前時，書寫上常用逗號分開。",
+    "examples": [
+      { "id": "Apabila hujan turun, jalan itu akan ditutup.", "yue": "如果落雨，嗰條路就會封閉。", "gloss": "如果／雨／下／道路／那／將／被關閉" },
+      {
+        "id": "Warga harus mengungsi apabila air sungai naik.",
+        "yue": "如果河水上漲，居民就要疏散。",
+        "gloss": "居民／必須／疏散／如果／水／河／上升"
+      },
+      { "id": "Apabila ada masalah, hubungi petugas.", "yue": "如有問題，請聯絡工作人員。", "gloss": "如果／有／問題／聯絡／工作人員" },
+      { "id": "Apabila perlu, saya akan datang lagi.", "yue": "有需要嘅話，我會再嚟。", "gloss": "如果／需要／我／將／來／再" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Sari", "id": "Agus, siapa narasumber untuk artikel tentang energi itu?", "yue": "Agus，嗰篇能源文章訪問邊個？" },
+    { "speaker": "Agus", "id": "Seorang mahasiswa yang membuat listrik dari sampah.", "yue": "一個用垃圾發電嘅大學生。" },
+    { "speaker": "Sari", "id": "Apakah itu baik untuk lingkungan?", "yue": "咁對環境好唔好？" },
+    {
+      "speaker": "Agus",
+      "id": "Menurut dia, ya. Sampah di desa bisa diubah menjadi listrik.",
+      "yue": "佢話好。村入面嘅垃圾可以變成電。"
+    },
+    { "speaker": "Sari", "id": "Apabila sudah selesai, kirim artikelnya kepada saya.", "yue": "寫完就將篇文章傳畀我。" },
+    { "speaker": "Agus", "id": "Baik, Mbak.", "yue": "好，Mbak。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-07-2-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "ruas", "yue": "一節" }, { "text": "luas", "yue": "闊大、面積" }],
+      "answer": "luas"
+    },
+    {
+      "id": "L3-07-2-x2",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Pemanasan global mengubah iklim di banyak negara.",
+      "yue": "全球暖化改變緊好多國家嘅氣候。"
+    },
+    {
+      "id": "L3-07-2-x3",
+      "type": "fill",
+      "focus": "apabila",
+      "sentence": "___ hujan turun terus, desa itu bisa kebanjiran.",
+      "yue": "如果不停落雨，嗰條村可能會水浸。",
+      "options": ["Apabila", "Meskipun", "Padahal"],
+      "answer": "Apabila"
+    },
+    {
+      "id": "L3-07-2-x4",
+      "type": "fill",
+      "focus": "kean-noun",
+      "sentence": "___ di desa itu sudah berlangsung selama lima bulan.",
+      "yue": "嗰條村嘅旱災已經持續咗五個月。（用 ke- -an 形式，詞根 kering）",
+      "answer": "Kekeringan"
+    },
+    {
+      "id": "L3-07-2-x5",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "居民需要平嘅電。",
+      "tokens": ["warga", "perlu", "listrik", "yang", "murah"],
+      "answer": "Warga perlu listrik yang murah."
+    },
+    {
+      "id": "L3-07-2-x6",
+      "type": "translate",
+      "focus": "news",
+      "yue": "政府一定要保護嗰個森林。（用 melindungi）",
+      "answer": "Pemerintah harus melindungi hutan itu.",
+      "accept": [
+        "Pemerintah wajib melindungi hutan itu.",
+        "Pemerintah harus melindungi hutan tersebut.",
+        "Pemerintah wajib melindungi hutan tersebut."
+      ]
+    },
+    {
+      "id": "L3-07-2-x7",
+      "type": "translate",
+      "focus": "apabila",
+      "yue": "如果電費加價，好多家庭會有困難。（用 apabila 同 kesulitan）",
+      "answer": "Apabila harga listrik naik, banyak keluarga akan kesulitan.",
+      "accept": [
+        "Apabila harga listrik naik, banyak keluarga akan mengalami kesulitan.",
+        "Banyak keluarga akan kesulitan apabila harga listrik naik.",
+        "Banyak keluarga akan mengalami kesulitan apabila harga listrik naik.",
+        "Apabila tarif listrik naik, banyak keluarga akan kesulitan."
+      ]
+    },
+    {
+      "id": "L3-07-2-x8",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Kita perlu energi yang berkelanjutan.",
+      "yue": "我哋需要可持續嘅能源。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則旱災報道（內容虛構）。留意影響、官方的應對和長遠計劃。",
+    "lines": [
+      { "id": "Sejumlah desa di Lombok telah mengalami kekeringan sejak bulan Juni.", "yue": "龍目島有啲村由六月起一直受旱災影響。" },
+      {
+        "id": "Warga sulit mendapat air bersih karena jumlah air di sungai terus menurun.",
+        "yue": "因為河水不斷減少，居民好難攞到乾淨嘅水。"
+      },
+      { "id": "Banyak petani setempat juga mengalami kerugian besar karena kekeringan.", "yue": "好多當地農民亦因為旱災蒙受重大損失。" },
+      {
+        "id": "“Apabila tidak ada hujan bulan depan, situasi kami akan semakin sulit,” kata Made, kepala desa.",
+        "yue": "「如果下個月冇雨落，我哋嘅情況會愈嚟愈困難。」村長 Made 話。"
+      },
+      { "id": "Menurut dinas setempat, kekeringan itu terkait dengan perubahan iklim.", "yue": "當地部門話，呢場旱災同氣候變化有關。" },
+      {
+        "id": "Untuk membantu warga, air bersih dikirim oleh pemerintah setiap dua hari.",
+        "yue": "為咗幫居民，政府每兩日送一次乾淨嘅水。"
+      },
+      {
+        "id": "Pemerintah juga menyatakan akan melindungi hutan di dekat sumber air desa.",
+        "yue": "政府亦表示會保護村水源附近嘅森林。"
+      },
+      {
+        "id": "Dinas itu mengatakan bahwa rencana itu penting untuk pembangunan yang berkelanjutan.",
+        "yue": "該部門表示，呢個計劃對可持續發展好重要。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-07-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Desa-desa itu mengalami kekeringan sejak bulan ___.",
+        "yue": "旱災由幾月開始？照新聞填。",
+        "options": ["Juni", "Juli", "Agustus"],
+        "answer": "Juni"
+      },
+      {
+        "id": "L3-07-2-j2",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Air bersih dikirim oleh pemerintah setiap ___.",
+        "yue": "政府幾耐送一次水？照新聞填。",
+        "options": ["dua hari", "dua minggu", "dua bulan"],
+        "answer": "dua hari"
+      },
+      {
+        "id": "L3-07-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Pemerintah akan melindungi hutan di dekat ___.",
+        "yue": "政府會保護邊度附近嘅森林？照新聞填。",
+        "options": ["sumber air desa", "kantor dinas", "pasar desa"],
+        "answer": "sumber air desa"
+      },
+      {
+        "id": "L3-07-2-j4",
+        "type": "translate",
+        "focus": "apabila",
+        "yue": "（照新聞引述）如果下個月冇雨落，我哋嘅情況會愈嚟愈困難。",
+        "answer": "Apabila tidak ada hujan bulan depan, situasi kami akan semakin sulit.",
+        "accept": [
+          "Jika tidak ada hujan bulan depan, situasi kami akan semakin sulit.",
+          "Kalau tidak ada hujan bulan depan, situasi kami akan semakin sulit.",
+          "Bila tidak ada hujan bulan depan, situasi kami akan semakin sulit.",
+          "Situasi kami akan semakin sulit apabila tidak ada hujan bulan depan.",
+          "Apabila tidak ada hujan bulan depan, situasi kami akan makin sulit.",
+          "Apabila bulan depan tidak ada hujan, situasi kami akan semakin sulit.",
+          "Jika bulan depan tidak ada hujan, situasi kami akan semakin sulit.",
+          "Apabila bulan depan tidak hujan, situasi kami akan semakin sulit.",
+          "Apabila tidak hujan bulan depan, situasi kami akan semakin sulit."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "lindungi", "yue": "保護（詞根＋-i）" }]
+}

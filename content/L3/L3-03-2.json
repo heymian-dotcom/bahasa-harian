@@ -1,0 +1,294 @@
+{
+  "id": "L3-03-2",
+  "unit": "L3-03",
+  "title": "示威",
+  "words": [
+    {
+      "id": "agar",
+      "text": "agar",
+      "pos": "連詞",
+      "yue": "以便、等",
+      "en": "so that, in order that",
+      "example": { "id": "Dia belajar agar bisa menjadi dokter.", "yue": "佢讀書，希望可以做醫生。" },
+      "trap": "agar 後面接一個句子，意思和 supaya 相近。"
+    },
+    {
+      "id": "demi",
+      "text": "demi",
+      "pron": "dêmi",
+      "pos": "介詞",
+      "yue": "為咗（崇高目標）",
+      "en": "for the sake of",
+      "example": { "id": "Ayah saya bekerja demi keluarga.", "yue": "我爸爸為咗屋企人做嘢。" }
+    },
+    {
+      "id": "demonstrasi",
+      "text": "demonstrasi",
+      "pron": "démonstrasi",
+      "pos": "名詞",
+      "yue": "示威",
+      "en": "demonstration, protest",
+      "example": { "id": "Demonstrasi itu berlangsung selama dua jam.", "yue": "嗰場示威持續咗兩個鐘。" }
+    },
+    {
+      "id": "menuntut",
+      "text": "menuntut",
+      "pron": "mênuntut",
+      "pos": "動詞",
+      "yue": "要求（強烈）",
+      "en": "to demand",
+      "root": "tuntut",
+      "example": { "id": "Para pekerja menuntut gaji yang lebih tinggi.", "yue": "啲工人要求加人工。" },
+      "trap": "詞根 tuntut：t 在 men- 後消失。法律新聞中 menuntut 也指「控告、求刑」。"
+    },
+    {
+      "id": "massa",
+      "text": "massa",
+      "pos": "名詞",
+      "yue": "群眾",
+      "en": "crowd, the masses",
+      "example": { "id": "Massa sudah pulang pada sore hari.", "yue": "群眾下晝已經返咗屋企。" },
+      "trap": "massa（兩個 s）是「群眾」；masa（一個 s）是「時期」。"
+    },
+    {
+      "id": "hak",
+      "text": "hak",
+      "pos": "名詞",
+      "yue": "權利",
+      "en": "right",
+      "example": { "id": "Semua anak punya hak untuk belajar.", "yue": "所有細路都有讀書嘅權利。" }
+    },
+    {
+      "id": "damai",
+      "text": "damai",
+      "pos": "形容詞",
+      "yue": "和平",
+      "en": "peaceful; peace",
+      "example": { "id": "Kami mau hidup damai.", "yue": "我哋想和平噉生活。" }
+    },
+    {
+      "id": "kritik",
+      "text": "kritik",
+      "pos": "名詞",
+      "yue": "批評",
+      "en": "criticism",
+      "example": { "id": "Menteri itu menerima banyak kritik.", "yue": "嗰位部長收到好多批評。" }
+    }
+  ],
+  "contrasts": [["k", "g"], ["m", "n"], ["t", "d"]],
+  "grammar": {
+    "point": "目的：agar 和 demi",
+    "focus": "agar-demi",
+    "explain": "agar 和 demi 都表示目的，但後面接的東西通常不同。agar 後面接一個句子（誰做甚麼、情況怎樣），和 supaya 相近而較正式：agar situasi tetap aman（讓局勢保持安全）。\n\ndemi 表示「為了」某個重要的目標或人，後面通常接名詞：demi keamanan（為了安全）、demi anak-anak（為了孩子）。\n\nmenuntut agar… 是示威新聞的常見句型，表示「要求某某做某事」：Warga menuntut agar pemerintah memperbaiki jalan。詞根提示：menuntut → tuntut。",
+    "examples": [
+      {
+        "id": "Polisi meminta massa pulang agar situasi tetap aman.",
+        "yue": "警方要求群眾離開，等局勢保持安全。",
+        "gloss": "警方／請求／群眾／回家／以便／局勢／保持／安全"
+      },
+      {
+        "id": "Warga menuntut agar pemerintah menurunkan harga beras.",
+        "yue": "居民要求政府降低米價。",
+        "gloss": "居民／要求／以便／政府／降低／價格／米"
+      },
+      { "id": "Demi kesehatan, dia tidak merokok lagi.", "yue": "為咗健康，佢唔再食煙。", "gloss": "為了／健康／他／不／吸煙／再" },
+      {
+        "id": "Kami menulis artikel itu agar pembaca mengerti masalah banjir.",
+        "yue": "我哋寫嗰篇文章，希望讀者明白水浸問題。",
+        "gloss": "我們／寫／文章／那／以便／讀者／明白／問題／水災"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dian",
+      "id": "Andi, sudah membaca kritik pembaca terhadap artikel kita?",
+      "yue": "Andi，讀者對我哋篇文章嘅批評，你睇咗未？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Sudah. Mereka meminta agar kita menulis tentang hak pekerja.",
+      "yue": "睇咗。佢哋希望我哋寫吓工人嘅權利。"
+    },
+    { "speaker": "Dian", "id": "Saya setuju. Demi pembaca, berita kita harus jelas.", "yue": "我贊成。為咗讀者，我哋啲新聞一定要清楚。" },
+    { "speaker": "Andi", "id": "Bagaimana kalau kita menemui tiga pekerja minggu ini?", "yue": "不如我哋今個星期去搵三個工人傾吓？" },
+    {
+      "speaker": "Dian",
+      "id": "Baik. Tolong tulis pertanyaannya agar kita tidak lupa.",
+      "yue": "好。麻煩你寫低啲問題，等我哋唔會唔記得。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-03-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kaji", "yue": "研究" }, { "text": "gaji", "yue": "人工、薪水" }],
+      "answer": "gaji"
+    },
+    {
+      "id": "L3-03-2-x2",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Massa meminta bertemu dengan wali kota.",
+      "yue": "群眾要求同市長見面。"
+    },
+    {
+      "id": "L3-03-2-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Demonstrasi itu tetap damai hingga sore.",
+      "yue": "嗰場示威直到下晝都保持和平。"
+    },
+    {
+      "id": "L3-03-2-x4",
+      "type": "fill",
+      "focus": "agar-demi",
+      "sentence": "___ keluarganya, dia bekerja hingga malam.",
+      "yue": "為咗屋企人，佢做嘢做到夜晚。",
+      "options": ["Demi", "Agar", "Dalam"],
+      "answer": "Demi"
+    },
+    {
+      "id": "L3-03-2-x5",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Warga ___ hak mereka atas air bersih.",
+      "yue": "居民爭取佢哋用乾淨水嘅權利。（用 men- 形式，詞根 tuntut）",
+      "answer": "menuntut"
+    },
+    {
+      "id": "L3-03-2-x6",
+      "type": "order",
+      "focus": "agar-demi",
+      "yue": "提出嗰個批評，係希望醫院嘅服務好啲。",
+      "tokens": ["kritik", "itu", "disampaikan", "agar", "pelayanan", "rumah sakit", "lebih", "baik"],
+      "answer": "Kritik itu disampaikan agar pelayanan rumah sakit lebih baik.",
+      "accept": ["Agar pelayanan rumah sakit lebih baik, kritik itu disampaikan."]
+    },
+    {
+      "id": "L3-03-2-x7",
+      "type": "translate",
+      "focus": "agar-demi",
+      "yue": "啲居民要求嗰間公司唔好掉垃圾落河。（用 menuntut agar 同 perusahaan）",
+      "answer": "Warga menuntut agar perusahaan itu tidak membuang sampah ke sungai.",
+      "accept": [
+        "Warga menuntut agar perusahaan itu tidak membuang sampah ke dalam sungai.",
+        "Warga menuntut agar perusahaan itu tidak membuang sampah di sungai.",
+        "Warga menuntut agar perusahaan itu tidak membuang sampah ke sungai itu.",
+        "Warga menuntut agar perusahaan itu jangan membuang sampah ke sungai.",
+        "Warga menuntut agar perusahaan itu jangan membuang sampah ke dalam sungai.",
+        "Warga menuntut agar perusahaan itu jangan membuang sampah di sungai.",
+        "Warga menuntut agar perusahaan itu jangan membuang sampah ke sungai itu.",
+        "Para warga menuntut agar perusahaan itu tidak membuang sampah ke sungai.",
+        "Para warga menuntut agar perusahaan itu tidak membuang sampah ke dalam sungai.",
+        "Para warga menuntut agar perusahaan itu tidak membuang sampah di sungai.",
+        "Para warga menuntut agar perusahaan itu tidak membuang sampah ke sungai itu.",
+        "Para warga menuntut agar perusahaan itu jangan membuang sampah ke sungai.",
+        "Para warga menuntut agar perusahaan itu jangan membuang sampah ke dalam sungai.",
+        "Para warga menuntut agar perusahaan itu jangan membuang sampah di sungai.",
+        "Para warga menuntut agar perusahaan itu jangan membuang sampah ke sungai itu."
+      ]
+    },
+    {
+      "id": "L3-03-2-x8",
+      "type": "translate",
+      "focus": "news",
+      "yue": "嗰場示威和平噉結束。（用 selesai 同 damai）",
+      "answer": "Demonstrasi itu selesai dengan damai.",
+      "accept": [
+        "Demonstrasi itu selesai secara damai.",
+        "Demonstrasi itu sudah selesai dengan damai.",
+        "Demonstrasi itu sudah selesai secara damai.",
+        "Demonstrasi itu telah selesai dengan damai.",
+        "Demonstrasi itu telah selesai secara damai.",
+        "Demonstrasinya selesai dengan damai.",
+        "Demonstrasinya selesai secara damai.",
+        "Demonstrasinya sudah selesai dengan damai.",
+        "Demonstrasinya sudah selesai secara damai.",
+        "Demonstrasinya telah selesai dengan damai.",
+        "Demonstrasinya telah selesai secara damai.",
+        "Demonstrasi tersebut selesai dengan damai.",
+        "Demonstrasi tersebut selesai secara damai.",
+        "Demonstrasi tersebut sudah selesai dengan damai.",
+        "Demonstrasi tersebut sudah selesai secara damai.",
+        "Demonstrasi tersebut telah selesai dengan damai.",
+        "Demonstrasi tersebut telah selesai secara damai."
+      ]
+    },
+    {
+      "id": "L3-03-2-x9",
+      "type": "speak",
+      "focus": "m-n-ng",
+      "text": "Kami datang dengan damai untuk menyampaikan kritik.",
+      "yue": "我哋和平噉嚟表達批評意見。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則和平示威報道（人物和事件都是虛構）。分清示威者的要求、政府的回應，以及封路的原因。",
+    "lines": [
+      {
+        "id": "Demonstrasi damai berlangsung di depan Kantor Wali Kota Semarang pada hari Kamis.",
+        "yue": "星期四，三寶瓏市長辦公室門口有一場和平示威。"
+      },
+      {
+        "id": "Sekitar dua ratus warga menuntut agar pemerintah segera memperbaiki jalan di wilayah mereka.",
+        "yue": "大約二百個居民要求政府盡快整好佢哋嗰區嘅路。"
+      },
+      { "id": "Massa datang sejak pukul delapan pagi dengan bus dan sepeda motor.", "yue": "群眾由朝早八點起，坐巴士同揸電單車到場。" },
+      {
+        "id": "Demi keamanan, jalan di depan kantor itu ditutup hingga demonstrasi selesai.",
+        "yue": "為咗安全，辦公室門口條路封到示威結束。"
+      },
+      {
+        "id": "“Kami tidak mau membuat masalah; kami hanya menuntut hak kami,” kata Joko, salah satu warga.",
+        "yue": "「我哋唔想搞事，我哋只係爭取自己嘅權利。」居民之一 Joko 話。"
+      },
+      { "id": "Menurut Joko, jalan yang rusak itu sering menyebabkan kecelakaan.", "yue": "Joko 話，嗰條爛路成日引致意外。" },
+      { "id": "Lima orang warga kemudian diterima oleh wali kota di kantornya.", "yue": "之後，市長喺辦公室接見咗五個居民。" },
+      { "id": "Wali kota menyatakan bahwa kritik warga penting bagi pemerintah.", "yue": "市長表示，居民嘅批評對政府好重要。" }
+    ],
+    "exercises": [
+      {
+        "id": "L3-03-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Massa menuntut agar pemerintah segera memperbaiki ___.",
+        "yue": "群眾要求政府盡快整好乜？照新聞填。",
+        "options": ["jalan di wilayah mereka", "sekolah di wilayah mereka", "kantor wali kota"],
+        "answer": "jalan di wilayah mereka"
+      },
+      {
+        "id": "L3-03-2-j2",
+        "type": "fill",
+        "focus": "agar-demi",
+        "sentence": "Jalan di depan kantor wali kota ditutup demi ___.",
+        "yue": "市長辦公室門口條路點解要封？照新聞填。",
+        "options": ["keamanan", "kebersihan", "kesehatan"],
+        "answer": "keamanan"
+      },
+      {
+        "id": "L3-03-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Joko, jalan yang rusak itu sering menyebabkan ___.",
+        "yue": "Joko 話嗰條爛路成日引致乜？照新聞填。",
+        "options": ["kecelakaan", "banjir", "polusi"],
+        "answer": "kecelakaan"
+      },
+      {
+        "id": "L3-03-2-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）我哋唔想搞事，我哋只係爭取自己嘅權利。（用 hanya menuntut）",
+        "answer": "Kami tidak mau membuat masalah; kami hanya menuntut hak kami.",
+        "accept": [
+          "Kami tidak mau mencari masalah; kami hanya menuntut hak kami.",
+          "Kami tidak ingin membuat masalah; kami hanya menuntut hak kami.",
+          "Kami tidak ingin mencari masalah; kami hanya menuntut hak kami."
+        ]
+      }
+    ]
+  }
+}

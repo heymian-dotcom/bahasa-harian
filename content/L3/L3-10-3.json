@@ -1,0 +1,385 @@
+{
+  "id": "L3-10-3",
+  "unit": "L3-10",
+  "title": "自己寫摘要",
+  "words": [
+    {
+      "id": "secara",
+      "text": "secara",
+      "pron": "sêcara",
+      "pos": "介詞",
+      "yue": "以…方式",
+      "en": "in a ... manner",
+      "trap": "secara 加形容詞相當於英文的 -ly：secara resmi（正式地）。",
+      "enBridge": "officially → secara resmi。",
+      "example": {
+        "id": "Pemerintah mengumumkan keputusan itu secara resmi.",
+        "yue": "政府正式公佈咗嗰個決定。"
+      }
+    },
+    {
+      "id": "ringkasan",
+      "text": "ringkasan",
+      "pos": "名詞",
+      "yue": "摘要",
+      "en": "summary",
+      "root": "ringkas",
+      "example": {
+        "id": "Saya sudah membaca ringkasan laporan itu.",
+        "yue": "我睇咗嗰份報告嘅摘要。"
+      }
+    },
+    {
+      "id": "inti",
+      "text": "inti",
+      "pos": "名詞",
+      "yue": "核心、重點",
+      "en": "core, main point",
+      "example": {
+        "id": "Inti berita itu sangat jelas.",
+        "yue": "嗰單新聞嘅重點好清楚。"
+      }
+    },
+    {
+      "id": "menyimpulkan",
+      "text": "menyimpulkan",
+      "pron": "mênyimpulkan",
+      "pos": "動詞",
+      "yue": "總結",
+      "en": "to conclude",
+      "root": "simpul",
+      "example": {
+        "id": "Polisi menyimpulkan bahwa kecelakaan itu terjadi karena hujan.",
+        "yue": "警方總結話嗰宗意外係因為落雨而發生。"
+      }
+    },
+    {
+      "id": "paragraf",
+      "text": "paragraf",
+      "pos": "名詞",
+      "yue": "段落",
+      "en": "paragraph",
+      "enBridge": "paragraph → paragraf。",
+      "example": {
+        "id": "Paragraf pertama menjelaskan lokasi kejadian.",
+        "yue": "第一段交代事發地點。"
+      }
+    },
+    {
+      "id": "redaksi",
+      "text": "redaksi",
+      "pron": "rédaksi",
+      "pos": "名詞",
+      "yue": "編輯部",
+      "en": "editorial team, newsroom",
+      "example": {
+        "id": "Rapat redaksi mulai pukul sembilan.",
+        "yue": "編輯部會議九點開始。"
+      }
+    },
+    {
+      "id": "edisi",
+      "text": "edisi",
+      "pron": "édisi",
+      "pos": "名詞",
+      "yue": "版、期",
+      "en": "edition, issue",
+      "enBridge": "edition → edisi。",
+      "example": {
+        "id": "Artikel itu ada di edisi hari Minggu.",
+        "yue": "嗰篇文喺星期日嗰版。"
+      }
+    },
+    {
+      "id": "sudut-pandang",
+      "text": "sudut pandang",
+      "pos": "名詞",
+      "yue": "角度",
+      "en": "point of view",
+      "example": {
+        "id": "Kita perlu melihat kasus itu dari sudut pandang korban.",
+        "yue": "我哋需要由受害人嘅角度睇嗰單案。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "d",
+      "t"
+    ]
+  ],
+  "grammar": {
+    "point": "secara＋形容詞：副詞；B1 總複習",
+    "focus": "secara",
+    "explain": "secara 放在形容詞前面，構成說明「怎樣做」的副詞短語：secara resmi（正式地）、secara langsung（直接地）、secara jelas（清楚地）。位置通常在動詞短語之後，也可以放在句首，例如 secara umum（一般來說）。\n\n並非所有形容詞都這樣用；說速度快慢時，通常用 dengan cepat、dengan lambat。\n\n寫摘要時先找 inti（重點）：誰、做了甚麼、結果如何，再交代原因和不同的 sudut pandang。詞根提示：ringkasan → ringkas；menyimpulkan → simpul。",
+    "examples": [
+      {
+        "id": "Dia menjawab pertanyaan itu secara langsung.",
+        "yue": "佢直接回答咗嗰個問題。",
+        "gloss": "他／回答／問題／那／以…方式／直接"
+      },
+      {
+        "id": "Secara umum, kondisi para pasien sudah baik.",
+        "yue": "整體嚟講，啲病人嘅狀況已經良好。",
+        "gloss": "以…方式／一般／狀況／眾／病人／已經／好"
+      },
+      {
+        "id": "Laporan itu menjelaskan masalah itu secara jelas.",
+        "yue": "嗰份報告清楚解釋咗嗰個問題。",
+        "gloss": "報告／那／解釋／問題／該／以…方式／清楚"
+      },
+      {
+        "id": "Kedua pihak bertemu secara resmi kemarin.",
+        "yue": "雙方尋日正式會面。",
+        "gloss": "兩個／方面／會面／以…方式／正式／昨天"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Rudi, kamu bisa membuat ringkasan artikel ini untuk edisi besok?",
+      "yue": "Rudi，你可唔可以幫呢篇文寫個摘要，聽日嗰期用？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Bisa. Berapa paragraf?",
+      "yue": "可以。要幾多段？"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Dua paragraf. Apa intinya menurut kamu?",
+      "yue": "兩段。你覺得重點係乜？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Harga tiket kereta akan naik mulai bulan depan.",
+      "yue": "火車飛下個月起加價。"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Benar. Jangan lupa sudut pandang warga.",
+      "yue": "啱。唔好漏咗市民嘅角度。"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Baik. Saya juga akan menulis pendapat dua orang warga.",
+      "yue": "好。我亦會寫兩個市民嘅意見。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-10-3-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "dukun",
+          "yue": "巫醫"
+        },
+        {
+          "text": "dukung",
+          "yue": "支持"
+        }
+      ],
+      "answer": "dukung"
+    },
+    {
+      "id": "L3-10-3-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Redaksi akan menulis ringkasan itu.",
+      "yue": "編輯部會寫嗰篇摘要。"
+    },
+    {
+      "id": "L3-10-3-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Inti paragraf itu tidak jelas.",
+      "yue": "嗰段嘅重點唔清楚。"
+    },
+    {
+      "id": "L3-10-3-x4",
+      "type": "fill",
+      "focus": "secara",
+      "sentence": "Menteri menjelaskan kebijakan itu ___ langsung.",
+      "yue": "部長直接解釋嗰項政策。",
+      "options": [
+        "secara",
+        "sebagai",
+        "seperti"
+      ],
+      "answer": "secara"
+    },
+    {
+      "id": "L3-10-3-x5",
+      "type": "fill",
+      "focus": "an-noun",
+      "sentence": "Tolong buat ___ berita ini.",
+      "yue": "唔該幫呢篇新聞寫個摘要。（用 -an 形式，詞根 ringkas）",
+      "answer": "ringkasan"
+    },
+    {
+      "id": "L3-10-3-x6",
+      "type": "order",
+      "focus": "secara",
+      "yue": "編輯部會正式公佈嗰個結果。",
+      "tokens": [
+        "redaksi",
+        "akan",
+        "mengumumkan",
+        "hasil",
+        "itu",
+        "secara",
+        "resmi"
+      ],
+      "answer": "Redaksi akan mengumumkan hasil itu secara resmi.",
+      "accept": [
+        "Redaksi akan secara resmi mengumumkan hasil itu.",
+        "Redaksi akan mengumumkan secara resmi hasil itu.",
+        "Secara resmi, redaksi akan mengumumkan hasil itu."
+      ]
+    },
+    {
+      "id": "L3-10-3-x7",
+      "type": "translate",
+      "focus": "apa-siapa",
+      "yue": "呢一段嘅重點係乜嘢？",
+      "answer": "Apa inti paragraf ini?",
+      "accept": [
+        "Inti paragraf ini apa?",
+        "Apakah inti paragraf ini?",
+        "Paragraf ini intinya apa?",
+        "Apa inti dari paragraf ini?",
+        "Inti dari paragraf ini apa?"
+      ]
+    },
+    {
+      "id": "L3-10-3-x8",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "嗰個研究員總結話啲水唔安全。",
+      "answer": "Peneliti itu menyimpulkan bahwa air itu tidak aman.",
+      "accept": [
+        "Peneliti itu menyimpulkan air itu tidak aman.",
+        "Peneliti tersebut menyimpulkan bahwa air itu tidak aman.",
+        "Peneliti itu telah menyimpulkan bahwa air itu tidak aman.",
+        "Peneliti itu sudah menyimpulkan bahwa air itu tidak aman.",
+        "Peneliti itu menyimpulkan bahwa airnya tidak aman.",
+        "Peneliti itu menyimpulkan bahwa air tersebut tidak aman."
+      ]
+    },
+    {
+      "id": "L3-10-3-x9",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Sudut pandang warga juga penting bagi redaksi.",
+      "yue": "居民嘅角度對編輯部嚟講都好重要。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "B1 最後一篇：讀一則環保報道（內容虛構）。先找主旨，再分清做法、引述、原因和後續，最後試用兩三句寫摘要。",
+    "lines": [
+      {
+        "id": "Jumlah sampah plastik di sebuah pasar di Surabaya turun hampir lima puluh persen dalam enam bulan.",
+        "yue": "泗水一個街市嘅塑膠垃圾喺六個月內減少咗近五成。"
+      },
+      {
+        "id": "Dulu, sungai di belakang pasar itu sering kotor karena sampah yang dibuang oleh penjual dan pembeli.",
+        "yue": "以前，街市後面條河成日因為檔主同顧客掉嘅垃圾而污糟邋遢。"
+      },
+      {
+        "id": "Sejak bulan Januari, para penjual secara resmi diminta untuk tidak memberikan tas plastik kepada pembeli.",
+        "yue": "由一月起，檔主正式被要求唔好畀膠袋顧客。"
+      },
+      {
+        "id": "Pemerintah kota dibantu oleh sebuah komunitas lingkungan bernama Sungai Bersih.",
+        "yue": "市政府得到一個叫 Sungai Bersih 嘅環保組織協助。"
+      },
+      {
+        "id": "“Dulu banyak pembeli tidak setuju, tetapi sekarang mereka membawa tas sendiri,” kata Lina, seorang penjual.",
+        "yue": "「以前好多顧客唔贊成，但係而家佢哋自己帶袋嚟。」檔主 Lina 話。"
+      },
+      {
+        "id": "Menurut juru bicara Dinas Lingkungan Hidup, Joko, kebijakan itu berhasil karena kerja sama antara pemerintah dan warga.",
+        "yue": "環境局發言人 Joko 話，政策成功係因為政府同居民合作。"
+      },
+      {
+        "id": "Meskipun demikian, dia menilai bahwa sungai itu seharusnya bisa lebih bersih lagi.",
+        "yue": "儘管如此，佢認為條河理應可以更加乾淨。"
+      },
+      {
+        "id": "Dia mengatakan bahwa dua pasar di wilayah itu juga akan mengikuti kebijakan itu tahun depan.",
+        "yue": "佢話，區內仲有兩個街市下年亦會跟隨呢項政策。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-10-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Inti berita ini: ___.",
+        "yue": "呢篇報道嘅主旨係乜？",
+        "options": [
+          "sampah plastik di sebuah pasar sudah turun",
+          "harga tas plastik di sebuah pasar sudah naik",
+          "banyak pembeli tidak setuju dengan pemerintah"
+        ],
+        "answer": "sampah plastik di sebuah pasar sudah turun"
+      },
+      {
+        "id": "L3-10-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ mengatakan bahwa dulu banyak pembeli tidak setuju.",
+        "yue": "邊個話以前好多顧客唔贊成？照新聞填。",
+        "options": [
+          "Lina",
+          "Joko",
+          "Anggota Sungai Bersih"
+        ],
+        "answer": "Lina"
+      },
+      {
+        "id": "L3-10-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sejak bulan Januari, para penjual diminta untuk tidak memberikan ___ kepada pembeli.",
+        "yue": "由一月起，檔主被要求唔好畀咩顧客？照新聞填。",
+        "options": [
+          "tas plastik",
+          "sampah",
+          "makanan"
+        ],
+        "answer": "tas plastik"
+      },
+      {
+        "id": "L3-10-3-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞）佢認為嗰條河理應可以更加乾淨。",
+        "answer": "Dia menilai bahwa sungai itu seharusnya bisa lebih bersih lagi.",
+        "accept": [
+          "Dia menilai sungai itu seharusnya bisa lebih bersih lagi.",
+          "Dia menilai bahwa sungai itu seharusnya bisa lebih bersih.",
+          "Dia menilai sungai itu seharusnya bisa lebih bersih.",
+          "Dia berpendapat bahwa sungai itu seharusnya bisa lebih bersih lagi.",
+          "Dia berpendapat sungai itu seharusnya bisa lebih bersih lagi.",
+          "Dia menilai bahwa sungai itu seharusnya dapat lebih bersih lagi.",
+          "Joko menilai bahwa sungai itu seharusnya bisa lebih bersih lagi.",
+          "Menurut dia, sungai itu seharusnya bisa lebih bersih lagi.",
+          "Menurutnya, sungai itu seharusnya bisa lebih bersih lagi."
+        ]
+      }
+    ]
+  }
+}

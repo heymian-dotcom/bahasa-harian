@@ -1,0 +1,455 @@
+{
+  "id": "L3-04-1",
+  "unit": "L3-04",
+  "title": "通脹同貿易",
+  "words": [
+    {
+      "id": "inflasi",
+      "text": "inflasi",
+      "pos": "名詞",
+      "yue": "通脹",
+      "en": "inflation",
+      "enBridge": "inflation → inflasi，-tion 變 -si。",
+      "example": {
+        "id": "Inflasi menyebabkan harga barang naik.",
+        "yue": "通脹令貨品價錢上升。"
+      }
+    },
+    {
+      "id": "pertumbuhan",
+      "text": "pertumbuhan",
+      "pron": "pêrtumbuhan",
+      "pos": "名詞",
+      "yue": "增長",
+      "en": "growth",
+      "root": "tumbuh",
+      "example": {
+        "id": "Pertumbuhan penduduk di kota itu sangat cepat.",
+        "yue": "嗰個城市嘅人口增長好快。"
+      }
+    },
+    {
+      "id": "ekspor",
+      "text": "ekspor",
+      "pron": "ékspor",
+      "pos": "名詞",
+      "yue": "出口",
+      "en": "export",
+      "enBridge": "export，拼寫改成 ks，字尾沒有 t。",
+      "example": {
+        "id": "Ekspor kopi meningkat tahun ini.",
+        "yue": "今年咖啡出口增加咗。"
+      }
+    },
+    {
+      "id": "impor",
+      "text": "impor",
+      "pos": "名詞",
+      "yue": "入口",
+      "en": "import",
+      "enBridge": "import，字尾沒有 t。",
+      "example": {
+        "id": "Impor beras akan dimulai bulan depan.",
+        "yue": "下個月開始入口米。"
+      }
+    },
+    {
+      "id": "pajak",
+      "text": "pajak",
+      "pos": "名詞",
+      "yue": "稅",
+      "en": "tax",
+      "example": {
+        "id": "Semua pengusaha harus membayar pajak.",
+        "yue": "所有做生意嘅人都要交稅。"
+      }
+    },
+    {
+      "id": "nilai",
+      "text": "nilai",
+      "pos": "名詞",
+      "yue": "價值、數值",
+      "en": "value, figure",
+      "example": {
+        "id": "Nilai rumah itu naik setiap tahun.",
+        "yue": "嗰間屋嘅價值年年都升。"
+      }
+    },
+    {
+      "id": "mencapai",
+      "text": "mencapai",
+      "pron": "mêncapai",
+      "pos": "動詞",
+      "yue": "達到",
+      "en": "to reach",
+      "root": "capai",
+      "example": {
+        "id": "Jumlah penduduk kota itu mencapai dua juta orang.",
+        "yue": "嗰個城市嘅人口達到二百萬。"
+      },
+      "trap": "詞根 capai：c 在 men- 後保留，不消失。"
+    },
+    {
+      "id": "dibandingkan",
+      "text": "dibandingkan",
+      "pos": "動詞",
+      "yue": "相比",
+      "en": "compared (with)",
+      "root": "banding",
+      "example": {
+        "id": "Dibandingkan dengan Jakarta, Bogor lebih sepi.",
+        "yue": "同雅加達比，茂物靜啲。"
+      },
+      "trap": "正式寫法是 dibandingkan dengan，後面接比較的對象。"
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "b"
+    ],
+    [
+      "j",
+      "c"
+    ],
+    [
+      "n",
+      "ng"
+    ]
+  ],
+  "grammar": {
+    "point": "比較數據：mencapai、dibandingkan dengan",
+    "focus": "compare-data",
+    "explain": "經濟新聞常見三種寫法。第一，meningkat／naik／menurun／turun 加百分比，表示升跌幅度：naik lima persen（上升百分之五）。第二，mencapai 加總數或水平，表示「達到」：mencapai dua juta orang。\n\n第三，dibandingkan dengan 引出比較的基準：naik tiga persen dibandingkan dengan tahun lalu（與去年相比上升百分之三）。由甚麼變到甚麼，用 dari A menjadi B。\n\n讀數字時要分清「幅度」和「水平」：inflasi mencapai lima persen 是通脹率達百分之五；harga naik lima persen 是價格升了百分之五。詞根提示：mencapai → capai；dibandingkan → banding；pertumbuhan → tumbuh。",
+    "examples": [
+      {
+        "id": "Harga beras naik lima persen dibandingkan dengan bulan lalu.",
+        "yue": "米價同上個月比升咗百分之五。",
+        "gloss": "價格／米／上升／五／百分比／相比／與／月／過去"
+      },
+      {
+        "id": "Jumlah tamu hotel itu mencapai tiga ribu orang.",
+        "yue": "嗰間酒店嘅住客人數達到三千人。",
+        "gloss": "數目／客人／酒店／那／達到／三／千／人"
+      },
+      {
+        "id": "Nilai impor turun dari sepuluh triliun menjadi delapan triliun rupiah.",
+        "yue": "入口總值由十萬億跌到八萬億印尼盾。",
+        "gloss": "價值／入口／下跌／由／十／萬億／變成／八／萬億／盾"
+      },
+      {
+        "id": "Dibandingkan dengan tahun lalu, gaji mereka lebih tinggi.",
+        "yue": "同舊年比，佢哋嘅人工高咗。",
+        "gloss": "相比／與／年／過去／薪金／他們／更／高"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Rudi, artikel tentang pajak kendaraan sudah selesai?",
+      "yue": "Rudi，嗰篇講車輛稅嘅文章寫完未？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Belum. Saya masih mengecek data pajak tahun lalu.",
+      "yue": "未。我仲核對緊舊年嘅稅務資料。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Apakah pajak untuk mobil impor naik?",
+      "yue": "入口車嘅稅係咪加咗？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Ya. Dibandingkan dengan tahun lalu, pajaknya naik dua persen.",
+      "yue": "係。同舊年比，稅加咗百分之二。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Jangan lupa menulis sumber datanya.",
+      "yue": "記住寫明資料來源。"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Baik. Nanti saya kirim artikelnya.",
+      "yue": "好。遲啲我傳篇文章畀你。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-04-1-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "paku",
+          "yue": "釘"
+        },
+        {
+          "text": "baku",
+          "yue": "標準嘅"
+        }
+      ],
+      "answer": "paku"
+    },
+    {
+      "id": "L3-04-1-x2",
+      "type": "dictation",
+      "focus": "c-j",
+      "text": "Jumlah pajak itu mencapai satu juta rupiah.",
+      "yue": "嗰筆稅款達到一百萬印尼盾。"
+    },
+    {
+      "id": "L3-04-1-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Pertumbuhan ekonomi tahun ini cukup tinggi.",
+      "yue": "今年嘅經濟增長幾高。"
+    },
+    {
+      "id": "L3-04-1-x4",
+      "type": "fill",
+      "focus": "compare-data",
+      "sentence": "Pajak tahun ini lebih rendah ___ dengan tahun lalu.",
+      "yue": "今年嘅稅比舊年低。",
+      "options": [
+        "dibandingkan",
+        "sama",
+        "mirip"
+      ],
+      "answer": "dibandingkan"
+    },
+    {
+      "id": "L3-04-1-x5",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Harga tiket itu bisa ___ satu juta rupiah.",
+      "yue": "嗰張飛嘅價錢可以去到一百萬印尼盾。（用 men- 形式，詞根 capai）",
+      "answer": "mencapai"
+    },
+    {
+      "id": "L3-04-1-x6",
+      "type": "order",
+      "focus": "compare-data",
+      "yue": "今個月嘅通脹低過上個月。",
+      "tokens": [
+        "inflasi",
+        "bulan",
+        "ini",
+        "lebih",
+        "rendah",
+        "daripada",
+        "bulan",
+        "lalu"
+      ],
+      "answer": "Inflasi bulan ini lebih rendah daripada bulan lalu.",
+      "accept": [
+        "Bulan ini inflasi lebih rendah daripada bulan lalu.",
+        "Inflasi lebih rendah bulan ini daripada bulan lalu."
+      ]
+    },
+    {
+      "id": "L3-04-1-x7",
+      "type": "translate",
+      "focus": "compare-data",
+      "yue": "今年嘅出口跌咗百分之四。（用 ekspor）",
+      "answer": "Ekspor tahun ini turun empat persen.",
+      "accept": [
+        "Ekspor tahun ini turun sebesar empat persen.",
+        "Ekspor tahun ini menurun empat persen.",
+        "Ekspor tahun ini menurun sebesar empat persen.",
+        "Ekspor tahun ini sudah turun empat persen.",
+        "Ekspor tahun ini sudah turun sebesar empat persen.",
+        "Ekspor tahun ini telah turun empat persen.",
+        "Ekspor tahun ini telah turun sebesar empat persen.",
+        "Ekspor tahun ini sudah menurun empat persen.",
+        "Ekspor tahun ini sudah menurun sebesar empat persen.",
+        "Ekspor tahun ini telah menurun empat persen.",
+        "Ekspor tahun ini telah menurun sebesar empat persen.",
+        "Nilai ekspor tahun ini turun empat persen.",
+        "Nilai ekspor tahun ini turun sebesar empat persen.",
+        "Nilai ekspor tahun ini menurun empat persen.",
+        "Nilai ekspor tahun ini menurun sebesar empat persen.",
+        "Nilai ekspor tahun ini sudah turun empat persen.",
+        "Nilai ekspor tahun ini sudah turun sebesar empat persen.",
+        "Nilai ekspor tahun ini telah turun empat persen.",
+        "Nilai ekspor tahun ini telah turun sebesar empat persen.",
+        "Nilai ekspor tahun ini sudah menurun empat persen.",
+        "Nilai ekspor tahun ini sudah menurun sebesar empat persen.",
+        "Nilai ekspor tahun ini telah menurun empat persen.",
+        "Nilai ekspor tahun ini telah menurun sebesar empat persen.",
+        "Ekspor turun empat persen tahun ini.",
+        "Ekspor turun sebesar empat persen tahun ini.",
+        "Ekspor menurun empat persen tahun ini.",
+        "Ekspor menurun sebesar empat persen tahun ini.",
+        "Ekspor sudah turun empat persen tahun ini.",
+        "Ekspor sudah turun sebesar empat persen tahun ini.",
+        "Ekspor telah turun empat persen tahun ini.",
+        "Ekspor telah turun sebesar empat persen tahun ini.",
+        "Ekspor sudah menurun empat persen tahun ini.",
+        "Ekspor sudah menurun sebesar empat persen tahun ini.",
+        "Ekspor telah menurun empat persen tahun ini.",
+        "Ekspor telah menurun sebesar empat persen tahun ini.",
+        "Nilai ekspor turun empat persen tahun ini.",
+        "Nilai ekspor turun sebesar empat persen tahun ini.",
+        "Nilai ekspor menurun empat persen tahun ini.",
+        "Nilai ekspor menurun sebesar empat persen tahun ini.",
+        "Nilai ekspor sudah turun empat persen tahun ini.",
+        "Nilai ekspor sudah turun sebesar empat persen tahun ini.",
+        "Nilai ekspor telah turun empat persen tahun ini.",
+        "Nilai ekspor telah turun sebesar empat persen tahun ini.",
+        "Nilai ekspor sudah menurun empat persen tahun ini.",
+        "Nilai ekspor sudah menurun sebesar empat persen tahun ini.",
+        "Nilai ekspor telah menurun empat persen tahun ini.",
+        "Nilai ekspor telah menurun sebesar empat persen tahun ini.",
+        "Tahun ini ekspor turun empat persen.",
+        "Tahun ini ekspor turun sebesar empat persen.",
+        "Tahun ini ekspor menurun empat persen.",
+        "Tahun ini ekspor menurun sebesar empat persen.",
+        "Tahun ini ekspor sudah turun empat persen.",
+        "Tahun ini ekspor sudah turun sebesar empat persen.",
+        "Tahun ini ekspor telah turun empat persen.",
+        "Tahun ini ekspor telah turun sebesar empat persen.",
+        "Tahun ini ekspor sudah menurun empat persen.",
+        "Tahun ini ekspor sudah menurun sebesar empat persen.",
+        "Tahun ini ekspor telah menurun empat persen.",
+        "Tahun ini ekspor telah menurun sebesar empat persen.",
+        "Tahun ini nilai ekspor turun empat persen.",
+        "Tahun ini nilai ekspor turun sebesar empat persen.",
+        "Tahun ini nilai ekspor menurun empat persen.",
+        "Tahun ini nilai ekspor menurun sebesar empat persen.",
+        "Tahun ini nilai ekspor sudah turun empat persen.",
+        "Tahun ini nilai ekspor sudah turun sebesar empat persen.",
+        "Tahun ini nilai ekspor telah turun empat persen.",
+        "Tahun ini nilai ekspor telah turun sebesar empat persen.",
+        "Tahun ini nilai ekspor sudah menurun empat persen.",
+        "Tahun ini nilai ekspor sudah menurun sebesar empat persen.",
+        "Tahun ini nilai ekspor telah menurun empat persen.",
+        "Tahun ini nilai ekspor telah menurun sebesar empat persen."
+      ]
+    },
+    {
+      "id": "L3-04-1-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "啲入口車嘅稅好高。（用 pajak 同 impor）",
+      "answer": "Pajak mobil impor sangat tinggi.",
+      "accept": [
+        "Pajak mobil impor tinggi sekali.",
+        "Pajak mobil impor itu sangat tinggi.",
+        "Pajak mobil impor itu tinggi sekali.",
+        "Pajak untuk mobil impor sangat tinggi.",
+        "Pajak untuk mobil impor tinggi sekali.",
+        "Pajak untuk mobil impor itu sangat tinggi.",
+        "Pajak untuk mobil impor itu tinggi sekali.",
+        "Pajak bagi mobil impor sangat tinggi.",
+        "Pajak bagi mobil impor tinggi sekali.",
+        "Pajak bagi mobil impor itu sangat tinggi.",
+        "Pajak bagi mobil impor itu tinggi sekali."
+      ]
+    },
+    {
+      "id": "L3-04-1-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Pengusaha itu membayar pajak setiap bulan.",
+      "yue": "嗰個商人每個月交稅。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則貿易數據報道（數字、機構和人物全部虛構，不代表任何城市的實際統計）。比較今年和去年，分清出口、入口和通脹。",
+    "lines": [
+      {
+        "id": "Nilai ekspor dari Semarang meningkat sepuluh persen tahun ini, menurut laporan pemerintah setempat.",
+        "yue": "當地政府報告指，三寶瓏今年嘅出口總值增加咗百分之十。"
+      },
+      {
+        "id": "Nilainya mencapai dua puluh dua triliun rupiah, dibandingkan dengan dua puluh triliun rupiah tahun lalu.",
+        "yue": "總值達到二十二萬億印尼盾，舊年就係二十萬億。"
+      },
+      {
+        "id": "Pakaian dan kursi merupakan barang yang paling banyak dijual ke luar negeri.",
+        "yue": "衫同櫈係賣去外國最多嘅貨品。"
+      },
+      {
+        "id": "“Banyak pembeli dari Australia dan Singapura memesan barang kami,” kata Budi, seorang pengusaha pakaian.",
+        "yue": "做服裝生意嘅 Budi 話：「好多澳洲同新加坡嘅買家訂我哋啲貨。」"
+      },
+      {
+        "id": "Sementara itu, nilai impor menurun tiga persen dibandingkan dengan tahun lalu.",
+        "yue": "與此同時，入口總值同舊年比跌咗百分之三。"
+      },
+      {
+        "id": "Namun, inflasi di kota itu mencapai lima persen, lebih tinggi daripada tahun lalu.",
+        "yue": "不過，嗰個城市嘅通脹達到百分之五，高過舊年。"
+      },
+      {
+        "id": "Menurut pemerintah setempat, pertumbuhan ekonomi akan tetap baik jika inflasi bisa diturunkan.",
+        "yue": "當地政府認為，如果通脹可以降低，經濟增長就會保持良好。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-04-1-j1",
+        "type": "fill",
+        "focus": "big-numbers",
+        "sentence": "Nilai ekspor tahun lalu ___ triliun rupiah.",
+        "yue": "舊年出口總值係幾多個 triliun？照新聞填。",
+        "options": [
+          "dua puluh",
+          "dua puluh dua",
+          "sepuluh"
+        ],
+        "answer": "dua puluh"
+      },
+      {
+        "id": "L3-04-1-j2",
+        "type": "fill",
+        "focus": "compare-data",
+        "sentence": "Inflasi di kota itu mencapai ___ persen.",
+        "yue": "嗰個城市嘅通脹達到百分之幾？照新聞填。",
+        "options": [
+          "lima",
+          "tiga",
+          "sepuluh"
+        ],
+        "answer": "lima"
+      },
+      {
+        "id": "L3-04-1-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut pemerintah setempat, pertumbuhan ekonomi akan tetap baik jika ___ bisa diturunkan.",
+        "yue": "當地政府話，乜嘢降低到，經濟增長就會保持良好？照新聞填。",
+        "options": [
+          "inflasi",
+          "ekspor",
+          "nilai impor"
+        ],
+        "answer": "inflasi"
+      },
+      {
+        "id": "L3-04-1-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）好多澳洲同新加坡嘅買家訂我哋啲貨。（用 memesan）",
+        "answer": "Banyak pembeli dari Australia dan Singapura memesan barang kami.",
+        "accept": [
+          "Banyak pembeli dari Australia dan Singapura memesan barang-barang kami.",
+          "Banyak pembeli dari Australia dan Singapura sudah memesan barang kami.",
+          "Banyak pembeli dari Australia dan Singapura sudah memesan barang-barang kami.",
+          "Banyak pembeli dari Australia dan Singapura telah memesan barang kami.",
+          "Banyak pembeli dari Australia dan Singapura telah memesan barang-barang kami.",
+          "Banyak pembeli dari Singapura dan Australia memesan barang kami.",
+          "Banyak pembeli dari Singapura dan Australia memesan barang-barang kami.",
+          "Banyak pembeli dari Singapura dan Australia sudah memesan barang kami.",
+          "Banyak pembeli dari Singapura dan Australia sudah memesan barang-barang kami.",
+          "Banyak pembeli dari Singapura dan Australia telah memesan barang kami.",
+          "Banyak pembeli dari Singapura dan Australia telah memesan barang-barang kami."
+        ]
+      }
+    ]
+  }
+}

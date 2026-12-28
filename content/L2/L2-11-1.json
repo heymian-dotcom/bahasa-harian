@@ -1,0 +1,238 @@
+{
+  "id": "L2-11-1",
+  "unit": "L2-11",
+  "title": "該、一些、全部",
+  "words": [
+    {
+      "id": "tersebut",
+      "text": "tersebut",
+      "pron": "têrsêbut",
+      "pos": "形容詞",
+      "yue": "該、嗰個（書面）",
+      "en": "the said, that (already mentioned)",
+      "root": "sebut",
+      "enBridge": "最接近 the said 或 the aforementioned，但語氣沒有那麼生硬，新聞幾乎每篇都有。",
+      "example": { "id": "Kecelakaan tersebut terjadi kemarin malam.", "yue": "嗰宗意外喺尋晚發生。" }
+    },
+    {
+      "id": "beberapa",
+      "text": "beberapa",
+      "pron": "bêbêrapa",
+      "pos": "數詞",
+      "yue": "幾個、一啲",
+      "en": "several, a few",
+      "trap": "berapa 是發問的「幾多」，beberapa 是陳述的「幾個」，只差開頭的 be-。",
+      "example": { "id": "Beberapa warga sudah pulang.", "yue": "有幾個居民已經返咗屋企。" }
+    },
+    {
+      "id": "seluruh",
+      "text": "seluruh",
+      "pron": "sêluruh",
+      "pos": "形容詞",
+      "yue": "全部、成個",
+      "en": "all, the entire",
+      "example": { "id": "Seluruh warga desa itu sudah mengungsi.", "yue": "嗰條村全部居民已經疏散。" }
+    },
+    {
+      "id": "lain",
+      "text": "lain",
+      "pos": "形容詞",
+      "yue": "其他、另外",
+      "en": "other, another",
+      "trap": "放在名詞後面：desa lain，不說 lain desa。",
+      "example": { "id": "Kami juga mengunjungi desa lain.", "yue": "我哋（唔包括你）仲探訪咗另一條村。" }
+    },
+    {
+      "id": "sebagian",
+      "text": "sebagian",
+      "pron": "sêbagian",
+      "pos": "數詞",
+      "yue": "一部分",
+      "en": "some of, part of",
+      "example": { "id": "Sebagian warga belum pulang.", "yue": "有部分居民仲未返屋企。" }
+    },
+    {
+      "id": "hal",
+      "text": "hal",
+      "pos": "名詞",
+      "yue": "事、事情",
+      "en": "thing, matter",
+      "trap": "hal 是抽象的事情；看得見、摸得到的東西用 barang。",
+      "example": { "id": "Kita harus berdiskusi tentang hal itu.", "yue": "我哋（包括你）要討論嗰件事。" }
+    },
+    {
+      "id": "saat",
+      "text": "saat",
+      "pos": "名詞",
+      "yue": "…嗰陣、時刻",
+      "en": "moment; when",
+      "trap": "讀兩個音節 sa-at。",
+      "example": { "id": "Saat gempa terjadi, saya sedang tidur.", "yue": "地震發生嗰陣，我瞓緊覺。" }
+    },
+    {
+      "id": "waktu",
+      "text": "waktu",
+      "pos": "名詞",
+      "yue": "時間",
+      "en": "time",
+      "example": { "id": "Kami tidak punya banyak waktu.", "yue": "我哋（唔包括你）冇好多時間。" }
+    }
+  ],
+  "contrasts": [["p", "b"], ["t", "d"], ["n", "ng"]],
+  "grammar": {
+    "point": "tersebut：書面的「該」",
+    "explain": "新聞第一次提到一件事時說 sebuah kecelakaan，之後再提就說 kecelakaan tersebut（該宗意外）。它和 itu 一樣放在名詞後面，但只用於已經提過的事，不可用來指着眼前的東西。對話中一般仍說 itu。\n\n數量由少到多：beberapa（幾個）→ sebagian（一部分）→ seluruh（全部）。它們都放在名詞前面，後面的名詞不用重疊：beberapa warga，不說 beberapa warga-warga。\n\nsaat 可以像 ketika 一樣帶出時間：Saat hujan, jalan itu macet。saat ini 是「現時」，saat itu 是「當時」。",
+    "focus": "tersebut",
+    "examples": [
+      {
+        "id": "Ada kecelakaan di jalan tol. Kecelakaan tersebut terjadi pagi ini.",
+        "yue": "高速公路有意外。該宗意外喺今朝發生。",
+        "gloss": "有／意外／在／路／收費／意外／該／發生／早上／這"
+      },
+      { "id": "Beberapa toko masih tutup.", "yue": "有幾間舖仲未開。", "gloss": "幾間／商店／仍然／關門" },
+      { "id": "Saat ini seluruh jalan sudah dibuka.", "yue": "而家全部道路已經開返。", "gloss": "時刻／這／全部／道路／已經／被打開" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Budi, apakah ada informasi baru tentang kecelakaan di jalan tol?",
+      "yue": "Budi，高速公路嗰宗意外有冇新消息？"
+    },
+    { "speaker": "Budi", "id": "Ada. Kecelakaan tersebut terjadi saat hujan.", "yue": "有。嗰宗意外喺落雨嗰陣發生。" },
+    { "speaker": "Sari", "id": "Bagaimana kondisi para korban?", "yue": "啲傷者情況點？" },
+    {
+      "speaker": "Budi",
+      "id": "Beberapa orang dibawa ke rumah sakit. Sebagian sudah pulang.",
+      "yue": "有幾個人送咗去醫院，有部分已經返咗屋企。"
+    },
+    { "speaker": "Sari", "id": "Ada hal lain yang penting?", "yue": "仲有冇其他重要嘅事？" },
+    {
+      "speaker": "Budi",
+      "id": "Ada, tetapi kita tidak punya banyak waktu. Saya akan segera menulis.",
+      "yue": "有，不過我哋（包括你）冇好多時間。我即刻寫。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-11-1-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "padan", "yue": "夾、相稱" }, { "text": "padang", "yue": "曠野" }],
+      "answer": "padang"
+    },
+    {
+      "id": "L2-11-1-x2",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tebu", "pron": "têbu", "yue": "蔗" }, { "text": "debu", "pron": "dêbu", "yue": "灰塵" }],
+      "answer": "debu"
+    },
+    {
+      "id": "L2-11-1-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Beberapa warga belum pulang.",
+      "yue": "有幾個居民仲未返屋企。"
+    },
+    {
+      "id": "L2-11-1-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Saat itu saya sedang tidur.",
+      "yue": "嗰陣我瞓緊覺。"
+    },
+    {
+      "id": "L2-11-1-x5",
+      "type": "fill",
+      "focus": "tersebut",
+      "sentence": "___ warga sudah mengungsi ke sekolah.",
+      "yue": "有幾個居民已經疏散咗去學校。",
+      "options": ["Berapa", "Beberapa", "Seluruh"],
+      "answer": "Beberapa"
+    },
+    {
+      "id": "L2-11-1-x6",
+      "type": "fill",
+      "focus": "tersebut",
+      "sentence": "Kecelakaan ___ terjadi di jalan tol.",
+      "yue": "該宗意外喺高速公路發生。（用書面語）",
+      "answer": "tersebut",
+      "accept": ["itu"]
+    },
+    {
+      "id": "L2-11-1-x7",
+      "type": "order",
+      "focus": "tersebut",
+      "yue": "嗰條村全部居民已經疏散。",
+      "tokens": ["seluruh", "penduduk", "desa", "itu", "sudah", "mengungsi"],
+      "answer": "Seluruh penduduk desa itu sudah mengungsi."
+    },
+    {
+      "id": "L2-11-1-x8",
+      "type": "order",
+      "focus": "tersebut",
+      "yue": "嗰個城市有部分道路仲封閉緊。",
+      "tokens": ["sebagian", "jalan", "di", "kota", "itu", "masih", "ditutup"],
+      "answer": "Sebagian jalan di kota itu masih ditutup.",
+      "accept": ["Di kota itu sebagian jalan masih ditutup"]
+    },
+    {
+      "id": "L2-11-1-x9",
+      "type": "translate",
+      "focus": "tersebut",
+      "yue": "我哋（包括你）要討論嗰件事。（用 hal）",
+      "answer": "Kita harus berdiskusi tentang hal itu.",
+      "accept": [
+        "Kita harus berdiskusi tentang hal tersebut",
+        "Kita perlu berdiskusi tentang hal itu",
+        "Kita perlu berdiskusi tentang hal tersebut",
+        "Kita harus mendiskusikan hal itu",
+        "Kita harus mendiskusikan hal tersebut",
+        "Kita harus membahas hal itu",
+        "Kita harus membahas hal tersebut"
+      ]
+    },
+    {
+      "id": "L2-11-1-x10",
+      "type": "translate",
+      "focus": "question",
+      "yue": "你有冇時間？",
+      "answer": "Apakah Anda punya waktu?",
+      "accept": [
+        "Anda punya waktu?",
+        "Apakah kamu punya waktu?",
+        "Kamu punya waktu?",
+        "Ada waktu?",
+        "Apakah Anda ada waktu?",
+        "Anda ada waktu?",
+        "Kamu ada waktu?",
+        "Apakah kamu ada waktu?",
+        "Apakah Bapak punya waktu?",
+        "Apakah Ibu punya waktu?",
+        "Bapak punya waktu?",
+        "Ibu punya waktu?"
+      ]
+    },
+    {
+      "id": "L2-11-1-x11",
+      "type": "translate",
+      "focus": "tersebut",
+      "yue": "有冇其他問題？（用 pertanyaan）",
+      "answer": "Apakah ada pertanyaan lain?",
+      "accept": [
+        "Ada pertanyaan lain?",
+        "Masih ada pertanyaan lain?",
+        "Apakah masih ada pertanyaan lain?",
+        "Apa ada pertanyaan lain?"
+      ]
+    },
+    {
+      "id": "L2-11-1-x12",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Beberapa orang terlambat, sebagian tidak datang.",
+      "yue": "有幾個人遲到，有部分冇嚟。"
+    }
+  ]
+}

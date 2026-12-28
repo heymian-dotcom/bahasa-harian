@@ -1,0 +1,389 @@
+{
+  "id": "L3-06-1",
+  "unit": "L3-06",
+  "title": "案發現場",
+  "words": [
+    {
+      "id": "pelaku",
+      "text": "pelaku",
+      "pron": "pêlaku",
+      "pos": "名詞",
+      "yue": "犯案者",
+      "en": "perpetrator",
+      "root": "laku",
+      "trap": "案件未審結時，報道常寫 diduga pelaku（涉嫌犯案者），不要把未定罪的人說成 pelaku。",
+      "example": {
+        "id": "Polisi sudah menangkap pelaku itu.",
+        "yue": "警方已經拉咗嗰個犯案者。"
+      }
+    },
+    {
+      "id": "pencurian",
+      "text": "pencurian",
+      "pron": "pêncurian",
+      "pos": "名詞",
+      "yue": "盜竊",
+      "en": "theft",
+      "root": "curi",
+      "example": {
+        "id": "Kasus pencurian di wilayah itu meningkat.",
+        "yue": "嗰個地區嘅盜竊案多咗。"
+      }
+    },
+    {
+      "id": "pembunuhan",
+      "text": "pembunuhan",
+      "pron": "pêmbunuhan",
+      "pos": "名詞",
+      "yue": "謀殺",
+      "en": "killing, murder",
+      "root": "bunuh",
+      "example": {
+        "id": "Dia diduga terlibat dalam pembunuhan itu.",
+        "yue": "佢涉嫌牽涉嗰宗謀殺案。"
+      }
+    },
+    {
+      "id": "menyelidiki",
+      "text": "menyelidiki",
+      "pron": "mênyêlidiki",
+      "pos": "動詞",
+      "yue": "調查",
+      "en": "to investigate",
+      "root": "selidik",
+      "trap": "詞根 selidik：meny- 令 s 消失，再加 -i。",
+      "example": {
+        "id": "Polisi akan menyelidiki laporan warga.",
+        "yue": "警方會調查居民嘅舉報。"
+      }
+    },
+    {
+      "id": "menemukan",
+      "text": "menemukan",
+      "pron": "mênêmukan",
+      "pos": "動詞",
+      "yue": "搵到、發現",
+      "en": "to find, discover",
+      "root": "temu",
+      "example": {
+        "id": "Adik saya menemukan dompet di jalan.",
+        "yue": "我細佬／細妹喺街度執到個銀包。"
+      }
+    },
+    {
+      "id": "tewas",
+      "text": "tewas",
+      "pron": "téwas",
+      "pos": "動詞",
+      "yue": "死亡（意外、罪案）",
+      "en": "to be killed",
+      "trap": "tewas 用於意外、災難和罪案中的死亡；一般病逝、老死用 meninggal。",
+      "example": {
+        "id": "Seorang warga tewas akibat banjir itu.",
+        "yue": "有一名居民因為嗰場水浸死亡。"
+      }
+    },
+    {
+      "id": "senjata",
+      "text": "senjata",
+      "pron": "sênjata",
+      "pos": "名詞",
+      "yue": "武器",
+      "en": "weapon",
+      "example": {
+        "id": "Warga tidak boleh membawa senjata.",
+        "yue": "市民唔可以帶武器。"
+      }
+    },
+    {
+      "id": "motif",
+      "text": "motif",
+      "pos": "名詞",
+      "yue": "動機",
+      "en": "motive",
+      "enBridge": "motive → motif。",
+      "trap": "motif 也可解布料的「花紋圖案」，例如 batik 的花紋。",
+      "example": {
+        "id": "Motif pelaku belum jelas.",
+        "yue": "犯案者嘅動機仲未清楚。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "temukan",
+      "pron": "têmukan",
+      "yue": "搵到（詞根＋-kan）"
+    },
+    {
+      "text": "meninggal",
+      "pron": "mêninggal",
+      "yue": "過身"
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "b"
+    ],
+    [
+      "c",
+      "j"
+    ],
+    [
+      "t",
+      "k"
+    ]
+  ],
+  "grammar": {
+    "point": "結果句：ditemukan tewas",
+    "focus": "found-result",
+    "explain": "ditemukan 後面可直接加狀態，表示「被發現時是……」：ditemukan tewas（被發現死亡）、ditemukan selamat（尋回時平安）、ditemukan rusak（尋回時已損壞）。\n\n詞根是 temu：temukan → menemukan（找到）→ ditemukan（被找到）。\n\ntewas 多用於意外、災難和罪案；一般的去世用 meninggal。\n\n涉及罪案時，未經法院定罪，報道應寫 diduga（據指、涉嫌），避免直接斷定。",
+    "examples": [
+      {
+        "id": "Korban ditemukan tewas di rumahnya.",
+        "yue": "受害人被發現喺屋企死亡。",
+        "gloss": "受害人／被發現／死亡／在／家中"
+      },
+      {
+        "id": "Anak itu ditemukan selamat di pasar.",
+        "yue": "嗰個細路喺街市搵返，平安無事。",
+        "gloss": "小孩／那／被找到／平安／在／市場"
+      },
+      {
+        "id": "Mobil itu ditemukan rusak di dekat sungai.",
+        "yue": "嗰架車喺河邊搵返，已經爛咗。",
+        "gloss": "汽車／那／被找到／損壞／在／附近／河"
+      },
+      {
+        "id": "Kakek saya meninggal tahun lalu.",
+        "yue": "我阿爺舊年過身。",
+        "gloss": "爺爺／我／去世／年／過去"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Andi, apakah polisi sudah menemukan sepeda motor yang hilang di kampus itu?",
+      "yue": "Andi，警方搵返大學嗰架唔見咗嘅電單車未？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Sudah. Sepeda motor itu ditemukan di dekat stasiun, Selasa malam.",
+      "yue": "搵到喇。架電單車星期二晚喺車站附近搵返。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Siapa pelaku pencurian itu?",
+      "yue": "偷車嘅係邊個？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Belum jelas. Polisi masih menyelidiki kasus itu.",
+      "yue": "仲未清楚。警方仲調查緊件案。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bagaimana dengan motifnya?",
+      "yue": "咁動機呢？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Polisi belum tahu. Saya akan menghubungi polisi lagi besok.",
+      "yue": "警方仲未知。我聽日再聯絡警方。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-06-1-x1",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [
+        {
+          "text": "curi",
+          "yue": "偷"
+        },
+        {
+          "text": "juri",
+          "yue": "評判"
+        }
+      ],
+      "answer": "curi"
+    },
+    {
+      "id": "L3-06-1-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Polisi belum menangkap pelaku pencurian itu.",
+      "yue": "警方仲未拉到嗰個偷嘢嘅人。"
+    },
+    {
+      "id": "L3-06-1-x3",
+      "type": "fill",
+      "focus": "found-result",
+      "sentence": "Dua anak itu ditemukan ___ di gunung.",
+      "yue": "嗰兩個細路喺山上搵返，平安無事。",
+      "options": [
+        "selamat",
+        "tewas",
+        "hilang"
+      ],
+      "answer": "selamat"
+    },
+    {
+      "id": "L3-06-1-x4",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Polisi sedang ___ kasus di kampus itu.",
+      "yue": "警方調查緊大學嗰宗案。（用 meny- -i 形式，詞根 selidik）",
+      "answer": "menyelidiki"
+    },
+    {
+      "id": "L3-06-1-x5",
+      "type": "order",
+      "focus": "news",
+      "yue": "警方喺嗰架車度搵到一件武器。",
+      "tokens": [
+        "polisi",
+        "menemukan",
+        "sebuah",
+        "senjata",
+        "di",
+        "mobil",
+        "itu"
+      ],
+      "answer": "Polisi menemukan sebuah senjata di mobil itu.",
+      "accept": [
+        "Di mobil itu polisi menemukan sebuah senjata."
+      ]
+    },
+    {
+      "id": "L3-06-1-x6",
+      "type": "translate",
+      "focus": "news",
+      "yue": "嗰宗意外有兩個人死亡。（用 tewas）",
+      "answer": "Dua orang tewas dalam kecelakaan itu.",
+      "accept": [
+        "Dua orang tewas dalam kecelakaan tersebut.",
+        "Dalam kecelakaan itu dua orang tewas.",
+        "Dalam kecelakaan tersebut dua orang tewas.",
+        "Dua orang tewas akibat kecelakaan itu.",
+        "Dua orang tewas pada kecelakaan itu.",
+        "Ada dua orang tewas dalam kecelakaan itu."
+      ]
+    },
+    {
+      "id": "L3-06-1-x7",
+      "type": "translate",
+      "focus": "news",
+      "yue": "警方仲未知道犯案者嘅動機。（用 mengetahui）",
+      "answer": "Polisi belum mengetahui motif pelaku.",
+      "accept": [
+        "Polisi belum mengetahui motif pelaku itu.",
+        "Polisi belum mengetahui motif si pelaku.",
+        "Polisi masih belum mengetahui motif pelaku.",
+        "Polisi masih belum mengetahui motif pelaku itu.",
+        "Pihak polisi belum mengetahui motif pelaku."
+      ]
+    },
+    {
+      "id": "L3-06-1-x8",
+      "type": "speak",
+      "focus": "c-j",
+      "text": "Polisi sedang mencari sebuah senjata di jalan itu.",
+      "yue": "警方喺嗰條街搵緊一件武器。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則命案報道（內容虛構）。分清楚哪些已經證實，哪些只是 diduga，再看引述。",
+    "lines": [
+      {
+        "id": "Seorang penjual beras berusia lima puluh tahun ditemukan tewas di dalam tokonya di Medan, Kamis pagi.",
+        "yue": "星期四朝早，棉蘭一名五十歲嘅賣米商販被發現喺自己舖入面死亡。"
+      },
+      {
+        "id": "Korban ditemukan oleh seorang karyawan yang datang ke toko untuk bekerja.",
+        "yue": "受害人由一個返舖頭開工嘅員工發現。"
+      },
+      {
+        "id": "Polisi juga menemukan sebuah senjata di dekat pintu belakang.",
+        "yue": "警方亦喺後門附近搵到一件武器。"
+      },
+      {
+        "id": "Uang dan ponsel korban dilaporkan hilang dari toko itu.",
+        "yue": "據報受害人嘅錢同手機喺舖入面唔見咗。"
+      },
+      {
+        "id": "“Kami masih menyelidiki motif pembunuhan ini,” kata Rudi, juru bicara polisi.",
+        "yue": "「我哋仲調查緊呢宗謀殺案嘅動機。」警方發言人 Rudi 話。"
+      },
+      {
+        "id": "Menurut dia, pelaku diduga masuk untuk mencuri, tetapi polisi belum menangkap siapa pun.",
+        "yue": "佢話，懷疑犯案者入舖係為咗偷嘢，不過警方仲未拉任何人。"
+      },
+      {
+        "id": "Warga setempat mengatakan bahwa korban tinggal sendiri di toko itu.",
+        "yue": "當地居民話，受害人自己一個住喺舖度。"
+      },
+      {
+        "id": "Hingga Kamis sore, polisi telah meminta keterangan dari tiga saksi.",
+        "yue": "截至星期四下晝，警方已經向三名證人了解情況。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-06-1-j1",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Korban ditemukan oleh ___.",
+        "yue": "邊個發現受害人？照新聞填。",
+        "options": [
+          "seorang karyawan",
+          "warga setempat",
+          "juru bicara polisi"
+        ],
+        "answer": "seorang karyawan"
+      },
+      {
+        "id": "L3-06-1-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Polisi menemukan senjata di dekat ___.",
+        "yue": "警方喺邊度附近搵到武器？照新聞填。",
+        "options": [
+          "pintu belakang",
+          "pintu depan",
+          "meja"
+        ],
+        "answer": "pintu belakang"
+      },
+      {
+        "id": "L3-06-1-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ korban dilaporkan hilang.",
+        "yue": "受害人有咩唔見咗？照新聞填。",
+        "options": [
+          "Uang dan ponsel",
+          "Uang dan dompet",
+          "Kunci dan ponsel"
+        ],
+        "answer": "Uang dan ponsel"
+      },
+      {
+        "id": "L3-06-1-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）我哋仲調查緊呢宗謀殺案嘅動機。",
+        "answer": "Kami masih menyelidiki motif pembunuhan ini.",
+        "accept": [
+          "Kami masih menyelidiki motif dari pembunuhan ini.",
+          "Kami masih menyelidiki motif kasus pembunuhan ini.",
+          "Motif pembunuhan ini masih kami selidiki."
+        ]
+      }
+    ]
+  }
+}

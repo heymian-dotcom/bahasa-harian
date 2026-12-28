@@ -1,0 +1,278 @@
+{
+  "id": "L3-04-2",
+  "unit": "L3-04",
+  "title": "搵工",
+  "words": [
+    {
+      "id": "pengangguran",
+      "text": "pengangguran",
+      "pron": "pêngangguran",
+      "pos": "名詞",
+      "yue": "失業；失業人士",
+      "en": "unemployment; unemployed people",
+      "root": "anggur",
+      "trap": "詞根 anggur 見於 menganggur（失業、沒有工作），和解作「葡萄」的 anggur 只是同形。",
+      "example": { "id": "Pengangguran masih menjadi masalah di kota itu.", "yue": "失業仍然係嗰個城市嘅問題。" }
+    },
+    {
+      "id": "upah",
+      "text": "upah",
+      "pos": "名詞",
+      "yue": "工資",
+      "en": "wage",
+      "example": { "id": "Upah pekerja itu dibayar setiap minggu.", "yue": "嗰個工人嘅工錢每個星期出一次。" },
+      "trap": "upah 多指按日、按週或按件計的工錢；月薪常說 gaji。"
+    },
+    {
+      "id": "karyawan",
+      "text": "karyawan",
+      "pos": "名詞",
+      "yue": "僱員",
+      "en": "employee",
+      "root": "karya",
+      "example": { "id": "Perusahaan itu punya seratus karyawan.", "yue": "嗰間公司有一百個員工。" }
+    },
+    {
+      "id": "kontrak",
+      "text": "kontrak",
+      "pos": "名詞",
+      "yue": "合約",
+      "en": "contract",
+      "example": { "id": "Saya sudah membaca kontrak itu.", "yue": "我睇咗份合約。" }
+    },
+    {
+      "id": "lowongan",
+      "text": "lowongan",
+      "pos": "名詞",
+      "yue": "職位空缺",
+      "en": "job vacancy",
+      "root": "lowong",
+      "example": { "id": "Ada lowongan untuk dua orang di toko itu.", "yue": "嗰間舖頭有兩個空缺。" }
+    },
+    {
+      "id": "melamar",
+      "text": "melamar",
+      "pron": "mêlamar",
+      "pos": "動詞",
+      "yue": "應徵；求婚",
+      "en": "to apply for; to propose",
+      "root": "lamar",
+      "example": { "id": "Adik saya melamar pekerjaan di bandara.", "yue": "我細佬（妹）去機場應徵工作。" },
+      "trap": "melamar pekerjaan 是求職；melamar 後接人名或「她」則多指求婚。"
+    },
+    {
+      "id": "tenaga-kerja",
+      "text": "tenaga kerja",
+      "pron": "tênaga kêrja",
+      "pos": "名詞",
+      "yue": "勞動力",
+      "en": "workforce, manpower",
+      "example": { "id": "Perusahaan itu perlu banyak tenaga kerja.", "yue": "嗰間公司需要好多人手。" }
+    },
+    {
+      "id": "lapangan-kerja",
+      "text": "lapangan kerja",
+      "pron": "lapangan kêrja",
+      "pos": "名詞",
+      "yue": "就業機會",
+      "en": "job opportunities",
+      "example": { "id": "Hotel baru itu memberikan lapangan kerja bagi warga.", "yue": "嗰間新酒店為居民提供就業機會。" }
+    }
+  ],
+  "forms": [
+    { "text": "memperluas", "pron": "mêmpêrluas", "yue": "擴大" },
+    { "text": "memperpanjang", "pron": "mêmpêrpanjang", "yue": "延長" },
+    { "text": "mempermudah", "pron": "mêmpêrmudah", "yue": "令…更容易" }
+  ],
+  "contrasts": [["r", "l"], ["k", "g"], ["p", "b"]],
+  "grammar": {
+    "point": "memper-：令……更加",
+    "focus": "memper-verb",
+    "explain": "memper- 加形容詞詞根，通常表示「使某事物更……」：luas（寬廣）→ memperluas（擴大）；panjang（長）→ memperpanjang（延長）。前綴 per- 的 p 不會消失，詞根開頭的 p 也保留，所以是 memperpanjang。\n\nmempermudah 由 mudah（容易）而來，意思是「使……更容易」。已學的 memperbaiki（修理、改善）屬同一家族，詞根是 baik，不過結尾多了 -i。\n\n這些是及物動詞，後面直接接受影響的事物：memperpanjang kontrak（續約）、memperluas lapangan kerja（擴大就業機會）。並不是每個形容詞都可以隨意加 memper-，按學過的詞使用就可以。",
+    "examples": [
+      { "id": "Pemerintah akan memperluas bandara itu.", "yue": "政府會擴建嗰個機場。", "gloss": "政府／將／擴大／機場／那" },
+      { "id": "Perusahaan itu memperpanjang kontrak saya.", "yue": "嗰間公司同我續咗約。", "gloss": "公司／那／延長／合約／我" },
+      { "id": "Ponsel mempermudah pekerjaan wartawan.", "yue": "手機令記者嘅工作方便咗。", "gloss": "手機／使更容易／工作／記者" },
+      { "id": "Petugas sedang memperbaiki lampu jalan.", "yue": "工作人員整緊街燈。", "gloss": "工作人員／正在／修理／燈／街道" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Made", "id": "Wayan, kapan kontrak kerja kamu selesai?", "yue": "Wayan，你份工作合約幾時完？" },
+    { "speaker": "Wayan", "id": "Bulan depan. Perusahaan belum memperpanjangnya.", "yue": "下個月。公司仲未續約。" },
+    { "speaker": "Made", "id": "Apakah kamu akan melamar pekerjaan baru?", "yue": "你會唔會搵過第二份工？" },
+    {
+      "speaker": "Wayan",
+      "id": "Ya. Ada lowongan di sebuah hotel, tetapi gajinya rendah.",
+      "yue": "會。有間酒店請緊人，不過人工低。"
+    },
+    { "speaker": "Made", "id": "Coba cek juga lowongan di bandara.", "yue": "你都睇吓機場有冇空缺啦。" },
+    { "speaker": "Wayan", "id": "Baik. Terima kasih atas informasinya.", "yue": "好。多謝你話我知。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-04-2-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "lupa"
+    },
+    {
+      "id": "L3-04-2-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Upah pekerja baru belum dibayar.",
+      "yue": "新工人嘅工錢仲未畀。"
+    },
+    {
+      "id": "L3-04-2-x3",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Banyak karyawan bekerja di gedung itu.",
+      "yue": "好多僱員喺嗰座大樓返工。"
+    },
+    {
+      "id": "L3-04-2-x4",
+      "type": "fill",
+      "focus": "memper-verb",
+      "sentence": "Jalan baru itu akan ___ perjalanan warga ke pasar.",
+      "yue": "嗰條新路會令居民去街市方便啲。",
+      "options": ["mempermudah", "memperpanjang", "memperluas"],
+      "answer": "mempermudah"
+    },
+    {
+      "id": "L3-04-2-x5",
+      "type": "fill",
+      "focus": "memper-verb",
+      "sentence": "Kami mau ___ kontrak ini satu tahun lagi.",
+      "yue": "我哋想將份合約延長多一年。（用 memper- 形式，詞根 panjang）",
+      "answer": "memperpanjang"
+    },
+    {
+      "id": "L3-04-2-x6",
+      "type": "order",
+      "focus": "formal-prep",
+      "yue": "佢喺星期一應徵嗰份工。",
+      "tokens": ["dia", "melamar", "pekerjaan", "itu", "pada", "hari", "Senin"],
+      "answer": "Dia melamar pekerjaan itu pada hari Senin.",
+      "accept": ["Pada hari Senin, dia melamar pekerjaan itu."]
+    },
+    {
+      "id": "L3-04-2-x7",
+      "type": "translate",
+      "focus": "memper-verb",
+      "yue": "政府想擴大就業機會。（用 memperluas）",
+      "answer": "Pemerintah mau memperluas lapangan kerja.",
+      "accept": ["Pemerintah ingin memperluas lapangan kerja."]
+    },
+    {
+      "id": "L3-04-2-x8",
+      "type": "translate",
+      "focus": "pean-noun",
+      "yue": "嗰個城市嘅失業數字下跌緊。（用 pengangguran）",
+      "answer": "Angka pengangguran di kota itu sedang menurun.",
+      "accept": [
+        "Angka pengangguran di kota itu sedang turun.",
+        "Angka pengangguran di kota itu menurun.",
+        "Angka pengangguran di kota itu turun.",
+        "Angka pengangguran di kota tersebut sedang menurun.",
+        "Angka pengangguran di kota tersebut sedang turun.",
+        "Angka pengangguran di kota tersebut menurun.",
+        "Angka pengangguran di kota tersebut turun.",
+        "Jumlah pengangguran di kota itu sedang menurun.",
+        "Jumlah pengangguran di kota itu sedang turun.",
+        "Jumlah pengangguran di kota itu menurun.",
+        "Jumlah pengangguran di kota itu turun.",
+        "Jumlah pengangguran di kota tersebut sedang menurun.",
+        "Jumlah pengangguran di kota tersebut sedang turun.",
+        "Jumlah pengangguran di kota tersebut menurun.",
+        "Jumlah pengangguran di kota tersebut turun.",
+        "Di kota itu, angka pengangguran sedang menurun.",
+        "Di kota itu, angka pengangguran sedang turun.",
+        "Di kota itu, angka pengangguran menurun.",
+        "Di kota itu, angka pengangguran turun.",
+        "Di kota itu, jumlah pengangguran sedang menurun.",
+        "Di kota itu, jumlah pengangguran sedang turun.",
+        "Di kota itu, jumlah pengangguran menurun.",
+        "Di kota itu, jumlah pengangguran turun."
+      ]
+    },
+    {
+      "id": "L3-04-2-x9",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Tenaga kerja muda perlu lapangan kerja yang baik.",
+      "yue": "年輕勞動力需要好嘅就業機會。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則招聘活動報道（人物、機構和數字全部虛構）。找出活動目的、求職者的經歷和官員的承諾。",
+    "lines": [
+      {
+        "id": "Sekitar tiga ribu lowongan kerja tersedia dalam sebuah acara di Surabaya pada hari Sabtu.",
+        "yue": "星期六喺泗水嘅一個活動，提供大約三千個職位空缺。"
+      },
+      {
+        "id": "Menurut pemerintah kota, tujuan acara itu adalah menurunkan angka pengangguran.",
+        "yue": "市政府話，活動目的係降低失業數字。"
+      },
+      { "id": "Banyak orang datang sejak pagi untuk melamar pekerjaan.", "yue": "好多人由朝早就嚟應徵。" },
+      {
+        "id": "“Saya sudah enam bulan mencari pekerjaan,” kata Putri, salah satu warga yang datang.",
+        "yue": "到場居民之一 Putri 話：「我搵工搵咗六個月。」"
+      },
+      {
+        "id": "Sebuah perusahaan menyatakan akan memperpanjang kontrak karyawan yang bekerja dengan baik.",
+        "yue": "有間公司表示，會同做嘢做得好嘅員工續約。"
+      },
+      {
+        "id": "“Kami akan terus memperluas lapangan kerja bagi tenaga kerja muda,” kata Agus Hasan, Kepala Dinas Tenaga Kerja.",
+        "yue": "勞工局局長 Agus Hasan 話：「我哋會繼續為年輕勞動力擴大就業機會。」"
+      },
+      {
+        "id": "Formulir untuk melamar juga bisa diisi dari rumah hingga hari Jumat depan.",
+        "yue": "應徵表格亦可以喺屋企填，直到下星期五為止。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-04-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Tujuan acara itu adalah menurunkan angka ___.",
+        "yue": "搞呢個活動係想降低乜嘢數字？照新聞填。",
+        "options": ["pengangguran", "inflasi", "kecelakaan"],
+        "answer": "pengangguran"
+      },
+      {
+        "id": "L3-04-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sebuah perusahaan akan memperpanjang kontrak karyawan yang ___.",
+        "yue": "有間公司會同邊類員工續約？照新聞填。",
+        "options": ["bekerja dengan baik", "masih muda", "tinggal di Surabaya"],
+        "answer": "bekerja dengan baik"
+      },
+      {
+        "id": "L3-04-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Putri sudah ___ bulan mencari pekerjaan.",
+        "yue": "Putri 搵工搵咗幾多個月？照新聞填。",
+        "options": ["enam", "tiga", "satu"],
+        "answer": "enam"
+      },
+      {
+        "id": "L3-04-2-j4",
+        "type": "translate",
+        "focus": "memper-verb",
+        "yue": "（照新聞引述）我哋會繼續為年輕勞動力擴大就業機會。（用 memperluas 同 bagi）",
+        "answer": "Kami akan terus memperluas lapangan kerja bagi tenaga kerja muda.",
+        "accept": [
+          "Kami akan terus memperluas lapangan kerja untuk tenaga kerja muda.",
+          "Bagi tenaga kerja muda, kami akan terus memperluas lapangan kerja."
+        ]
+      }
+    ]
+  }
+}

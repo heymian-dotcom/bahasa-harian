@@ -1,0 +1,419 @@
+{
+  "id": "L3-04-3",
+  "unit": "L3-04",
+  "title": "做生意",
+  "words": [
+    {
+      "id": "konsumen",
+      "text": "konsumen",
+      "pron": "konsumén",
+      "pos": "名詞",
+      "yue": "消費者",
+      "en": "consumer",
+      "example": {
+        "id": "Konsumen itu meminta uangnya kembali.",
+        "yue": "嗰個消費者要求攞返佢啲錢。"
+      }
+    },
+    {
+      "id": "produk",
+      "text": "produk",
+      "pos": "名詞",
+      "yue": "產品",
+      "en": "product",
+      "example": {
+        "id": "Produk ini dibuat di Indonesia.",
+        "yue": "呢件產品喺印尼製造。"
+      }
+    },
+    {
+      "id": "merek",
+      "text": "merek",
+      "pron": "mérêk",
+      "pos": "名詞",
+      "yue": "品牌",
+      "en": "brand",
+      "example": {
+        "id": "Merek itu sangat terkenal di Jakarta.",
+        "yue": "嗰個牌子喺雅加達好出名。"
+      }
+    },
+    {
+      "id": "perdagangan",
+      "text": "perdagangan",
+      "pron": "pêrdagangan",
+      "pos": "名詞",
+      "yue": "貿易",
+      "en": "trade",
+      "root": "dagang",
+      "example": {
+        "id": "Perdagangan antara dua negara itu meningkat.",
+        "yue": "嗰兩個國家之間嘅貿易增加咗。"
+      }
+    },
+    {
+      "id": "usaha",
+      "text": "usaha",
+      "pos": "名詞",
+      "yue": "生意；努力",
+      "en": "business; effort",
+      "example": {
+        "id": "Ibu saya punya usaha makanan.",
+        "yue": "我媽媽有盤食品生意。"
+      },
+      "trap": "usaha 也可以解「努力」，要看上文。"
+    },
+    {
+      "id": "modal",
+      "text": "modal",
+      "pos": "名詞",
+      "yue": "資金、本錢",
+      "en": "capital",
+      "example": {
+        "id": "Dia perlu modal untuk usaha barunya.",
+        "yue": "佢盤新生意需要本錢。"
+      }
+    },
+    {
+      "id": "keuntungan",
+      "text": "keuntungan",
+      "pron": "kêuntungan",
+      "pos": "名詞",
+      "yue": "利潤、好處",
+      "en": "profit; advantage",
+      "root": "untung",
+      "example": {
+        "id": "Toko itu mendapat keuntungan besar bulan ini.",
+        "yue": "嗰間舖頭今個月賺咗好多。"
+      }
+    },
+    {
+      "id": "kerugian",
+      "text": "kerugian",
+      "pron": "kêrugian",
+      "pos": "名詞",
+      "yue": "損失",
+      "en": "loss",
+      "root": "rugi",
+      "example": {
+        "id": "Banjir menyebabkan kerugian bagi para penjual.",
+        "yue": "水浸令啲賣家蒙受損失。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "secepatnya",
+      "pron": "sêcêpatnya",
+      "yue": "盡快"
+    },
+    {
+      "text": "sebanyak-banyaknya",
+      "pron": "sêbanyak-banyaknya",
+      "yue": "盡量多"
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "n",
+      "l"
+    ],
+    [
+      "k",
+      "g"
+    ]
+  ],
+  "grammar": {
+    "point": "se-…-nya：盡量、盡快",
+    "focus": "se-nya",
+    "explain": "「se- + 形容詞 + -nya」可以表示「盡可能……」。secepatnya 由 cepat（快）而來，意思是「盡快」，常見於工作要求：Tolong kirim secepatnya。\n\n另一種寫法是重疊形容詞：sebanyak-banyaknya（盡量多），詞根 banyak。放在動詞後面：menjual produk sebanyak-banyaknya。\n\n這種格式不是任何形容詞都可以隨意套用，先記住常見的詞。另外，sebaiknya 是「最好……」，意思不同，不要當作「盡量好」。",
+    "examples": [
+      {
+        "id": "Tolong kirim laporan itu secepatnya.",
+        "yue": "唔該盡快傳嗰份報告嚟。",
+        "gloss": "請／發送／報告／那／盡快"
+      },
+      {
+        "id": "Kami akan menghubungi Anda secepatnya.",
+        "yue": "我哋會盡快聯絡你。",
+        "gloss": "我們／將／聯絡／您／盡快"
+      },
+      {
+        "id": "Dia mencoba menjual produk sebanyak-banyaknya.",
+        "yue": "佢試吓盡量賣多啲產品。",
+        "gloss": "他／嘗試／售賣／產品／盡量多"
+      },
+      {
+        "id": "Pemerintah mau membantu korban secepatnya.",
+        "yue": "政府想盡快幫助災民。",
+        "gloss": "政府／想／幫助／受害者／盡快"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Agus, sudah mendengar kabar tentang toko ponsel itu?",
+      "yue": "Agus，嗰間手機舖嘅消息，你聽到未？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Sudah. Sejumlah konsumen menyatakan bahwa produk dari toko itu cepat rusak.",
+      "yue": "聽到。有啲消費者話嗰間舖嘅產品好快就壞。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Merek yang mana? Tolong cek secepatnya.",
+      "yue": "邊個牌子？唔該盡快查吓。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Saya belum mengetahui mereknya. Saya akan mencari informasi sebanyak-banyaknya.",
+      "yue": "我仲未知係咩牌子。我會盡量搵多啲資料。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Baik. Jangan lupa meminta tanggapan pihak toko.",
+      "yue": "好。記住要攞舖頭方面嘅回應。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Siap. Saya akan menghubungi mereka sore ini.",
+      "yue": "收到。我今日下晝聯絡佢哋。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-04-3-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "guna",
+          "yue": "用處"
+        },
+        {
+          "text": "gula",
+          "yue": "糖"
+        }
+      ],
+      "answer": "gula"
+    },
+    {
+      "id": "L3-04-3-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Merek baru itu sangat populer.",
+      "yue": "嗰個新牌子好受歡迎。"
+    },
+    {
+      "id": "L3-04-3-x3",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Nilai perdagangan itu cukup besar.",
+      "yue": "嗰筆貿易嘅總值幾大。"
+    },
+    {
+      "id": "L3-04-3-x4",
+      "type": "fill",
+      "focus": "se-nya",
+      "sentence": "Atasan menunggu jawaban Anda. Tolong hubungi dia ___.",
+      "yue": "上司等緊你回覆。唔該盡快聯絡佢。",
+      "options": [
+        "secepatnya",
+        "sebanyak-banyaknya",
+        "biasanya"
+      ],
+      "answer": "secepatnya"
+    },
+    {
+      "id": "L3-04-3-x5",
+      "type": "fill",
+      "focus": "se-nya",
+      "sentence": "Penjual itu mau mendapat uang ___.",
+      "yue": "嗰個賣家想盡量賺多啲錢。（用 se-…-nya 重疊形式，詞根 banyak）",
+      "answer": "sebanyak-banyaknya"
+    },
+    {
+      "id": "L3-04-3-x6",
+      "type": "order",
+      "focus": "yang",
+      "yue": "消費者可以將壞咗嘅產品退返去舖頭。",
+      "tokens": [
+        "konsumen",
+        "bisa",
+        "mengembalikan",
+        "produk",
+        "yang",
+        "rusak",
+        "ke",
+        "toko"
+      ],
+      "answer": "Konsumen bisa mengembalikan produk yang rusak ke toko.",
+      "accept": [
+        "Konsumen bisa mengembalikan ke toko produk yang rusak."
+      ]
+    },
+    {
+      "id": "L3-04-3-x7",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "做呢盤生意需要好大本錢。（用 usaha 同 modal）",
+      "answer": "Usaha ini perlu modal besar.",
+      "accept": [
+        "Usaha ini perlu modal yang besar.",
+        "Usaha ini perlu modal yang sangat besar.",
+        "Usaha ini perlu modal yang besar sekali.",
+        "Usaha ini perlu banyak modal."
+      ]
+    },
+    {
+      "id": "L3-04-3-x8",
+      "type": "translate",
+      "focus": "kean-noun",
+      "yue": "嗰間公司今年蝕咗好多錢。（用 mengalami 同 kerugian）",
+      "answer": "Perusahaan itu mengalami kerugian besar tahun ini.",
+      "accept": [
+        "Perusahaan itu mengalami kerugian besar pada tahun ini.",
+        "Perusahaan itu mengalami kerugian yang besar tahun ini.",
+        "Perusahaan itu mengalami kerugian yang besar pada tahun ini.",
+        "Perusahaan itu sudah mengalami kerugian besar tahun ini.",
+        "Perusahaan itu sudah mengalami kerugian besar pada tahun ini.",
+        "Perusahaan itu sudah mengalami kerugian yang besar tahun ini.",
+        "Perusahaan itu sudah mengalami kerugian yang besar pada tahun ini.",
+        "Perusahaan itu telah mengalami kerugian besar tahun ini.",
+        "Perusahaan itu telah mengalami kerugian besar pada tahun ini.",
+        "Perusahaan itu telah mengalami kerugian yang besar tahun ini.",
+        "Perusahaan itu telah mengalami kerugian yang besar pada tahun ini.",
+        "Perusahaan tersebut mengalami kerugian besar tahun ini.",
+        "Perusahaan tersebut mengalami kerugian besar pada tahun ini.",
+        "Perusahaan tersebut mengalami kerugian yang besar tahun ini.",
+        "Perusahaan tersebut mengalami kerugian yang besar pada tahun ini.",
+        "Perusahaan tersebut sudah mengalami kerugian besar tahun ini.",
+        "Perusahaan tersebut sudah mengalami kerugian besar pada tahun ini.",
+        "Perusahaan tersebut sudah mengalami kerugian yang besar tahun ini.",
+        "Perusahaan tersebut sudah mengalami kerugian yang besar pada tahun ini.",
+        "Perusahaan tersebut telah mengalami kerugian besar tahun ini.",
+        "Perusahaan tersebut telah mengalami kerugian besar pada tahun ini.",
+        "Perusahaan tersebut telah mengalami kerugian yang besar tahun ini.",
+        "Perusahaan tersebut telah mengalami kerugian yang besar pada tahun ini.",
+        "Tahun ini, perusahaan itu mengalami kerugian besar.",
+        "Tahun ini, perusahaan itu mengalami kerugian yang besar.",
+        "Tahun ini, perusahaan itu sudah mengalami kerugian besar.",
+        "Tahun ini, perusahaan itu sudah mengalami kerugian yang besar.",
+        "Tahun ini, perusahaan itu telah mengalami kerugian besar.",
+        "Tahun ini, perusahaan itu telah mengalami kerugian yang besar.",
+        "Pada tahun ini, perusahaan itu mengalami kerugian besar.",
+        "Pada tahun ini, perusahaan itu mengalami kerugian yang besar.",
+        "Pada tahun ini, perusahaan itu sudah mengalami kerugian besar.",
+        "Pada tahun ini, perusahaan itu sudah mengalami kerugian yang besar.",
+        "Pada tahun ini, perusahaan itu telah mengalami kerugian besar.",
+        "Pada tahun ini, perusahaan itu telah mengalami kerugian yang besar.",
+        "Perusahaan itu mengalami banyak kerugian tahun ini.",
+        "Tahun ini, perusahaan itu mengalami banyak kerugian."
+      ]
+    },
+    {
+      "id": "L3-04-3-x9",
+      "type": "speak",
+      "focus": "n-l",
+      "text": "Keuntungan usaha itu naik lagi bulan lalu.",
+      "yue": "嗰盤生意上個月嘅利潤又升咗。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則小型企業報道（人物、生意和數字全部虛構）。留意創業時的困難、現在的成績和下一步計劃。",
+    "lines": [
+      {
+        "id": "Sebuah usaha kecil di Lombok berhasil menjual produk kopinya hingga ke Australia.",
+        "yue": "龍目島一盤小生意成功將佢哋嘅咖啡產品賣到去澳洲。"
+      },
+      {
+        "id": "Usaha itu dimulai oleh Dewi Wati lima tahun lalu dengan modal sepuluh juta rupiah.",
+        "yue": "呢盤生意係 Dewi Wati 五年前用一千萬印尼盾本錢做起。"
+      },
+      {
+        "id": "Ketika baru mulai, Dewi mengalami kerugian karena konsumen belum mengenal mereknya.",
+        "yue": "啱啱起步嗰陣，因為消費者仲未識佢個牌子，Dewi 蝕過錢。"
+      },
+      {
+        "id": "Menurut Dewi, keuntungan usahanya meningkat dua puluh persen tahun lalu.",
+        "yue": "Dewi 話，佢盤生意舊年嘅利潤增加咗百分之二十。"
+      },
+      {
+        "id": "“Kami mendengar pendapat konsumen dan memperbaiki produk secepatnya,” ujarnya.",
+        "yue": "佢話：「我哋聽消費者嘅意見，盡快改良產品。」"
+      },
+      {
+        "id": "Dinas Perdagangan setempat menyatakan akan membantu usaha itu menjual produknya ke Singapura dan Malaysia.",
+        "yue": "當地貿易局表示，會幫呢盤生意將產品賣去新加坡同馬來西亞。"
+      },
+      {
+        "id": "“Kami juga mau membantu petani kopi di desa sebanyak-banyaknya,” kata Dewi.",
+        "yue": "Dewi 話：「我哋亦想幫村入面嘅咖啡農，幫得愈多人愈好。」"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-04-3-j1",
+        "type": "fill",
+        "focus": "big-numbers",
+        "sentence": "Dewi Wati memakai modal ___ juta rupiah.",
+        "yue": "Dewi 用咗幾多個百萬做本錢？照新聞填。",
+        "options": [
+          "sepuluh",
+          "lima",
+          "dua puluh"
+        ],
+        "answer": "sepuluh"
+      },
+      {
+        "id": "L3-04-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Dewi mengalami kerugian karena ___.",
+        "yue": "Dewi 起初點解會蝕錢？照新聞填。",
+        "options": [
+          "konsumen belum mengenal mereknya",
+          "modalnya terlalu kecil",
+          "harga kopi turun"
+        ],
+        "answer": "konsumen belum mengenal mereknya"
+      },
+      {
+        "id": "L3-04-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ menyatakan akan membantu usaha itu menjual produknya ke Singapura dan Malaysia.",
+        "yue": "邊個表示會幫佢將產品賣去新加坡同馬來西亞？照新聞填。",
+        "options": [
+          "Dinas Perdagangan",
+          "Petani kopi setempat",
+          "Konsumen di Australia"
+        ],
+        "answer": "Dinas Perdagangan"
+      },
+      {
+        "id": "L3-04-3-j4",
+        "type": "translate",
+        "focus": "se-nya",
+        "yue": "（照新聞引述）我哋聽消費者嘅意見，盡快改良產品。（用 mendengar 同 secepatnya）",
+        "answer": "Kami mendengar pendapat konsumen dan memperbaiki produk secepatnya.",
+        "accept": [
+          "Kami mendengar pendapat konsumen dan memperbaiki produk kami secepatnya.",
+          "Kami mendengar pendapat para konsumen dan memperbaiki produk secepatnya.",
+          "Kami mendengar pendapat para konsumen dan memperbaiki produk kami secepatnya.",
+          "Kami mendengar pendapat konsumen dan secepatnya memperbaiki produk.",
+          "Kami mendengar pendapat konsumen dan secepatnya memperbaiki produk kami.",
+          "Kami mendengar pendapat para konsumen dan secepatnya memperbaiki produk.",
+          "Kami mendengar pendapat para konsumen dan secepatnya memperbaiki produk kami."
+        ]
+      }
+    ]
+  }
+}

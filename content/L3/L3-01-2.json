@@ -1,0 +1,371 @@
+{
+  "id": "L3-01-2",
+  "unit": "L3-01",
+  "title": "人物同機構",
+  "words": [
+    {
+      "id": "yaitu",
+      "text": "yaitu",
+      "pos": "連詞",
+      "yue": "即係",
+      "en": "namely, that is",
+      "example": {
+        "id": "Dia mengundang dua orang, yaitu Budi dan Sari.",
+        "yue": "佢邀請咗兩個人，即係 Budi 同 Sari。"
+      }
+    },
+    {
+      "id": "yakni",
+      "text": "yakni",
+      "pos": "連詞",
+      "yue": "即係（書面）",
+      "en": "namely (formal)",
+      "trap": "yakni 和 yaitu 意思一樣，只是書面味更重，日常聊天很少用。",
+      "example": {
+        "id": "Ada satu masalah penting, yakni kebersihan.",
+        "yue": "有一個重要問題，即係衛生。"
+      }
+    },
+    {
+      "id": "kepala",
+      "text": "kepala",
+      "pron": "kêpala",
+      "pos": "名詞",
+      "yue": "頭；主管",
+      "en": "head; chief",
+      "trap": "kepala 放在機構名前面就是「主管」：kepala sekolah（校長）、Kepala Dinas Kesehatan（衛生局局長）。",
+      "example": {
+        "id": "Kepala sekolah itu sedang rapat.",
+        "yue": "嗰位校長開緊會。"
+      }
+    },
+    {
+      "id": "dinas",
+      "text": "dinas",
+      "pos": "名詞",
+      "yue": "（政府）部門",
+      "en": "government agency (local)",
+      "trap": "dinas 多指省、市、縣的政府部門；印尼語次序是「dinas + 工作範圍」：Dinas Pendidikan（教育局）。",
+      "example": {
+        "id": "Dia bekerja di Dinas Pendidikan.",
+        "yue": "佢喺教育局做嘢。"
+      }
+    },
+    {
+      "id": "badan",
+      "text": "badan",
+      "pos": "名詞",
+      "yue": "機構；身體",
+      "en": "agency; body",
+      "trap": "日常說的 badan 多數指身體：Badan saya panas.（我身體發熱。）",
+      "example": {
+        "id": "Badan pemerintah itu sedang mengecek data.",
+        "yue": "嗰個政府機構核對緊資料。"
+      }
+    },
+    {
+      "id": "lembaga",
+      "text": "lembaga",
+      "pron": "lêmbaga",
+      "pos": "名詞",
+      "yue": "機構、組織",
+      "en": "institution, organization",
+      "example": {
+        "id": "Lembaga itu membantu warga desa.",
+        "yue": "嗰個組織幫助啲村民。"
+      }
+    },
+    {
+      "id": "salah-satu",
+      "text": "salah satu",
+      "pos": "短語",
+      "yue": "其中一個",
+      "en": "one of",
+      "trap": "這裏的 salah 不是「錯」。後面的名詞不用重疊：salah satu warga。說人時也可以用 salah seorang。",
+      "example": {
+        "id": "Dia salah satu saksi.",
+        "yue": "佢係其中一個證人。"
+      }
+    },
+    {
+      "id": "bernama",
+      "text": "bernama",
+      "pron": "bêrnama",
+      "pos": "動詞",
+      "yue": "名叫",
+      "en": "named",
+      "root": "nama",
+      "example": {
+        "id": "Saya punya seekor kucing bernama Putri.",
+        "yue": "我有隻貓叫 Putri。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "b"
+    ],
+    [
+      "k",
+      "g"
+    ],
+    [
+      "l",
+      "n"
+    ]
+  ],
+  "grammar": {
+    "point": "yaitu／yakni：即是；同位語",
+    "focus": "yaitu",
+    "explain": "yaitu 和 yakni 用來解釋或逐一列出前面提到的人和事，相當於「即是」，前面通常有逗號：dua kota, yaitu Medan dan Padang。yakni 較書面。它們不等於 adalah：adalah 是句子的「是」（A adalah B），yaitu 只補充前面的名詞。\n\n新聞介紹人物時，常見「職銜 + 機構, 姓名」：Kepala Dinas Kesehatan Bogor, Rina Wati。逗號兩邊指的是同一個人，這就是同位語，不需要加 yaitu。句子還未完的話，姓名後面也要加逗號。\n\nsalah satu 表示「其中一個」：salah satu lembaga。bernama（詞根 nama）用來帶出名稱：sebuah lembaga bernama Rumah Sehat。",
+    "examples": [
+      {
+        "id": "Ada dua narasumber, yaitu Pak Agus dan Bu Lina.",
+        "yue": "有兩位受訪者，即係 Agus 先生同 Lina 女士。",
+        "gloss": "有／兩／受訪者／即是／先生／Agus／和／女士／Lina"
+      },
+      {
+        "id": "Kepala Dinas Kesehatan Bogor, Rina Wati, akan datang besok.",
+        "yue": "茂物衛生局局長 Rina Wati 聽日會嚟。",
+        "gloss": "主管／部門／衛生／茂物／Rina／Wati／將／來／明天"
+      },
+      {
+        "id": "Salah satu warga mengatakan bahwa jalan itu rusak.",
+        "yue": "其中一個居民話嗰條路爛咗。",
+        "gloss": "其中一個／居民／說／（連接詞）／道路／那／損壞"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Rudi, siapa narasumber kita besok?",
+      "yue": "Rudi，我哋聽日嘅受訪者係邊個？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Pak Hasan, Kepala Dinas Lingkungan Hidup Bandung.",
+      "yue": "萬隆環境局局長 Hasan 先生。"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Siapa lagi yang bisa kita hubungi?",
+      "yue": "我哋仲可以聯絡邊個？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Ada dua orang, yaitu Bu Lina dan Pak Joko dari Lembaga Sungai Bersih.",
+      "yue": "有兩個人，即係 Sungai Bersih 組織嘅 Lina 女士同 Joko 先生。"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Apa tugas lembaga itu?",
+      "yue": "嗰個組織負責做咩？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Lembaga itu membantu warga membersihkan sungai.",
+      "yue": "嗰個組織幫居民清理條河。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-01-2-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "nama",
+          "yue": "名"
+        },
+        {
+          "text": "lama",
+          "yue": "耐、舊"
+        }
+      ],
+      "answer": "nama"
+    },
+    {
+      "id": "L3-01-2-x2",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Kepala badan itu akan datang hari Kamis.",
+      "yue": "嗰個機構嘅主管星期四會嚟。"
+    },
+    {
+      "id": "L3-01-2-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Salah satu penjual belum membayar.",
+      "yue": "其中一個檔主仲未畀錢。"
+    },
+    {
+      "id": "L3-01-2-x4",
+      "type": "fill",
+      "focus": "yaitu",
+      "sentence": "Dia sedang belajar dua bahasa, ___ bahasa Indonesia dan bahasa Jawa.",
+      "yue": "佢學緊兩種語言，即係印尼語同爪哇語。",
+      "options": [
+        "yaitu",
+        "adalah",
+        "bernama"
+      ],
+      "answer": "yaitu"
+    },
+    {
+      "id": "L3-01-2-x5",
+      "type": "fill",
+      "focus": "ber-verb",
+      "sentence": "Kami bertemu dengan seorang dokter ___ Dian.",
+      "yue": "我哋見咗一位叫 Dian 嘅醫生。（用 ber- 形式，詞根 nama）",
+      "answer": "bernama"
+    },
+    {
+      "id": "L3-01-2-x6",
+      "type": "order",
+      "focus": "news-a2",
+      "yue": "其中一個組織幫緊啲居民。",
+      "tokens": [
+        "salah satu",
+        "lembaga",
+        "sedang",
+        "membantu",
+        "para",
+        "warga"
+      ],
+      "answer": "Salah satu lembaga sedang membantu para warga."
+    },
+    {
+      "id": "L3-01-2-x7",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "部長探訪咗其中一間學校。（用 meng- -i 形式，詞根 kunjung）",
+      "answer": "Menteri mengunjungi salah satu sekolah.",
+      "accept": [
+        "Menteri telah mengunjungi salah satu sekolah.",
+        "Menteri sudah mengunjungi salah satu sekolah.",
+        "Menteri itu mengunjungi salah satu sekolah.",
+        "Menteri itu telah mengunjungi salah satu sekolah.",
+        "Menteri itu sudah mengunjungi salah satu sekolah.",
+        "Pak Menteri mengunjungi salah satu sekolah.",
+        "Pak Menteri telah mengunjungi salah satu sekolah.",
+        "Pak Menteri sudah mengunjungi salah satu sekolah.",
+        "Bu Menteri mengunjungi salah satu sekolah.",
+        "Bu Menteri telah mengunjungi salah satu sekolah.",
+        "Bu Menteri sudah mengunjungi salah satu sekolah."
+      ]
+    },
+    {
+      "id": "L3-01-2-x8",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "衛生局局長會嚟呢個街市。",
+      "answer": "Kepala Dinas Kesehatan akan datang ke pasar ini.",
+      "accept": [
+        "Kepala Dinas Kesehatan akan mengunjungi pasar ini.",
+        "Kepala Dinas Kesehatan akan berkunjung ke pasar ini.",
+        "Pak Kepala Dinas Kesehatan akan datang ke pasar ini.",
+        "Bu Kepala Dinas Kesehatan akan datang ke pasar ini.",
+        "Kepala Dinas Kesehatan akan ke pasar ini."
+      ]
+    },
+    {
+      "id": "L3-01-2-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Badan itu punya satu tujuan, yakni membantu para warga.",
+      "yue": "嗰個機構只有一個目標，即係幫助啲居民。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則衛生檢查報道（人物、組織和事件都是虛構）。留意職銜和姓名怎樣排列，以及 yaitu、bernama、salah satu 帶出的是誰。",
+    "lines": [
+      {
+        "id": "Dinas Kesehatan Semarang akan mengecek kesehatan para penjual makanan di sejumlah pasar.",
+        "yue": "三寶瓏衛生局會喺多個街市為賣食物嘅檔主檢查健康。"
+      },
+      {
+        "id": "Petugas akan mulai bekerja hari Senin di salah satu pasar, yaitu pasar di dekat stasiun.",
+        "yue": "工作人員星期一會喺其中一個街市開始工作，即係車站附近嗰個街市。"
+      },
+      {
+        "id": "“Makanan yang dijual di pasar harus bersih dan aman,” ujar Kepala Dinas Kesehatan Semarang, Rina Wati.",
+        "yue": "「街市賣嘅食物一定要乾淨同安全。」三寶瓏衛生局局長 Rina Wati 話。"
+      },
+      {
+        "id": "Menurut dia, para penjual perlu memakai air bersih ketika memasak.",
+        "yue": "佢話，檔主煮嘢嗰陣需要用乾淨嘅水。"
+      },
+      {
+        "id": "Dinas itu dibantu oleh sebuah lembaga bernama Rumah Sehat.",
+        "yue": "衛生局得到一個叫 Rumah Sehat 嘅組織協助。"
+      },
+      {
+        "id": "Lembaga itu akan memberikan informasi tentang kebersihan kepada para penjual.",
+        "yue": "嗰個組織會向檔主提供有關衛生嘅資料。"
+      },
+      {
+        "id": "Salah satu penjual ikan, Agus, mengaku senang dengan rencana itu.",
+        "yue": "其中一個魚檔檔主 Agus 話，佢對呢個計劃感到高興。"
+      },
+      {
+        "id": "Bulan depan, petugas juga akan mengunjungi sejumlah sekolah.",
+        "yue": "下個月，工作人員亦會到訪多間學校。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-01-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Rina Wati adalah Kepala Dinas ___ Semarang.",
+        "yue": "Rina Wati 係邊個部門嘅局長？照新聞填。",
+        "options": [
+          "Kesehatan",
+          "Pendidikan",
+          "Lingkungan Hidup"
+        ],
+        "answer": "Kesehatan"
+      },
+      {
+        "id": "L3-01-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Rumah Sehat adalah nama sebuah ___.",
+        "yue": "Rumah Sehat 係咩嘅名？照新聞填。",
+        "options": [
+          "lembaga",
+          "rumah sakit",
+          "pasar"
+        ],
+        "answer": "lembaga"
+      },
+      {
+        "id": "L3-01-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, para penjual perlu memakai air bersih.",
+        "yue": "邊個話檔主要用乾淨嘅水？照新聞填。",
+        "options": [
+          "Rina Wati",
+          "Agus",
+          "Rumah Sehat"
+        ],
+        "answer": "Rina Wati"
+      },
+      {
+        "id": "L3-01-2-j4",
+        "type": "translate",
+        "focus": "yang-passive",
+        "yue": "（照新聞引述）街市賣嘅食物一定要乾淨同安全。（用 di- 句式）",
+        "answer": "Makanan yang dijual di pasar harus bersih dan aman.",
+        "accept": [
+          "Makanan yang dijual di pasar itu harus bersih dan aman.",
+          "Makanan yang dijual di pasar mesti bersih dan aman."
+        ]
+      }
+    ]
+  }
+}

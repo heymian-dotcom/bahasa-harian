@@ -1,0 +1,253 @@
+{
+  "id": "L3-07-3",
+  "unit": "L3-07",
+  "title": "海洋同動物",
+  "words": [
+    {
+      "id": "satwa",
+      "text": "satwa",
+      "pos": "名詞",
+      "yue": "野生動物",
+      "en": "wildlife, animals",
+      "trap": "satwa 是較正式的說法，新聞和保育文章常用；日常說「動物」多用 hewan 或 binatang。",
+      "example": { "id": "Pemerintah harus melindungi satwa di hutan itu.", "yue": "政府一定要保護嗰個森林嘅野生動物。" }
+    },
+    {
+      "id": "punah",
+      "text": "punah",
+      "pos": "形容詞",
+      "yue": "絕種",
+      "en": "extinct",
+      "example": { "id": "Satwa itu hampir punah.", "yue": "嗰種動物就嚟絕種。" }
+    },
+    {
+      "id": "habitat",
+      "text": "habitat",
+      "pos": "名詞",
+      "yue": "棲息地",
+      "en": "habitat",
+      "example": { "id": "Sungai ini adalah habitat ikan itu.", "yue": "呢條河係嗰種魚嘅棲息地。" }
+    },
+    {
+      "id": "perburuan",
+      "text": "perburuan",
+      "pron": "pêrburuan",
+      "pos": "名詞",
+      "yue": "狩獵",
+      "en": "hunting, poaching",
+      "root": "buru",
+      "example": { "id": "Polisi akan menyelidiki perburuan itu.", "yue": "警方會調查嗰宗狩獵事件。" }
+    },
+    {
+      "id": "plastik",
+      "text": "plastik",
+      "pos": "名詞",
+      "yue": "塑膠",
+      "en": "plastic",
+      "enBridge": "plastic → plastik。",
+      "example": { "id": "Jangan membuang botol plastik ke sungai.", "yue": "唔好將膠樽掉落河。" }
+    },
+    {
+      "id": "mengurangi",
+      "text": "mengurangi",
+      "pron": "mêngurangi",
+      "pos": "動詞",
+      "yue": "減少",
+      "en": "to reduce",
+      "root": "kurang",
+      "trap": "詞根 kurang（不足、少）：meng- 之後 k 消失，再加 -i。",
+      "example": { "id": "Kami mencoba mengurangi biaya perjalanan.", "yue": "我哋試緊減少旅費。" }
+    },
+    {
+      "id": "daur-ulang",
+      "text": "daur ulang",
+      "pos": "名詞",
+      "yue": "回收再造",
+      "en": "recycling",
+      "example": { "id": "Kami belajar tentang daur ulang di sekolah.", "yue": "我哋喺學校學回收再造。" }
+    },
+    {
+      "id": "ancaman",
+      "text": "ancaman",
+      "pos": "名詞",
+      "yue": "威脅",
+      "en": "threat",
+      "root": "ancam",
+      "example": { "id": "Polusi adalah ancaman bagi kesehatan.", "yue": "污染對健康係威脅。" }
+    }
+  ],
+  "forms": [{ "text": "kotor", "yue": "污糟" }, { "text": "kurangi", "yue": "減少（詞根＋-i）" }],
+  "contrasts": [["r", "l"], ["h", ""], ["n", "ng"]],
+  "grammar": {
+    "point": "semakin … semakin …：愈…愈…",
+    "focus": "semakin-double",
+    "explain": "semakin A, semakin B 即是「愈 A 愈 B」，和粵語的「愈……愈……」結構很接近。兩部分之間書寫上用逗號分開。\n\nmakin 是同義的較短形式：makin lama, makin panas。\n\n只用一個 semakin 時，表示「愈來愈」：semakin sulit（愈來愈困難）。",
+    "examples": [
+      { "id": "Semakin tinggi gunung itu, semakin dingin udaranya.", "yue": "座山愈高，啲空氣愈凍。", "gloss": "越／高／山／那，越／冷／空氣" },
+      {
+        "id": "Semakin sering kita membaca, semakin mudah kita mengerti berita.",
+        "yue": "我哋睇得愈多，就愈容易明白新聞。",
+        "gloss": "越／經常／我們／讀，越／容易／我們／明白／新聞"
+      },
+      {
+        "id": "Semakin banyak orang datang, semakin ramai pasar itu.",
+        "yue": "愈多人嚟，街市就愈熱鬧。",
+        "gloss": "越／多／人／來，越／熱鬧／市場／那"
+      },
+      { "id": "Cuaca di kota kami semakin panas.", "yue": "我哋城市嘅天氣愈嚟愈熱。", "gloss": "天氣／在／城市／我們／越來越／熱" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dian",
+      "id": "Hasan, apakah artikel tentang satwa di Sumatra sudah selesai?",
+      "yue": "Hasan，嗰篇蘇門答臘野生動物嘅文章寫完未？"
+    },
+    { "speaker": "Hasan", "id": "Belum. Saya masih menunggu data tentang habitat mereka.", "yue": "未。我仲等緊佢哋棲息地嘅資料。" },
+    { "speaker": "Dian", "id": "Apa ancaman yang paling besar?", "yue": "最大嘅威脅係乜？" },
+    { "speaker": "Hasan", "id": "Perburuan dan hutan yang rusak.", "yue": "狩獵同受破壞嘅森林。" },
+    { "speaker": "Dian", "id": "Apakah satwa itu bisa punah?", "yue": "嗰啲動物會唔會絕種？" },
+    { "speaker": "Hasan", "id": "Bisa, kalau kita tidak melindungi habitatnya.", "yue": "會，如果我哋唔保護佢哋嘅棲息地。" }
+  ],
+  "exercises": [
+    {
+      "id": "L3-07-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "marah"
+    },
+    {
+      "id": "L3-07-3-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Jumlah sampah di sungai sudah meningkat.",
+      "yue": "河入面嘅垃圾數量已經增加咗。"
+    },
+    {
+      "id": "L3-07-3-x3",
+      "type": "fill",
+      "focus": "semakin-double",
+      "sentence": "Semakin banyak kendaraan, ___ kotor udara kota.",
+      "yue": "車愈多，城市空氣愈污糟。",
+      "options": ["semakin", "sangat", "terlalu"],
+      "answer": "semakin"
+    },
+    {
+      "id": "L3-07-3-x4",
+      "type": "fill",
+      "focus": "i-verb",
+      "sentence": "Kita perlu ___ sampah plastik.",
+      "yue": "我哋需要減少塑膠垃圾。（用 meng- -i 形式，詞根 kurang）",
+      "answer": "mengurangi"
+    },
+    {
+      "id": "L3-07-3-x5",
+      "type": "order",
+      "focus": "news",
+      "yue": "狩獵係對野生動物嘅一種威脅。",
+      "tokens": ["perburuan", "merupakan", "ancaman", "bagi", "satwa"],
+      "answer": "Perburuan merupakan ancaman bagi satwa."
+    },
+    {
+      "id": "L3-07-3-x6",
+      "type": "translate",
+      "focus": "kalau",
+      "yue": "如果棲息地冇咗，嗰啲野生動物就會絕種。（用 jika）",
+      "answer": "Jika habitatnya hilang, satwa itu akan punah.",
+      "accept": [
+        "Satwa itu akan punah jika habitatnya hilang.",
+        "Jika habitat itu hilang, satwa itu akan punah.",
+        "Jika habitatnya hilang, maka satwa itu akan punah.",
+        "Jika habitat mereka hilang, satwa itu akan punah.",
+        "Jika habitatnya hilang, satwa-satwa itu akan punah.",
+        "Jika habitatnya hilang, satwa tersebut akan punah."
+      ]
+    },
+    {
+      "id": "L3-07-3-x7",
+      "type": "translate",
+      "focus": "semakin-double",
+      "yue": "人愈多，垃圾就愈多。",
+      "answer": "Semakin banyak orang, semakin banyak sampah.",
+      "accept": [
+        "Makin banyak orang, makin banyak sampah.",
+        "Semakin banyak orang, semakin banyak sampahnya.",
+        "Makin banyak orang, makin banyak sampahnya."
+      ]
+    },
+    {
+      "id": "L3-07-3-x8",
+      "type": "speak",
+      "focus": "final-h",
+      "text": "Satwa itu sudah kehilangan habitatnya.",
+      "yue": "嗰啲野生動物已經失去咗佢哋嘅棲息地。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則清潔海灘報道（內容虛構）。留意問題、行動和之後的計劃。",
+    "lines": [
+      {
+        "id": "Sekitar dua ratus warga dan siswa membersihkan sebuah pantai di Bali, Minggu pagi.",
+        "yue": "星期日朝早，大約二百個居民同學生清潔咗峇里一個海灘。"
+      },
+      {
+        "id": "Selama tiga jam, mereka mengambil banyak sampah plastik dari pantai itu.",
+        "yue": "佢哋用咗三個鐘，喺海灘執走好多塑膠垃圾。"
+      },
+      {
+        "id": "Menurut komunitas setempat, sampah itu merupakan ancaman bagi satwa laut.",
+        "yue": "當地社群話，呢啲垃圾威脅海洋生物。"
+      },
+      { "id": "Ikan di laut juga bisa sakit apabila makan plastik.", "yue": "海入面嘅魚食咗塑膠亦可能會病。" },
+      {
+        "id": "“Semakin banyak sampah, semakin kotor laut kita,” kata Wayan, anggota komunitas itu.",
+        "yue": "「垃圾愈多，我哋個海就愈污糟。」社群成員 Wayan 話。"
+      },
+      { "id": "Sampah plastik itu kemudian dikirim ke sebuah perusahaan daur ulang.", "yue": "呢啲塑膠垃圾之後被送去一間回收公司。" },
+      {
+        "id": "Komunitas itu juga meminta warga mengurangi jumlah plastik yang mereka pakai.",
+        "yue": "社群亦呼籲居民減少使用塑膠。"
+      },
+      { "id": "Menurut Wayan, mereka akan kembali ke pantai itu bulan depan.", "yue": "Wayan 話，佢哋下個月會再返去嗰個海灘。" }
+    ],
+    "exercises": [
+      {
+        "id": "L3-07-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekitar ___ warga dan siswa membersihkan pantai.",
+        "yue": "有幾多人清潔海灘？照新聞填。",
+        "options": ["dua ratus", "dua puluh", "dua belas"],
+        "answer": "dua ratus"
+      },
+      {
+        "id": "L3-07-3-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sampah itu merupakan ancaman bagi ___.",
+        "yue": "嗰啲垃圾對邊個或者乜嘢構成威脅？照新聞填。",
+        "options": ["satwa laut", "para siswa", "perusahaan itu"],
+        "answer": "satwa laut"
+      },
+      {
+        "id": "L3-07-3-j3",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Sampah plastik dikirim ke ___.",
+        "yue": "塑膠垃圾送咗去邊？照新聞填。",
+        "options": ["sebuah perusahaan daur ulang", "sebuah sekolah", "sebuah desa"],
+        "answer": "sebuah perusahaan daur ulang"
+      },
+      {
+        "id": "L3-07-3-j4",
+        "type": "translate",
+        "focus": "semakin-double",
+        "yue": "（照新聞引述）垃圾愈多，我哋個海就愈污糟。",
+        "answer": "Semakin banyak sampah, semakin kotor laut kita.",
+        "accept": ["Makin banyak sampah, makin kotor laut kita.", "Semakin banyak sampah, laut kita semakin kotor."]
+      }
+    ]
+  }
+}

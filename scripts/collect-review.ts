@@ -32,7 +32,7 @@ const sections = lessons
 
 /** 2026-12-28 用 Wiktionary 的印尼語資料（kaikki.org）逐詞比對時，查不到條目的詞。 */
 const NO_ENTRY =
-  'bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata'
+  'bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；L3 無讀音資料的 mênimpa、bêrnama、mêmbênarkan、mênêgaskan、mêngungkapkan、mênurutnya、sêlain、sêbaliknya、têrlibat、mêlamar、mêmpêrluas、sêcêpatnya、sêbanyak、bêrbagai、bêrusia、bêrpêngalaman、pêrayaan、mênghormati、bênarkah、mênyêlidiki、têmukan、mênyêbarkan、lêtusan、mêngévakuasi、pêmanasan、kêkêringan、pêrburuan、mêndêrita、mêmbuktikan、mêrantau、pênghargaan、bêrpêndapat、pênêntang、mêwujudkan、mênyimpulkan；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata'
 
 /** 全部含 e 的詞，按課列出標音，方便一眼掃過。 */
 const prons = (content.syllabus as Syllabus).units

@@ -1,0 +1,274 @@
+{
+  "id": "L2-11-3",
+  "unit": "L2-11",
+  "title": "希望、確保、舉行",
+  "words": [
+    {
+      "id": "ingin",
+      "text": "ingin",
+      "pos": "動詞",
+      "yue": "想（較正式）",
+      "en": "to want, to wish",
+      "trap": "意思和 mau 一樣，但較有禮貌和正式，採訪和書面都適合。",
+      "example": { "id": "Saya ingin menjadi jurnalis.", "yue": "我想做記者。" }
+    },
+    {
+      "id": "berharap",
+      "text": "berharap",
+      "pron": "bêrharap",
+      "pos": "動詞",
+      "yue": "希望",
+      "en": "to hope",
+      "root": "harap",
+      "example": { "id": "Warga berharap jalan itu segera dibuka.", "yue": "居民希望嗰條路快啲開返。" }
+    },
+    {
+      "id": "memastikan",
+      "text": "memastikan",
+      "pron": "mêmastikan",
+      "pos": "動詞",
+      "yue": "確保、確認",
+      "en": "to make sure, to confirm",
+      "root": "pasti",
+      "example": { "id": "Petugas memastikan semua warga aman.", "yue": "工作人員確保所有居民安全。" }
+    },
+    {
+      "id": "mengadakan",
+      "text": "mengadakan",
+      "pron": "mêngadakan",
+      "pos": "動詞",
+      "yue": "舉行、舉辦",
+      "en": "to hold (an event)",
+      "root": "ada",
+      "yueBridge": "「有」變成「令它有」，就是舉辦。",
+      "example": { "id": "Sekolah itu akan mengadakan pertandingan.", "yue": "嗰間學校會舉行比賽。" }
+    },
+    {
+      "id": "ikut",
+      "text": "ikut",
+      "pos": "動詞",
+      "yue": "跟住去、參加",
+      "en": "to come along, to take part",
+      "example": { "id": "Saya ingin ikut ke Bali.", "yue": "我想跟埋去峇里。" }
+    },
+    {
+      "id": "tiba",
+      "text": "tiba",
+      "pos": "動詞",
+      "yue": "到達",
+      "en": "to arrive",
+      "trap": "比 sampai、datang 正式。重疊的 tiba-tiba 是另一個詞，解「突然」。",
+      "example": { "id": "Menteri itu tiba di bandara pukul delapan.", "yue": "嗰位部長八點到達機場。" }
+    },
+    {
+      "id": "melalui",
+      "text": "melalui",
+      "pron": "mêlalui",
+      "pos": "介詞",
+      "yue": "透過；經過",
+      "en": "through, via",
+      "root": "lalu",
+      "example": { "id": "Saya mendapat pekerjaan ini melalui teman.", "yue": "我透過朋友搵到呢份工。" }
+    },
+    {
+      "id": "mengenai",
+      "text": "mengenai",
+      "pron": "mêngênai",
+      "pos": "介詞",
+      "yue": "關於（較正式）",
+      "en": "about, regarding",
+      "root": "kena",
+      "trap": "和 tentang 同義，較正式。不要和 mengenal（認識）混淆。",
+      "example": { "id": "Dia menulis buku mengenai ekonomi.", "yue": "佢寫咗本關於經濟嘅書。" }
+    }
+  ],
+  "forms": [
+    { "text": "membuka", "pron": "mêmbuka", "yue": "開；開設" },
+    { "text": "menutup", "pron": "mênutup", "yue": "閂、封閉" },
+    { "text": "membangun", "pron": "mêmbangun", "yue": "興建" },
+    { "text": "adakan", "yue": "舉行（詞根＋-kan）" }
+  ],
+  "contrasts": [["p", "b"], ["n", "ng"], ["m", "n"]],
+  "grammar": {
+    "point": "ingin 和 berharap：想和希望",
+    "explain": "ingin 後面接動詞，是「自己想做」：Saya ingin berbicara dengan Bapak。它比 mau 有禮貌，向受訪者提出要求時用 ingin 較穩妥。\n\nberharap 後面接一整句，是「希望別人或事情會這樣」：Warga berharap jalan itu segera dibuka。\n\n這一課同時補回三個已學詞根的主動形式：buka → membuka，tutup → menutup（t 消失），bangun → membangun（興建）。你之前先學了它們的被動形式 dibuka、ditutup、dibangun。",
+    "focus": "ingin-berharap",
+    "examples": [
+      { "id": "Saya ingin berbicara dengan Bapak.", "yue": "我想同你傾下。", "gloss": "我／想／說話／和／您" },
+      { "id": "Kami berharap semua tamu bisa datang.", "yue": "我哋（唔包括你）希望所有客人都嚟到。", "gloss": "我們／希望／所有／客人／能夠／來" },
+      { "id": "Pemerintah ingin membangun jembatan baru.", "yue": "政府想起一條新橋。", "gloss": "政府／想／興建／橋／新" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Selamat siang, Pak Wayan. Saya ingin berbicara mengenai jembatan baru.",
+      "yue": "午安，Wayan 先生。我想傾下條新橋。"
+    },
+    { "speaker": "Wayan", "id": "Selamat siang. Anda tiba di desa ini pagi ini?", "yue": "午安。你今朝到呢條村㗎？" },
+    { "speaker": "Rina", "id": "Ya, Pak. Siapa yang membangun jembatan itu?", "yue": "係呀，先生。條橋係邊個起㗎？" },
+    {
+      "speaker": "Wayan",
+      "id": "Pemerintah kota. Kami berharap jembatan itu dibuka bulan ini.",
+      "yue": "市政府。我哋（唔包括你）希望條橋今個月開通。"
+    },
+    { "speaker": "Rina", "id": "Apakah akan ada acara?", "yue": "到時會唔會有活動？" },
+    {
+      "speaker": "Wayan",
+      "id": "Ya, kami akan mengadakan makan siang bersama. Anda boleh ikut.",
+      "yue": "有呀，我哋（唔包括你）會搞個午餐聚會。你可以一齊嚟。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L2-11-3-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
+      "answer": "asin"
+    },
+    {
+      "id": "L2-11-3-x2",
+      "type": "minimalPair",
+      "focus": "m-n-ng",
+      "options": [{ "text": "makam", "yue": "墓" }, { "text": "makan", "yue": "食" }],
+      "answer": "makan"
+    },
+    {
+      "id": "L2-11-3-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Menteri itu tiba pukul delapan.",
+      "yue": "嗰位部長八點到。"
+    },
+    {
+      "id": "L2-11-3-x4",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Mereka ingin membangun sekolah.",
+      "yue": "佢哋想起學校。"
+    },
+    {
+      "id": "L2-11-3-x5",
+      "type": "fill",
+      "focus": "ingin-berharap",
+      "sentence": "Saya membaca artikel ___ kesehatan.",
+      "yue": "我睇咗篇關於健康嘅文章。",
+      "options": ["mengenai", "melalui", "mengenal"],
+      "answer": "mengenai"
+    },
+    {
+      "id": "L2-11-3-x6",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Petugas ___ semua pintu tertutup.",
+      "yue": "工作人員確認咗所有門都閂好。（用 me-…-kan 形式，詞根 pasti）",
+      "answer": "memastikan"
+    },
+    {
+      "id": "L2-11-3-x7",
+      "type": "order",
+      "focus": "ingin-berharap",
+      "yue": "我透過朋友收到嗰個消息。",
+      "tokens": ["saya", "mendapat", "informasi", "itu", "melalui", "teman"],
+      "answer": "Saya mendapat informasi itu melalui teman."
+    },
+    {
+      "id": "L2-11-3-x8",
+      "type": "order",
+      "focus": "ingin-berharap",
+      "yue": "我哋（唔包括你）希望你可以參加。",
+      "tokens": ["kami", "berharap", "Anda", "bisa", "ikut"],
+      "answer": "Kami berharap Anda bisa ikut."
+    },
+    {
+      "id": "L2-11-3-x9",
+      "type": "translate",
+      "focus": "ingin-berharap",
+      "yue": "我想同嗰位部長見面。（用 ingin）",
+      "answer": "Saya ingin bertemu dengan menteri itu.",
+      "accept": [
+        "Saya ingin menemui menteri itu",
+        "Saya ingin bertemu menteri itu",
+        "Saya ingin bertemu dengan menteri tersebut",
+        "Saya ingin menemui menteri tersebut",
+        "Aku ingin bertemu dengan menteri itu",
+        "Aku ingin menemui menteri itu"
+      ]
+    },
+    {
+      "id": "L2-11-3-x10",
+      "type": "translate",
+      "focus": "kan-verb",
+      "yue": "嗰間學校聽日會舉行比賽。（用詞根 ada）",
+      "answer": "Sekolah itu akan mengadakan pertandingan besok.",
+      "accept": [
+        "Besok sekolah itu akan mengadakan pertandingan",
+        "Sekolah itu besok akan mengadakan pertandingan",
+        "Sekolah itu akan mengadakan sebuah pertandingan besok",
+        "Besok sekolah itu akan mengadakan sebuah pertandingan",
+        "Sekolah tersebut akan mengadakan pertandingan besok",
+        "Besok sekolah tersebut akan mengadakan pertandingan"
+      ]
+    },
+    {
+      "id": "L2-11-3-x11",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Kami berharap acara itu berlangsung dengan baik.",
+      "yue": "我哋（唔包括你）希望個活動順利進行。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇關於健康計劃的虛構報道，留意這個單元學過的高頻詞：tersebut、beberapa、seluruh、dilakukan。",
+    "lines": [
+      {
+        "id": "Pemerintah Kota Semarang akan mengadakan program kesehatan untuk seluruh warga.",
+        "yue": "三寶瓏市政府會為全體市民舉辦健康計劃。"
+      },
+      {
+        "id": "Program tersebut dimulai hari Senin di beberapa rumah sakit di pusat kota.",
+        "yue": "該計劃星期一喺市中心幾間醫院開始。"
+      },
+      { "id": "Kegiatan yang sama akan dilakukan di daerah lain bulan depan.", "yue": "下個月會喺其他地區進行同樣嘅活動。" },
+      {
+        "id": "“Kami ingin memastikan bahwa semua warga bisa ikut,” ujar juru bicara pemerintah kota.",
+        "yue": "「我哋想確保所有市民都可以參加。」市政府發言人話。"
+      },
+      { "id": "Warga bisa mendapat informasi melalui telepon.", "yue": "市民可以透過電話攞到資料。" }
+    ],
+    "exercises": [
+      {
+        "id": "L2-11-3-j1",
+        "type": "fill",
+        "focus": "news-a2",
+        "sentence": "Program itu dimulai di beberapa ___.",
+        "yue": "計劃喺咩地方開始？照新聞填。",
+        "options": ["rumah sakit", "sekolah", "kantor"],
+        "answer": "rumah sakit"
+      },
+      {
+        "id": "L2-11-3-j2",
+        "type": "fill",
+        "focus": "news-a2",
+        "sentence": "Kegiatan di daerah lain akan dilakukan ___.",
+        "yue": "其他地區幾時進行？照新聞填。",
+        "options": ["bulan depan", "hari Senin", "tahun depan"],
+        "answer": "bulan depan"
+      },
+      {
+        "id": "L2-11-3-j3",
+        "type": "translate",
+        "focus": "ingin-berharap",
+        "yue": "（照新聞引述）我哋想確保所有市民都可以參加。（用 ingin 同 ikut）",
+        "answer": "Kami ingin memastikan bahwa semua warga bisa ikut.",
+        "accept": [
+          "Kami ingin memastikan semua warga bisa ikut",
+          "Kami ingin memastikan bahwa seluruh warga bisa ikut",
+          "Kami ingin memastikan seluruh warga bisa ikut"
+        ]
+      }
+    ]
+  }
+}

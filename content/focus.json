@@ -108,5 +108,8 @@
   "sebagai": {"label": "sebagai", "kind": "grammar"},
   "seharusnya": {"label": "seharusnya", "kind": "grammar"},
   "narrative-time": {"label": "dulu／kini", "kind": "grammar"},
-  "secara": {"label": "secara 副詞", "kind": "grammar"}
+  "secara": {"label": "secara 副詞", "kind": "grammar"},
+  "tersebut": {"label": "tersebut／beberapa", "kind": "grammar"},
+  "melakukan": {"label": "melakukan", "kind": "grammar"},
+  "ingin-berharap": {"label": "ingin／berharap", "kind": "grammar"}
 }

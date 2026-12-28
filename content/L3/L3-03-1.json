@@ -1,0 +1,456 @@
+{
+  "id": "L3-03-1",
+  "unit": "L3-03",
+  "title": "選舉同國會",
+  "words": [
+    {
+      "id": "parlemen",
+      "text": "parlemen",
+      "pron": "parlêmén",
+      "pos": "名詞",
+      "yue": "國會",
+      "en": "parliament",
+      "example": {
+        "id": "Anggota parlemen itu mengunjungi sekolah kami.",
+        "yue": "嗰位國會議員嚟我哋學校參觀。"
+      }
+    },
+    {
+      "id": "undang-undang",
+      "text": "undang-undang",
+      "pos": "名詞",
+      "yue": "法例",
+      "en": "law, act",
+      "example": {
+        "id": "Undang-undang baru itu sudah diumumkan.",
+        "yue": "嗰條新法例已經公佈咗。"
+      },
+      "trap": "undang-undang 是「法律」；單獨的 undang 是「邀請」的詞根。"
+    },
+    {
+      "id": "rancangan",
+      "text": "rancangan",
+      "pos": "名詞",
+      "yue": "草案、設計",
+      "en": "draft, bill; design",
+      "root": "rancang",
+      "example": {
+        "id": "Parlemen sedang berdiskusi tentang rancangan itu.",
+        "yue": "國會討論緊嗰份草案。"
+      }
+    },
+    {
+      "id": "kampanye",
+      "text": "kampanye",
+      "pron": "kampanyê",
+      "pos": "名詞",
+      "yue": "競選、宣傳運動",
+      "en": "campaign",
+      "example": {
+        "id": "Kampanye pemilihan akan dimulai bulan depan.",
+        "yue": "競選活動下個月開始。"
+      }
+    },
+    {
+      "id": "kandidat",
+      "text": "kandidat",
+      "pos": "名詞",
+      "yue": "候選人",
+      "en": "candidate",
+      "example": {
+        "id": "Kandidat itu mengunjungi pasar pagi ini.",
+        "yue": "嗰位候選人今朝去咗街市。"
+      }
+    },
+    {
+      "id": "suara",
+      "text": "suara",
+      "pos": "名詞",
+      "yue": "聲音；選票",
+      "en": "voice; vote",
+      "example": {
+        "id": "Suara guru itu sangat jelas.",
+        "yue": "嗰位老師把聲好清楚。"
+      },
+      "trap": "選舉新聞中 suara 指「選票」。"
+    },
+    {
+      "id": "terpilih",
+      "text": "terpilih",
+      "pron": "têrpilih",
+      "pos": "動詞",
+      "yue": "當選",
+      "en": "to be elected",
+      "root": "pilih",
+      "example": {
+        "id": "Dia terpilih menjadi wali kota.",
+        "yue": "佢當選做市長。"
+      }
+    },
+    {
+      "id": "jabatan",
+      "text": "jabatan",
+      "pos": "名詞",
+      "yue": "職位",
+      "en": "position, office",
+      "root": "jabat",
+      "example": {
+        "id": "Jabatan itu sangat penting.",
+        "yue": "嗰個職位好重要。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "b"
+    ],
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "t",
+      "d"
+    ]
+  ],
+  "grammar": {
+    "point": "-nya 把動詞和形容詞變成名詞：naiknya、terpilihnya",
+    "focus": "nya-nominal",
+    "explain": "在新聞裏，動詞或形容詞後面加 -nya，可以變成「……這件事」：naik（上升）→ naiknya harga beras（米價的上升）；terpilih（當選）→ terpilihnya kandidat itu（那位候選人的當選）。\n\n這裏的 -nya 通常不是「他的」，判斷方法是看後面：如果緊接着一個名詞，而前面是動詞或形容詞，多半是名詞化。詞序是「動詞／形容詞 + -nya + 做那件事的人或事物」。\n\n整組詞可以做主語或賓語：Naiknya harga menjadi masalah.（價格上升成為問題。）英文可以對照 the rise of…、the election of…。",
+    "examples": [
+      {
+        "id": "Naiknya biaya hidup menjadi masalah bagi warga.",
+        "yue": "生活費上升，成為居民嘅難題。",
+        "gloss": "上升／費用／生活／成為／問題／對於／居民"
+      },
+      {
+        "id": "Terpilihnya guru itu membuat keluarganya senang.",
+        "yue": "嗰位老師當選，令佢屋企人好開心。",
+        "gloss": "當選／老師／那／使得／家人／高興"
+      },
+      {
+        "id": "Rusaknya jembatan itu menyebabkan perjalanan warga menjadi lebih lama.",
+        "yue": "嗰條橋損毀，搞到居民出入要用耐啲時間。",
+        "gloss": "損壞／橋／那／導致／路程／居民／變得／更／久"
+      },
+      {
+        "id": "Hilangnya dokumen itu dilaporkan kepada polisi.",
+        "yue": "嗰份文件唔見咗，有人報咗警。",
+        "gloss": "遺失／文件／那／被報告／向／警方"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Wati",
+      "id": "Made, ada berapa kandidat dalam pemilihan kepala desa itu?",
+      "yue": "Made，嗰場村長選舉有幾多個候選人？"
+    },
+    {
+      "speaker": "Made",
+      "id": "Tiga orang. Kampanye mereka dimulai kemarin.",
+      "yue": "三個。佢哋嘅競選活動尋日開始咗。"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Apa masalah yang paling penting bagi warga?",
+      "yue": "對居民嚟講，最重要嘅問題係乜？"
+    },
+    {
+      "speaker": "Made",
+      "id": "Naiknya harga beras. Semua kandidat berbicara tentang itu.",
+      "yue": "米價上升。個個候選人都有講呢件事。"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Kapan warga akan memberikan suara?",
+      "yue": "居民幾時投票？"
+    },
+    {
+      "speaker": "Made",
+      "id": "Hari Minggu. Saya akan datang pagi-pagi.",
+      "yue": "星期日。我會一早就去。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-03-1-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "dukun",
+          "yue": "巫醫"
+        },
+        {
+          "text": "dukung",
+          "yue": "支持"
+        }
+      ],
+      "answer": "dukung"
+    },
+    {
+      "id": "L3-03-1-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Dua kandidat itu datang ke desa kami.",
+      "yue": "嗰兩個候選人嚟咗我哋條村。"
+    },
+    {
+      "id": "L3-03-1-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Parlemen belum menerima rancangan undang-undang itu.",
+      "yue": "國會仲未收到嗰份法例草案。"
+    },
+    {
+      "id": "L3-03-1-x4",
+      "type": "fill",
+      "focus": "nya-nominal",
+      "sentence": "___ harga cabai membuat para pembeli senang.",
+      "yue": "辣椒跌價，令啲買家好開心。",
+      "options": [
+        "Turunnya",
+        "Turun",
+        "Diturunkan"
+      ],
+      "answer": "Turunnya"
+    },
+    {
+      "id": "L3-03-1-x5",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Warga senang karena guru itu ___ menjadi kepala desa.",
+      "yue": "啲居民好開心，因為嗰位老師當選做村長。（用 ter- 形式，詞根 pilih）",
+      "answer": "terpilih"
+    },
+    {
+      "id": "L3-03-1-x6",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰個候選人嘅競選活動進行咗兩個星期。",
+      "tokens": [
+        "kampanye",
+        "kandidat",
+        "itu",
+        "berlangsung",
+        "selama",
+        "dua",
+        "minggu"
+      ],
+      "answer": "Kampanye kandidat itu berlangsung selama dua minggu.",
+      "accept": [
+        "Selama dua minggu, kampanye kandidat itu berlangsung."
+      ]
+    },
+    {
+      "id": "L3-03-1-x7",
+      "type": "translate",
+      "focus": "nya-nominal",
+      "yue": "學費上升係一個大問題。（用 naiknya 同 biaya sekolah）",
+      "answer": "Naiknya biaya sekolah adalah masalah besar.",
+      "accept": [
+        "Naiknya biaya sekolah masalah besar.",
+        "Naiknya biaya sekolah masalah yang besar.",
+        "Naiknya biaya sekolah sebuah masalah besar.",
+        "Naiknya biaya sekolah sebuah masalah yang besar.",
+        "Naiknya biaya sekolah satu masalah besar.",
+        "Naiknya biaya sekolah satu masalah yang besar.",
+        "Naiknya biaya sekolah adalah masalah yang besar.",
+        "Naiknya biaya sekolah adalah sebuah masalah besar.",
+        "Naiknya biaya sekolah adalah sebuah masalah yang besar.",
+        "Naiknya biaya sekolah adalah satu masalah besar.",
+        "Naiknya biaya sekolah adalah satu masalah yang besar.",
+        "Naiknya biaya sekolah merupakan masalah besar.",
+        "Naiknya biaya sekolah merupakan masalah yang besar.",
+        "Naiknya biaya sekolah merupakan sebuah masalah besar.",
+        "Naiknya biaya sekolah merupakan sebuah masalah yang besar.",
+        "Naiknya biaya sekolah merupakan satu masalah besar.",
+        "Naiknya biaya sekolah merupakan satu masalah yang besar."
+      ]
+    },
+    {
+      "id": "L3-03-1-x8",
+      "type": "translate",
+      "focus": "i-verb",
+      "yue": "嗰個候選人喺競選期間去咗好多條村。（用 mengunjungi）",
+      "answer": "Kandidat itu mengunjungi banyak desa selama kampanye.",
+      "accept": [
+        "Kandidat itu mengunjungi banyak desa selama kampanyenya.",
+        "Kandidat itu mengunjungi banyak desa selama kampanye itu.",
+        "Kandidat itu mengunjungi banyak desa dalam kampanye.",
+        "Kandidat itu mengunjungi banyak desa dalam kampanyenya.",
+        "Kandidat itu mengunjungi banyak desa dalam kampanye itu.",
+        "Kandidat itu sudah mengunjungi banyak desa selama kampanye.",
+        "Kandidat itu sudah mengunjungi banyak desa selama kampanyenya.",
+        "Kandidat itu sudah mengunjungi banyak desa selama kampanye itu.",
+        "Kandidat itu sudah mengunjungi banyak desa dalam kampanye.",
+        "Kandidat itu sudah mengunjungi banyak desa dalam kampanyenya.",
+        "Kandidat itu sudah mengunjungi banyak desa dalam kampanye itu.",
+        "Kandidat itu telah mengunjungi banyak desa selama kampanye.",
+        "Kandidat itu telah mengunjungi banyak desa selama kampanyenya.",
+        "Kandidat itu telah mengunjungi banyak desa selama kampanye itu.",
+        "Kandidat itu telah mengunjungi banyak desa dalam kampanye.",
+        "Kandidat itu telah mengunjungi banyak desa dalam kampanyenya.",
+        "Kandidat itu telah mengunjungi banyak desa dalam kampanye itu.",
+        "Kandidat tersebut mengunjungi banyak desa selama kampanye.",
+        "Kandidat tersebut mengunjungi banyak desa selama kampanyenya.",
+        "Kandidat tersebut mengunjungi banyak desa selama kampanye itu.",
+        "Kandidat tersebut mengunjungi banyak desa dalam kampanye.",
+        "Kandidat tersebut mengunjungi banyak desa dalam kampanyenya.",
+        "Kandidat tersebut mengunjungi banyak desa dalam kampanye itu.",
+        "Kandidat tersebut sudah mengunjungi banyak desa selama kampanye.",
+        "Kandidat tersebut sudah mengunjungi banyak desa selama kampanyenya.",
+        "Kandidat tersebut sudah mengunjungi banyak desa selama kampanye itu.",
+        "Kandidat tersebut sudah mengunjungi banyak desa dalam kampanye.",
+        "Kandidat tersebut sudah mengunjungi banyak desa dalam kampanyenya.",
+        "Kandidat tersebut sudah mengunjungi banyak desa dalam kampanye itu.",
+        "Kandidat tersebut telah mengunjungi banyak desa selama kampanye.",
+        "Kandidat tersebut telah mengunjungi banyak desa selama kampanyenya.",
+        "Kandidat tersebut telah mengunjungi banyak desa selama kampanye itu.",
+        "Kandidat tersebut telah mengunjungi banyak desa dalam kampanye.",
+        "Kandidat tersebut telah mengunjungi banyak desa dalam kampanyenya.",
+        "Kandidat tersebut telah mengunjungi banyak desa dalam kampanye itu.",
+        "Selama kampanye, kandidat itu mengunjungi banyak desa.",
+        "Selama kampanye, kandidat itu sudah mengunjungi banyak desa.",
+        "Selama kampanye, kandidat itu telah mengunjungi banyak desa.",
+        "Selama kampanye, kandidat tersebut mengunjungi banyak desa.",
+        "Selama kampanye, kandidat tersebut sudah mengunjungi banyak desa.",
+        "Selama kampanye, kandidat tersebut telah mengunjungi banyak desa.",
+        "Selama kampanyenya, kandidat itu mengunjungi banyak desa.",
+        "Selama kampanyenya, kandidat itu sudah mengunjungi banyak desa.",
+        "Selama kampanyenya, kandidat itu telah mengunjungi banyak desa.",
+        "Selama kampanyenya, kandidat tersebut mengunjungi banyak desa.",
+        "Selama kampanyenya, kandidat tersebut sudah mengunjungi banyak desa.",
+        "Selama kampanyenya, kandidat tersebut telah mengunjungi banyak desa.",
+        "Selama kampanye itu, kandidat itu mengunjungi banyak desa.",
+        "Selama kampanye itu, kandidat itu sudah mengunjungi banyak desa.",
+        "Selama kampanye itu, kandidat itu telah mengunjungi banyak desa.",
+        "Selama kampanye itu, kandidat tersebut mengunjungi banyak desa.",
+        "Selama kampanye itu, kandidat tersebut sudah mengunjungi banyak desa.",
+        "Selama kampanye itu, kandidat tersebut telah mengunjungi banyak desa.",
+        "Dalam kampanye, kandidat itu mengunjungi banyak desa.",
+        "Dalam kampanye, kandidat itu sudah mengunjungi banyak desa.",
+        "Dalam kampanye, kandidat itu telah mengunjungi banyak desa.",
+        "Dalam kampanye, kandidat tersebut mengunjungi banyak desa.",
+        "Dalam kampanye, kandidat tersebut sudah mengunjungi banyak desa.",
+        "Dalam kampanye, kandidat tersebut telah mengunjungi banyak desa.",
+        "Dalam kampanyenya, kandidat itu mengunjungi banyak desa.",
+        "Dalam kampanyenya, kandidat itu sudah mengunjungi banyak desa.",
+        "Dalam kampanyenya, kandidat itu telah mengunjungi banyak desa.",
+        "Dalam kampanyenya, kandidat tersebut mengunjungi banyak desa.",
+        "Dalam kampanyenya, kandidat tersebut sudah mengunjungi banyak desa.",
+        "Dalam kampanyenya, kandidat tersebut telah mengunjungi banyak desa.",
+        "Dalam kampanye itu, kandidat itu mengunjungi banyak desa.",
+        "Dalam kampanye itu, kandidat itu sudah mengunjungi banyak desa.",
+        "Dalam kampanye itu, kandidat itu telah mengunjungi banyak desa.",
+        "Dalam kampanye itu, kandidat tersebut mengunjungi banyak desa.",
+        "Dalam kampanye itu, kandidat tersebut sudah mengunjungi banyak desa.",
+        "Dalam kampanye itu, kandidat tersebut telah mengunjungi banyak desa."
+      ]
+    },
+    {
+      "id": "L3-03-1-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Kandidat itu belum pernah punya jabatan di parlemen.",
+      "yue": "嗰個候選人未試過喺國會有職位。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則國會議員當選報道（人物和事件都是虛構）。留意 -nya 名詞化、票數和引述。",
+    "lines": [
+      {
+        "id": "Rina Dewi, seorang guru dari Padang, terpilih menjadi anggota parlemen dalam pemilihan bulan lalu.",
+        "yue": "嚟自巴東嘅老師 Rina Dewi，喺上個月嘅選舉當選為國會議員。"
+      },
+      {
+        "id": "Terpilihnya Rina diumumkan oleh petugas pemilihan pada hari Senin.",
+        "yue": "選舉工作人員喺星期一公佈 Rina 當選。"
+      },
+      {
+        "id": "Rina mendapat sekitar lima puluh ribu suara, jumlah tertinggi di wilayah itu.",
+        "yue": "Rina 攞到大約五萬票，係嗰個地區最多嘅。"
+      },
+      {
+        "id": "Selama kampanye, dia sering berbicara tentang pendidikan dan naiknya biaya sekolah.",
+        "yue": "競選期間，佢成日講教育同學費上升嘅問題。"
+      },
+      {
+        "id": "“Jabatan ini bukan hadiah, melainkan tugas yang besar,” kata Rina kepada wartawan.",
+        "yue": "「呢個職位唔係一份禮物，而係一項重大嘅任務。」Rina 對記者話。"
+      },
+      {
+        "id": "Dia juga menegaskan bahwa suara para guru harus didengar ketika parlemen membuat undang-undang.",
+        "yue": "佢亦強調，國會立法嗰陣一定要聽取老師嘅聲音。"
+      },
+      {
+        "id": "Menurut petugas pemilihan, Rina akan mulai bekerja di Jakarta pada bulan Oktober.",
+        "yue": "選舉工作人員話，Rina 會喺十月開始喺雅加達做嘢。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-03-1-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Selama kampanye, Rina sering berbicara tentang pendidikan dan naiknya ___.",
+        "yue": "除咗教育，Rina 競選時成日講乜嘢上升？照新聞填。",
+        "options": [
+          "biaya sekolah",
+          "harga beras",
+          "harga cabai"
+        ],
+        "answer": "biaya sekolah"
+      },
+      {
+        "id": "L3-03-1-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Rina, jabatan itu bukan hadiah, melainkan ___.",
+        "yue": "Rina 認為嗰個職位唔係禮物，而係乜？照新聞填。",
+        "options": [
+          "tugas",
+          "bantuan",
+          "pilihan"
+        ],
+        "answer": "tugas"
+      },
+      {
+        "id": "L3-03-1-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, Rina akan mulai bekerja di Jakarta pada bulan Oktober.",
+        "yue": "邊個話 Rina 十月開始喺雅加達做嘢？照新聞填。",
+        "options": [
+          "petugas pemilihan",
+          "wartawan",
+          "para guru"
+        ],
+        "answer": "petugas pemilihan"
+      },
+      {
+        "id": "L3-03-1-j4",
+        "type": "translate",
+        "focus": "di-passive",
+        "yue": "（照新聞）國會立法嗰陣，一定要聽取啲老師嘅聲音。（用 di- 句式，suara 做主語）",
+        "answer": "Suara para guru harus didengar ketika parlemen membuat undang-undang.",
+        "accept": [
+          "Suara para guru harus didengar saat parlemen membuat undang-undang.",
+          "Suara para guru harus didengar waktu parlemen membuat undang-undang.",
+          "Suara guru harus didengar ketika parlemen membuat undang-undang.",
+          "Suara guru harus didengar saat parlemen membuat undang-undang.",
+          "Suara guru harus didengar waktu parlemen membuat undang-undang.",
+          "Ketika parlemen membuat undang-undang, suara para guru harus didengar.",
+          "Ketika parlemen membuat undang-undang, suara guru harus didengar.",
+          "Saat parlemen membuat undang-undang, suara para guru harus didengar.",
+          "Saat parlemen membuat undang-undang, suara guru harus didengar.",
+          "Waktu parlemen membuat undang-undang, suara para guru harus didengar.",
+          "Waktu parlemen membuat undang-undang, suara guru harus didengar."
+        ]
+      }
+    ]
+  }
+}

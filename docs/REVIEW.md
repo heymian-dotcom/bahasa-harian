@@ -61,7 +61,7 @@
 
 ## 附錄：全部標音
 
-以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata。
+以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；L3 無讀音資料的 mênimpa、bêrnama、mêmbênarkan、mênêgaskan、mêngungkapkan、mênurutnya、sêlain、sêbaliknya、têrlibat、mêlamar、mêmpêrluas、sêcêpatnya、sêbanyak、bêrbagai、bêrusia、bêrpêngalaman、pêrayaan、mênghormati、bênarkah、mênyêlidiki、têmukan、mênyêbarkan、lêtusan、mêngévakuasi、pêmanasan、kêkêringan、pêrburuan、mêndêrita、mêmbuktikan、mêrantau、pênghargaan、bêrpêndapat、pênêntang、mêwujudkan、mênyimpulkan；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata。
 
 看到不對的，直接圈出來。
 
@@ -133,3 +133,36 @@
 - L2-10-1：présidén、gubêrnur、pêmilihan
 - L2-10-2：têrsangka、pêngadilan、mênangkap、mêncuri
 - L2-10-3：mêlaporkan、mênyampaikan、bêrlangsung、sêkitar、sêjumlah、têrkait
+- L2-11-1：têrsêbut、bêbêrapa、sêluruh、sêbagian
+- L2-11-2：mêlakukan、prosés、kêgiatan、daérah
+- L2-11-3：bêrharap、mêmastikan、mêngadakan、mêlalui、mêngênai、mêmbuka、mênutup、mêmbangun
+- L3-01-1：têlah、pêristiwa、sêtêmpat、mênimpa、têrlêtak
+- L3-01-2：kêpala、lêmbaga、bêrnama
+- L3-01-3：kêtêrangan、mêmbênarkan、mênêgaskan、mêngungkapkan、mêmpêrkirakan、mênurutnya、sêmêntara itu、dêmikian
+- L3-02-1：têrhadap、kêbijakan
+- L3-02-2：mêlainkan、sêrta、sêlain、kêlompok
+- L3-02-3：sêbab、oléh sêbab itu、dêngan dêmikian、sêbaliknya、mênyêbabkan、mêncêgah
+- L3-03-1：parlêmén、kampanyê、têrpilih
+- L3-03-2：dêmi、démonstrasi、mênuntut
+- L3-03-3：pêjabat、mêmêriksa、têrlibat、pêriksa
+- L3-04-1：pêrtumbuhan、ékspor、mêncapai
+- L3-04-2：pêngangguran、mêlamar、tênaga kêrja、lapangan kêrja、mêmpêrluas、mêmpêrpanjang、mêmpêrmudah
+- L3-04-3：konsumén、mérêk、pêrdagangan、kêuntungan、kêrugian、sêcêpatnya、sêbanyak-banyaknya
+- L3-05-1：bêrbagai、kêmiskinan、kêsênjangan、kêbutuhan
+- L3-05-2：béasiswa、univêrsitas、mêraih、bêrusia、bêrkualitas、bêrpêngalaman
+- L3-05-3：gêréja、pêrayaan、mênghormati、bênarkah
+- L3-06-1：pêlaku、pêncurian、pêmbunuhan、mênyêlidiki、mênêmukan、téwas、sênjata、têmukan、mêninggal
+- L3-06-2：têrdakwa、pênjara、dênda、têrpidana
+- L3-06-3：sêbaiknya、pênipuan、média sosial、mênyêbarkan、kêliru、sêbarkan
+- L3-07-1：sêbanyak、lêtusan、pêngungsi、mêngévakuasi、pênyêlamatan、bêrat
+- L3-07-2：pêmanasan global、énérgi、kêkêringan、mêlindungi、bêrkêlanjutan
+- L3-07-3：pêrburuan、mêngurangi
+- L3-08-1：gêjala、mênular、pênyakit、pêncêgahan、mêndêrita、disêbabkan
+- L3-08-2：kêmungkinan、pênêlitian、pênêliti、téknologi、mêmbuktikan、têrbukti
+- L3-08-3：méntal、strés、kêbiasaan、sêimbang、mêrawat、bêrjalan kaki
+- L3-09-1：intêrnasional、duta bêsar、kêrja sama、pêrbatasan、pêrdamaian、sêpakat、kêdua、kêtiga、pêrtama
+- L3-09-2：têmpat、mêrantau
+- L3-09-3：sêbagai、sêni、pênyanyi、paméran、pênghargaan、kênal
+- L3-10-1：sêharusnya、éditorial、mênilai、bêrpêndapat、objéktif、pêndukung、pênêntang
+- L3-10-2：pêngalaman、pêrjuangan、sêdêrhana、mêwujudkan
+- L3-10-3：sêcara、mênyimpulkan、rédaksi、édisi

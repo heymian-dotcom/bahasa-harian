@@ -73,6 +73,16 @@
 - 新聞語言要像真的報道，但全部虛構：不用真實政治人物、公司、案件、統計或仍在發生的事件；可用真實城市名，`brief` 註明是虛構報道。涉及罪案、宗教、示威、災難時，用字中立克制，未定罪用 diduga。
 - 重用 L2 的詞綴和句式；見到長詞，`trap` 或 `explain` 指出詞根。
 - 由這級起 `yue` 仍是自然粵語口語，但要準確對應新聞語氣（據稱、透露、證實不可混用）。
+- `trap`、`explain`、`brief` 仍然用書面語，只有 `yue` 用粵語口語：誤「telah 只用喺書面，唔好單獨用嚟答問題」→ 正「telah 主要用於書面，不可單獨用來回答問題」。
+- 導語已有確實時間就不加 telah：誤「Gempa telah menimpa wilayah itu, Senin dini hari.」→ 正「Gempa terjadi di wilayah itu, Senin dini hari.」；telah 留給「截至某時已經…」：Hingga Senin siang, sekitar lima puluh warga telah mengungsi.
+- 寫完報道要逐句核對時間線：誤：山泥在 Senin dini hari 傾瀉，卻寫「之前」落雨落到 Senin pagi → 正「Hujan turun sejak Minggu sore hingga peristiwa itu terjadi.」
+- 預告、估計和評價要有消息來源：誤「Jalan itu akan dibersihkan hari Selasa.」→ 正「Menurut pemerintah setempat, jalan itu akan dibersihkan hari Selasa.」
+- 練習不可照抄同課任何例句（包括詞的例句和語法例句）：誤：例句和翻譯題都是「Dia salah satu saksi.」→ 正：翻譯題改考「Menteri mengunjungi salah satu sekolah.」；讀後題的翻譯句也不可洩露其他題的答案。
+- 讀後題的干擾項優先用文中出現過的時間、地點和人物：誤：居民疏散去邊度配 sekolah／kantor／pasar（後兩個文中沒有）→ 正：幾時開始落雨配 Minggu sore／Senin dini hari／Senin siang。
+- 搭配要自然、關係要清楚：誤 bertemu seorang dokter → 正 bertemu dengan seorang dokter；誤 memakai jalan yang lebih jauh → 正 lewat jalan yang lebih jauh；誤 harga terlalu mahal → 正 harga terlalu tinggi／barang terlalu mahal；誤「anggota lembaga yang bernama Sungai Bersih」（不知誰叫這名）→ 正「anggota lembaga bernama Sungai Bersih」。
+- 口語對話介紹職銜用同位語，不用 yaitu：誤「Pak Hasan, yaitu kepala Dinas…」→ 正「Pak Hasan, Kepala Dinas…」；機構全名和它前面的職銜大寫，泛指才小寫（kepala sekolah）。
+- `yue` 不可加減資訊：para warga 誤「嗰啲居民」→ 正「啲居民」；sebanyak dua ratus warga 誤「多達二百個居民」→ 正「共有二百個居民」（sebanyak 中性，hingga 才是「多達」）；gempa 不可譯「吹襲」（只用於風暴）。
+- 更正 notes.json：pun 解「也／連」時分開寫，但 meskipun、maupun、walaupun 等固定詞連寫；rumahnya besar-besar 是「啲屋間間都好大」，不是「多而各異」；didakwa 是 di-＋dakwa，不是 -i 被動（dijatuhi 才是）；demi 後面多數是名詞，也可接動詞。
 
 ## 常見問題（審校後補充）
 

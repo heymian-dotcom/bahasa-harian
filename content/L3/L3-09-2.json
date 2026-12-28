@@ -1,0 +1,379 @@
+{
+  "id": "L3-09-2",
+  "unit": "L3-09",
+  "title": "離鄉別井",
+  "words": [
+    {
+      "id": "tempat",
+      "text": "tempat",
+      "pron": "têmpat",
+      "pos": "名詞",
+      "yue": "地方",
+      "en": "place",
+      "trap": "tempat 可以帶出關係句：tempat saya bekerja（我返工嘅地方）。",
+      "example": {
+        "id": "Ini tempat parkir untuk tamu.",
+        "yue": "呢度係客人泊車嘅地方。"
+      }
+    },
+    {
+      "id": "lahir",
+      "text": "lahir",
+      "pos": "動詞",
+      "yue": "出世",
+      "en": "to be born",
+      "example": {
+        "id": "Anak itu lahir di Medan.",
+        "yue": "嗰個細路喺棉蘭出世。"
+      }
+    },
+    {
+      "id": "migran",
+      "text": "migran",
+      "pos": "名詞",
+      "yue": "移工、移民",
+      "en": "migrant",
+      "enBridge": "migrant → migran。",
+      "example": {
+        "id": "Banyak pekerja migran tinggal di Hong Kong.",
+        "yue": "好多移工住喺香港。"
+      }
+    },
+    {
+      "id": "imigrasi",
+      "text": "imigrasi",
+      "pos": "名詞",
+      "yue": "入境事務",
+      "en": "immigration",
+      "enBridge": "immigration → imigrasi。",
+      "example": {
+        "id": "Petugas imigrasi sedang mengecek dokumen saya.",
+        "yue": "入境處人員核對緊我啲文件。"
+      }
+    },
+    {
+      "id": "paspor",
+      "text": "paspor",
+      "pos": "名詞",
+      "yue": "護照",
+      "en": "passport",
+      "example": {
+        "id": "Paspor saya ada di dalam tas.",
+        "yue": "我本護照喺個袋入面。"
+      }
+    },
+    {
+      "id": "izin",
+      "text": "izin",
+      "pos": "名詞",
+      "yue": "許可",
+      "en": "permission, permit",
+      "example": {
+        "id": "Kami sudah mendapat izin dari polisi.",
+        "yue": "我哋已經得到警方許可。"
+      }
+    },
+    {
+      "id": "merantau",
+      "text": "merantau",
+      "pron": "mêrantau",
+      "pos": "動詞",
+      "yue": "離鄉謀生",
+      "en": "to leave home to make a living",
+      "root": "rantau",
+      "trap": "merantau 指離開家鄉到外地謀生或求學，是印尼文化的常用詞；不限於出國。",
+      "example": {
+        "id": "Kakak saya merantau ke Jakarta setelah lulus.",
+        "yue": "我家姐畢業之後就去咗雅加達闖。"
+      }
+    },
+    {
+      "id": "kampung-halaman",
+      "text": "kampung halaman",
+      "pos": "名詞",
+      "yue": "家鄉",
+      "en": "hometown, home village",
+      "example": {
+        "id": "Dia pulang ke kampung halaman setiap tahun.",
+        "yue": "佢每年都返家鄉。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "m",
+      "n"
+    ]
+  ],
+  "grammar": {
+    "point": "tempat：…的地方（關係句）",
+    "focus": "tempat",
+    "explain": "tempat 本來是「地方」。放在名詞和句子之間，表示「……的那個地方」：desa tempat dia lahir（他出生的村子）。次序是：地方名詞 + tempat + 主語 + 動詞。\n\n受英文 where 影響，有人會用 di mana 來連接，但標準語用 tempat：Ini kantor tempat saya bekerja。di mana 用來發問。\n\ntempat 也可以不帶前面的名詞：tempat saya bekerja（我工作的地方）。詞根提示：merantau → rantau。",
+    "examples": [
+      {
+        "id": "Ini desa tempat dia lahir.",
+        "yue": "呢條就係佢出世嘅村。",
+        "gloss": "這／村子／地方／他／出生"
+      },
+      {
+        "id": "Kantor tempat saya bekerja terletak di dekat stasiun.",
+        "yue": "我返工嘅公司喺車站附近。",
+        "gloss": "辦公室／地方／我／工作／位於／在／附近／車站"
+      },
+      {
+        "id": "Rumah sakit tempat ibu saya bekerja sangat besar.",
+        "yue": "我媽媽返工嗰間醫院好大。",
+        "gloss": "醫院／地方／媽媽／我／工作／很／大"
+      },
+      {
+        "id": "Tempat kami bertemu adalah sebuah toko buku.",
+        "yue": "我哋見面嘅地方係一間書店。",
+        "gloss": "地方／我們／見面／是／一間／店／書"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rudi",
+      "id": "Maya, paspor kamu sudah siap?",
+      "yue": "Maya，你本護照準備好未？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Belum. Saya akan pergi ke kantor imigrasi besok.",
+      "yue": "未。我聽日會去入境事務處。"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Jangan terlambat. Kita berangkat bulan depan.",
+      "yue": "唔好拖到太遲。我哋下個月出發。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apakah kita perlu izin untuk merekam di Singapura?",
+      "yue": "我哋喺新加坡錄影要唔要申請許可？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Ya, perlu. Saya sudah mengirim formulirnya.",
+      "yue": "要㗎。我已經寄咗份表格。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Terima kasih, Rudi.",
+      "yue": "好。唔該晒，Rudi。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-09-2-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "asin",
+          "yue": "鹹"
+        },
+        {
+          "text": "asing",
+          "yue": "外國、陌生"
+        }
+      ],
+      "answer": "asing"
+    },
+    {
+      "id": "L3-09-2-x2",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Kantor imigrasi tutup pada hari Minggu.",
+      "yue": "入境事務處星期日唔開。"
+    },
+    {
+      "id": "L3-09-2-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Dia lahir di sebuah desa di dekat gunung.",
+      "yue": "佢喺山邊一條村出世。"
+    },
+    {
+      "id": "L3-09-2-x4",
+      "type": "fill",
+      "focus": "tempat",
+      "sentence": "Itu sekolah ___ saya belajar.",
+      "yue": "嗰間係我讀書嘅學校。",
+      "options": [
+        "tempat",
+        "yang",
+        "mana"
+      ],
+      "answer": "tempat"
+    },
+    {
+      "id": "L3-09-2-x5",
+      "type": "fill",
+      "focus": "me-verb",
+      "sentence": "Dia ___ ke Surabaya karena tidak ada lowongan di desanya.",
+      "yue": "佢離鄉去咗泗水搵食，因為佢條村冇職位空缺。（用 me- 形式，詞根 rantau）",
+      "answer": "merantau"
+    },
+    {
+      "id": "L3-09-2-x6",
+      "type": "order",
+      "focus": "tempat",
+      "yue": "嗰個係佢返工嘅城市。",
+      "tokens": [
+        "itu",
+        "kota",
+        "tempat",
+        "dia",
+        "bekerja"
+      ],
+      "answer": "Itu kota tempat dia bekerja."
+    },
+    {
+      "id": "L3-09-2-x7",
+      "type": "translate",
+      "focus": "tempat",
+      "yue": "我爸爸出世嗰條村好細。",
+      "answer": "Desa tempat ayah saya lahir sangat kecil.",
+      "accept": [
+        "Desa tempat ayahku lahir sangat kecil.",
+        "Desa tempat bapak saya lahir sangat kecil.",
+        "Desa tempat lahir ayah saya sangat kecil.",
+        "Desa tempat ayah saya lahir kecil sekali.",
+        "Desa tempat bapak saya lahir kecil sekali.",
+        "Desa tempat ayahku lahir kecil sekali.",
+        "Desa tempat lahir ayah saya kecil sekali.",
+        "Desa tempat ayah saya lahir kecil.",
+        "Desa tempat ayah saya dilahirkan sangat kecil.",
+        "Desa tempat ayah saya lahir itu sangat kecil."
+      ]
+    },
+    {
+      "id": "L3-09-2-x8",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "我仲未有護照。",
+      "answer": "Saya belum punya paspor.",
+      "accept": [
+        "Aku belum punya paspor.",
+        "Saya belum mempunyai paspor.",
+        "Saya belum memiliki paspor.",
+        "Saya masih belum punya paspor.",
+        "Aku masih belum punya paspor.",
+        "Aku belum mempunyai paspor.",
+        "Aku belum memiliki paspor."
+      ]
+    },
+    {
+      "id": "L3-09-2-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Dia sudah lama merantau dan jauh dari kampung halaman.",
+      "yue": "佢離鄉謀生咗好耐，離家鄉好遠。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則人物報道（村子、人物和店舖全部虛構）。留意 tempat 帶出的地方，以及事情發生的先後次序。",
+    "lines": [
+      {
+        "id": "Banyak warga sebuah desa di Lombok merantau ke luar negeri untuk mencari pekerjaan.",
+        "yue": "龍目一條村有好多村民去外國闖，搵工做。"
+      },
+      {
+        "id": "Salah satu dari mereka adalah Hasan, yang pernah bekerja di Malaysia selama lima tahun.",
+        "yue": "Hasan 係其中一個，佢曾經喺馬來西亞做咗五年嘢。"
+      },
+      {
+        "id": "Tahun lalu, dia pulang ke kampung halaman, yaitu desa tempat dia lahir.",
+        "yue": "舊年，佢返到家鄉，即係佢出世嗰條村。"
+      },
+      {
+        "id": "“Gaji di Malaysia lebih tinggi, tetapi saya mau tinggal bersama keluarga,” kata Hasan.",
+        "yue": "「馬來西亞嘅人工高啲，但係我想同屋企人一齊住。」Hasan 話。"
+      },
+      {
+        "id": "Sekarang dia punya toko, dan dua orang tetangganya bekerja di toko itu.",
+        "yue": "而家佢有間舖，佢兩個鄰居喺間舖度返工。"
+      },
+      {
+        "id": "Menurut kepala desa, Rina Wati, setiap pekerja migran harus punya paspor dan izin kerja.",
+        "yue": "村長 Rina Wati 話，每個移工都一定要有護照同工作許可。"
+      },
+      {
+        "id": "Dia juga meminta agar warga tidak berangkat tanpa dokumen resmi.",
+        "yue": "佢亦要求村民唔好喺冇正式文件嘅情況下出發。"
+      },
+      {
+        "id": "Menurut Rina, informasi tentang imigrasi akan diberikan kepada warga bulan depan.",
+        "yue": "Rina 話，下個月會向村民提供出入境資訊。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-09-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Hasan pernah bekerja di Malaysia selama ___ tahun.",
+        "yue": "Hasan 喺馬來西亞做咗幾多年嘢？照新聞填。",
+        "options": [
+          "lima",
+          "dua",
+          "sepuluh"
+        ],
+        "answer": "lima"
+      },
+      {
+        "id": "L3-09-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Hasan pulang karena mau tinggal bersama ___.",
+        "yue": "Hasan 返嚟係因為想同邊個一齊住？照新聞填。",
+        "options": [
+          "keluarga",
+          "tetangga",
+          "kepala desa"
+        ],
+        "answer": "keluarga"
+      },
+      {
+        "id": "L3-09-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ mengatakan bahwa pekerja migran harus punya paspor dan izin kerja.",
+        "yue": "邊個話移工一定要有護照同工作許可？照新聞填。",
+        "options": [
+          "Rina Wati",
+          "Hasan",
+          "Petugas imigrasi"
+        ],
+        "answer": "Rina Wati"
+      },
+      {
+        "id": "L3-09-2-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）馬來西亞嘅人工高啲，但係我想同屋企人一齊住。",
+        "answer": "Gaji di Malaysia lebih tinggi, tetapi saya mau tinggal bersama keluarga.",
+        "accept": [
+          "Gaji di Malaysia lebih tinggi, namun saya mau tinggal bersama keluarga.",
+          "Gaji di Malaysia lebih tinggi, tetapi saya ingin tinggal bersama keluarga.",
+          "Gaji di Malaysia lebih tinggi, tetapi saya mau tinggal dengan keluarga.",
+          "Gaji di Malaysia lebih tinggi, tetapi saya mau tinggal bersama keluarga saya.",
+          "Gaji di Malaysia lebih tinggi, tetapi saya mau tinggal dengan keluarga saya.",
+          "Gaji di Malaysia lebih tinggi, tetapi aku mau tinggal bersama keluarga.",
+          "Gaji di Malaysia lebih tinggi, tapi saya mau tinggal bersama keluarga."
+        ]
+      }
+    ]
+  }
+}

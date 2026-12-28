@@ -1,0 +1,285 @@
+{
+  "id": "L3-08-1",
+  "unit": "L3-08",
+  "title": "疫情",
+  "words": [
+    {
+      "id": "wabah",
+      "text": "wabah",
+      "pos": "名詞",
+      "yue": "疫情",
+      "en": "outbreak, epidemic",
+      "example": { "id": "Wabah itu menimpa sejumlah desa di Lombok.", "yue": "嗰場疫情波及龍目幾條村。" }
+    },
+    {
+      "id": "virus",
+      "text": "virus",
+      "pos": "名詞",
+      "yue": "病毒",
+      "en": "virus",
+      "example": { "id": "Para dokter belum tahu banyak tentang virus itu.", "yue": "啲醫生對嗰種病毒了解仲未多。" }
+    },
+    {
+      "id": "gejala",
+      "text": "gejala",
+      "pron": "gêjala",
+      "pos": "名詞",
+      "yue": "症狀",
+      "en": "symptom",
+      "example": { "id": "Demam adalah salah satu gejala penyakit itu.", "yue": "發燒係嗰種病嘅其中一個症狀。" }
+    },
+    {
+      "id": "menular",
+      "text": "menular",
+      "pron": "mênular",
+      "pos": "動詞",
+      "yue": "傳染",
+      "en": "to spread, be contagious",
+      "root": "tular",
+      "trap": "menular 是不帶受詞的動詞，指病本身會傳染：penyakit menular（傳染病）。",
+      "example": { "id": "Penyakit ini bisa menular dengan cepat.", "yue": "呢種病可以傳染得好快。" }
+    },
+    {
+      "id": "vaksin",
+      "text": "vaksin",
+      "pos": "名詞",
+      "yue": "疫苗",
+      "en": "vaccine",
+      "example": { "id": "Anak saya belum mendapat vaksin.", "yue": "我個細路仲未打疫苗。" }
+    },
+    {
+      "id": "penyakit",
+      "text": "penyakit",
+      "pron": "pênyakit",
+      "pos": "名詞",
+      "yue": "疾病",
+      "en": "disease, illness",
+      "root": "sakit",
+      "trap": "sakit 是「病、痛」這個狀態（也可作形容詞「生病的」），penyakit 是某一種疾病。",
+      "example": { "id": "Dokter menjelaskan penyakit itu kepada pasien.", "yue": "醫生向病人解釋嗰種病。" }
+    },
+    {
+      "id": "pencegahan",
+      "text": "pencegahan",
+      "pron": "pêncêgahan",
+      "pos": "名詞",
+      "yue": "預防",
+      "en": "prevention",
+      "root": "cegah",
+      "example": { "id": "Kebersihan penting untuk pencegahan penyakit.", "yue": "清潔衛生對預防疾病好重要。" }
+    },
+    {
+      "id": "menderita",
+      "text": "menderita",
+      "pron": "mêndêrita",
+      "pos": "動詞",
+      "yue": "患有、受苦",
+      "en": "to suffer (from)",
+      "root": "derita",
+      "trap": "menderita 後面直接接病名或苦況，不加介詞。",
+      "enBridge": "suffer from → menderita（不用另加 from）。",
+      "example": { "id": "Ibu itu menderita demam tinggi selama tiga hari.", "yue": "嗰位女士發高燒發咗三日。" }
+    }
+  ],
+  "contrasts": [["p", "b"], ["k", ""], ["r", "l"]],
+  "grammar": {
+    "point": "disebabkan oleh：解釋成因",
+    "focus": "disebabkan",
+    "explain": "disebabkan oleh 表示「由……引起」，用來交代成因：結果 + disebabkan oleh + 原因。\n\n詞根是 sebab（原因）。menyebabkan 是主動：原因 + menyebabkan + 結果；disebabkan 是被動，次序相反。s 在 meny- 後消失，在 di- 後保留。\n\n新聞中常見 yang disebabkan oleh，用來修飾前面的名詞：penyakit yang disebabkan oleh virus。成因未確定時，要加上消息來源，例如 menurut dokter。",
+    "examples": [
+      { "id": "Penyakit ini disebabkan oleh virus.", "yue": "呢種病係由病毒引起嘅。", "gloss": "疾病／這／被引起／由／病毒" },
+      {
+        "id": "Banjir itu disebabkan oleh hujan yang turun sejak hari Minggu.",
+        "yue": "嗰場水浸係由星期日開始落嘅雨造成嘅。",
+        "gloss": "水災／那／被引起／由／雨／（連接詞）／落下／自從／日／星期日"
+      },
+      { "id": "Virus itu menyebabkan demam tinggi.", "yue": "嗰種病毒會引起高燒。", "gloss": "病毒／那／引起／發燒／高" },
+      {
+        "id": "Penyakit yang disebabkan oleh virus tidak selalu menular.",
+        "yue": "由病毒引起嘅病唔一定會傳染。",
+        "gloss": "疾病／（連接詞）／被引起／由／病毒／不／總是／傳染"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Rudi, kamu jadi wawancara dengan Dokter Sari besok?",
+      "yue": "Rudi，你聽日係咪照舊訪問 Sari 醫生？"
+    },
+    { "speaker": "Rudi", "id": "Jadi. Kami akan berbicara tentang vaksin untuk anak.", "yue": "照舊。我哋會傾細路打嘅疫苗。" },
+    { "speaker": "Dewi", "id": "Vaksin itu untuk mencegah penyakit apa?", "yue": "嗰隻疫苗係預防咩病㗎？" },
+    { "speaker": "Rudi", "id": "Saya belum tahu. Saya akan menanyakannya besok.", "yue": "我仲未知。我聽日會問清楚。" },
+    { "speaker": "Dewi", "id": "Kamu juga perlu menanyakan biayanya.", "yue": "你仲要問埋費用。" },
+    {
+      "speaker": "Rudi",
+      "id": "Baik. Saya juga mau tahu apakah vaksin itu aman untuk anak yang sakit.",
+      "yue": "好。我亦都想知有病嘅細路打嗰隻疫苗安唔安全。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L3-08-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kota", "yue": "城市" }, { "text": "kotak", "yue": "盒" }],
+      "answer": "kotak"
+    },
+    {
+      "id": "L3-08-1-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Para pasien mengalami demam dan pusing.",
+      "yue": "啲病人發燒同頭暈。"
+    },
+    {
+      "id": "L3-08-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Virus itu menular dari orang ke orang.",
+      "yue": "嗰種病毒會人傳人。"
+    },
+    {
+      "id": "L3-08-1-x4",
+      "type": "fill",
+      "focus": "disebabkan",
+      "sentence": "Kecelakaan itu ___ oleh jalan yang rusak.",
+      "yue": "嗰宗意外係由爛路造成嘅。",
+      "options": ["disebabkan", "menyebabkan", "sebab"],
+      "answer": "disebabkan"
+    },
+    {
+      "id": "L3-08-1-x5",
+      "type": "fill",
+      "focus": "pean-noun",
+      "sentence": "Dinas Kesehatan memberikan informasi tentang ___ penyakit.",
+      "yue": "衛生局提供有關預防疾病嘅資料。（用 pe- -an 形式，詞根 cegah）",
+      "answer": "pencegahan"
+    },
+    {
+      "id": "L3-08-1-x6",
+      "type": "order",
+      "focus": "disebabkan",
+      "yue": "嗰場疫情係由一種新病毒引起嘅。",
+      "tokens": ["wabah", "itu", "disebabkan", "oleh", "virus", "baru"],
+      "answer": "Wabah itu disebabkan oleh virus baru."
+    },
+    {
+      "id": "L3-08-1-x7",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "好多細路患有呢種病。（用 menderita）",
+      "answer": "Banyak anak menderita penyakit ini.",
+      "accept": [
+        "Banyak anak yang menderita penyakit ini.",
+        "Ada banyak anak yang menderita penyakit ini.",
+        "Banyak anak kecil menderita penyakit ini.",
+        "Penyakit ini diderita oleh banyak anak.",
+        "Penyakit ini diderita banyak anak."
+      ]
+    },
+    {
+      "id": "L3-08-1-x8",
+      "type": "translate",
+      "focus": "news-a2",
+      "yue": "嗰種病毒好易傳染。",
+      "answer": "Virus itu mudah menular.",
+      "accept": [
+        "Virus itu sangat mudah menular.",
+        "Virus itu mudah sekali menular.",
+        "Virus tersebut mudah menular.",
+        "Virus tersebut sangat mudah menular.",
+        "Virusnya mudah menular.",
+        "Virusnya sangat mudah menular.",
+        "Virus tersebut mudah sekali menular.",
+        "Virus itu sangat menular.",
+        "Virusnya mudah sekali menular."
+      ]
+    },
+    {
+      "id": "L3-08-1-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Warga perlu mengetahui gejala penyakit itu.",
+      "yue": "居民需要知道嗰種病嘅症狀。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則傳染病報道（地點、人物和事件全部虛構）。留意病因怎樣交代、誰說了甚麼，以及政府採取了甚麼措施。",
+    "lines": [
+      {
+        "id": "Sebanyak dua puluh anak di sebuah desa di wilayah Bogor menderita penyakit menular sejak hari Senin.",
+        "yue": "由星期一起，茂物地區一條村共有二十個細路患上傳染病。"
+      },
+      { "id": "Menurut Dinas Kesehatan Bogor, penyakit itu disebabkan oleh virus.", "yue": "茂物衛生局話，嗰種病係由病毒引起。" },
+      { "id": "Gejala yang paling sering dilaporkan adalah demam dan pusing.", "yue": "最多人報告嘅症狀係發燒同頭暈。" },
+      {
+        "id": "“Penyakit ini mudah menular, tetapi warga tidak perlu takut,” ujar Kepala Dinas Kesehatan Bogor, Hasan.",
+        "yue": "「呢種病好易傳染，但係居民唔使驚。」茂物衛生局局長 Hasan 話。"
+      },
+      {
+        "id": "Dua anak yang demam tinggi telah dibawa ke rumah sakit oleh orang tua mereka.",
+        "yue": "兩個發高燒嘅細路已經由佢哋父母送咗去醫院。"
+      },
+      {
+        "id": "Untuk pencegahan, sekolah di desa itu ditutup selama tiga hari oleh pemerintah setempat.",
+        "yue": "為咗預防，當地政府將村入面嘅學校關閉三日。"
+      },
+      {
+        "id": "Menurut Hasan, petugas juga akan memberikan informasi tentang penyakit itu kepada warga.",
+        "yue": "Hasan 話，工作人員亦會向居民提供有關嗰種病嘅資料。"
+      },
+      {
+        "id": "Dinas Kesehatan meminta warga segera menghubungi petugas jika anak mereka demam.",
+        "yue": "衛生局要求居民，如果細路發燒就即刻聯絡工作人員。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L3-08-1-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ anak menderita penyakit menular itu.",
+        "yue": "有幾多個細路患上嗰種傳染病？照新聞填。",
+        "options": ["Dua puluh", "Dua belas", "Dua"],
+        "answer": "Dua puluh"
+      },
+      {
+        "id": "L3-08-1-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekolah di desa itu ditutup selama ___.",
+        "yue": "間學校關閉幾耐？照新聞填。",
+        "options": ["tiga hari", "dua hari", "dua puluh hari"],
+        "answer": "tiga hari"
+      },
+      {
+        "id": "L3-08-1-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekolah di desa itu ditutup oleh ___.",
+        "yue": "邊個關閉間學校？照新聞填。",
+        "options": ["pemerintah setempat", "orang tua anak-anak", "rumah sakit"],
+        "answer": "pemerintah setempat"
+      },
+      {
+        "id": "L3-08-1-j4",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞引述）呢種病好易傳染，但係居民唔使驚。",
+        "answer": "Penyakit ini mudah menular, tetapi warga tidak perlu takut.",
+        "accept": [
+          "Penyakit ini mudah menular, namun warga tidak perlu takut.",
+          "Penyakit ini mudah menular, tetapi para warga tidak perlu takut.",
+          "Penyakit ini mudah menular, namun para warga tidak perlu takut.",
+          "Penyakit ini sangat mudah menular, tetapi warga tidak perlu takut.",
+          "Penyakit ini mudah sekali menular, tetapi warga tidak perlu takut.",
+          "Penyakit ini mudah menular, tetapi warga tidak usah takut.",
+          "Penyakit ini mudah menular, tapi warga tidak perlu takut."
+        ]
+      }
+    ]
+  },
+  "forms": [{ "text": "disebabkan", "pron": "disêbabkan", "yue": "由…引起" }]
+}
