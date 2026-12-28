@@ -1,0 +1,272 @@
+{
+  "id": "L4-06-2",
+  "unit": "L4-06",
+  "title": "唔答問題點算",
+  "words": [
+    {
+      "id": "menanggapi",
+      "text": "menanggapi",
+      "pron": "mênanggapi",
+      "pos": "動詞",
+      "yue": "回應",
+      "en": "to respond to",
+      "root": "tanggap",
+      "trap": "menanggapi 直接接賓語，不用加 tentang。",
+      "example": { "id": "Menteri itu menanggapi kritik warga.", "yue": "嗰位部長回應咗居民嘅批評。" }
+    },
+    {
+      "id": "menghindari",
+      "text": "menghindari",
+      "pron": "mênghindari",
+      "pos": "動詞",
+      "yue": "迴避",
+      "en": "to avoid, evade",
+      "root": "hindar",
+      "example": { "id": "Dia menghindari para wartawan.", "yue": "佢迴避啲記者。" }
+    },
+    {
+      "id": "komentar",
+      "text": "komentar",
+      "pron": "koméntar",
+      "pos": "名詞",
+      "yue": "評論",
+      "en": "comment",
+      "enBridge": "comment → komentar（é）。",
+      "example": { "id": "Kami masih menunggu komentar dari polisi.", "yue": "我哋仲等緊警方嘅評論。" }
+    },
+    {
+      "id": "enggan",
+      "text": "enggan",
+      "pron": "ênggan",
+      "pos": "形容詞",
+      "yue": "不願",
+      "en": "reluctant, unwilling",
+      "example": { "id": "Saksi itu enggan berbicara.", "yue": "嗰個證人唔願開口。" }
+    },
+    {
+      "id": "mendesak",
+      "text": "mendesak",
+      "pron": "mêndêsak",
+      "pos": "動詞",
+      "yue": "催促；緊急",
+      "en": "to urge, press; urgent",
+      "root": "desak",
+      "trap": "作形容詞時指「緊急」：kebutuhan yang mendesak（迫切需要）。",
+      "example": { "id": "Warga mendesak pemerintah untuk memperbaiki jembatan.", "yue": "居民催促政府整返好條橋。" }
+    },
+    {
+      "id": "bertanggung-jawab",
+      "text": "bertanggung jawab",
+      "pron": "bêrtanggung jawab",
+      "pos": "動詞",
+      "yue": "負責",
+      "en": "to be responsible",
+      "root": "tanggung jawab",
+      "trap": "為某事負責常用 atas 或 terhadap。",
+      "example": { "id": "Perusahaan itu harus bertanggung jawab atas polusi sungai.", "yue": "嗰間公司要為河流污染負責。" }
+    },
+    {
+      "id": "transparan",
+      "text": "transparan",
+      "pos": "形容詞",
+      "yue": "透明",
+      "en": "transparent",
+      "enBridge": "transparent → transparan。",
+      "example": { "id": "Pemerintah harus transparan tentang anggaran.", "yue": "政府喺預算方面一定要透明。" }
+    },
+    {
+      "id": "evaluasi",
+      "text": "evaluasi",
+      "pron": "évaluasi",
+      "pos": "名詞",
+      "yue": "檢討、評估",
+      "en": "evaluation",
+      "enBridge": "evaluation → evaluasi（é）。",
+      "example": { "id": "Sekolah akan melakukan evaluasi terhadap program itu.", "yue": "學校會檢討嗰個計劃。" }
+    }
+  ],
+  "forms": [
+    { "text": "berkomentar", "pron": "bêrkoméntar", "yue": "評論（動詞）" },
+    { "text": "tanggapi", "yue": "回應（詞根＋-i）" },
+    { "text": "hindari", "yue": "迴避（詞根＋-i）" },
+    { "text": "desak", "pron": "dêsak", "yue": "催促、施壓（詞根）" }
+  ],
+  "contrasts": [["n", "ng"], ["m", "n"], ["d", "t"]],
+  "grammar": {
+    "point": "enggan、menghindari：拒答的寫法",
+    "focus": "evasive",
+    "explain": "受訪者不回答時，記者要寫得準確，不同情況用不同說法。enggan berkomentar 是「不願評論」，語氣較輕；menolak berkomentar 是「拒絕評論」，較重，要對方明確拒絕才用。\n\n如果聯絡了對方但沒有回覆，寫 belum memberikan tanggapan（尚未回應），不能寫成拒絕。\n\n寫稿只寫看到和聽到的事實，不猜動機。現場追問可以直接而客氣：Jadi, siapa yang bertanggung jawab?",
+    "examples": [
+      { "id": "Polisi enggan berkomentar tentang kasus itu.", "yue": "警方唔願評論嗰單案。", "gloss": "警方／不願／評論／關於／案件／那" },
+      { "id": "Perusahaan itu menolak berkomentar.", "yue": "嗰間公司拒絕評論。", "gloss": "公司／那／拒絕／評論" },
+      {
+        "id": "Hingga hari Jumat, sekolah belum memberikan tanggapan.",
+        "yue": "直到星期五，學校仍未回應。",
+        "gloss": "直到／星期／五／學校／未／給予／回應"
+      },
+      {
+        "id": "Jadi, siapa yang bertanggung jawab atas kecelakaan itu?",
+        "yue": "咁，邊個要為嗰宗意外負責？",
+        "gloss": "那麼／誰／的／負責／對／意外／那"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, apakah wali kota menanggapi kritik anggota parlemen tentang anggaran?",
+      "yue": "Maya，市長有冇回應議員對預算嘅批評？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Dia enggan berkomentar, Pak. Saya sudah mendesaknya dua kali.",
+      "yue": "佢唔願評論，Budi 生。我追問咗兩次。"
+    },
+    { "speaker": "Budi", "id": "Jadi, siapa yang bertanggung jawab?", "yue": "咁邊個負責？" },
+    {
+      "speaker": "Maya",
+      "id": "Belum jelas. Juru bicara hanya mengatakan bahwa evaluasi sedang dilakukan.",
+      "yue": "仲未清楚。發言人只係話檢討緊。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Kita tidak tahu mengapa dia menghindari pertanyaan itu. Jadi, jangan menulis alasannya.",
+      "yue": "我哋唔知佢點解迴避嗰條問題，所以唔好寫佢有咩理由。"
+    },
+    { "speaker": "Maya", "id": "Baik, Pak. Saya akan menghubungi juru bicara lagi.", "yue": "好嘅，Budi 生。我會再聯絡發言人。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-06-2-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
+      "answer": "asing"
+    },
+    {
+      "id": "L4-06-2-x2",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Dia enggan memberikan komentar.",
+      "yue": "佢唔願意作出評論。"
+    },
+    {
+      "id": "L4-06-2-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Pemerintah didesak untuk lebih transparan.",
+      "yue": "政府畀人催促要更加透明。"
+    },
+    {
+      "id": "L4-06-2-x4",
+      "type": "fill",
+      "focus": "evasive",
+      "sentence": "Wali kota ___ berkomentar tentang biaya itu.",
+      "yue": "市長唔願意評論嗰筆費用。",
+      "options": ["enggan", "ingin", "boleh"],
+      "answer": "enggan"
+    },
+    {
+      "id": "L4-06-2-x5",
+      "type": "fill",
+      "focus": "i-verb",
+      "sentence": "Polisi belum ___ laporan warga.",
+      "yue": "警方仲未回應居民嘅舉報。（用 me- 形式加 -i，詞根 tanggap）",
+      "answer": "menanggapi"
+    },
+    {
+      "id": "L4-06-2-x6",
+      "type": "order",
+      "focus": "evasive",
+      "yue": "邊個要為呢個問題負責？",
+      "tokens": ["siapa", "yang", "bertanggung", "jawab", "atas", "masalah", "ini"],
+      "answer": "Siapa yang bertanggung jawab atas masalah ini?",
+      "accept": ["Yang bertanggung jawab atas masalah ini siapa?"]
+    },
+    {
+      "id": "L4-06-2-x7",
+      "type": "translate",
+      "focus": "evasive",
+      "yue": "嗰個發言人仲未回應。（用 memberikan tanggapan）",
+      "answer": "Juru bicara itu belum memberikan tanggapan.",
+      "accept": ["Juru bicara tersebut belum memberikan tanggapan.", "Juru bicara itu masih belum memberikan tanggapan."]
+    },
+    {
+      "id": "L4-06-2-x8",
+      "type": "translate",
+      "focus": "jangan",
+      "yue": "唔好迴避我哋（唔包括你）嘅問題。（用 hindari）",
+      "answer": "Jangan hindari pertanyaan kami.",
+      "accept": [
+        "Jangan menghindari pertanyaan kami.",
+        "Jangan hindari pertanyaan-pertanyaan kami.",
+        "Jangan menghindari pertanyaan-pertanyaan kami."
+      ]
+    },
+    {
+      "id": "L4-06-2-x9",
+      "type": "speak",
+      "focus": "m-n-ng",
+      "text": "Kami mendesak pemerintah untuk melakukan evaluasi.",
+      "yue": "我哋催促政府進行檢討。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇記者會後的報道（人物、城市、路線和金額全部虛構）。留意記者怎樣寫「不願評論」和「未回應」，以及兩個不同的預算數字各由誰提供。",
+    "lines": [
+      {
+        "id": "Wali Kota Andi enggan menjelaskan mengapa anggaran jalur bus baru mencapai sekitar dua puluh miliar rupiah.",
+        "yue": "新巴士路線嘅預算點解會去到大約二百億盾，市長 Andi 唔願解釋。"
+      },
+      { "id": "Angka itu disampaikan wali kota dalam konferensi pers hari Selasa.", "yue": "呢個數字係市長喺星期二嘅記者會上講嘅。" },
+      {
+        "id": "Menurut Rudi, anggota parlemen daerah, anggaran awalnya hanya lima belas miliar rupiah.",
+        "yue": "地方議會議員 Rudi 話，預算起初只係一百五十億盾。"
+      },
+      {
+        "id": "“Saya belum bisa berkomentar sebelum evaluasi selesai,” kata Andi ketika didesak untuk menanggapi pernyataan Rudi.",
+        "yue": "「檢討完成之前，我未可以評論。」記者追問 Andi 點樣回應 Rudi 嘅講法，佢噉講。"
+      },
+      { "id": "Ketika ditanya siapa yang bertanggung jawab, Andi tidak menjawab.", "yue": "被問到邊個負責嗰陣，Andi 冇回答。" },
+      {
+        "id": "Juru bicara pemerintah kota, Sari, mengatakan bahwa data anggaran yang lengkap akan diumumkan setelah evaluasi.",
+        "yue": "市政府發言人 Sari 話，完整嘅預算資料會喺檢討之後公布。"
+      },
+      {
+        "id": "Rudi meminta pemerintah lebih transparan karena dana itu adalah uang rakyat.",
+        "yue": "Rudi 要求政府更加透明，因為嗰筆錢係人民嘅錢。"
+      },
+      { "id": "Hingga hari Rabu, dinas terkait belum memberikan tanggapan.", "yue": "直到星期三，有關部門仍未回應。" }
+    ],
+    "exercises": [
+      {
+        "id": "L4-06-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Rudi, anggaran awalnya hanya ___ rupiah.",
+        "yue": "照新聞：Rudi 話預算起初係幾多？",
+        "options": ["lima belas miliar", "dua puluh miliar", "lima miliar"],
+        "answer": "lima belas miliar"
+      },
+      {
+        "id": "L4-06-2-j2",
+        "type": "fill",
+        "focus": "source-verbs",
+        "sentence": "___ mengatakan bahwa data anggaran yang lengkap akan diumumkan setelah evaluasi.",
+        "yue": "照新聞：邊個話完整嘅預算資料會喺檢討後公布？",
+        "options": ["Sari", "Rudi", "Andi"],
+        "answer": "Sari"
+      },
+      {
+        "id": "L4-06-2-j3",
+        "type": "fill",
+        "focus": "evasive",
+        "sentence": "Ketika ditanya siapa yang bertanggung jawab, Andi ___.",
+        "yue": "照新聞：被問到邊個負責，Andi 點做？",
+        "options": ["tidak menjawab", "meminta maaf kepada warga", "membantah angka itu"],
+        "answer": "tidak menjawab"
+      }
+    ]
+  }
+}

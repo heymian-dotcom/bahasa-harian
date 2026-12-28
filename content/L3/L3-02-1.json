@@ -9,10 +9,7 @@
       "pos": "介詞",
       "yue": "喺（時間、抽象）",
       "en": "on, at (time, abstract)",
-      "example": {
-        "id": "Rapat itu akan berlangsung pada hari Jumat.",
-        "yue": "嗰個會會喺星期五舉行。"
-      },
+      "example": { "id": "Rapat itu akan berlangsung pada hari Jumat.", "yue": "嗰個會會喺星期五舉行。" },
       "trap": "具體地點用 di（di kantor）；時間、人和抽象事物用 pada。"
     },
     {
@@ -21,10 +18,7 @@
       "pos": "介詞",
       "yue": "喺…入面、…之內",
       "en": "in, within",
-      "example": {
-        "id": "Dalam wawancara itu, menteri menjelaskan rencananya.",
-        "yue": "喺嗰次訪問入面，部長解釋咗佢嘅計劃。"
-      }
+      "example": { "id": "Dalam wawancara itu, menteri menjelaskan rencananya.", "yue": "喺嗰次訪問入面，部長解釋咗佢嘅計劃。" }
     },
     {
       "id": "terhadap",
@@ -34,10 +28,7 @@
       "yue": "對於",
       "en": "towards, regarding",
       "root": "hadap",
-      "example": {
-        "id": "Polisi belum memberikan tanggapan terhadap laporan itu.",
-        "yue": "警方仲未對嗰份報告作出回應。"
-      }
+      "example": { "id": "Polisi belum memberikan tanggapan terhadap laporan itu.", "yue": "警方仲未對嗰份報告作出回應。" }
     },
     {
       "id": "atas",
@@ -45,10 +36,7 @@
       "pos": "介詞",
       "yue": "對、因為；上面",
       "en": "for; on",
-      "example": {
-        "id": "Kami meminta maaf atas masalah itu.",
-        "yue": "我哋為嗰個問題道歉。"
-      },
+      "example": { "id": "Kami meminta maaf atas masalah itu.", "yue": "我哋為嗰個問題道歉。" },
       "trap": "terima kasih atas…、maaf atas… 是固定的正式說法。"
     },
     {
@@ -57,10 +45,7 @@
       "pos": "介詞",
       "yue": "對…嚟講、畀",
       "en": "for (someone)",
-      "example": {
-        "id": "Air bersih sangat penting bagi warga desa.",
-        "yue": "乾淨嘅水對村民嚟講好重要。"
-      }
+      "example": { "id": "Air bersih sangat penting bagi warga desa.", "yue": "乾淨嘅水對村民嚟講好重要。" }
     },
     {
       "id": "antara",
@@ -68,10 +53,7 @@
       "pos": "介詞",
       "yue": "之間",
       "en": "between",
-      "example": {
-        "id": "Jembatan itu terletak di antara dua desa.",
-        "yue": "嗰條橋位於兩條村之間。"
-      },
+      "example": { "id": "Jembatan itu terletak di antara dua desa.", "yue": "嗰條橋位於兩條村之間。" },
       "trap": "「A 和 B 之間」是 antara A dan B。說位置時多用 di antara：terletak di antara dua desa。"
     },
     {
@@ -81,10 +63,7 @@
       "yue": "關係",
       "en": "relationship, connection",
       "root": "hubung",
-      "example": {
-        "id": "Hubungan kami dengan tetangga sangat baik.",
-        "yue": "我哋同鄰居嘅關係好好。"
-      }
+      "example": { "id": "Hubungan kami dengan tetangga sangat baik.", "yue": "我哋同鄰居嘅關係好好。" }
     },
     {
       "id": "kebijakan",
@@ -94,51 +73,23 @@
       "yue": "政策",
       "en": "policy",
       "root": "bijak",
-      "example": {
-        "id": "Menteri itu mengumumkan kebijakan baru.",
-        "yue": "嗰位部長公佈咗新政策。"
-      }
+      "example": { "id": "Menteri itu mengumumkan kebijakan baru.", "yue": "嗰位部長公佈咗新政策。" }
     }
   ],
-  "contrasts": [
-    [
-      "t",
-      "d"
-    ],
-    [
-      "p",
-      "b"
-    ],
-    [
-      "k",
-      "g"
-    ]
-  ],
+  "contrasts": [["t", "d"], ["p", "b"], ["k", "g"]],
   "grammar": {
     "point": "正式介詞：pada、dalam、terhadap、atas、bagi、antara",
     "focus": "formal-prep",
     "explain": "新聞和公文常用一組較正式的介詞。具體地點仍然用 di（di pasar）；時間、人和抽象事物多用 pada：pada hari Senin、pada tahun itu。dalam 表示「在……之中」：dalam rapat、dalam wawancara。\n\nterhadap 指出態度、反應或影響所針對的對象：tanggapan terhadap rencana itu（對那個計劃的回應）。atas 常見於固定搭配：terima kasih atas…、maaf atas…、tanggapan atas…。\n\nbagi 表示「對某人來說」：penting bagi warga（對居民很重要）。antara 表示「之間」，兩項用 dan 連接：antara pukul tujuh dan sembilan、hubungan antara guru dan orang tua。說某物的位置時多用 di antara：terletak di antara dua desa。\n\n詞根提示：kebijakan → bijak；hubungan → hubung（同 menghubungi）。",
     "examples": [
-      {
-        "id": "Acara itu dimulai pada pukul delapan pagi.",
-        "yue": "嗰個活動朝早八點開始。",
-        "gloss": "活動／那／被開始／於／點鐘／八／早上"
-      },
+      { "id": "Acara itu dimulai pada pukul delapan pagi.", "yue": "嗰個活動朝早八點開始。", "gloss": "活動／那／被開始／於／點鐘／八／早上" },
       {
         "id": "Pelayanan terhadap pasien di rumah sakit itu semakin baik.",
         "yue": "嗰間醫院對病人嘅服務愈嚟愈好。",
         "gloss": "服務／對於／病人／在／醫院／那／愈來愈／好"
       },
-      {
-        "id": "Polisi meminta maaf atas kejadian itu.",
-        "yue": "警方為嗰件事道歉。",
-        "gloss": "警方／請求／原諒／為／事情／那"
-      },
-      {
-        "id": "Informasi itu penting bagi para jurnalis.",
-        "yue": "嗰啲資訊對記者嚟講好重要。",
-        "gloss": "資訊／那／重要／對於／眾／記者"
-      }
+      { "id": "Polisi meminta maaf atas kejadian itu.", "yue": "警方為嗰件事道歉。", "gloss": "警方／請求／原諒／為／事情／那" },
+      { "id": "Informasi itu penting bagi para jurnalis.", "yue": "嗰啲資訊對記者嚟講好重要。", "gloss": "資訊／那／重要／對於／眾／記者" }
     ]
   },
   "dialogue": [
@@ -152,11 +103,7 @@
       "id": "Sudah. Dalam kebijakan itu, anak-anak tidak boleh memakai ponsel di sekolah.",
       "yue": "睇咗。根據嗰個政策，啲細路喺學校唔可以用手機。"
     },
-    {
-      "speaker": "Dewi",
-      "id": "Bagaimana tanggapan orang tua terhadap kebijakan itu?",
-      "yue": "家長對嗰個政策有咩回應？"
-    },
+    { "speaker": "Dewi", "id": "Bagaimana tanggapan orang tua terhadap kebijakan itu?", "yue": "家長對嗰個政策有咩回應？" },
     {
       "speaker": "Rudi",
       "id": "Banyak yang setuju. Menurut mereka, kebijakan itu baik bagi hubungan antara guru dan anak.",
@@ -167,27 +114,14 @@
       "id": "Besok ada wawancara dengan kepala sekolah itu pada pukul sembilan.",
       "yue": "聽日九點有個訪問，係訪問嗰位校長。"
     },
-    {
-      "speaker": "Rudi",
-      "id": "Baik. Terima kasih atas informasinya.",
-      "yue": "好。多謝你話我知。"
-    }
+    { "speaker": "Rudi", "id": "Baik. Terima kasih atas informasinya.", "yue": "好。多謝你話我知。" }
   ],
   "exercises": [
     {
       "id": "L3-02-1-x1",
       "type": "minimalPair",
       "focus": "p-b",
-      "options": [
-        {
-          "text": "pagi",
-          "yue": "朝早"
-        },
-        {
-          "text": "bagi",
-          "yue": "分（嘢）；對…嚟講"
-        }
-      ],
+      "options": [{ "text": "pagi", "yue": "朝早" }, { "text": "bagi", "yue": "分（嘢）；對…嚟講" }],
       "answer": "bagi"
     },
     {
@@ -210,11 +144,7 @@
       "focus": "formal-prep",
       "sentence": "Toko itu akan ditutup ___ tanggal sepuluh.",
       "yue": "嗰間舖頭會喺十號關門。",
-      "options": [
-        "pada",
-        "terhadap",
-        "antara"
-      ],
+      "options": ["pada", "terhadap", "antara"],
       "answer": "pada"
     },
     {
@@ -230,19 +160,9 @@
       "type": "order",
       "focus": "formal-prep",
       "yue": "我哋等緊政府就嗰份報告回應。",
-      "tokens": [
-        "kami",
-        "menunggu",
-        "tanggapan",
-        "pemerintah",
-        "atas",
-        "laporan",
-        "itu"
-      ],
+      "tokens": ["kami", "menunggu", "tanggapan", "pemerintah", "atas", "laporan", "itu"],
       "answer": "Kami menunggu tanggapan pemerintah atas laporan itu.",
-      "accept": [
-        "Atas laporan itu, kami menunggu tanggapan pemerintah."
-      ]
+      "accept": ["Atas laporan itu, kami menunggu tanggapan pemerintah."]
     },
     {
       "id": "L3-02-1-x7",
@@ -330,11 +250,7 @@
         "focus": "news",
         "sentence": "Menurut ___, kebijakan itu penting bagi para penjual, pembeli, dan pengemudi.",
         "yue": "邊個話呢個政策對大家都好重要？照新聞填。",
-        "options": [
-          "Rina Wati",
-          "Lina",
-          "para penjual"
-        ],
+        "options": ["Rina Wati", "Lina", "para penjual"],
         "answer": "Rina Wati"
       },
       {
@@ -343,11 +259,7 @@
         "focus": "news",
         "sentence": "Menurut juru bicara itu, jalan di sekitar pasar sering ___.",
         "yue": "發言人話街市附近嘅路成日點？照新聞填。",
-        "options": [
-          "macet",
-          "sepi",
-          "rusak"
-        ],
+        "options": ["macet", "sepi", "rusak"],
         "answer": "macet"
       },
       {
@@ -356,11 +268,7 @@
         "focus": "news",
         "sentence": "Para penjual akan diundang ke rapat pada hari ___.",
         "yue": "賣家會喺星期幾獲邀開會？照新聞填。",
-        "options": [
-          "Rabu",
-          "Senin",
-          "Jumat"
-        ],
+        "options": ["Rabu", "Senin", "Jumat"],
         "answer": "Rabu"
       },
       {

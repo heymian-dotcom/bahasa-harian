@@ -1957,7 +1957,8 @@
           ],
           "forms": [
             {"text": "temukan", "pron": "têmukan", "yue": "搵到（詞根＋-kan）"},
-            {"text": "meninggal", "pron": "mêninggal", "yue": "過身"}
+            {"text": "meninggal", "pron": "mêninggal", "yue": "過身"},
+            {"text": "selidiki", "pron": "sêlidiki", "yue": "調查（詞根＋-i）"}
           ],
           "contrasts": [["p", "b"], ["c", "j"], ["t", "k"]],
           "task": "read"
@@ -2031,7 +2032,8 @@
           ],
           "forms": [
             {"text": "ringan", "yue": "輕"},
-            {"text": "berat", "pron": "bêrat", "yue": "重"}
+            {"text": "berat", "pron": "bêrat", "yue": "重"},
+            {"text": "penyelamat", "pron": "pênyêlamat", "yue": "拯救人員"}
           ],
           "contrasts": [["p", "b"], ["n", "ng"], ["t", "k"]],
           "task": "read"
@@ -2302,7 +2304,11 @@
             {"text": "mengganggu", "pron": "mêngganggu", "yue": "打擾"}
           ],
           "forms": [
-            {"text": "diwawancarai", "yue": "接受訪問、被訪問"}
+            {"text": "diwawancarai", "yue": "接受訪問、畀人訪問"},
+            {"text": "duduk", "yue": "坐"},
+            {"text": "sini", "yue": "呢度"},
+            {"text": "berjalan", "pron": "bêrjalan", "yue": "行；（計劃）推行"},
+            {"text": "tanya", "yue": "問（詞根）"}
           ],
           "contrasts": [["n", "ng"], ["p", "b"], ["r", "l"]],
           "task": "interview"
@@ -2323,7 +2329,12 @@
             {"text": "anonim", "yue": "匿名"}
           ],
           "forms": [
-            {"text": "bolehkah", "pron": "boléhkah", "yue": "可唔可以（正式）"}
+            {"text": "bolehkah", "pron": "boléhkah", "yue": "可唔可以（正式）"},
+            {"text": "diri", "yue": "自己"},
+            {"text": "rekam", "pron": "rêkam", "yue": "錄（詞根）"},
+            {"text": "halaman", "yue": "操場、院子；（書）頁"},
+            {"text": "kilogram", "yue": "公斤"},
+            {"text": "per", "pron": "pêr", "yue": "每（單位）"}
           ],
           "contrasts": [["k", "g"], ["n", "ng"], ["p", "b"]],
           "task": "read"
@@ -2341,7 +2352,11 @@
             {"text": "lampiran", "yue": "附件"},
             {"text": "sehubungan dengan", "pron": "sêhubungan dêngan", "yue": "就…一事"},
             {"text": "konfirmasi", "yue": "確認"},
-            {"text": "menantikan", "pron": "mênantikan", "yue": "期待"}
+            {"text": "menantikan", "pron": "mênantikan", "yue": "期待、等候"}
+          ],
+          "forms": [
+            {"text": "daftar", "yue": "清單、名單"},
+            {"text": "wawancarai", "yue": "訪問（詞根＋-i）"}
           ],
           "contrasts": [["r", "l"], ["h", ""], ["m", "n"]],
           "task": "write"
@@ -2369,7 +2384,12 @@
             {"text": "lanjut", "yue": "進一步"}
           ],
           "forms": [
-            {"text": "nelayan", "pron": "nêlayan", "yue": "漁民"}
+            {"text": "nelayan", "pron": "nêlayan", "yue": "漁民"},
+            {"text": "pendapatan", "pron": "pêndapatan", "yue": "收入"},
+            {"text": "tangkapan", "yue": "漁獲、捉到嘅嘢"},
+            {"text": "ulangi", "yue": "重複（詞根＋-i）"},
+            {"text": "kali", "yue": "次"},
+            {"text": "ketua", "pron": "kêtua", "yue": "組長、會長"}
           ],
           "contrasts": [["l", "n"], ["p", "b"], ["r", "l"]],
           "task": "interview"
@@ -2389,6 +2409,13 @@
             {"text": "upaya", "yue": "努力、措施"},
             {"text": "harapan", "yue": "希望"}
           ],
+          "forms": [
+            {"text": "mengatasi", "pron": "mêngatasi", "yue": "解決、應付"},
+            {"text": "atasi", "yue": "解決（詞根＋-i）"},
+            {"text": "melaut", "pron": "mêlaut", "yue": "出海"},
+            {"text": "saja", "yue": "淨係；（apa saja）有邊啲"},
+            {"text": "harapkan", "yue": "希望（詞根＋-kan）"}
+          ],
           "contrasts": [["k", ""], ["h", ""], ["n", "ng"]],
           "task": "read"
         },
@@ -2406,6 +2433,11 @@
             {"text": "urutan", "yue": "次序"},
             {"text": "kalimat", "yue": "句子"},
             {"text": "menyusun", "pron": "mênyusun", "yue": "編排、組織"}
+          ],
+          "forms": [
+            {"text": "catat", "yue": "記錄（詞根）"},
+            {"text": "susun", "yue": "編排（詞根）"},
+            {"text": "meningkatkan", "pron": "mêningkatkan", "yue": "提高、增加"}
           ],
           "contrasts": [["p", "t"], ["k", "g"], ["m", "n"]],
           "task": "write"
@@ -2432,6 +2464,13 @@
             {"text": "statistik", "yue": "統計"},
             {"text": "survei", "pron": "survéi", "yue": "調查（問卷）"}
           ],
+          "forms": [
+            {"text": "verifikasi", "pron": "vérifikasi", "yue": "核實（名詞；詞根）"},
+            {"text": "pedagang", "pron": "pêdagang", "yue": "商販、小販"},
+            {"text": "kenaikan", "pron": "kênaikan", "yue": "升幅、上升"},
+            {"text": "mengumpulkan", "pron": "mêngumpulkan", "yue": "收集"},
+            {"text": "kumpulkan", "yue": "收集（詞根＋-kan）"}
+          ],
           "contrasts": [["k", "g"], ["t", "d"], ["l", "r"]],
           "task": "interview"
         },
@@ -2450,6 +2489,11 @@
             {"text": "kebenaran", "pron": "kêbênaran", "yue": "真相"},
             {"text": "bohong", "yue": "講大話"}
           ],
+          "forms": [
+            {"text": "ragukan", "yue": "懷疑（詞根＋-kan）"},
+            {"text": "sebenarnya", "pron": "sêbênarnya", "yue": "其實"},
+            {"text": "memang", "pron": "mémang", "yue": "的確、真係"}
+          ],
           "contrasts": [["p", "b"], ["n", "ng"], ["r", "l"]],
           "task": "read"
         },
@@ -2467,6 +2511,11 @@
             {"text": "grafik", "yue": "圖表"},
             {"text": "total", "yue": "總數"},
             {"text": "tabel", "pron": "tabêl", "yue": "表格"}
+          ],
+          "forms": [
+            {"text": "terdiri", "pron": "têrdiri", "yue": "（terdiri atas）由…組成"},
+            {"text": "menghitung", "pron": "mênghitung", "yue": "計算"},
+            {"text": "hitung", "yue": "計（詞根）"}
           ],
           "contrasts": [["t", "d"], ["r", "l"], ["p", "t"]],
           "task": "write"
@@ -2493,6 +2542,11 @@
             {"text": "marah", "yue": "嬲"},
             {"text": "bangga", "yue": "自豪"}
           ],
+          "forms": [
+            {"text": "rasakan", "yue": "感受（詞根＋-kan）"},
+            {"text": "uji coba", "yue": "試行"},
+            {"text": "bersepeda", "pron": "bêrsêpéda", "yue": "踩單車"}
+          ],
           "contrasts": [["r", "l"], ["b", "p"], ["k", "g"]],
           "task": "interview"
         },
@@ -2511,6 +2565,12 @@
             {"text": "wajar", "yue": "合理、正常"},
             {"text": "masuk akal", "yue": "講得通"}
           ],
+          "forms": [
+            {"text": "dukung", "yue": "支持（詞根）"},
+            {"text": "dukungan", "yue": "支持（名詞）"},
+            {"text": "bandingkan", "yue": "比較（詞根＋-kan）"},
+            {"text": "berlaku", "pron": "bêrlaku", "yue": "生效、適用"}
+          ],
           "contrasts": [["n", "ng"], ["m", "n"], ["d", "t"]],
           "task": "read"
         },
@@ -2525,12 +2585,15 @@
             {"text": "beragam", "pron": "bêragam", "yue": "多種多樣"},
             {"text": "sisanya", "yue": "其餘"},
             {"text": "mengeluhkan", "pron": "mêngêluhkan", "yue": "投訴"},
-            {"text": "menyambut", "pron": "mênyambut", "yue": "迎接、對…反應"},
+            {"text": "menyambut", "pron": "mênyambut", "yue": "迎接；對…作出回應"},
             {"text": "antusias", "yue": "熱烈、熱心"},
             {"text": "sebagian besar", "pron": "sêbagian bêsar", "yue": "大部分"}
           ],
           "forms": [
-            {"text": "pula", "yue": "亦、也"}
+            {"text": "pula", "yue": "亦、也"},
+            {"text": "keluhan", "pron": "kêluhan", "yue": "投訴、不滿"},
+            {"text": "keluhkan", "pron": "kêluhkan", "yue": "投訴（詞根＋-kan）"},
+            {"text": "sambut", "yue": "迎接、回應（詞根）"}
           ],
           "contrasts": [["r", "l"], ["b", "p"], ["ny", "n"]],
           "task": "write"
@@ -2545,7 +2608,7 @@
         {
           "id": "L4-05-1",
           "title": "面對失去親人嘅人",
-          "grammar": "turut berduka cita；先慰問，後發問",
+          "grammar": "turut berdukacita；先慰問，後發問",
           "focus": "condolence",
           "words": [
             {"text": "turut", "yue": "一同、亦"},
@@ -2558,7 +2621,11 @@
             {"text": "almarhum", "yue": "已故（男）"}
           ],
           "forms": [
-            {"text": "cita", "yue": "（用喺 berduka cita）心情"}
+            {"text": "berdukacita", "pron": "bêrdukacita", "yue": "哀悼"},
+            {"text": "almarhumah", "yue": "已故（女）"},
+            {"text": "kenang", "pron": "kênang", "yue": "懷念（詞根）"},
+            {"text": "semoga", "pron": "sêmoga", "yue": "但願"},
+            {"text": "evakuasi", "pron": "évakuasi", "yue": "疏散、撤離（名詞；詞根）"}
           ],
           "contrasts": [["r", "l"], ["d", "t"], ["ng", "n"]],
           "task": "interview"
@@ -2579,7 +2646,10 @@
             {"text": "berhak", "pron": "bêrhak", "yue": "有權"}
           ],
           "forms": [
-            {"text": "kecuali", "pron": "kêcuali", "yue": "除非、除咗"}
+            {"text": "kecuali", "pron": "kêcuali", "yue": "除非、除咗"},
+            {"text": "sebutkan", "pron": "sêbutkan", "yue": "講出、列出（詞根＋-kan）"},
+            {"text": "rahasiakan", "yue": "保密（詞根＋-kan）"},
+            {"text": "paksa", "yue": "強迫（詞根）"}
           ],
           "contrasts": [["p", "b"], ["h", ""], ["k", ""]],
           "task": "read"
@@ -2598,6 +2668,14 @@
             {"text": "detik", "pron": "dêtik", "yue": "秒"},
             {"text": "mengingat", "pron": "mêngingat", "yue": "記得；鑑於"},
             {"text": "menjelang", "pron": "mênjêlang", "yue": "接近（某時間）"}
+          ],
+          "forms": [
+            {"text": "ingat", "yue": "記得（詞根）"},
+            {"text": "selamatkan", "pron": "sêlamatkan", "yue": "拯救（詞根＋-kan）"},
+            {"text": "hanyut", "yue": "畀水沖走"},
+            {"text": "arus", "yue": "水流"},
+            {"text": "atap", "yue": "屋頂"},
+            {"text": "terbawa", "pron": "têrbawa", "yue": "畀…帶走"}
           ],
           "contrasts": [["l", "r"], ["t", "d"], ["n", "ng"]],
           "task": "write"
@@ -2624,6 +2702,13 @@
             {"text": "tegas", "pron": "têgas", "yue": "明確、堅決"},
             {"text": "mikrofon", "yue": "咪"}
           ],
+          "forms": [
+            {"text": "ajukan", "yue": "提出（詞根＋-kan）"},
+            {"text": "singgung", "yue": "提及（詞根）"},
+            {"text": "jalur", "yue": "路線、行車線"},
+            {"text": "penumpang", "pron": "pênumpang", "yue": "乘客"},
+            {"text": "tarif", "yue": "收費、車資"}
+          ],
           "contrasts": [["g", "k"], ["r", "l"], ["t", "d"]],
           "task": "interview"
         },
@@ -2642,6 +2727,12 @@
             {"text": "transparan", "yue": "透明"},
             {"text": "evaluasi", "pron": "évaluasi", "yue": "檢討、評估"}
           ],
+          "forms": [
+            {"text": "berkomentar", "pron": "bêrkoméntar", "yue": "評論（動詞）"},
+            {"text": "tanggapi", "yue": "回應（詞根＋-i）"},
+            {"text": "hindari", "yue": "迴避（詞根＋-i）"},
+            {"text": "desak", "pron": "dêsak", "yue": "催促、施壓（詞根）"}
+          ],
           "contrasts": [["n", "ng"], ["m", "n"], ["d", "t"]],
           "task": "read"
         },
@@ -2659,6 +2750,13 @@
             {"text": "menandatangani", "pron": "mênandatangani", "yue": "簽署"},
             {"text": "kesepakatan", "pron": "kêsêpakatan", "yue": "協議"},
             {"text": "target", "pron": "targét", "yue": "目標"}
+          ],
+          "forms": [
+            {"text": "resmikan", "pron": "rêsmikan", "yue": "主持啟用（詞根＋-kan）"},
+            {"text": "hadiri", "yue": "出席（詞根＋-i）"},
+            {"text": "tandatangani", "yue": "簽署（詞根＋-i）"},
+            {"text": "soroti", "yue": "聚焦（詞根＋-i）"},
+            {"text": "sejalan", "pron": "sêjalan", "yue": "（sejalan dengan）和…一致"}
           ],
           "contrasts": [["k", ""], ["h", ""], ["r", "l"]],
           "task": "write"
@@ -2684,6 +2782,12 @@
             {"text": "tepat", "pron": "têpat", "yue": "準確、正好"},
             {"text": "membingungkan", "pron": "mêmbingungkan", "yue": "令人混亂"},
             {"text": "utama", "yue": "主要"}
+          ],
+          "forms": [
+            {"text": "api", "yue": "火"},
+            {"text": "terbakar", "pron": "têrbakar", "yue": "着火、燒着"},
+            {"text": "padam", "yue": "熄（火）；撲滅（詞根）"},
+            {"text": "kios", "yue": "檔口、舖仔"}
           ],
           "contrasts": [["m", "n"], ["t", "d"], ["k", ""]],
           "task": "interview"
@@ -2722,7 +2826,10 @@
             {"text": "kebakaran", "pron": "kêbakaran", "yue": "火警"}
           ],
           "forms": [
-            {"text": "api", "yue": "火"}
+            {"text": "padamkan", "yue": "撲滅（詞根＋-kan）"},
+            {"text": "pemadam", "pron": "pêmadam", "yue": "滅火嘅（人、設備）"},
+            {"text": "hancurkan", "yue": "摧毀（詞根＋-kan）"},
+            {"text": "akibatkan", "yue": "導致（詞根＋-kan）"}
           ],
           "contrasts": [["k", "g"], ["m", "n"], ["r", "l"]],
           "task": "write"
@@ -2740,14 +2847,20 @@
           "grammar": "imbuh、tutur、tandas、papar：引述動詞的語氣",
           "focus": "quote-verbs",
           "words": [
-            {"text": "imbuh", "yue": "補充話"},
-            {"text": "tutur", "yue": "講述話"},
+            {"text": "imbuh", "yue": "（引述）補充"},
+            {"text": "tutur", "yue": "（引述）講"},
             {"text": "tandas", "yue": "斬釘截鐵噉話"},
-            {"text": "papar", "yue": "解釋話"},
+            {"text": "papar", "yue": "（引述）解釋"},
             {"text": "menyebut", "pron": "mênyêbut", "yue": "提到、稱"},
             {"text": "mengutip", "pron": "mêngutip", "yue": "引用"},
             {"text": "menirukan", "pron": "mênirukan", "yue": "模仿、照講"},
             {"text": "seraya", "pron": "sêraya", "yue": "同時（一邊）"}
+          ],
+          "forms": [
+            {"text": "klinik", "yue": "診所"},
+            {"text": "perawat", "pron": "pêrawat", "yue": "護士"},
+            {"text": "sebut", "pron": "sêbut", "yue": "提到、稱（詞根）"},
+            {"text": "kutip", "yue": "引用（詞根）"}
           ],
           "contrasts": [["t", "d"], ["p", "b"], ["r", "l"]],
           "task": "interview"
@@ -2767,6 +2880,11 @@
             {"text": "berulang", "pron": "bêrulang", "yue": "重複發生"},
             {"text": "semula", "pron": "sêmula", "yue": "原先"}
           ],
+          "forms": [
+            {"text": "rencanakan", "pron": "rêncanakan", "yue": "計劃（詞根＋-kan）"},
+            {"text": "lanjutkan", "yue": "繼續（詞根＋-kan）"},
+            {"text": "tunda", "yue": "押後（詞根）"}
+          ],
           "contrasts": [["k", "g"], ["l", "r"], ["h", ""]],
           "task": "read"
         },
@@ -2784,6 +2902,10 @@
             {"text": "naskah", "yue": "稿件"},
             {"text": "tenggat", "pron": "tênggat", "yue": "截稿期"},
             {"text": "penyunting", "pron": "pênyunting", "yue": "編輯（人）"}
+          ],
+          "forms": [
+            {"text": "sunting", "yue": "編輯、改稿（詞根）"},
+            {"text": "muat", "yue": "刊登；裝載（詞根）"}
           ],
           "contrasts": [["m", "n"], ["n", "ng"], ["t", "k"]],
           "task": "write"
@@ -2811,7 +2933,11 @@
             {"text": "lembut", "pron": "lêmbut", "yue": "柔和、軟"}
           ],
           "forms": [
-            {"text": "seolah-olah", "pron": "sêolah-olah", "yue": "好似、彷彿"}
+            {"text": "seolah-olah", "pron": "sêolah-olah", "yue": "好似、彷彿"},
+            {"text": "perahu", "pron": "pêrahu", "yue": "船仔"},
+            {"text": "kayu", "yue": "木"},
+            {"text": "terlihat", "pron": "têrlihat", "yue": "見到、睇落"},
+            {"text": "terdengar", "pron": "têrdêngar", "yue": "聽到、聽落"}
           ],
           "contrasts": [["p", "k"], ["r", "l"], ["h", ""]],
           "task": "interview"
@@ -2834,7 +2960,9 @@
           "forms": [
             {"text": "dialah", "yue": "正係佢"},
             {"text": "inilah", "yue": "呢個就係"},
-            {"text": "perahu", "pron": "pêrahu", "yue": "船仔"}
+            {"text": "tangan", "yue": "手"},
+            {"text": "tersenyum", "pron": "têrsênyum", "yue": "微笑"},
+            {"text": "pembuat", "pron": "pêmbuat", "yue": "整嘢嘅人"}
           ],
           "contrasts": [["m", "n"], ["ny", "n"], ["r", "l"]],
           "task": "read"
@@ -2853,6 +2981,10 @@
             {"text": "generasi", "pron": "génêrasi", "yue": "一代"},
             {"text": "mengabdi", "pron": "mêngabdi", "yue": "奉獻"},
             {"text": "berjuang", "pron": "bêrjuang", "yue": "奮鬥"}
+          ],
+          "forms": [
+            {"text": "mengajar", "pron": "mêngajar", "yue": "教書、教"},
+            {"text": "ajarkan", "yue": "教（詞根＋-kan）"}
           ],
           "contrasts": [["d", "t"], ["p", "b"], ["n", "ng"]],
           "task": "write"
@@ -2879,13 +3011,19 @@
             {"text": "menyesal", "pron": "mênyêsal", "yue": "後悔"},
             {"text": "memperbarui", "pron": "mêmpêrbarui", "yue": "更新"}
           ],
+          "forms": [
+            {"text": "situs", "yue": "網站"},
+            {"text": "revisi", "pron": "révisi", "yue": "修訂（名詞；詞根）"},
+            {"text": "cabut", "yue": "撤回；拔（詞根）"},
+            {"text": "perbarui", "pron": "pêrbarui", "yue": "更新（詞根 baru）"}
+          ],
           "contrasts": [["r", "l"], ["b", "p"]],
           "task": "interview"
         },
         {
           "id": "L4-10-2",
           "title": "記者操守",
-          "grammar": "terlepas dari：不論；殊途同歸的正式表達",
+          "grammar": "terlepas dari：不論、撇開（正式）",
           "focus": "regardless",
           "words": [
             {"text": "etika", "pron": "étika", "yue": "道德、操守"},
@@ -2898,7 +3036,10 @@
             {"text": "menjaga", "pron": "mênjaga", "yue": "維持、守護"}
           ],
           "forms": [
-            {"text": "terlepas dari", "pron": "têrlêpas dari", "yue": "不論、撇開"}
+            {"text": "terlepas dari", "pron": "têrlêpas dari", "yue": "不論、撇開"},
+            {"text": "jaga", "yue": "維持、守護（詞根）"},
+            {"text": "melanggar", "pron": "mêlanggar", "yue": "違反"},
+            {"text": "langgar", "yue": "違反（詞根）"}
           ],
           "contrasts": [["p", "b"], ["k", "g"], ["n", "ng"]],
           "task": "read"
@@ -2917,6 +3058,10 @@
             {"text": "mendalam", "pron": "mêndalam", "yue": "深入"},
             {"text": "penulisan", "pron": "pênulisan", "yue": "寫作"},
             {"text": "penutup", "pron": "pênutup", "yue": "結尾"}
+          ],
+          "forms": [
+            {"text": "liput", "yue": "採訪報道（詞根）"},
+            {"text": "terbitkan", "pron": "têrbitkan", "yue": "出版、發表（詞根＋-kan）"}
           ],
           "contrasts": [["r", "l"], ["t", "d"], ["m", "n"]],
           "task": "write"

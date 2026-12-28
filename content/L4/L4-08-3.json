@@ -1,0 +1,295 @@
+{
+  "id": "L4-08-3",
+  "unit": "L4-08",
+  "title": "平衡同改稿",
+  "words": [
+    {
+      "id": "adapun",
+      "text": "adapun",
+      "pos": "連詞",
+      "yue": "至於",
+      "en": "as for, meanwhile",
+      "trap": "adapun 放在句首，轉到另一方或另一項資料，主要用於正式文章，日常說話很少用。它後面直接接主語，中間不加逗號。",
+      "example": {
+        "id": "Adapun biaya pembangunan klinik itu dibayar dari anggaran desa dan dana pemerintah daerah.",
+        "yue": "至於起嗰間診所嘅費用，就由村嘅預算同地方政府嘅撥款支付。"
+      }
+    },
+    {
+      "id": "berimbang",
+      "text": "berimbang",
+      "pron": "bêrimbang",
+      "pos": "形容詞",
+      "yue": "平衡",
+      "en": "balanced",
+      "root": "imbang",
+      "trap": "berita berimbang 指各方都有機會說話，不是每方字數完全相同。",
+      "example": { "id": "Kami harus menulis berita yang berimbang.", "yue": "我哋一定要寫平衡嘅報道。" }
+    },
+    {
+      "id": "netral",
+      "text": "netral",
+      "pron": "nétral",
+      "pos": "形容詞",
+      "yue": "中立",
+      "en": "neutral",
+      "enBridge": "neutral → netral。",
+      "example": { "id": "Pilih kata yang netral untuk judul itu.", "yue": "嗰個標題要揀中立嘅字眼。" }
+    },
+    {
+      "id": "memihak",
+      "text": "memihak",
+      "pron": "mêmihak",
+      "pos": "動詞",
+      "yue": "偏幫",
+      "en": "to take sides",
+      "root": "pihak",
+      "trap": "詞根 pihak 的 p 消失：mem- 加 pihak 是 memihak。",
+      "example": { "id": "Hakim tidak boleh memihak.", "yue": "法官唔可以偏幫任何一方。" }
+    },
+    {
+      "id": "menyunting",
+      "text": "menyunting",
+      "pron": "mênyunting",
+      "pos": "動詞",
+      "yue": "編輯、改稿",
+      "en": "to edit",
+      "root": "sunting",
+      "trap": "詞根 sunting 的 s 消失，變成 meny-。",
+      "example": { "id": "Dia sedang menyunting artikel tentang pendidikan.", "yue": "佢改緊一篇有關教育嘅稿。" }
+    },
+    {
+      "id": "naskah",
+      "text": "naskah",
+      "pos": "名詞",
+      "yue": "稿件",
+      "en": "manuscript, draft copy",
+      "example": { "id": "Naskah berita itu belum lengkap.", "yue": "嗰份報道嘅稿仲未齊。" }
+    },
+    {
+      "id": "tenggat",
+      "text": "tenggat",
+      "pron": "tênggat",
+      "pos": "名詞",
+      "yue": "截稿期",
+      "en": "deadline",
+      "trap": "tenggat 指最後期限，也常說 tenggat waktu；在編輯部多指截稿時間。",
+      "example": { "id": "Kami harus selesai sebelum tenggat.", "yue": "我哋一定要喺截稿之前做完。" }
+    },
+    {
+      "id": "penyunting",
+      "text": "penyunting",
+      "pron": "pênyunting",
+      "pos": "名詞",
+      "yue": "編輯（人）",
+      "en": "editor",
+      "root": "sunting",
+      "example": { "id": "Penyunting itu meminta saya mengecek angkanya lagi.", "yue": "嗰位編輯叫我再核對啲數字。" }
+    }
+  ],
+  "forms": [{ "text": "sunting", "yue": "編輯、改稿（詞根）" }, { "text": "muat", "yue": "刊登；裝載（詞根）" }],
+  "contrasts": [["m", "n"], ["n", "ng"], ["t", "k"]],
+  "grammar": {
+    "point": "adapun：至於；改稿清單",
+    "focus": "adapun",
+    "explain": "一篇報道講完一方的說法後，要轉到另一方或另一項資料，可以用 adapun（至於）開頭：Sari merasa puas. Adapun Joko mengeluhkan jam buka klinik.\n\nadapun 後面直接接新句子的主語，中間不加逗號，也不用再加 dia。想先點出話題，可以寫 Adapun mengenai …，這時話題後面才有逗號。\n\nadapun 本身不表示反對，只是換一個話題；要表示「不過」仍用 namun。它主要用於正式文章，而且放在句首。\n\n改稿時先問幾件事：受批評的一方有沒有回應？動詞和形容詞是否中立、有沒有偏幫？每項資料有沒有來源？未證實的話有沒有刪去？",
+    "examples": [
+      {
+        "id": "Sari merasa puas. Adapun Joko mengeluhkan jam buka klinik.",
+        "yue": "Sari 覺得滿意。至於 Joko，就對診所嘅開放時間有不滿。",
+        "gloss": "Sari／覺得／滿意／至於／Joko／抱怨／時間／開／診所"
+      },
+      {
+        "id": "Adapun mengenai biaya obat, pemerintah desa belum memberikan keterangan.",
+        "yue": "至於藥費，村政府仲未交代。",
+        "gloss": "至於／關於／費用／藥／政府／村／尚未／給予／說明"
+      },
+      {
+        "id": "Adapun jadwal dokter akan diumumkan oleh pemerintah desa.",
+        "yue": "至於醫生嘅時間表，會由村政府公布。",
+        "gloss": "至於／時間表／醫生／將／被公布／由／政府／村"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, naskah tentang klinik itu harus selesai sebelum tenggat pukul lima.",
+      "yue": "Maya，診所嗰份稿要喺五點截稿之前搞掂。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Siap, Mbak. Namun, naskah saya masih terlalu memihak pemerintah desa.",
+      "yue": "得，Rina 姐。不過，我份稿仲係太偏幫村政府。"
+    },
+    { "speaker": "Rina", "id": "Tulis juga keluhan warga supaya beritanya berimbang.", "yue": "將居民嘅不滿都寫埋，令篇報道平衡啲。" },
+    { "speaker": "Maya", "id": "Pak Joko mengatakan bahwa klinik itu tutup terlalu cepat.", "yue": "Joko 生話間診所閂得太早。" },
+    {
+      "speaker": "Rina",
+      "id": "Apakah kepala desa sudah menanggapi keluhan itu? Ingat, pakai kata yang netral.",
+      "yue": "村長回應咗嗰個不滿未？記住，用字要中立。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Sudah. Saya akan menyunting naskahnya dulu, lalu mengirimnya kepada Mbak.",
+      "yue": "回應咗。我先改好份稿，再寄畀你。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-08-3-x1",
+      "type": "minimalPair",
+      "focus": "m-n-ng",
+      "options": [{ "text": "makam", "yue": "墓" }, { "text": "makan", "yue": "食" }],
+      "answer": "makan"
+    },
+    {
+      "id": "L4-08-3-x2",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Penyunting itu sedang membaca naskah saya.",
+      "yue": "嗰位編輯睇緊我份稿。"
+    },
+    {
+      "id": "L4-08-3-x3",
+      "type": "dictation",
+      "focus": "final-ptk",
+      "text": "Artikel itu akan dimuat besok.",
+      "yue": "嗰篇文聽日會刊登。"
+    },
+    {
+      "id": "L4-08-3-x4",
+      "type": "fill",
+      "focus": "adapun",
+      "sentence": "Warga senang dengan klinik itu. ___ dokternya hanya datang setiap hari Rabu.",
+      "yue": "居民好鍾意嗰間診所。至於醫生，就淨係逢星期三嚟。",
+      "options": ["Adapun", "Karena", "Sehingga"],
+      "answer": "Adapun"
+    },
+    {
+      "id": "L4-08-3-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Naskah itu sudah ___ oleh Mbak Rina.",
+      "yue": "嗰份稿已經畀 Rina 姐改好咗。（用 di- 形式，詞根 sunting）",
+      "answer": "disunting"
+    },
+    {
+      "id": "L4-08-3-x6",
+      "type": "order",
+      "focus": "me-mem",
+      "yue": "記者唔可以偏幫任何一方。",
+      "tokens": ["wartawan", "tidak", "boleh", "memihak", "salah", "satu", "pihak"],
+      "answer": "Wartawan tidak boleh memihak salah satu pihak."
+    },
+    {
+      "id": "L4-08-3-x7",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "嗰篇文尋日刊登咗。（用 di- 形式，詞根 muat）",
+      "answer": "Artikel itu dimuat kemarin.",
+      "accept": [
+        "Artikel tersebut dimuat kemarin.",
+        "Kemarin artikel itu dimuat.",
+        "Kemarin artikel tersebut dimuat.",
+        "Artikel itu sudah dimuat kemarin.",
+        "Artikel itu telah dimuat kemarin."
+      ]
+    },
+    {
+      "id": "L4-08-3-x8",
+      "type": "translate",
+      "focus": "harus-perlu",
+      "yue": "我哋（唔包括你）一定要保持中立。（用 harus 同 tetap）",
+      "answer": "Kami harus tetap netral.",
+      "accept": []
+    },
+    {
+      "id": "L4-08-3-x9",
+      "type": "speak",
+      "focus": "m-n-ng",
+      "text": "Naskah ini harus berimbang dan netral.",
+      "yue": "呢份稿一定要平衡同中立。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：診所啟用一星期後（二月十五日），你是記者 Maya，要為新聞網站寫一篇平衡的跟進報道，約七句。人物、診所和數字全部虛構；龍目島只是借用的地名。",
+    "notes": [
+      "村長 Hasan 回應：開放時間會在三個月後檢討",
+      "居民 Sari：「現在不用走很遠去取藥了。」",
+      "診所二月八日啟用（龍目島一個村），為約三千名居民而建",
+      "農民 Joko：下午兩點關門時，很多居民仍在工作",
+      "醫生目前只逢星期三到診；Hasan 說村政府希望六月起每星期兩次",
+      "社交媒體有人說建造款項遭貪污（沒有任何證據，未向任何一方查證）",
+      "護士 Dewi 說啟用當天下雨（次要資料）"
+    ],
+    "model": [
+      {
+        "id": "Satu minggu setelah dibuka, klinik baru di sebuah desa di Lombok disambut baik oleh warga, tetapi jam bukanya dikeluhkan.",
+        "yue": "啟用一星期後，龍目島一條村嘅新診所受居民歡迎，但開放時間就惹嚟不滿。"
+      },
+      {
+        "id": "Klinik yang diresmikan pada tanggal delapan Februari itu dibangun untuk sekitar tiga ribu warga.",
+        "yue": "呢間喺二月八日啟用嘅診所，係為大約三千個居民而起嘅。"
+      },
+      {
+        "id": "“Sekarang saya tidak perlu pergi jauh untuk mengambil obat,” kata Sari, seorang warga.",
+        "yue": "「而家我唔使走咁遠去攞藥，」居民 Sari 話。"
+      },
+      {
+        "id": "Adapun Joko, seorang petani, mengatakan bahwa banyak warga masih bekerja ketika klinik itu tutup pada pukul dua siang.",
+        "yue": "至於農夫 Joko 就話，診所下晝兩點閂門嗰陣，好多居民仲做緊嘢。"
+      },
+      {
+        "id": "Menanggapi keluhan itu, Kepala Desa Hasan menyatakan bahwa jam buka klinik akan dievaluasi setelah tiga bulan.",
+        "yue": "回應呢個不滿時，村長 Hasan 表示，三個月後會檢討診所嘅開放時間。"
+      },
+      { "id": "Saat ini, dokter hanya datang setiap hari Rabu.", "yue": "目前，醫生淨係逢星期三嚟。" },
+      {
+        "id": "Menurut Hasan, pemerintah desa berharap dokter dapat datang dua kali setiap minggu mulai bulan Juni.",
+        "yue": "據 Hasan 講，村政府希望由六月起醫生可以每星期嚟兩次。"
+      }
+    ],
+    "checklist": [
+      "導語有沒有同時寫出居民歡迎和不滿兩面，沒有只偏幫一方？",
+      "轉到另一方時，有沒有用 adapun 或 namun 清楚交代？",
+      "批評和回應是否都有，而且寫明是誰說的？",
+      "社交媒體上的貪污傳聞有沒有刪去？",
+      "用字是否中立，沒有加入自己的評價？",
+      "醫生到診的「目前」和「希望」有沒有分清楚？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-08-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句做導語最平衡？",
+        "options": [
+          "Klinik baru itu disambut baik, tetapi jam bukanya dikeluhkan.",
+          "Klinik baru itu membuat semua warga sangat puas.",
+          "Pemerintah desa gagal membantu warga dengan klinik baru itu."
+        ],
+        "answer": "Klinik baru itu disambut baik, tetapi jam bukanya dikeluhkan."
+      },
+      {
+        "id": "L4-08-3-j2",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Jam buka klinik akan ___ setelah tiga bulan.",
+        "yue": "將「Kepala desa akan mengevaluasi jam buka klinik setelah tiga bulan.」改成被動。（用 di- 形式，詞根 evaluasi）",
+        "answer": "dievaluasi"
+      },
+      {
+        "id": "L4-08-3-j3",
+        "type": "fill",
+        "focus": "source-verbs",
+        "sentence": "Joko ___ bahwa banyak warga masih bekerja pada pukul dua siang.",
+        "yue": "邊個引述動詞最中立？",
+        "options": ["mengatakan", "membuktikan", "mengaku"],
+        "answer": "mengatakan"
+      }
+    ]
+  }
+}

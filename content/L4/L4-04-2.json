@@ -1,0 +1,265 @@
+{
+  "id": "L4-04-2",
+  "unit": "L4-04",
+  "title": "贊成同反對",
+  "words": [
+    {
+      "id": "sependapat",
+      "text": "sependapat",
+      "pron": "sêpêndapat",
+      "pos": "形容詞",
+      "yue": "意見相同",
+      "en": "of the same opinion",
+      "root": "dapat",
+      "trap": "「同意某人」寫 sependapat dengan。",
+      "example": { "id": "Saya sependapat dengan Bapak.", "yue": "先生，我同你意見一致。" }
+    },
+    {
+      "id": "sepenuhnya",
+      "text": "sepenuhnya",
+      "pron": "sêpênuhnya",
+      "pos": "副詞",
+      "yue": "完全",
+      "en": "fully, entirely",
+      "root": "penuh",
+      "trap": "tidak sepenuhnya setuju 是「不完全同意」，只否定一部分。",
+      "example": { "id": "Keputusan itu sepenuhnya ada pada Anda.", "yue": "決定權完全喺你手上。" }
+    },
+    {
+      "id": "pandangan",
+      "text": "pandangan",
+      "pos": "名詞",
+      "yue": "觀點",
+      "en": "view",
+      "root": "pandang",
+      "example": { "id": "Kami ingin mendengar pandangan warga.", "yue": "我哋想聽下居民嘅觀點。" }
+    },
+    {
+      "id": "mendukung",
+      "text": "mendukung",
+      "pron": "mêndukung",
+      "pos": "動詞",
+      "yue": "支持",
+      "en": "to support",
+      "root": "dukung",
+      "trap": "被動是 didukung。",
+      "example": { "id": "Banyak orang mendukung rencana itu.", "yue": "好多人支持嗰個計劃。" }
+    },
+    {
+      "id": "argumen",
+      "text": "argumen",
+      "pron": "argumén",
+      "pos": "名詞",
+      "yue": "論點",
+      "en": "argument",
+      "enBridge": "argument → argumen（指論點；不指爭吵）。",
+      "example": { "id": "Argumennya cukup jelas.", "yue": "佢嘅論點幾清楚。" }
+    },
+    {
+      "id": "membandingkan",
+      "text": "membandingkan",
+      "pron": "mêmbandingkan",
+      "pos": "動詞",
+      "yue": "比較",
+      "en": "to compare",
+      "root": "banding",
+      "example": { "id": "Wartawan itu membandingkan dua angka.", "yue": "嗰個記者比較兩個數字。" }
+    },
+    {
+      "id": "wajar",
+      "text": "wajar",
+      "pos": "形容詞",
+      "yue": "合理、正常",
+      "en": "reasonable, natural",
+      "example": { "id": "Pertanyaan warga itu wajar.", "yue": "居民嗰條問題好合理。" }
+    },
+    {
+      "id": "masuk-akal",
+      "text": "masuk akal",
+      "pos": "短語",
+      "yue": "講得通",
+      "en": "to make sense",
+      "example": { "id": "Alasan itu masuk akal.", "yue": "嗰個理由講得通。" }
+    }
+  ],
+  "forms": [
+    { "text": "dukung", "yue": "支持（詞根）" },
+    { "text": "dukungan", "yue": "支持（名詞）" },
+    { "text": "bandingkan", "yue": "比較（詞根＋-kan）" },
+    { "text": "berlaku", "pron": "bêrlaku", "yue": "生效、適用" }
+  ],
+  "contrasts": [["n", "ng"], ["m", "n"], ["d", "t"]],
+  "grammar": {
+    "point": "表達立場：sependapat、sepenuhnya、wajar",
+    "focus": "stance",
+    "explain": "同意某人的看法用 sependapat dengan：Saya sependapat dengan Ibu. 部分同意可說 tidak sepenuhnya setuju 或 tidak sepenuhnya sependapat，意思是「不完全同意」，不是完全反對。\n\n支持是 mendukung，被動是 didukung：Program itu didukung oleh warga. 政策「生效、適用」用 berlaku，它本身是不及物動詞，不能直接加 di-。\n\n評價理由可用 wajar（合情合理）或 masuk akal（講得通）。報道立場時要寫明是誰的看法，例如 menurut Agus，不要把一方的評價寫成事實。",
+    "examples": [
+      { "id": "Saya tidak sepenuhnya setuju dengan pendapat itu.", "yue": "我唔完全贊成嗰個意見。", "gloss": "我／不／完全／同意／與／意見／那" },
+      { "id": "Rencana itu didukung oleh pemerintah kota.", "yue": "嗰個計劃得到市政府支持。", "gloss": "計劃／那／被支持／由／政府／市" },
+      { "id": "Kebijakan itu mulai berlaku hari Senin.", "yue": "嗰項政策星期一開始生效。", "gloss": "政策／那／開始／生效／日／星期一" },
+      { "id": "Menurut saya, alasan mereka masuk akal.", "yue": "我覺得佢哋嘅理由講得通。", "gloss": "依／我／理由／他們／講得通" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Budi", "id": "Maya, menurut kamu, argumen siapa yang masuk akal?", "yue": "Maya，你覺得邊個嘅論點講得通？" },
+    {
+      "speaker": "Maya",
+      "id": "Menurut saya, argumen Lina dan Agus sama-sama wajar, Pak.",
+      "yue": "我覺得 Lina 同 Agus 嘅論點都合理，Budi 生。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Saya tidak sepenuhnya sependapat. Kita harus membandingkan pandangan mereka dengan data.",
+      "yue": "我唔完全同意。我哋要將佢哋嘅觀點同數據比較。"
+    },
+    { "speaker": "Maya", "id": "Benar. Jumlah warga yang mendukung belum kita hitung.", "yue": "冇錯。支持嘅居民人數我哋仲未計。" },
+    { "speaker": "Budi", "id": "Jadi, kita perlu bertanya kepada lebih banyak warga.", "yue": "所以，我哋需要問多啲居民。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-04-2-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [{ "text": "dukun", "yue": "巫醫" }, { "text": "dukung", "yue": "支持" }],
+      "answer": "dukung"
+    },
+    {
+      "id": "L4-04-2-x2",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Pandangan mereka tentang program itu masuk akal.",
+      "yue": "佢哋對嗰個計劃嘅觀點講得通。"
+    },
+    {
+      "id": "L4-04-2-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Warga yang tidak mendukung juga harus didengar.",
+      "yue": "唔支持嘅居民嘅聲音都要聽。"
+    },
+    {
+      "id": "L4-04-2-x4",
+      "type": "fill",
+      "focus": "stance",
+      "sentence": "Saya tidak ___ setuju dengan argumen itu.",
+      "yue": "我唔完全贊成嗰個論點。",
+      "options": ["sepenuhnya", "sependapat", "wajar"],
+      "answer": "sepenuhnya"
+    },
+    {
+      "id": "L4-04-2-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Program itu ___ oleh banyak warga.",
+      "yue": "嗰個計劃得到好多居民支持。（用 di- 形式，詞根 dukung）",
+      "answer": "didukung"
+    },
+    {
+      "id": "L4-04-2-x6",
+      "type": "order",
+      "focus": "stance",
+      "yue": "嗰項政策星期一唔適用。",
+      "tokens": ["kebijakan", "itu", "tidak", "berlaku", "pada", "hari", "Senin"],
+      "answer": "Kebijakan itu tidak berlaku pada hari Senin.",
+      "accept": ["Pada hari Senin kebijakan itu tidak berlaku.", "Kebijakan itu pada hari Senin tidak berlaku."]
+    },
+    {
+      "id": "L4-04-2-x7",
+      "type": "translate",
+      "focus": "stance",
+      "yue": "我同佢意見一致。（用 sependapat）",
+      "answer": "Saya sependapat dengan dia.",
+      "accept": [
+        "Saya sependapat dengannya.",
+        "Aku sependapat dengan dia.",
+        "Aku sependapat dengannya.",
+        "Saya dan dia sependapat.",
+        "Dia dan saya sependapat."
+      ]
+    },
+    {
+      "id": "L4-04-2-x8",
+      "type": "translate",
+      "focus": "me-mem",
+      "yue": "佢比較兩個論點。（用 membandingkan）",
+      "answer": "Dia membandingkan dua argumen.",
+      "accept": [
+        "Dia membandingkan kedua argumen.",
+        "Dia membandingkan dua buah argumen.",
+        "Ia membandingkan dua argumen.",
+        "Ia membandingkan kedua argumen."
+      ]
+    },
+    {
+      "id": "L4-04-2-x9",
+      "type": "speak",
+      "focus": "stance",
+      "text": "Dukungan warga terhadap program itu cukup besar.",
+      "yue": "居民對嗰個計劃嘅支持幾大。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇關於無車日試行的報道（人物、政策、時間和數字全部虛構；萬隆只是借用的地名）。分清誰支持、誰反對，各自的理由是甚麼。",
+    "lines": [
+      {
+        "id": "Uji coba hari tanpa mobil di pusat kota Bandung didukung oleh sebagian warga, tetapi ditolak oleh sebagian lain.",
+        "yue": "萬隆市中心嘅無車日試行得到部分居民支持，但亦有部分人反對。"
+      },
+      {
+        "id": "Kebijakan itu berlaku setiap hari Minggu, dari pukul enam pagi sampai pukul sebelas siang, selama tiga bulan.",
+        "yue": "呢項政策逢星期日朝早六點至十一點實施，為期三個月。"
+      },
+      {
+        "id": "“Saya mendukung program ini karena udara menjadi lebih bersih,” kata Andi, seorang mahasiswa yang sering bersepeda.",
+        "yue": "「我支持呢個計劃，因為空氣清新咗。」經常踩單車嘅大學生 Andi 話。"
+      },
+      {
+        "id": "Lina, seorang penjual makanan, juga setuju, tetapi dia meminta tempat parkir untuk pembeli.",
+        "yue": "賣嘢食嘅 Lina 亦贊成，但佢要求為客人提供泊車位。"
+      },
+      { "id": "Namun, Agus, seorang pengemudi taksi, tidak sependapat.", "yue": "不過，的士司機 Agus 唔同意。" },
+      {
+        "id": "Menurut Agus, pendapatannya menurun karena dia harus lewat jalan yang lebih jauh.",
+        "yue": "Agus 話，因為佢要兜遠路，所以收入少咗。"
+      },
+      {
+        "id": "Juru bicara pemerintah kota, Joko, mengatakan bahwa pandangan semua pihak akan dicatat dan dibandingkan.",
+        "yue": "市政府發言人 Joko 話，各方嘅觀點都會記錄同比較。"
+      },
+      {
+        "id": "Menurut Joko, pemerintah akan menilai uji coba itu setelah tiga bulan.",
+        "yue": "Joko 話，政府會喺三個月後評估今次試行。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-04-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Kebijakan itu berlaku selama ___.",
+        "yue": "照新聞：呢項政策試行幾耐？",
+        "options": ["tiga bulan", "tiga minggu", "enam bulan"],
+        "answer": "tiga bulan"
+      },
+      {
+        "id": "L4-04-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ tidak sependapat dengan para pendukung program itu.",
+        "yue": "照新聞：邊個唔同意支持者嘅講法？",
+        "options": ["Agus", "Andi", "Lina"],
+        "answer": "Agus"
+      },
+      {
+        "id": "L4-04-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Agus, pendapatannya menurun karena dia harus ___.",
+        "yue": "照新聞：Agus 話自己收入點解減少？",
+        "options": ["lewat jalan yang lebih jauh", "mencari tempat parkir", "berjalan kaki"],
+        "answer": "lewat jalan yang lebih jauh"
+      }
+    ]
+  }
+}

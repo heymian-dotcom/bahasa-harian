@@ -1,0 +1,268 @@
+{
+  "id": "L4-09-2",
+  "unit": "L4-09",
+  "title": "寫人",
+  "words": [
+    {
+      "id": "wajah",
+      "text": "wajah",
+      "pos": "名詞",
+      "yue": "面、面容",
+      "en": "face",
+      "example": { "id": "Wajah nenek terlihat senang.", "yue": "嫲嫲個樣睇落好開心。" }
+    },
+    {
+      "id": "senyum",
+      "text": "senyum",
+      "pron": "sênyum",
+      "pos": "名詞",
+      "yue": "笑容",
+      "en": "smile",
+      "trap": "名詞是 senyum（笑容），「微笑着」用 tersenyum。",
+      "example": { "id": "Senyum anak itu sangat manis.", "yue": "嗰個細路嘅笑容好甜。" }
+    },
+    {
+      "id": "rambut",
+      "text": "rambut",
+      "pos": "名詞",
+      "yue": "頭髮",
+      "en": "hair",
+      "example": { "id": "Rambut kakak saya panjang.", "yue": "我家姐啲頭髮好長。" }
+    },
+    {
+      "id": "tangguh",
+      "text": "tangguh",
+      "pos": "形容詞",
+      "yue": "堅韌",
+      "en": "tough, resilient",
+      "trap": "tangguh 形容人經得起困難；形容東西堅硬用 keras 或 kuat。",
+      "example": { "id": "Warga desa itu tetap tangguh meskipun sering mengalami banjir.", "yue": "雖然成日水浸，嗰條村嘅居民依然好堅韌。" }
+    },
+    {
+      "id": "rendah-hati",
+      "text": "rendah hati",
+      "pron": "rêndah hati",
+      "pos": "形容詞",
+      "yue": "謙虛",
+      "en": "humble",
+      "trap": "rendah hati 是謙虛；rendah diri 是自卑，不可混淆。",
+      "example": { "id": "Dia terkenal, tetapi tetap rendah hati.", "yue": "佢好出名，但依然好謙虛。" }
+    },
+    {
+      "id": "semangat",
+      "text": "semangat",
+      "pron": "sêmangat",
+      "pos": "名詞",
+      "yue": "熱誠、鬥志",
+      "en": "enthusiasm, fighting spirit",
+      "example": { "id": "Semangat para siswa sangat tinggi.", "yue": "啲學生嘅鬥志好強。" }
+    },
+    {
+      "id": "menyerah",
+      "text": "menyerah",
+      "pron": "mênyêrah",
+      "pos": "動詞",
+      "yue": "放棄",
+      "en": "to give up; to surrender",
+      "root": "serah",
+      "trap": "詞根 serah 的 s 消失，變成 meny-。",
+      "example": { "id": "Kami tidak mau menyerah.", "yue": "我哋唔想放棄。" }
+    },
+    {
+      "id": "cita-cita",
+      "text": "cita-cita",
+      "pos": "名詞",
+      "yue": "志向",
+      "en": "ambition, aspiration",
+      "example": { "id": "Cita-cita saya menjadi jurnalis.", "yue": "我嘅志向係做記者。" }
+    }
+  ],
+  "forms": [
+    { "text": "dialah", "yue": "正係佢" },
+    { "text": "inilah", "yue": "呢個就係" },
+    { "text": "tangan", "yue": "手" },
+    { "text": "tersenyum", "pron": "têrsênyum", "yue": "微笑" },
+    { "text": "pembuat", "pron": "pêmbuat", "yue": "整嘢嘅人" }
+  ],
+  "contrasts": [["m", "n"], ["ny", "n"], ["r", "l"]],
+  "grammar": {
+    "point": "-lah yang：強調「正是」",
+    "focus": "lah-focus",
+    "explain": "想強調「正是某人、某事」，可把它放在句首加 -lah，後面用 yang 帶出其餘部分：Dialah yang membuat perahu itu.（正是他造那隻船。）直述句是 Dia membuat perahu itu.\n\n常見形式有 dialah（正是他／她）和 inilah（這就是）。-lah 在這裏表示強調，不是命令。\n\n人物稿常用這句式揭出主角的身分或重點，但一篇裏用一兩次就夠。",
+    "examples": [
+      { "id": "Dialah yang membawa saya ke desa itu.", "yue": "正係佢帶我去嗰條村。", "gloss": "正是他／關係詞／帶／我／到／村／那" },
+      { "id": "Inilah rumah yang dibangun oleh ayahnya.", "yue": "呢間就係佢爸爸起嘅屋。", "gloss": "這就是／屋／關係詞／被建造／由／他父親" },
+      { "id": "Dialah orang yang saya cari.", "yue": "我搵緊嘅人正係佢。", "gloss": "正是他／人／關係詞／我／尋找" },
+      { "id": "Inilah alasan dia tidak menyerah.", "yue": "呢個就係佢唔放棄嘅原因。", "gloss": "這就是／原因／他／不／放棄" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, bagaimana Pak Wayan ketika kamu bertemu dengannya?",
+      "yue": "Maya，你見到 Wayan 伯嗰陣，佢係點樣？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Wajahnya ramah, Mbak. Dia selalu tersenyum, tetapi tidak banyak berbicara tentang dirinya sendiri.",
+      "yue": "Rina 姐，佢個樣好親切。佢成日微笑，但唔係點講自己嘅嘢。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Jadi, dia orang yang rendah hati. Jangan hanya menulis kata itu; tulis juga contohnya.",
+      "yue": "咁即係佢好謙虛。唔好淨係寫呢個詞，仲要寫埋例子。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Waktu saya bertanya tentang perahunya, dia justru bercerita tentang para nelayan.",
+      "yue": "我問起佢啲船嗰陣，佢反而講起啲漁民。"
+    },
+    { "speaker": "Rina", "id": "Bagus. Apa cita-cita Pak Wayan sekarang?", "yue": "好。Wayan 伯而家有咩志向？" },
+    {
+      "speaker": "Maya",
+      "id": "Dia ingin perahu kayu tetap dibuat di desanya, Mbak.",
+      "yue": "Rina 姐，佢想自己條村繼續有人整木船。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-09-2-x1",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [{ "text": "nyata", "yue": "真實" }, { "text": "nata", "yue": "椰果" }],
+      "answer": "nata"
+    },
+    {
+      "id": "L4-09-2-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Rambutnya sudah putih, tetapi semangatnya tetap tinggi.",
+      "yue": "佢啲頭髮已經白晒，但鬥志依然好強。"
+    },
+    {
+      "id": "L4-09-2-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Pembuat perahu itu tidak mau menyerah.",
+      "yue": "嗰位整船嘅人唔想放棄。"
+    },
+    {
+      "id": "L4-09-2-x4",
+      "type": "fill",
+      "focus": "lah-focus",
+      "sentence": "___ yang menolong anak itu.",
+      "yue": "正係佢幫咗嗰個細路。",
+      "options": ["Dialah", "Inilah", "Apakah"],
+      "answer": "Dialah"
+    },
+    {
+      "id": "L4-09-2-x5",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Kakek itu selalu ___ kalau anak-anak datang.",
+      "yue": "啲細路嚟嗰陣，嗰位阿爺總係微笑。（用 ter- 形式，詞根 senyum）",
+      "answer": "tersenyum"
+    },
+    {
+      "id": "L4-09-2-x6",
+      "type": "order",
+      "focus": "lah-focus",
+      "yue": "呢個就係我由細到大嘅志向。",
+      "tokens": ["inilah", "cita-cita", "saya", "sejak", "kecil"],
+      "answer": "Inilah cita-cita saya sejak kecil.",
+      "accept": ["Sejak kecil inilah cita-cita saya."]
+    },
+    {
+      "id": "L4-09-2-x7",
+      "type": "translate",
+      "focus": "lah-focus",
+      "yue": "正係佢幫我哋。（用「dialah yang …」；幫用 membantu；我哋唔包括聽嘅人）",
+      "answer": "Dialah yang membantu kami.",
+      "accept": []
+    },
+    {
+      "id": "L4-09-2-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "嗰個謙虛嘅男人好堅韌。（男人用 laki-laki）",
+      "answer": "Laki-laki yang rendah hati itu sangat tangguh.",
+      "accept": [
+        "Laki-laki rendah hati itu sangat tangguh.",
+        "Laki-laki yang rendah hati itu tangguh sekali.",
+        "Laki-laki rendah hati itu tangguh sekali.",
+        "Laki-laki yang rendah hati tersebut sangat tangguh."
+      ]
+    },
+    {
+      "id": "L4-09-2-x9",
+      "type": "speak",
+      "focus": "ny",
+      "text": "Senyum di wajahnya membuat saya senang.",
+      "yue": "佢塊面上嘅笑容令我好開心。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇老造船工匠的人物特寫（人物、村莊和數字全部虛構；峇里只是借用的地名）。留意作者怎樣用細節代替讚美。",
+    "lines": [
+      {
+        "id": "Setiap pagi, di sebuah desa nelayan di Bali, Wayan sudah bekerja sebelum pantai menjadi terang.",
+        "yue": "喺峇里一條漁村，每朝沙灘未光晒，Wayan 就已經開工。"
+      },
+      { "id": "Rambutnya sudah putih, tetapi tangannya masih kuat.", "yue": "佢啲頭髮已經白晒，但對手仲好有力。" },
+      {
+        "id": "Dialah yang membuat banyak perahu kayu yang dipakai nelayan di desa itu.",
+        "yue": "村裏面漁民用緊嘅好多木船，正係佢整嘅。"
+      },
+      {
+        "id": "Sekitar sepuluh tahun lalu, perahu kayu tidak lagi banyak dipesan karena nelayan mulai memilih perahu plastik.",
+        "yue": "大約十年前，因為漁民開始揀膠船，訂木船嘅人冇以前咁多。"
+      },
+      {
+        "id": "“Saya hampir menyerah, tetapi istri saya meminta saya terus bekerja,” tutur Wayan seraya tersenyum.",
+        "yue": "「我差啲放棄，但我太太叫我繼續做落去，」Wayan 一邊微笑一邊講。"
+      },
+      {
+        "id": "Istrinya, Sari, mengatakan bahwa semangat suaminya kembali ketika tiga anak muda datang untuk belajar.",
+        "yue": "佢太太 Sari 話，三個後生仔嚟學嘢嗰陣，丈夫嘅鬥志就返晒嚟。"
+      },
+      {
+        "id": "Menurut Agus, seorang nelayan, Wayan adalah orang yang tangguh dan rendah hati.",
+        "yue": "據漁民 Agus 講，Wayan 係一個堅韌又謙虛嘅人。"
+      },
+      {
+        "id": "“Inilah cita-cita saya: perahu kayu tetap dibuat di desa ini,” ujar Wayan.",
+        "yue": "「呢個就係我嘅志向：呢條村繼續有人整木船，」Wayan 話。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-09-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Wayan hampir menyerah sekitar ___ tahun lalu.",
+        "yue": "照特寫：Wayan 大約幾多年前差啲放棄？",
+        "options": ["sepuluh", "lima", "tiga"],
+        "answer": "sepuluh"
+      },
+      {
+        "id": "L4-09-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ meminta Wayan terus bekerja.",
+        "yue": "照特寫：邊個叫 Wayan 繼續做？",
+        "options": ["Istrinya", "Agus", "Tiga anak muda"],
+        "answer": "Istrinya"
+      },
+      {
+        "id": "L4-09-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, Wayan adalah orang yang tangguh dan rendah hati.",
+        "yue": "照特寫：邊個話 Wayan 堅韌又謙虛？",
+        "options": ["Agus", "Sari", "Wayan sendiri"],
+        "answer": "Agus"
+      }
+    ]
+  }
+}

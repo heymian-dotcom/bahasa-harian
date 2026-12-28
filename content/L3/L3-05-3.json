@@ -9,10 +9,7 @@
       "pos": "名詞",
       "yue": "宗教",
       "en": "religion",
-      "example": {
-        "id": "Di Indonesia, ada berbagai agama.",
-        "yue": "印尼有各種宗教。"
-      }
+      "example": { "id": "Di Indonesia, ada berbagai agama.", "yue": "印尼有各種宗教。" }
     },
     {
       "id": "umat",
@@ -21,10 +18,7 @@
       "yue": "信眾",
       "en": "religious community, followers",
       "trap": "umat 指同一宗教的信徒群體（umat Islam、umat Hindu），不是指一般群眾。",
-      "example": {
-        "id": "Umat gereja itu sering membantu warga miskin.",
-        "yue": "嗰間教堂嘅信眾成日幫窮苦居民。"
-      }
+      "example": { "id": "Umat gereja itu sering membantu warga miskin.", "yue": "嗰間教堂嘅信眾成日幫窮苦居民。" }
     },
     {
       "id": "masjid",
@@ -32,10 +26,7 @@
       "pos": "名詞",
       "yue": "清真寺",
       "en": "mosque",
-      "example": {
-        "id": "Masjid itu terletak di dekat pasar.",
-        "yue": "嗰間清真寺喺街市附近。"
-      }
+      "example": { "id": "Masjid itu terletak di dekat pasar.", "yue": "嗰間清真寺喺街市附近。" }
     },
     {
       "id": "gereja",
@@ -44,10 +35,7 @@
       "pos": "名詞",
       "yue": "教堂",
       "en": "church",
-      "example": {
-        "id": "Keluarga kami pergi ke gereja setiap hari Minggu.",
-        "yue": "我哋屋企人逢星期日去教堂。"
-      }
+      "example": { "id": "Keluarga kami pergi ke gereja setiap hari Minggu.", "yue": "我哋屋企人逢星期日去教堂。" }
     },
     {
       "id": "perayaan",
@@ -57,10 +45,7 @@
       "yue": "慶祝活動",
       "en": "celebration",
       "root": "raya",
-      "example": {
-        "id": "Perayaan itu berlangsung selama tiga hari.",
-        "yue": "嗰個慶祝活動為期三日。"
-      }
+      "example": { "id": "Perayaan itu berlangsung selama tiga hari.", "yue": "嗰個慶祝活動為期三日。" }
     },
     {
       "id": "tradisi",
@@ -69,10 +54,7 @@
       "yue": "傳統",
       "en": "tradition",
       "enBridge": "tradition → tradisi（-tion → -si）。",
-      "example": {
-        "id": "Tradisi itu masih hidup di desa kami.",
-        "yue": "嗰個傳統喺我哋條村仲流傳緊。"
-      }
+      "example": { "id": "Tradisi itu masih hidup di desa kami.", "yue": "嗰個傳統喺我哋條村仲流傳緊。" }
     },
     {
       "id": "budaya",
@@ -80,10 +62,7 @@
       "pos": "名詞",
       "yue": "文化",
       "en": "culture",
-      "example": {
-        "id": "Dia tertarik pada budaya Bali.",
-        "yue": "佢對峇里文化有興趣。"
-      }
+      "example": { "id": "Dia tertarik pada budaya Bali.", "yue": "佢對峇里文化有興趣。" }
     },
     {
       "id": "menghormati",
@@ -94,66 +73,24 @@
       "en": "to respect",
       "root": "hormat",
       "trap": "orang tua 可解「父母」，也可解「老人家」，要看上文。",
-      "example": {
-        "id": "Kita harus menghormati orang tua.",
-        "yue": "我哋要尊重父母。"
-      }
+      "example": { "id": "Kita harus menghormati orang tua.", "yue": "我哋要尊重父母。" }
     }
   ],
   "forms": [
-    {
-      "text": "bacalah",
-      "yue": "請讀"
-    },
-    {
-      "text": "benarkah",
-      "pron": "bênarkah",
-      "yue": "係咪真"
-    },
-    {
-      "text": "pun",
-      "yue": "都、連"
-    }
+    { "text": "bacalah", "yue": "請讀" },
+    { "text": "benarkah", "pron": "bênarkah", "yue": "係咪真" },
+    { "text": "pun", "yue": "都、連" }
   ],
-  "contrasts": [
-    [
-      "m",
-      "n"
-    ],
-    [
-      "r",
-      "l"
-    ],
-    [
-      "h",
-      ""
-    ]
-  ],
+  "contrasts": [["m", "n"], ["r", "l"], ["h", ""]],
   "grammar": {
     "point": "語氣助詞 -lah、-kah、pun",
     "focus": "particles",
     "explain": "-lah 接在詞後，可使祈使句較婉轉，或用來強調：baca → bacalah（請讀一讀）。它不會改變詞義。\n\n-kah 使問句較正式：benarkah（是否屬實？）。apakah 就是 apa 加 -kah。它通常接在放到句首的詞後面。\n\npun 一般分開寫，表示「也」或「連……也」：Anak-anak pun datang（連小孩都來了）。meskipun、walaupun 等固定詞則連寫。\n\n這一級只要求認得這些助詞；日常對話不用 -kah 也可以發問。",
     "examples": [
-      {
-        "id": "Bacalah berita ini.",
-        "yue": "請讀下呢單新聞。",
-        "gloss": "讀（請）／新聞／這"
-      },
-      {
-        "id": "Benarkah gedung itu akan ditutup?",
-        "yue": "嗰座樓係咪真係會關閉？",
-        "gloss": "真的嗎／大樓／那／將／被關閉"
-      },
-      {
-        "id": "Apakah Anda sudah siap?",
-        "yue": "請問你準備好未？",
-        "gloss": "是否／您／已經／準備好"
-      },
-      {
-        "id": "Saya pun tidak tahu.",
-        "yue": "連我都唔知。",
-        "gloss": "我／也／不／知道"
-      }
+      { "id": "Bacalah berita ini.", "yue": "請讀下呢單新聞。", "gloss": "讀（請）／新聞／這" },
+      { "id": "Benarkah gedung itu akan ditutup?", "yue": "嗰座樓係咪真係會關閉？", "gloss": "真的嗎／大樓／那／將／被關閉" },
+      { "id": "Apakah Anda sudah siap?", "yue": "請問你準備好未？", "gloss": "是否／您／已經／準備好" },
+      { "id": "Saya pun tidak tahu.", "yue": "連我都唔知。", "gloss": "我／也／不／知道" }
     ]
   },
   "dialogue": [
@@ -162,21 +99,9 @@
       "id": "Andi, benarkah kamu akan menulis tentang agama di Bali?",
       "yue": "Andi，你係咪真係會寫峇里嘅宗教？"
     },
-    {
-      "speaker": "Andi",
-      "id": "Benar, Mbak. Saya akan berangkat besok.",
-      "yue": "係呀，Mbak。我聽日出發。"
-    },
-    {
-      "speaker": "Dewi",
-      "id": "Bacalah laporan ini sebelum berangkat.",
-      "yue": "出發之前睇下呢份報告啦。"
-    },
-    {
-      "speaker": "Andi",
-      "id": "Baik. Apakah saya boleh merekam acara agama di desa?",
-      "yue": "好。我可唔可以喺村入面錄低啲宗教活動？"
-    },
+    { "speaker": "Andi", "id": "Benar, Mbak. Saya akan berangkat besok.", "yue": "係呀，Mbak。我聽日出發。" },
+    { "speaker": "Dewi", "id": "Bacalah laporan ini sebelum berangkat.", "yue": "出發之前睇下呢份報告啦。" },
+    { "speaker": "Andi", "id": "Baik. Apakah saya boleh merekam acara agama di desa?", "yue": "好。我可唔可以喺村入面錄低啲宗教活動？" },
     {
       "speaker": "Dewi",
       "id": "Boleh, kalau warga setuju. Kita harus menghormati budaya mereka.",
@@ -188,16 +113,7 @@
       "id": "L3-05-3-x1",
       "type": "minimalPair",
       "focus": "m-n-ng",
-      "options": [
-        {
-          "text": "makam",
-          "yue": "墓"
-        },
-        {
-          "text": "makan",
-          "yue": "食"
-        }
-      ],
+      "options": [{ "text": "makam", "yue": "墓" }, { "text": "makan", "yue": "食" }],
       "answer": "makam"
     },
     {
@@ -213,11 +129,7 @@
       "focus": "particles",
       "sentence": "Menteri ___ datang ke perayaan itu.",
       "yue": "就連部長都嚟咗嗰個慶祝活動。",
-      "options": [
-        "pun",
-        "hanya",
-        "belum"
-      ],
+      "options": ["pun", "hanya", "belum"],
       "answer": "pun"
     },
     {
@@ -233,18 +145,9 @@
       "type": "order",
       "focus": "harus-perlu",
       "yue": "唔同宗教嘅信眾一定要互相尊重。",
-      "tokens": [
-        "umat",
-        "berbagai",
-        "agama",
-        "harus",
-        "saling",
-        "menghormati"
-      ],
+      "tokens": ["umat", "berbagai", "agama", "harus", "saling", "menghormati"],
       "answer": "Umat berbagai agama harus saling menghormati.",
-      "accept": [
-        "Berbagai umat agama harus saling menghormati."
-      ]
+      "accept": ["Berbagai umat agama harus saling menghormati."]
     },
     {
       "id": "L3-05-3-x6",
@@ -266,9 +169,7 @@
       "focus": "news",
       "yue": "政府一定要尊重各種傳統。（用 berbagai）",
       "answer": "Pemerintah harus menghormati berbagai tradisi.",
-      "accept": [
-        "Pemerintah wajib menghormati berbagai tradisi."
-      ]
+      "accept": ["Pemerintah wajib menghormati berbagai tradisi."]
     },
     {
       "id": "L3-05-3-x8",
@@ -294,10 +195,7 @@
         "id": "Sejak pagi, makanan untuk acara itu dimasak bersama oleh umat dari berbagai agama.",
         "yue": "由朝早開始，唔同宗教嘅信眾就一齊煮活動嘅食物。"
       },
-      {
-        "id": "Anak-anak pun diundang untuk mengenal berbagai tradisi setempat.",
-        "yue": "連細路都獲邀認識當地各種傳統。"
-      },
+      { "id": "Anak-anak pun diundang untuk mengenal berbagai tradisi setempat.", "yue": "連細路都獲邀認識當地各種傳統。" },
       {
         "id": "“Di wilayah ini, kami sudah lama saling menghormati,” kata Pak Joko, seorang warga.",
         "yue": "「喺呢個地區，我哋好耐以嚟都互相尊重。」居民 Joko 先生話。"
@@ -318,11 +216,7 @@
         "focus": "particles",
         "sentence": "___ pun diundang untuk mengenal tradisi setempat.",
         "yue": "連邊個都獲邀認識當地傳統？照新聞填。",
-        "options": [
-          "Anak-anak",
-          "Pak Joko",
-          "Para pejabat"
-        ],
+        "options": ["Anak-anak", "Pak Joko", "Para pejabat"],
         "answer": "Anak-anak"
       },
       {
@@ -331,11 +225,7 @@
         "focus": "news",
         "sentence": "Sejak pagi, umat dari berbagai agama ___ bersama.",
         "yue": "唔同宗教嘅信眾由朝早開始一齊做乜？照新聞填。",
-        "options": [
-          "memasak makanan",
-          "membaca berita",
-          "membersihkan jalan"
-        ],
+        "options": ["memasak makanan", "membaca berita", "membersihkan jalan"],
         "answer": "memasak makanan"
       },
       {
@@ -344,11 +234,7 @@
         "focus": "news",
         "sentence": "Warga akan membuat acara yang sama lagi ___.",
         "yue": "幾時會再搞？照新聞填。",
-        "options": [
-          "tahun depan",
-          "bulan depan",
-          "minggu depan"
-        ],
+        "options": ["tahun depan", "bulan depan", "minggu depan"],
         "answer": "tahun depan"
       },
       {

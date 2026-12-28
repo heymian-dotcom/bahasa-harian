@@ -94,6 +94,16 @@
 - 三種任務都要有 `exercises` 2–3 條：interview 考聽到／讀到的回答內容或關鍵問法；write 考改寫（主動改被動、口語改書面）或選較好的導語，答案要唯一。
 - 敏感題材（災難、死者家屬、罪案）要示範有操守的做法，語氣克制，不煽情。
 - 全部虛構，`brief` 註明；不用真實政治人物、公司、案件或統計。
+- 對話和任務不可互相矛盾，已知的事不要再問：誤：第 1 課已說明採訪減塑計劃，第 2 課校長仍問「Apa topik wawancara kita?」→ 正「Jadi, topik hari ini program sampah plastik?」（覆核已知的題目）。
+- `reply` 的最後一句要引出下一條 `cue`，各句要連得起；問法不要突兀：誤「Apakah Ibu bisa?」→ 正「Apakah waktunya cukup?」；`cue` 要求做的事（道歉、確認、道謝），`ask` 必須真的有做。
+- `accept` 不可靠列出幾十個組合：超過約 15 項，就改短句子或在 `yue` 限定用詞：誤：「用電郵寄問題過嚟」收 100 項 → 正：改考「如果我影相，你介唔介意？（用 keberatan）」；不自然的講法一律不收（誤 tetap menjadi anonim）。
+- 報道中的預告和數字，該句要寫明出處，`read` 至少一句被動、一句引述，並有第二個消息來源：誤「Sekolah akan menilai hasil program itu pada bulan Maret.」→ 正「Menurut Wati, sekolah akan menilai hasil program itu pada bulan Maret.」
+- 任務後的題目，不看任務就不應答到；選項用文中資料或同類的合理數字：誤 dua puluh kilo／enam ratus kilo（600 是學生人數）→ 正 dua puluh／tiga puluh／lima puluh kilogram；考關鍵問法時，選項寫三條完整而文法都對的問題。
+- write 的改寫題要給出原句，選擇題的錯項要文法正確而只是語氣或寫法不當：誤「改成被動：訪問可以…」（沒有原句）、錯項 Silakan tunggu saya sebelum hari Jumat（不通）→ 正「將「Kami dapat mengadakan wawancara di kantor Ibu.」改成被動」、錯項 Ibu harus menjawab saya。
+- -kan／-i 動詞的被動和人稱被動保留詞尾：誤 Ibu Wati kami wawancara、masalah itu harus diatas → 正 Ibu Wati kami wawancarai、masalah itu harus diatasi；所需詞根多已放在該課 `forms`，先查 `known-words.ts`。
+- 驗證器把多字詞拆開計，所以會漏報：kampung halaman 令 halaman、sepeda motor 令 sepeda 都當成已教；用到這些單字而學習者未學過那個意思，就換用其他詞，並在 `sharedFileIssues` 報告。
+- 報道和正式文書用正式單位和用詞：誤 kilo、email、silahkan、berduka cita → 正 kilogram、surel、silakan、berdukacita；yue 不可把例句的詞性譯錯，例句的詞性也要和 `pos` 一致（誤：名詞 hormat 配 Siswa harus hormat kepada guru）。
+- `trap`、`explain` 說介詞或用法時留有餘地：誤「merasa 後面不可接句子」「khawatir 只可配 tentang」→ 正「多直接接形容詞」「常配 akan、terhadap」；字典容許多於一個介詞時，不可拿介詞做選擇題的唯一答案。
 
 ## 常見問題（審校後補充）
 

@@ -1,0 +1,293 @@
+{
+  "id": "L4-09-1",
+  "unit": "L4-09",
+  "title": "寫場景",
+  "words": [
+    {
+      "id": "suasana",
+      "text": "suasana",
+      "pos": "名詞",
+      "yue": "氣氛",
+      "en": "atmosphere",
+      "example": { "id": "Suasana di pasar pagi itu sangat ramai.", "yue": "嗰個早市嘅氣氛好熱鬧。" }
+    },
+    {
+      "id": "aroma",
+      "text": "aroma",
+      "pos": "名詞",
+      "yue": "香氣",
+      "en": "aroma, pleasant smell",
+      "enBridge": "英文 aroma 拼法和意思都相同。",
+      "trap": "aroma 一般指好聞的香氣；bau 泛指氣味，單獨用時多指難聞的氣味。",
+      "example": { "id": "Aroma kopi dari toko itu sangat enak.", "yue": "嗰間舖啲咖啡香味好好聞。" }
+    },
+    {
+      "id": "cahaya",
+      "text": "cahaya",
+      "pos": "名詞",
+      "yue": "光",
+      "en": "light",
+      "example": { "id": "Cahaya lampu itu lembut.", "yue": "嗰盞燈嘅光好柔和。" }
+    },
+    {
+      "id": "gelap",
+      "text": "gelap",
+      "pron": "gêlap",
+      "pos": "形容詞",
+      "yue": "黑、暗",
+      "en": "dark",
+      "example": { "id": "Jalan di belakang pasar masih gelap.", "yue": "街市後面條路仲好黑。" }
+    },
+    {
+      "id": "terang",
+      "text": "terang",
+      "pron": "têrang",
+      "pos": "形容詞",
+      "yue": "光猛、清楚",
+      "en": "bright; clear",
+      "example": { "id": "Lampu di kantor itu terlalu terang.", "yue": "辦公室嗰盞燈太光猛。" }
+    },
+    {
+      "id": "indah",
+      "text": "indah",
+      "pos": "形容詞",
+      "yue": "美",
+      "en": "beautiful",
+      "example": { "id": "Pantai itu sangat indah pada sore hari.", "yue": "嗰個沙灘黃昏嗰陣好靚。" }
+    },
+    {
+      "id": "keras",
+      "text": "keras",
+      "pron": "kêras",
+      "pos": "形容詞",
+      "yue": "硬、大聲、努力",
+      "en": "hard; loud; diligent",
+      "trap": "keras 可解「硬」、「大聲」或「努力」（bekerja keras），要看配搭。",
+      "example": { "id": "Suaranya keras sekali.", "yue": "佢把聲好大。" }
+    },
+    {
+      "id": "lembut",
+      "text": "lembut",
+      "pron": "lêmbut",
+      "pos": "形容詞",
+      "yue": "柔和、軟",
+      "en": "soft, gentle",
+      "example": { "id": "Dia berbicara dengan suara yang lembut.", "yue": "佢用好柔和嘅聲講嘢。" }
+    }
+  ],
+  "forms": [
+    { "text": "seolah-olah", "pron": "sêolah-olah", "yue": "好似、彷彿" },
+    { "text": "perahu", "pron": "pêrahu", "yue": "船仔" },
+    { "text": "kayu", "yue": "木" },
+    { "text": "terlihat", "pron": "têrlihat", "yue": "見到、睇落" },
+    { "text": "terdengar", "pron": "têrdêngar", "yue": "聽到、聽落" }
+  ],
+  "contrasts": [["p", "k"], ["r", "l"], ["h", ""]],
+  "grammar": {
+    "point": "seolah-olah：好似；感官描寫",
+    "focus": "as-if",
+    "explain": "特寫不一定用倒金字塔，可以先寫場景：看到甚麼、聽到甚麼、聞到甚麼。terlihat（看得見）和 terdengar（聽得見）後面可接名詞或形容詞：Terlihat sebuah perahu. Terdengar suara laut. Suaranya terdengar lembut.\n\nseolah-olah 後面多數接一個句子，表示「好像、彷彿」（as if）：Dia berbicara seolah-olah dia tahu semuanya. 寫的是感覺或比喻，不是事實。\n\n描寫要具體，每個細節都應該是你在現場看到、聽到或聞到的，不要為了好看而虛構。",
+    "examples": [
+      { "id": "Perahu itu seolah-olah menunggu kita.", "yue": "嗰隻船好似等緊我哋噉。", "gloss": "船／那／彷彿／等待／我們" },
+      { "id": "Di dekat pintu terlihat banyak kayu.", "yue": "門口附近見到好多木。", "gloss": "在／附近／門／可見／很多／木頭" },
+      { "id": "Dari jauh terdengar suara laut.", "yue": "遠遠聽到海嘅聲。", "gloss": "從／遠處／可聞／聲音／海" },
+      {
+        "id": "Dia bercerita seolah-olah peristiwa itu terjadi kemarin.",
+        "yue": "佢講起上嚟，好似件事係尋日先發生噉。",
+        "gloss": "他／講述／彷彿／事件／那／發生／昨天"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, kamu akan menulis tentang orang yang membuat perahu itu, bukan?",
+      "yue": "Maya，你要寫嗰個整船嘅人，係咪？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ya, Mbak. Saya akan pergi ke tempat kerjanya pagi-pagi.",
+      "yue": "係呀，Rina 姐。我會一早去佢做嘢嘅地方。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Catat suasana di tempat itu: apa yang terlihat dan apa yang terdengar.",
+      "yue": "記低嗰度嘅氣氛：見到啲乜，聽到啲乜。"
+    },
+    { "speaker": "Maya", "id": "Apakah aroma kayu juga boleh saya tulis?", "yue": "我可唔可以連木嘅香氣都寫埋？" },
+    {
+      "speaker": "Rina",
+      "id": "Boleh, kalau aroma itu memang ada. Jangan membuat cerita sendiri.",
+      "yue": "可以，如果真係有嗰陣香味。唔好自己作故仔。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-09-1-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "parang", "yue": "大刀" }, { "text": "palang", "yue": "橫閂" }],
+      "answer": "parang"
+    },
+    {
+      "id": "L4-09-1-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Cahaya pagi yang lembut membuat pantai itu terlihat indah.",
+      "yue": "柔和嘅晨光令嗰個沙灘睇落好靚。"
+    },
+    {
+      "id": "L4-09-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Kayu yang keras sulit dipotong.",
+      "yue": "硬嘅木好難切。"
+    },
+    {
+      "id": "L4-09-1-x4",
+      "type": "fill",
+      "focus": "as-if",
+      "sentence": "Kota itu sangat sepi, ___ semua orang sedang tidur.",
+      "yue": "個城靜到好似人人都瞓緊覺噉。",
+      "options": ["seolah-olah", "supaya", "sehingga"],
+      "answer": "seolah-olah"
+    },
+    {
+      "id": "L4-09-1-x5",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Di telepon, suaranya ___ sangat lembut.",
+      "yue": "喺電話度，佢把聲聽落好柔和。（用 ter- 形式，詞根 dengar）",
+      "answer": "terdengar"
+    },
+    {
+      "id": "L4-09-1-x6",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰間房又黑又細。",
+      "tokens": ["kamar", "itu", "gelap", "dan", "kecil"],
+      "answer": "Kamar itu gelap dan kecil.",
+      "accept": ["Kamar itu kecil dan gelap."]
+    },
+    {
+      "id": "L4-09-1-x7",
+      "type": "translate",
+      "focus": "as-if",
+      "yue": "佢望住我，好似唔識我噉。（望用 melihat；識用 mengenal；用 seolah-olah）",
+      "answer": "Dia melihat saya seolah-olah dia tidak mengenal saya.",
+      "accept": [
+        "Dia melihat saya seolah-olah tidak mengenal saya.",
+        "Dia melihatku seolah-olah dia tidak mengenalku.",
+        "Dia melihatku seolah-olah tidak mengenalku.",
+        "Dia melihat aku seolah-olah dia tidak mengenal aku.",
+        "Dia melihat aku seolah-olah tidak mengenal aku."
+      ]
+    },
+    {
+      "id": "L4-09-1-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "嗰個沙灘好靚，氣氛亦都好熱鬧。（靚用 indah，熱鬧用 ramai）",
+      "answer": "Pantai itu sangat indah dan suasananya juga ramai.",
+      "accept": [
+        "Pantai itu sangat indah dan suasananya ramai.",
+        "Pantai itu sangat indah dan suasananya juga sangat ramai.",
+        "Pantai itu sangat indah dan suasananya sangat ramai.",
+        "Pantai itu sangat indah, suasananya juga ramai.",
+        "Pantai itu sangat indah, suasananya juga sangat ramai.",
+        "Pantai itu indah sekali dan suasananya ramai.",
+        "Pantai itu indah sekali dan suasananya juga ramai.",
+        "Pantai itu indah sekali dan suasananya juga ramai sekali.",
+        "Pantai itu indah dan suasananya juga ramai."
+      ]
+    },
+    {
+      "id": "L4-09-1-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Terlihat sebuah perahu kayu di pantai yang terang.",
+      "yue": "喺光猛嘅沙灘見到一隻木船仔。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物和地點全部虛構；峇里只是借用的地名）：清晨六點，你是記者 Maya，在峇里一個漁村海邊，看見老工匠 Wayan 正在造木船。你想寫一篇人物特寫，要問出可寫的細節和他的心情。每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼，說明自己是記者，客氣地問可否一邊看他工作一邊提問。",
+        "ask": {
+          "id": "Selamat pagi, Pak Wayan. Saya Maya, wartawan. Bolehkah saya bertanya sambil melihat Bapak bekerja?",
+          "yue": "Wayan 伯早晨。我係記者 Maya。我可唔可以一邊睇你做嘢一邊問你問題？"
+        },
+        "reply": {
+          "id": "Selamat pagi. Boleh, silakan. Saya sedang membuat perahu kayu untuk seorang nelayan di desa ini.",
+          "yue": "早晨。可以，請講。我幫呢條村嘅一個漁民整緊隻木船。"
+        }
+      },
+      {
+        "cue": "想知道他為甚麼這麼早開始工作。",
+        "ask": { "id": "Mengapa Bapak mulai bekerja pagi-pagi sekali?", "yue": "點解你咁早就開工？" },
+        "reply": { "id": "Pagi hari udaranya belum panas. Saya juga suka mendengar suara laut.", "yue": "朝早啲天仲未熱。我亦都鍾意聽海嘅聲。" }
+      },
+      {
+        "cue": "問造一隻船要多久。",
+        "ask": { "id": "Biasanya berapa lama Bapak membuat satu perahu?", "yue": "你整一隻船通常要幾耐？" },
+        "reply": {
+          "id": "Kira-kira tiga bulan. Kayunya keras, jadi saya tidak bisa bekerja terlalu cepat.",
+          "yue": "大約三個月。啲木好硬，所以我唔可以做得太快。"
+        }
+      },
+      {
+        "cue": "問他向誰學這門手藝。",
+        "ask": { "id": "Dari siapa Bapak belajar membuat perahu?", "yue": "你跟邊個學整船？" },
+        "reply": { "id": "Dari ayah saya. Waktu itu umur saya baru lima belas tahun.", "yue": "跟我爸爸。嗰陣我先得十五歲。" }
+      },
+      {
+        "cue": "承接上一答，客氣地問他今年幾歲。",
+        "ask": { "id": "Kalau boleh tahu, sekarang umur Bapak berapa?", "yue": "唔介意嘅話，請問你而家幾多歲？" },
+        "reply": { "id": "Sekarang umur saya enam puluh delapan tahun. Tangan saya masih kuat.", "yue": "我而家六十八歲。我對手仲好有力。" }
+      },
+      {
+        "cue": "問他看着造好的船第一次下水時有甚麼感受。",
+        "ask": {
+          "id": "Bagaimana perasaan Bapak ketika perahu yang Bapak buat pertama kali turun ke laut?",
+          "yue": "你整嘅船第一次落水嗰陣，你有咩感受？"
+        },
+        "reply": { "id": "Saya senang sekali. Perahu itu seolah-olah anak saya sendiri.", "yue": "我好開心。隻船就好似我自己個仔女噉。" }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-09-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Pak Wayan membuat satu perahu kira-kira ___.",
+        "yue": "照受訪者回答：整一隻船要幾耐？",
+        "options": ["tiga bulan", "tiga minggu", "tiga tahun"],
+        "answer": "tiga bulan"
+      },
+      {
+        "id": "L4-09-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Pak Wayan belajar membuat perahu dari ___.",
+        "yue": "照受訪者回答：佢跟邊個學整船？",
+        "options": ["ayahnya", "kakeknya", "temannya"],
+        "answer": "ayahnya"
+      },
+      {
+        "id": "L4-09-1-j3",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Maya bertanya, “___”",
+        "yue": "Maya 用邊條問題問整船要幾耐？",
+        "options": [
+          "Biasanya berapa lama Bapak membuat satu perahu?",
+          "Biasanya berapa harga satu perahu, Pak?",
+          "Biasanya berapa perahu yang Bapak buat setiap tahun?"
+        ],
+        "answer": "Biasanya berapa lama Bapak membuat satu perahu?"
+      }
+    ]
+  }
+}

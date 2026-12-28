@@ -10,10 +10,7 @@
       "pos": "連詞",
       "yue": "因為；原因",
       "en": "because; cause",
-      "example": {
-        "id": "Dia tidak datang sebab sakit.",
-        "yue": "佢因為病咗所以冇嚟。"
-      },
+      "example": { "id": "Dia tidak datang sebab sakit.", "yue": "佢因為病咗所以冇嚟。" },
       "trap": "sebab 當連詞和 karena 相同；當名詞指「原因」。"
     },
     {
@@ -23,10 +20,7 @@
       "pos": "連詞",
       "yue": "因此",
       "en": "therefore",
-      "example": {
-        "id": "Jalan itu rusak. Oleh sebab itu, bus tidak bisa lewat.",
-        "yue": "嗰條路爛咗，因此巴士過唔到。"
-      },
+      "example": { "id": "Jalan itu rusak. Oleh sebab itu, bus tidak bisa lewat.", "yue": "嗰條路爛咗，因此巴士過唔到。" },
       "trap": "放在新句子開頭，後面加逗號。"
     },
     {
@@ -36,10 +30,7 @@
       "pos": "連詞",
       "yue": "噉樣一來",
       "en": "thus, consequently",
-      "example": {
-        "id": "Formulir sudah diisi. Dengan demikian, kami bisa mengirimnya.",
-        "yue": "表格填好咗，噉我哋就可以寄出。"
-      }
+      "example": { "id": "Formulir sudah diisi. Dengan demikian, kami bisa mengirimnya.", "yue": "表格填好咗，噉我哋就可以寄出。" }
     },
     {
       "id": "sebaliknya",
@@ -49,10 +40,7 @@
       "yue": "相反",
       "en": "on the contrary, conversely",
       "root": "balik",
-      "example": {
-        "id": "Harga beras naik. Sebaliknya, harga cabai turun.",
-        "yue": "米價升咗；相反，辣椒價錢跌咗。"
-      }
+      "example": { "id": "Harga beras naik. Sebaliknya, harga cabai turun.", "yue": "米價升咗；相反，辣椒價錢跌咗。" }
     },
     {
       "id": "dampak",
@@ -60,10 +48,7 @@
       "pos": "名詞",
       "yue": "影響、衝擊",
       "en": "impact",
-      "example": {
-        "id": "Dampak polusi udara terhadap kesehatan sangat besar.",
-        "yue": "空氣污染對健康嘅影響非常大。"
-      }
+      "example": { "id": "Dampak polusi udara terhadap kesehatan sangat besar.", "yue": "空氣污染對健康嘅影響非常大。" }
     },
     {
       "id": "faktor",
@@ -71,10 +56,7 @@
       "pos": "名詞",
       "yue": "因素",
       "en": "factor",
-      "example": {
-        "id": "Biaya adalah faktor penting dalam keputusan itu.",
-        "yue": "費用係嗰個決定入面嘅重要因素。"
-      }
+      "example": { "id": "Biaya adalah faktor penting dalam keputusan itu.", "yue": "費用係嗰個決定入面嘅重要因素。" }
     },
     {
       "id": "menyebabkan",
@@ -84,10 +66,7 @@
       "yue": "導致",
       "en": "to cause",
       "root": "sebab",
-      "example": {
-        "id": "Kecelakaan itu menyebabkan jalan tol macet.",
-        "yue": "嗰宗意外搞到高速公路塞車。"
-      },
+      "example": { "id": "Kecelakaan itu menyebabkan jalan tol macet.", "yue": "嗰宗意外搞到高速公路塞車。" },
       "trap": "詞根 sebab：s 在 meny- 後消失。"
     },
     {
@@ -98,36 +77,16 @@
       "yue": "防止",
       "en": "to prevent",
       "root": "cegah",
-      "example": {
-        "id": "Obat ini bisa mencegah demam.",
-        "yue": "呢隻藥可以預防發燒。"
-      }
+      "example": { "id": "Obat ini bisa mencegah demam.", "yue": "呢隻藥可以預防發燒。" }
     }
   ],
-  "contrasts": [
-    [
-      "c",
-      "j"
-    ],
-    [
-      "k",
-      ""
-    ],
-    [
-      "t",
-      "k"
-    ]
-  ],
+  "contrasts": [["c", "j"], ["k", ""], ["t", "k"]],
   "grammar": {
     "point": "原因和後果：sebab、oleh sebab itu、dengan demikian",
     "focus": "cause-effect",
     "explain": "sebab 表示「因為」，用法和 karena 相同，放在原因前面：batal sebab hujan。它也可以當名詞，指「原因」。\n\noleh sebab itu 表示「因此」，引出後果，通常放在新一句開頭，後面加逗號。dengan demikian 表示「這樣一來、由此」，多用來引出前面情況帶來的結果或結論。sebaliknya 表示「相反」（conversely），引出對比。\n\nmenyebabkan 是動詞「導致」，後面接結果：menyebabkan banjir。詞根是 sebab。反過來說「由……引起」時，新聞常用被動的 disebabkan oleh：Banjir itu disebabkan oleh hujan.\n\nmencegah（防止）後面接想避免的事：mencegah kecelakaan。",
     "examples": [
-      {
-        "id": "Rapat itu batal sebab menteri sakit.",
-        "yue": "因為部長病咗，嗰個會取消咗。",
-        "gloss": "會議／那／取消／因為／部長／生病"
-      },
+      { "id": "Rapat itu batal sebab menteri sakit.", "yue": "因為部長病咗，嗰個會取消咗。", "gloss": "會議／那／取消／因為／部長／生病" },
       {
         "id": "Hujan turun sejak pagi. Oleh sebab itu, acara itu batal.",
         "yue": "由朝早開始落雨，因此嗰個活動取消咗。",
@@ -138,11 +97,7 @@
         "yue": "嗰條橋整好咗，噉啲居民出入就方便啲。",
         "gloss": "橋／那／已經／被修理／這樣一來／路程／居民／更／容易"
       },
-      {
-        "id": "Gempa itu menyebabkan sejumlah rumah rusak.",
-        "yue": "嗰場地震令到有啲屋損毀。",
-        "gloss": "地震／那／導致／若干／房屋／損壞"
-      }
+      { "id": "Gempa itu menyebabkan sejumlah rumah rusak.", "yue": "嗰場地震令到有啲屋損毀。", "gloss": "地震／那／導致／若干／房屋／損壞" }
     ]
   },
   "dialogue": [
@@ -156,42 +111,21 @@
       "id": "Sebab polisi belum memberikan data. Oleh sebab itu, saya masih menunggu.",
       "yue": "因為警方仲未畀資料，所以我仲等緊。"
     },
-    {
-      "speaker": "Agus",
-      "id": "Apakah hujan menjadi faktor dalam kecelakaan itu?",
-      "yue": "落雨係咪嗰宗車禍嘅其中一個因素？"
-    },
-    {
-      "speaker": "Putri",
-      "id": "Tidak. Sebaliknya, menurut saksi, cuaca sangat bagus.",
-      "yue": "唔係。相反，目擊者話當時天氣好好。"
-    },
+    { "speaker": "Agus", "id": "Apakah hujan menjadi faktor dalam kecelakaan itu?", "yue": "落雨係咪嗰宗車禍嘅其中一個因素？" },
+    { "speaker": "Putri", "id": "Tidak. Sebaliknya, menurut saksi, cuaca sangat bagus.", "yue": "唔係。相反，目擊者話當時天氣好好。" },
     {
       "speaker": "Agus",
       "id": "Baik. Tolong kirim laporannya sebelum pukul lima. Dengan demikian, kita bisa mengecek fakta lagi.",
       "yue": "好。五點前傳份稿嚟，噉我哋就可以再核實一次。"
     },
-    {
-      "speaker": "Putri",
-      "id": "Siap. Saya akan menghubungi polisi sekarang.",
-      "yue": "收到。我而家就聯絡警方。"
-    }
+    { "speaker": "Putri", "id": "Siap. Saya akan menghubungi polisi sekarang.", "yue": "收到。我而家就聯絡警方。" }
   ],
   "exercises": [
     {
       "id": "L3-02-3-x1",
       "type": "minimalPair",
       "focus": "final-ptk",
-      "options": [
-        {
-          "text": "kota",
-          "yue": "城市"
-        },
-        {
-          "text": "kotak",
-          "yue": "盒"
-        }
-      ],
+      "options": [{ "text": "kota", "yue": "城市" }, { "text": "kotak", "yue": "盒" }],
       "answer": "kotak"
     },
     {
@@ -214,11 +148,7 @@
       "focus": "cause-effect",
       "sentence": "Jalan tol ditutup. ___, bus kami lewat jalan desa.",
       "yue": "高速公路封咗，因此我哋架巴士行鄉村路。",
-      "options": [
-        "Oleh sebab itu",
-        "Sebaliknya",
-        "Padahal"
-      ],
+      "options": ["Oleh sebab itu", "Sebaliknya", "Padahal"],
       "answer": "Oleh sebab itu"
     },
     {
@@ -234,18 +164,9 @@
       "type": "order",
       "focus": "cause-effect",
       "yue": "水閘打開咗，用嚟防止水浸。",
-      "tokens": [
-        "pintu",
-        "air",
-        "dibuka",
-        "untuk",
-        "mencegah",
-        "banjir"
-      ],
+      "tokens": ["pintu", "air", "dibuka", "untuk", "mencegah", "banjir"],
       "answer": "Pintu air dibuka untuk mencegah banjir.",
-      "accept": [
-        "Untuk mencegah banjir, pintu air dibuka."
-      ]
+      "accept": ["Untuk mencegah banjir, pintu air dibuka."]
     },
     {
       "id": "L3-02-3-x7",
@@ -319,10 +240,7 @@
         "id": "Menurut Kepala Dinas Lingkungan, Wayan Hasan, hujan hanya salah satu faktor.",
         "yue": "環境局局長 Wayan Hasan 話，落雨只係其中一個因素。"
       },
-      {
-        "id": "“Sampah di sungai juga menyebabkan air naik dengan cepat,” ujarnya.",
-        "yue": "佢話：「河入面嘅垃圾亦令水位升得好快。」"
-      },
+      { "id": "“Sampah di sungai juga menyebabkan air naik dengan cepat,” ujarnya.", "yue": "佢話：「河入面嘅垃圾亦令水位升得好快。」" },
       {
         "id": "Menurutnya, dampak banjir itu cukup besar sebab banyak warga tidak bisa pergi bekerja.",
         "yue": "佢表示，因為好多居民返唔到工，今次水浸影響都幾大。"
@@ -343,11 +261,7 @@
         "focus": "news",
         "sentence": "Menurut Wayan Hasan, ___ di sungai juga menyebabkan air naik dengan cepat.",
         "yue": "Wayan Hasan 話河入面嘅乜嘢令水位升得快？照新聞填。",
-        "options": [
-          "sampah",
-          "rumah",
-          "sekolah"
-        ],
+        "options": ["sampah", "rumah", "sekolah"],
         "answer": "sampah"
       },
       {
@@ -356,11 +270,7 @@
         "focus": "news",
         "sentence": "Hujan turun selama ___ jam.",
         "yue": "場雨落咗幾多個鐘？照新聞填。",
-        "options": [
-          "lima",
-          "dua",
-          "seratus"
-        ],
+        "options": ["lima", "dua", "seratus"],
         "answer": "lima"
       },
       {
@@ -369,11 +279,7 @@
         "focus": "news",
         "sentence": "Mulai hari Senin, pemerintah setempat akan membersihkan ___.",
         "yue": "由星期一開始，當地政府會清理乜？照新聞填。",
-        "options": [
-          "sungai itu",
-          "sekolah itu",
-          "rumah itu"
-        ],
+        "options": ["sungai itu", "sekolah itu", "rumah itu"],
         "answer": "sungai itu"
       },
       {

@@ -1,0 +1,299 @@
+{
+  "id": "L4-08-2",
+  "unit": "L4-08",
+  "title": "補背景",
+  "words": [
+    {
+      "id": "latar-belakang",
+      "text": "latar belakang",
+      "pron": "latar bêlakang",
+      "pos": "名詞",
+      "yue": "背景",
+      "en": "background",
+      "trap": "latar belakang 是固定的兩個詞，分開寫。",
+      "example": { "id": "Artikel itu menjelaskan latar belakang masalah sampah.", "yue": "嗰篇文解釋咗垃圾問題嘅背景。" }
+    },
+    {
+      "id": "awal",
+      "text": "awal",
+      "pos": "名詞",
+      "yue": "開始、初",
+      "en": "beginning, early part",
+      "trap": "pada awal tahun 是「年初」。awal 講開始的時段，pertama 講次序上的第一。",
+      "example": { "id": "Pada awal bulan, jalan itu masih ditutup.", "yue": "月初嗰陣，嗰條路仲封緊。" }
+    },
+    {
+      "id": "sejarah",
+      "text": "sejarah",
+      "pron": "sêjarah",
+      "pos": "名詞",
+      "yue": "歷史",
+      "en": "history",
+      "example": { "id": "Gedung tua itu punya sejarah panjang.", "yue": "嗰座舊樓有好長嘅歷史。" }
+    },
+    {
+      "id": "perkembangan",
+      "text": "perkembangan",
+      "pron": "pêrkêmbangan",
+      "pos": "名詞",
+      "yue": "發展",
+      "en": "development",
+      "root": "kembang",
+      "example": { "id": "Warga ingin mengetahui perkembangan kasus itu.", "yue": "居民想知道嗰單案嘅發展。" }
+    },
+    {
+      "id": "kelanjutan",
+      "text": "kelanjutan",
+      "pron": "kêlanjutan",
+      "pos": "名詞",
+      "yue": "後續",
+      "en": "continuation, follow-up",
+      "root": "lanjut",
+      "example": { "id": "Kami masih menunggu kelanjutan cerita itu.", "yue": "我哋仲等緊嗰個故事嘅後續。" }
+    },
+    {
+      "id": "konteks",
+      "text": "konteks",
+      "pron": "kontéks",
+      "pos": "名詞",
+      "yue": "脈絡",
+      "en": "context",
+      "enBridge": "context → konteks。",
+      "example": { "id": "Tanpa konteks, angka itu bisa membingungkan.", "yue": "冇脈絡嘅話，嗰個數字可能令人混亂。" }
+    },
+    {
+      "id": "berulang",
+      "text": "berulang",
+      "pron": "bêrulang",
+      "pos": "動詞",
+      "yue": "重複發生",
+      "en": "recurring, repeated",
+      "root": "ulang",
+      "example": { "id": "Kecelakaan di jalan itu terus berulang.", "yue": "嗰條路不斷重複發生意外。" }
+    },
+    {
+      "id": "semula",
+      "text": "semula",
+      "pron": "sêmula",
+      "pos": "副詞",
+      "yue": "原先",
+      "en": "originally, at first",
+      "trap": "semula 表示原本的安排，可放在句首、動詞或時間之前；後面通常用 tetapi 或 namun 交代變化。",
+      "example": {
+        "id": "Rapat itu semula direncanakan pukul sembilan, tetapi diubah menjadi pukul sebelas.",
+        "yue": "嗰個會原先定咗九點，但改咗做十一點。"
+      }
+    }
+  ],
+  "forms": [
+    { "text": "rencanakan", "pron": "rêncanakan", "yue": "計劃（詞根＋-kan）" },
+    { "text": "lanjutkan", "yue": "繼續（詞根＋-kan）" },
+    { "text": "tunda", "yue": "押後（詞根）" }
+  ],
+  "contrasts": [["k", "g"], ["l", "r"], ["h", ""]],
+  "grammar": {
+    "point": "yang sebelumnya、semula：帶出背景",
+    "focus": "background",
+    "explain": "報道的背景多放在中後段，讓讀者先知道今天發生甚麼，再知道之前的情況。\n\nyang sebelumnya 放在名詞後，說明它「之前」的狀態：desa yang sebelumnya tidak punya klinik（之前沒有診所的村）。整個名詞短語之後常再加 itu 收結。\n\nsemula 表示「原先」，常和 kini（現在）或 namun 配合：Klinik itu semula direncanakan dibuka pada bulan Oktober, namun ditunda. direncanakan 是「原定、計劃」，ditunda 是「被押後」。",
+    "examples": [
+      {
+        "id": "Jalan yang sebelumnya rusak itu kini sudah diperbaiki.",
+        "yue": "嗰條之前爛咗嘅路而家整好咗。",
+        "gloss": "道路／關係詞／之前／損壞／那／現在／已經／被修理"
+      },
+      {
+        "id": "Laki-laki yang sebelumnya bekerja di pasar itu kini menjadi petani.",
+        "yue": "嗰個之前喺街市做嘢嘅男人，而家做咗農夫。",
+        "gloss": "男子／關係詞／之前／工作／在／市場／那／現在／成為／農夫"
+      },
+      {
+        "id": "Acara itu semula direncanakan pada hari Sabtu.",
+        "yue": "嗰個活動原先定喺星期六。",
+        "gloss": "活動／那／原先／被計劃／在／日／星期六"
+      },
+      {
+        "id": "Semula dia menolak, tetapi akhirnya dia setuju.",
+        "yue": "原先佢拒絕，但最後同意咗。",
+        "gloss": "原先／他／拒絕／但是／最後／他／同意"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, beritanya sudah bagus, tetapi latar belakangnya belum ada.",
+      "yue": "Maya，篇新聞寫得唔錯，但係仲未有背景。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apakah saya perlu menulis sejarah rencana klinik itu, Mbak?",
+      "yue": "Rina 姐，我使唔使寫起診所呢個計劃嘅歷史？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Ya, secara singkat. Pembaca perlu mengetahui mengapa pembukaannya ditunda.",
+      "yue": "要，簡單寫就得。讀者需要知道點解押後咗啟用。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Semula klinik itu direncanakan dibuka pada bulan Oktober, lalu ditunda karena banjir.",
+      "yue": "診所原先打算十月開，後來因為水浸押後咗。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Itu konteks yang penting. Tulis setelah paragraf pertama, bukan pada awal berita.",
+      "yue": "呢個係重要嘅脈絡。寫喺第一段之後，唔好放喺新聞開頭。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Saya juga akan menulis rencana perubahan jadwal dokter sebagai kelanjutannya.",
+      "yue": "好。我亦會寫改醫生到診時間嘅計劃，作為後續。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-08-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kali", "yue": "次、河" }, { "text": "gali", "yue": "掘" }],
+      "answer": "gali"
+    },
+    {
+      "id": "L4-08-2-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Warga sudah lama meminta klinik sendiri.",
+      "yue": "居民好耐之前已經要求有自己嘅診所。"
+    },
+    {
+      "id": "L4-08-2-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Banjir yang berulang menutup jalan di wilayah itu.",
+      "yue": "不斷重複嘅水浸封住咗嗰區嘅路。"
+    },
+    {
+      "id": "L4-08-2-x4",
+      "type": "fill",
+      "focus": "background",
+      "sentence": "Kami ___ mau naik kereta, tetapi akhirnya naik bus.",
+      "yue": "我哋原先想搭火車，但最後搭咗巴士。",
+      "options": ["semula", "kini", "akan"],
+      "answer": "semula"
+    },
+    {
+      "id": "L4-08-2-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Wawancara itu ___ sampai hari Kamis.",
+      "yue": "嗰個訪問押後到星期四。（用 di- 形式，詞根 tunda）",
+      "answer": "ditunda"
+    },
+    {
+      "id": "L4-08-2-x6",
+      "type": "order",
+      "focus": "background",
+      "yue": "嗰條之前封咗嘅路而家開返。",
+      "tokens": ["jalan", "yang", "sebelumnya", "ditutup", "itu", "kini", "dibuka"],
+      "answer": "Jalan yang sebelumnya ditutup itu kini dibuka.",
+      "accept": ["Kini jalan yang sebelumnya ditutup itu dibuka."]
+    },
+    {
+      "id": "L4-08-2-x7",
+      "type": "translate",
+      "focus": "background",
+      "yue": "嗰個記者想知道嗰單案嘅背景。（用 ingin；用 me- 形式，詞根 tahu／ketahui）",
+      "answer": "Wartawan itu ingin mengetahui latar belakang kasus itu.",
+      "accept": [
+        "Wartawan itu ingin mengetahui latar belakang kasus tersebut.",
+        "Wartawan tersebut ingin mengetahui latar belakang kasus itu.",
+        "Wartawan tersebut ingin mengetahui latar belakang kasus tersebut."
+      ]
+    },
+    {
+      "id": "L4-08-2-x8",
+      "type": "translate",
+      "focus": "person-passive",
+      "yue": "嗰個訪問，我哋（唔包括你）聽日會繼續。（用「akan kami …」式被動，詞根 lanjut 加 -kan）",
+      "answer": "Wawancara itu akan kami lanjutkan besok.",
+      "accept": [
+        "Wawancara tersebut akan kami lanjutkan besok.",
+        "Besok wawancara itu akan kami lanjutkan.",
+        "Besok wawancara tersebut akan kami lanjutkan.",
+        "Wawancara itu besok akan kami lanjutkan."
+      ]
+    },
+    {
+      "id": "L4-08-2-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Kami ingin mengetahui perkembangan klinik itu.",
+      "yue": "我哋想知道嗰間診所嘅發展。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇村診所啟用的報道（人物、診所和數字全部虛構；龍目島只是借用的地名）。留意哪些是今天的消息，哪些是背景。",
+    "lines": [
+      {
+        "id": "Warga sebuah desa di Lombok kini punya klinik sendiri, yang diresmikan pada hari Senin, tanggal delapan Februari.",
+        "yue": "龍目島一條村嘅居民而家有自己嘅診所，診所喺二月八日星期一啟用。"
+      },
+      {
+        "id": "Desa yang sebelumnya tidak punya klinik itu terletak sekitar satu jam dari rumah sakit di kota.",
+        "yue": "呢條之前冇診所嘅村，距離市區醫院大約一個鐘。"
+      },
+      { "id": "Klinik tersebut semula direncanakan dibuka pada bulan Oktober tahun lalu.", "yue": "診所原先打算喺舊年十月啟用。" },
+      { "id": "Namun, pembukaannya ditunda karena banjir yang berulang di wilayah itu.", "yue": "不過，因為嗰區一再水浸，啟用押後咗。" },
+      {
+        "id": "Menurut Kepala Desa Hasan, warga sudah meminta klinik sejak lima tahun lalu.",
+        "yue": "據村長 Hasan 講，居民由五年前起已經要求有診所。"
+      },
+      {
+        "id": "“Kami menunggu cukup lama, tetapi akhirnya klinik ini dibuka,” tutur Sari, seorang warga.",
+        "yue": "「我哋等咗幾耐，但呢間診所終於開喇，」居民 Sari 噉講。"
+      },
+      {
+        "id": "Menurut Dewi, perawat di klinik itu, seorang dokter datang setiap hari Rabu.",
+        "yue": "據診所護士 Dewi 講，有一個醫生逢星期三嚟。"
+      },
+      {
+        "id": "Hasan menambahkan bahwa pemerintah desa berharap dokter dapat datang dua kali setiap minggu mulai bulan Juni.",
+        "yue": "Hasan 補充，村政府希望由六月起醫生可以每星期嚟兩次。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-08-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Pemerintah desa berharap dokter datang dua kali setiap minggu mulai bulan ___.",
+        "yue": "照新聞：村政府希望醫生由幾月起每星期嚟兩次？",
+        "options": ["Juni", "Februari", "Oktober"],
+        "answer": "Juni"
+      },
+      {
+        "id": "L4-08-2-j2",
+        "type": "fill",
+        "focus": "background",
+        "sentence": "___",
+        "yue": "照新聞：邊句係背景，唔係啟用當日嘅消息？",
+        "options": [
+          "Klinik itu semula direncanakan dibuka pada bulan Oktober.",
+          "Klinik itu diresmikan pada hari Senin.",
+          "Warga desa itu kini punya klinik sendiri."
+        ],
+        "answer": "Klinik itu semula direncanakan dibuka pada bulan Oktober."
+      },
+      {
+        "id": "L4-08-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, warga sudah meminta klinik sejak lima tahun lalu.",
+        "yue": "照新聞：邊個話居民由五年前起已經要求有診所？",
+        "options": ["Kepala Desa Hasan", "Sari", "seorang dokter"],
+        "answer": "Kepala Desa Hasan"
+      }
+    ]
+  }
+}

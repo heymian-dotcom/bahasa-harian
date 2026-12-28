@@ -1,0 +1,269 @@
+{
+  "id": "L4-07-1",
+  "unit": "L4-07",
+  "title": "導語寫乜先",
+  "words": [
+    {
+      "id": "menarik",
+      "text": "menarik",
+      "pron": "mênarik",
+      "pos": "動詞",
+      "yue": "有趣、吸引；拉",
+      "en": "interesting; to pull",
+      "root": "tarik",
+      "trap": "形容事物「有趣」用 menarik；說人「感興趣」用 tertarik。",
+      "example": { "id": "Cerita pedagang itu sangat menarik.", "yue": "嗰個小販嘅故事好吸引。" }
+    },
+    {
+      "id": "fokus",
+      "text": "fokus",
+      "pos": "名詞",
+      "yue": "焦點",
+      "en": "focus",
+      "enBridge": "focus → fokus。",
+      "example": { "id": "Fokus berita ini adalah korban.", "yue": "呢篇新聞嘅焦點係受害人。" }
+    },
+    {
+      "id": "pembukaan",
+      "text": "pembukaan",
+      "pron": "pêmbukaan",
+      "pos": "名詞",
+      "yue": "開頭；開幕",
+      "en": "opening",
+      "root": "buka",
+      "trap": "新聞的導語術語是 teras berita；日常編輯部說 pembukaan 或 paragraf pertama 也聽得明白。",
+      "example": { "id": "Pembukaan pameran itu pada hari Sabtu.", "yue": "嗰個展覽星期六開幕。" }
+    },
+    {
+      "id": "unsur",
+      "text": "unsur",
+      "pos": "名詞",
+      "yue": "要素",
+      "en": "element",
+      "example": { "id": "“Siapa” dan “kapan” adalah unsur penting dalam berita.", "yue": "「邊個」同「幾時」係新聞嘅重要元素。" }
+    },
+    {
+      "id": "ringkas",
+      "text": "ringkas",
+      "pos": "形容詞",
+      "yue": "簡潔",
+      "en": "concise",
+      "example": { "id": "Tulisan itu ringkas dan jelas.", "yue": "嗰篇文簡潔清楚。" }
+    },
+    {
+      "id": "tepat",
+      "text": "tepat",
+      "pron": "têpat",
+      "pos": "形容詞",
+      "yue": "準確、正好",
+      "en": "accurate, exact",
+      "example": { "id": "Informasi itu harus tepat.", "yue": "嗰啲資料一定要準確。" }
+    },
+    {
+      "id": "membingungkan",
+      "text": "membingungkan",
+      "pron": "mêmbingungkan",
+      "pos": "動詞",
+      "yue": "令人混亂",
+      "en": "confusing",
+      "root": "bingung",
+      "example": { "id": "Judul itu membingungkan pembaca.", "yue": "嗰個標題搞到讀者好混亂。" }
+    },
+    {
+      "id": "utama",
+      "text": "utama",
+      "pos": "形容詞",
+      "yue": "主要",
+      "en": "main, primary",
+      "example": { "id": "Masalah utama mereka adalah biaya.", "yue": "佢哋嘅主要問題係費用。" }
+    }
+  ],
+  "forms": [
+    { "text": "api", "yue": "火" },
+    { "text": "terbakar", "pron": "têrbakar", "yue": "着火、燒着" },
+    { "text": "padam", "yue": "熄（火）；撲滅（詞根）" },
+    { "text": "kios", "yue": "檔口、舖仔" }
+  ],
+  "contrasts": [["m", "n"], ["t", "d"], ["k", ""]],
+  "grammar": {
+    "point": "menarik 與 tertarik：選出最重要的一點",
+    "focus": "lead-choice",
+    "explain": "menarik 形容事物本身有趣、吸引：Berita itu menarik（那則新聞有趣）。tertarik 說的是人「對某事感興趣」：Saya tertarik pada berita itu。兩者的詞根都是 tarik（拉），相當於英文 interesting 和 interested。menarik 後接物件時是「拉」：menarik kursi；後接人時常解「吸引」：menarik pembaca。\n\n寫導語先問：讀者最需要知道甚麼？通常是最嚴重或影響最大的後果，而不是最有趣的細節，也不是事情開始的時間。\n\n導語要 ringkas（簡潔）和 tepat（準確）。未查明的原因不要寫成事實。",
+    "examples": [
+      { "id": "Berita tentang pasar itu menarik.", "yue": "嗰則關於街市嘅新聞幾有睇頭。", "gloss": "新聞／關於／市場／那／有趣" },
+      { "id": "Saya tertarik pada berita tentang pasar itu.", "yue": "我對嗰則街市新聞有興趣。", "gloss": "我／感興趣／對／新聞／關於／市場／那" },
+      {
+        "id": "Jurnalis harus memilih informasi yang paling penting.",
+        "yue": "記者一定要揀最重要嘅資料。",
+        "gloss": "記者／必須／選擇／資訊／的／最／重要"
+      },
+      { "id": "Dia menarik kursi itu ke dekat pintu.", "yue": "佢將嗰張櫈拉去門口附近。", "gloss": "他／拉／椅子／那／往／靠近／門" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, apa unsur utama dalam berita tentang pasar yang terbakar itu?",
+      "yue": "Maya，街市着火嗰單新聞最主要嘅元素係咩？"
+    },
+    { "speaker": "Maya", "id": "Seorang pedagang meninggal, Pak.", "yue": "有個小販死咗，Budi 生。" },
+    { "speaker": "Budi", "id": "Benar. Itu fokusnya. Bagaimana dengan waktu kejadiannya?", "yue": "啱。呢個就係焦點。咁事發時間呢？" },
+    {
+      "speaker": "Maya",
+      "id": "Cukup “Rabu dini hari”, Pak. Pukul berapa tepatnya bisa ditulis di kalimat lain.",
+      "yue": "寫「星期三凌晨」就夠，Budi 生。準確係幾點，可以寫喺另一句。"
+    },
+    { "speaker": "Budi", "id": "Bagus. Pembukaan harus ringkas dan tepat.", "yue": "好。開頭一定要簡潔準確。" },
+    {
+      "speaker": "Maya",
+      "id": "Saya tidak akan menulis kabar tentang listrik. Penyebabnya masih diselidiki.",
+      "yue": "電力嗰個傳言我唔會寫。原因仲調查緊。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-07-1-x1",
+      "type": "minimalPair",
+      "focus": "m-n-ng",
+      "options": [{ "text": "makam", "yue": "墓" }, { "text": "makan", "yue": "食" }],
+      "answer": "makam"
+    },
+    {
+      "id": "L4-07-1-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Api di pasar itu sudah padam.",
+      "yue": "嗰個街市嘅火已經熄咗。"
+    },
+    {
+      "id": "L4-07-1-x3",
+      "type": "dictation",
+      "focus": "final-ptk",
+      "text": "Banyak kios terbakar pada hari Rabu.",
+      "yue": "好多檔口星期三燒咗。"
+    },
+    {
+      "id": "L4-07-1-x4",
+      "type": "fill",
+      "focus": "lead-choice",
+      "sentence": "Film tentang nelayan itu sangat ___.",
+      "yue": "嗰套講漁民嘅戲好吸引。",
+      "options": ["menarik", "tertarik", "membingungkan"],
+      "answer": "menarik"
+    },
+    {
+      "id": "L4-07-1-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Penyebabnya masih ___ polisi.",
+      "yue": "起火原因警方仲調查緊。（用 di- 形式，詞根 selidiki）",
+      "answer": "diselidiki"
+    },
+    {
+      "id": "L4-07-1-x6",
+      "type": "order",
+      "focus": "lead-choice",
+      "yue": "好多讀者對嗰單新聞有興趣。",
+      "tokens": ["banyak", "pembaca", "tertarik", "pada", "berita", "itu"],
+      "answer": "Banyak pembaca tertarik pada berita itu."
+    },
+    {
+      "id": "L4-07-1-x7",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "呢篇稿嘅焦點一定要清楚。（用 fokus）",
+      "answer": "Fokus tulisan ini harus jelas.",
+      "accept": ["Fokus dari tulisan ini harus jelas."]
+    },
+    {
+      "id": "L4-07-1-x8",
+      "type": "translate",
+      "focus": "tidak-bukan",
+      "yue": "呢個數字唔準確。",
+      "answer": "Angka ini tidak tepat.",
+      "accept": ["Angka ini tidak akurat."]
+    },
+    {
+      "id": "L4-07-1-x9",
+      "type": "speak",
+      "focus": "final-ptk",
+      "text": "Judul yang membingungkan tidak menarik pembaca.",
+      "yue": "令人混亂嘅標題吸引唔到讀者。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、街市和數字全部虛構；泗水只是借用的地名）：星期三凌晨，泗水一個街市起火。你是記者 Maya，早上到場訪問現場指揮 Made。先收集導語要用的事實，一次只問一件事。有人命傷亡，語氣要克制。",
+    "turns": [
+      {
+        "cue": "打招呼，報上姓名和身分，客氣地問他現在能否抽一點時間。",
+        "ask": {
+          "id": "Selamat pagi, Pak Made. Saya Maya, jurnalis. Apakah Bapak punya waktu sebentar?",
+          "yue": "Made 生早晨。我係記者 Maya。你有冇少少時間？"
+        },
+        "reply": { "id": "Ada, tetapi sebentar saja. Api baru saja padam.", "yue": "有，不過一陣咋。啲火啱啱先熄。" }
+      },
+      {
+        "cue": "他說火剛熄。問街市是甚麼時候起火的。",
+        "ask": { "id": "Pukul berapa pasar itu mulai terbakar, Pak?", "yue": "個街市幾點開始燒？" },
+        "reply": { "id": "Sekitar pukul dua dini hari. Api baru padam sekitar pukul lima.", "yue": "大約凌晨兩點。啲火大約五點先熄。" }
+      },
+      {
+        "cue": "問有多少個檔口被燒。",
+        "ask": { "id": "Berapa kios yang terbakar, Pak?", "yue": "有幾多個檔口燒咗？" },
+        "reply": { "id": "Sekitar enam puluh kios. Ada juga korban.", "yue": "大約六十個。亦有人傷亡。" }
+      },
+      {
+        "cue": "他提到有傷亡。用克制的語氣請他說明傷亡情況。",
+        "ask": { "id": "Bisa Bapak jelaskan kondisi korban?", "yue": "可唔可以請你講下傷亡情況？" },
+        "reply": { "id": "Seorang pedagang laki-laki meninggal, dan dua warga luka ringan.", "yue": "一個男小販過咗身，另外兩個居民受輕傷。" }
+      },
+      {
+        "cue": "問死者的姓名現在是否可以公布。",
+        "ask": { "id": "Apakah nama korban yang meninggal sudah boleh diumumkan?", "yue": "死者個名而家公布得未？" },
+        "reply": { "id": "Belum. Keluarganya perlu dihubungi lebih dulu.", "yue": "未得。要先聯絡佢屋企人。" }
+      },
+      {
+        "cue": "最後問起火原因是否已經知道。",
+        "ask": { "id": "Apakah Bapak sudah tahu mengapa pasar itu terbakar?", "yue": "你知唔知個街市點解着火？" },
+        "reply": {
+          "id": "Belum. Polisi masih menyelidiki penyebabnya, jadi jangan percaya kabar yang belum pasti.",
+          "yue": "未知。警方仲查緊，所以唔好信啲未確定嘅消息。"
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-07-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Pasar itu mulai terbakar sekitar pukul ___ dini hari.",
+        "yue": "照受訪者回答：個街市大約幾點起火？",
+        "options": ["dua", "tiga", "lima"],
+        "answer": "dua"
+      },
+      {
+        "id": "L4-07-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Sekitar ___ kios terbakar.",
+        "yue": "照受訪者回答：大約幾多個檔口燒咗？",
+        "options": ["enam puluh", "dua puluh", "lima puluh"],
+        "answer": "enam puluh"
+      },
+      {
+        "id": "L4-07-1-j3",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句最適合做呢單新聞嘅導語？",
+        "options": [
+          "Seorang pedagang meninggal ketika sebuah pasar di Surabaya terbakar.",
+          "Seorang jurnalis pergi ke sebuah pasar di Surabaya pada hari Rabu.",
+          "Api di sebuah pasar di Surabaya sudah padam sekitar pukul lima."
+        ],
+        "answer": "Seorang pedagang meninggal ketika sebuah pasar di Surabaya terbakar."
+      }
+    ]
+  }
+}

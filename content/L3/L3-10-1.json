@@ -12,10 +12,7 @@
       "en": "should (but perhaps did not)",
       "root": "harus",
       "trap": "seharusnya 暗示現實可能不是這樣；harus 是「必須」，只講要求。",
-      "example": {
-        "id": "Dia seharusnya sudah datang.",
-        "yue": "佢理應已經到咗。"
-      }
+      "example": { "id": "Dia seharusnya sudah datang.", "yue": "佢理應已經到咗。" }
     },
     {
       "id": "opini",
@@ -24,10 +21,7 @@
       "yue": "意見、評論",
       "en": "opinion (piece)",
       "enBridge": "opinion → opini。",
-      "example": {
-        "id": "Dia menulis opini tentang pendidikan.",
-        "yue": "佢寫咗一篇有關教育嘅評論。"
-      }
+      "example": { "id": "Dia menulis opini tentang pendidikan.", "yue": "佢寫咗一篇有關教育嘅評論。" }
     },
     {
       "id": "editorial",
@@ -37,10 +31,7 @@
       "yue": "社論",
       "en": "editorial",
       "enBridge": "editorial → editorial（e 讀 é）。",
-      "example": {
-        "id": "Editorial hari ini tentang lalu lintas.",
-        "yue": "今日嘅社論係講交通。"
-      }
+      "example": { "id": "Editorial hari ini tentang lalu lintas.", "yue": "今日嘅社論係講交通。" }
     },
     {
       "id": "menilai",
@@ -50,10 +41,7 @@
       "yue": "評價、認為",
       "en": "to assess, consider",
       "root": "nilai",
-      "example": {
-        "id": "Warga menilai pelayanan itu sudah baik.",
-        "yue": "居民認為嗰項服務已經唔錯。"
-      }
+      "example": { "id": "Warga menilai pelayanan itu sudah baik.", "yue": "居民認為嗰項服務已經唔錯。" }
     },
     {
       "id": "berpendapat",
@@ -63,10 +51,7 @@
       "yue": "認為",
       "en": "to hold the opinion",
       "root": "dapat",
-      "example": {
-        "id": "Saya berpendapat bahwa kita harus menunggu.",
-        "yue": "我認為我哋應該等。"
-      },
+      "example": { "id": "Saya berpendapat bahwa kita harus menunggu.", "yue": "我認為我哋應該等。" },
       "trap": "berpendapat 由 ber- 加 pendapat（意見）構成；字典的詞根是 dapat。"
     },
     {
@@ -77,10 +62,7 @@
       "yue": "客觀",
       "en": "objective",
       "enBridge": "objective → objektif。",
-      "example": {
-        "id": "Wartawan harus objektif.",
-        "yue": "記者一定要客觀。"
-      }
+      "example": { "id": "Wartawan harus objektif.", "yue": "記者一定要客觀。" }
     },
     {
       "id": "pendukung",
@@ -90,10 +72,7 @@
       "yue": "支持者",
       "en": "supporter",
       "root": "dukung",
-      "example": {
-        "id": "Dia pendukung kebijakan itu.",
-        "yue": "佢係嗰項政策嘅支持者。"
-      }
+      "example": { "id": "Dia pendukung kebijakan itu.", "yue": "佢係嗰項政策嘅支持者。" }
     },
     {
       "id": "penentang",
@@ -104,26 +83,10 @@
       "en": "opponent",
       "root": "tentang",
       "trap": "這裏的詞根 tentang 帶「反對」義（menentang），不要讀成介詞 tentang（關於）；penentang 是反對者。",
-      "example": {
-        "id": "Penentang rencana itu berbicara di depan kantor gubernur.",
-        "yue": "嗰個計劃嘅反對者喺省長辦公室門口發言。"
-      }
+      "example": { "id": "Penentang rencana itu berbicara di depan kantor gubernur.", "yue": "嗰個計劃嘅反對者喺省長辦公室門口發言。" }
     }
   ],
-  "contrasts": [
-    [
-      "n",
-      "ng"
-    ],
-    [
-      "p",
-      "b"
-    ],
-    [
-      "j",
-      "c"
-    ]
-  ],
+  "contrasts": [["n", "ng"], ["p", "b"], ["j", "c"]],
   "grammar": {
     "point": "seharusnya：應該（但未必做到）",
     "focus": "seharusnya",
@@ -134,70 +97,29 @@
         "yue": "嗰條路上個星期就應該開返。",
         "gloss": "道路／那／理應／已經／被開放／星期／上"
       },
-      {
-        "id": "Kami seharusnya bertemu pukul sembilan.",
-        "yue": "我哋本來應該九點見面。",
-        "gloss": "我們／理應／見面／時／九"
-      },
-      {
-        "id": "Kami harus bertemu pukul sembilan.",
-        "yue": "我哋一定要九點見面。",
-        "gloss": "我們／必須／見面／時／九"
-      },
-      {
-        "id": "Polisi seharusnya menjelaskan kasus itu.",
-        "yue": "警方理應解釋嗰單案。",
-        "gloss": "警方／理應／解釋／案件／那"
-      }
+      { "id": "Kami seharusnya bertemu pukul sembilan.", "yue": "我哋本來應該九點見面。", "gloss": "我們／理應／見面／時／九" },
+      { "id": "Kami harus bertemu pukul sembilan.", "yue": "我哋一定要九點見面。", "gloss": "我們／必須／見面／時／九" },
+      { "id": "Polisi seharusnya menjelaskan kasus itu.", "yue": "警方理應解釋嗰單案。", "gloss": "警方／理應／解釋／案件／那" }
     ]
   },
   "dialogue": [
-    {
-      "speaker": "Dewi",
-      "id": "Budi, tulisan ini berita atau opini?",
-      "yue": "Budi，呢篇嘢係新聞定評論？"
-    },
-    {
-      "speaker": "Budi",
-      "id": "Berita. Mengapa?",
-      "yue": "新聞呀。做咩呀？"
-    },
-    {
-      "speaker": "Dewi",
-      "id": "Kamu menulis bahwa keputusan pemerintah itu salah.",
-      "yue": "你寫話政府嗰個決定係錯嘅。"
-    },
-    {
-      "speaker": "Budi",
-      "id": "Itu pendapat saya.",
-      "yue": "噉係我嘅意見。"
-    },
+    { "speaker": "Dewi", "id": "Budi, tulisan ini berita atau opini?", "yue": "Budi，呢篇嘢係新聞定評論？" },
+    { "speaker": "Budi", "id": "Berita. Mengapa?", "yue": "新聞呀。做咩呀？" },
+    { "speaker": "Dewi", "id": "Kamu menulis bahwa keputusan pemerintah itu salah.", "yue": "你寫話政府嗰個決定係錯嘅。" },
+    { "speaker": "Budi", "id": "Itu pendapat saya.", "yue": "噉係我嘅意見。" },
     {
       "speaker": "Dewi",
       "id": "Berita seharusnya objektif. Pendapat kita bisa ditulis di editorial.",
       "yue": "新聞理應客觀。我哋嘅意見可以寫喺社論度。"
     },
-    {
-      "speaker": "Budi",
-      "id": "Baik, saya akan mengubahnya sekarang.",
-      "yue": "好，我而家改。"
-    }
+    { "speaker": "Budi", "id": "Baik, saya akan mengubahnya sekarang.", "yue": "好，我而家改。" }
   ],
   "exercises": [
     {
       "id": "L3-10-1-x1",
       "type": "minimalPair",
       "focus": "c-j",
-      "options": [
-        {
-          "text": "cari",
-          "yue": "搵"
-        },
-        {
-          "text": "jari",
-          "yue": "手指"
-        }
-      ],
+      "options": [{ "text": "cari", "yue": "搵" }, { "text": "jari", "yue": "手指" }],
       "answer": "cari"
     },
     {
@@ -220,11 +142,7 @@
       "focus": "seharusnya",
       "sentence": "Bus itu ___ datang pukul tujuh, tetapi sampai sekarang belum ada.",
       "yue": "架巴士理應七點到，但係到而家都未見。",
-      "options": [
-        "seharusnya",
-        "sudah",
-        "pernah"
-      ],
+      "options": ["seharusnya", "sudah", "pernah"],
       "answer": "seharusnya"
     },
     {
@@ -240,17 +158,9 @@
       "type": "order",
       "focus": "seharusnya",
       "yue": "呢篇新聞理應客觀啲。",
-      "tokens": [
-        "berita",
-        "ini",
-        "seharusnya",
-        "lebih",
-        "objektif"
-      ],
+      "tokens": ["berita", "ini", "seharusnya", "lebih", "objektif"],
       "answer": "Berita ini seharusnya lebih objektif.",
-      "accept": [
-        "Seharusnya berita ini lebih objektif."
-      ]
+      "accept": ["Seharusnya berita ini lebih objektif."]
     },
     {
       "id": "L3-10-1-x7",
@@ -304,10 +214,7 @@
         "id": "Menurut data Dinas Lingkungan Hidup, polusi udara di jalan itu sangat tinggi tahun lalu.",
         "yue": "環境局嘅數據顯示，舊年嗰條路嘅空氣污染好嚴重。"
       },
-      {
-        "id": "Pendukung kebijakan itu menilai bahwa udara akan menjadi lebih bersih.",
-        "yue": "支持政策嘅人認為，空氣會變得乾淨啲。"
-      },
+      { "id": "Pendukung kebijakan itu menilai bahwa udara akan menjadi lebih bersih.", "yue": "支持政策嘅人認為，空氣會變得乾淨啲。" },
       {
         "id": "Namun, penentang kebijakan itu berpendapat bahwa penjual kecil bisa kehilangan pembeli.",
         "yue": "不過，反對政策嘅人認為，細檔主可能會冇咗客。"
@@ -349,11 +256,7 @@
         "focus": "news",
         "sentence": "___ menilai bahwa udara akan menjadi lebih bersih.",
         "yue": "邊個認為空氣會乾淨啲？照新聞填。",
-        "options": [
-          "Pendukung kebijakan itu",
-          "Penentang kebijakan itu",
-          "Agus"
-        ],
+        "options": ["Pendukung kebijakan itu", "Penentang kebijakan itu", "Agus"],
         "answer": "Pendukung kebijakan itu"
       },
       {
@@ -362,11 +265,7 @@
         "focus": "news",
         "sentence": "Menurut Agus, pemerintah seharusnya berbicara dengan penjual ___ jalan itu ditutup.",
         "yue": "Agus 認為政府應該幾時同檔主傾？照新聞填。",
-        "options": [
-          "sebelum",
-          "setelah",
-          "ketika"
-        ],
+        "options": ["sebelum", "setelah", "ketika"],
         "answer": "sebelum"
       },
       {

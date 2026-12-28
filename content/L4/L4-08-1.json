@@ -1,0 +1,317 @@
+{
+  "id": "L4-08-1",
+  "unit": "L4-08",
+  "title": "邊個話",
+  "words": [
+    {
+      "id": "imbuh",
+      "text": "imbuh",
+      "pos": "動詞",
+      "yue": "（引述）補充",
+      "en": "to add (in speech)",
+      "trap": "作引述動詞的 imbuh 主要見於新聞稿和小說，放在引述之後、人名之前。它表示同一個人再多說一點，所以第一句引述不用它。",
+      "example": { "id": "“Kami juga perlu obat,” imbuh Dewi.", "yue": "「我哋亦都需要藥，」Dewi 補充。" }
+    },
+    {
+      "id": "tutur",
+      "text": "tutur",
+      "pos": "動詞",
+      "yue": "（引述）講",
+      "en": "to say, relate",
+      "trap": "tutur 語氣平和，常用於受訪者講經歷或感受。",
+      "example": { "id": "“Saya senang sekali,” tutur Sari.", "yue": "「我真係好開心，」Sari 噉講。" }
+    },
+    {
+      "id": "tandas",
+      "text": "tandas",
+      "pos": "動詞",
+      "yue": "斬釘截鐵噉話",
+      "en": "to stress firmly",
+      "trap": "tandas 語氣強硬，只用於表態堅決的話，不可當成 kata 的同義詞隨意替換。",
+      "example": { "id": "“Kami tidak akan menutup klinik itu,” tandas Pak Hasan.", "yue": "「我哋唔會閂嗰間診所，」Hasan 生斬釘截鐵噉話。" }
+    },
+    {
+      "id": "papar",
+      "text": "papar",
+      "pos": "動詞",
+      "yue": "（引述）解釋",
+      "en": "to explain, set out",
+      "trap": "papar 多用於較詳細的解釋，例如數字、步驟或原因。",
+      "example": { "id": "“Dana itu dipakai untuk gedung dan obat,” papar Hasan.", "yue": "「嗰筆錢用喺大樓同藥物上面，」Hasan 解釋。" }
+    },
+    {
+      "id": "menyebut",
+      "text": "menyebut",
+      "pron": "mênyêbut",
+      "pos": "動詞",
+      "yue": "提到、稱",
+      "en": "to mention; to call",
+      "root": "sebut",
+      "trap": "詞根 sebut 的 s 通常消失，變成 meny-。menyebut … sebagai … 是「把…稱為…」。",
+      "example": { "id": "Dia tidak menyebut nama warga itu.", "yue": "佢冇提到嗰個居民嘅名。" }
+    },
+    {
+      "id": "mengutip",
+      "text": "mengutip",
+      "pron": "mêngutip",
+      "pos": "動詞",
+      "yue": "引用",
+      "en": "to quote",
+      "root": "kutip",
+      "trap": "詞根 kutip 的 k 消失：meng- 加 kutip 是 mengutip。",
+      "example": { "id": "Artikel itu mengutip seorang saksi.", "yue": "嗰篇文引用咗一個證人嘅話。" }
+    },
+    {
+      "id": "menirukan",
+      "text": "menirukan",
+      "pron": "mênirukan",
+      "pos": "動詞",
+      "yue": "模仿、照講",
+      "en": "to imitate, repeat (someone’s words)",
+      "root": "tiru",
+      "trap": "除了模仿聲音和動作，也可以指照着別人的話講一次。引用這種話時，要交代是誰在轉述、原話是誰說的。",
+      "example": { "id": "Anak itu menirukan suara kucing.", "yue": "嗰個細路模仿貓叫。" }
+    },
+    {
+      "id": "seraya",
+      "text": "seraya",
+      "pron": "sêraya",
+      "pos": "連詞",
+      "yue": "同時（一邊）",
+      "en": "while, at the same time",
+      "trap": "seraya 是書面語，連接同一個人同時做的兩個動作；日常說話多用 sambil。",
+      "example": { "id": "“Silakan masuk,” kata perawat itu seraya membuka pintu.", "yue": "「請入嚟，」嗰個護士一邊開門一邊講。" }
+    }
+  ],
+  "forms": [
+    { "text": "klinik", "yue": "診所" },
+    { "text": "perawat", "pron": "pêrawat", "yue": "護士" },
+    { "text": "sebut", "pron": "sêbut", "yue": "提到、稱（詞根）" },
+    { "text": "kutip", "yue": "引用（詞根）" }
+  ],
+  "contrasts": [["t", "d"], ["p", "b"], ["r", "l"]],
+  "grammar": {
+    "point": "imbuh、tutur、tandas、papar：引述動詞的語氣",
+    "focus": "quote-verbs",
+    "explain": "新聞稿引述原話，常寫成「引號內的話，＋引述動詞＋說話人」：“Kami senang,” tutur Hasan. 這個位置的 imbuh、tutur、tandas、papar 都直接用詞根，不加 me-。\n\n四個詞分寸不同：tutur 是平和地講述；imbuh 是同一個人再補充；tandas 是語氣堅決地表明立場；papar 是較詳細地解釋。最穩妥的仍然是 kata 和 ujar，不必每一句都換一個花巧的動詞。\n\n說話人用代詞時，多寫成 -nya 黏在動詞後：tuturnya、paparnya。想同時寫出動作，可以加 seraya。",
+    "examples": [
+      {
+        "id": "“Warga sudah lama menunggu klinik ini,” tutur Hasan.",
+        "yue": "「居民等呢間診所等咗好耐，」Hasan 噉講。",
+        "gloss": "居民／已經／久／等待／診所／這／講述／Hasan"
+      },
+      { "id": "“Dokter datang setiap hari Rabu,” imbuhnya.", "yue": "「醫生逢星期三嚟，」佢補充。", "gloss": "醫生／來／每／日／星期三／補充／他" },
+      {
+        "id": "“Kami tidak mau warga pergi jauh lagi,” tandasnya.",
+        "yue": "「我哋唔想居民再走咁遠，」佢斬釘截鐵噉話。",
+        "gloss": "我們／不／想／居民／去／遠／再／斷言／他"
+      },
+      {
+        "id": "“Klinik ini punya dua perawat,” papar Dewi seraya menunjukkan jadwal kerja.",
+        "yue": "「呢間診所有兩個護士，」Dewi 一邊畀人睇更表一邊解釋。",
+        "gloss": "診所／這／有／兩／護士／解釋／Dewi／同時／出示／時間表／工作"
+      }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Rina", "id": "Maya, apakah kutipan dari klinik desa itu sudah dicek?", "yue": "Maya，村診所嗰啲引述核對咗未？" },
+    {
+      "speaker": "Maya",
+      "id": "Sudah, Mbak. Untuk kutipan Pak Hasan tentang biaya, saya memakai “papar”.",
+      "yue": "核對咗喇，Rina 姐。Hasan 生講費用嗰段引述，我用咗「papar」。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Bagus. Jangan memakai “tandas” kalau dia hanya menjawab pertanyaan.",
+      "yue": "好。如果佢只係答問題，就唔好用「tandas」。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Perawat Dewi menirukan pertanyaan seorang warga. Bolehkah saya mengutipnya?",
+      "yue": "護士 Dewi 照講返一個居民嘅問題。我可唔可以引用？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Boleh, tetapi sebutkan bahwa Dewi yang menirukan pertanyaan itu.",
+      "yue": "可以，但要講明係 Dewi 照講返嗰條問題。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Saya akan mengecek rekamannya lagi sambil memperbaiki kalimatnya.",
+      "yue": "好。我會一邊再核對段錄音，一邊改好啲句子。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-08-1-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
+      "answer": "dari"
+    },
+    {
+      "id": "L4-08-1-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "“Klinik ini sangat penting bagi warga,” tutur Pak Hasan.",
+      "yue": "「呢間診所對居民好重要，」Hasan 生噉講。"
+    },
+    {
+      "id": "L4-08-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Perawat itu menjawab seraya menyiapkan obat.",
+      "yue": "嗰個護士一邊答一邊準備藥。"
+    },
+    {
+      "id": "L4-08-1-x4",
+      "type": "fill",
+      "focus": "quote-verbs",
+      "sentence": "“Warga harus punya klinik sendiri,” ___ Hasan.",
+      "yue": "「居民一定要有自己嘅診所，」Hasan 斬釘截鐵噉話。",
+      "options": ["tandas", "tutur", "papar"],
+      "answer": "tandas"
+    },
+    {
+      "id": "L4-08-1-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Wartawan itu ___ pernyataan kepala desa.",
+      "yue": "嗰個記者引用村長嘅聲明。（用 meng- 形式，詞根 kutip）",
+      "answer": "mengutip"
+    },
+    {
+      "id": "L4-08-1-x6",
+      "type": "order",
+      "focus": "me-men",
+      "yue": "佢喺我哋（唔包括你）面前照講返佢媽媽嘅說話。",
+      "tokens": ["dia", "menirukan", "kata-kata", "ibunya", "di", "depan", "kami"],
+      "answer": "Dia menirukan kata-kata ibunya di depan kami.",
+      "accept": ["Di depan kami dia menirukan kata-kata ibunya."]
+    },
+    {
+      "id": "L4-08-1-x7",
+      "type": "translate",
+      "focus": "me-meng",
+      "yue": "村長提到嗰間診所。（用 me- 形式，詞根 sebut）",
+      "answer": "Kepala desa menyebut klinik itu.",
+      "accept": [
+        "Kepala desa menyebut klinik tersebut.",
+        "Kepala desa itu menyebut klinik itu.",
+        "Kepala desa itu menyebut klinik tersebut.",
+        "Kepala desa tersebut menyebut klinik itu."
+      ]
+    },
+    {
+      "id": "L4-08-1-x8",
+      "type": "translate",
+      "focus": "quote-verbs",
+      "yue": "「我哋（唔包括你）好開心，」嗰個護士補充。（開心用 senang；用 imbuh）",
+      "answer": "“Kami sangat senang,” imbuh perawat itu.",
+      "accept": [
+        "“Kami senang,” imbuh perawat itu.",
+        "“Kami senang sekali,” imbuh perawat itu.",
+        "“Kami sangat senang,” imbuh perawat tersebut.",
+        "“Kami senang,” imbuh perawat tersebut.",
+        "“Kami senang sekali,” imbuh perawat tersebut."
+      ]
+    },
+    {
+      "id": "L4-08-1-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "“Kami berharap warga bisa hidup lebih sehat,” tutur perawat itu.",
+      "yue": "「我哋希望居民可以活得健康啲，」嗰個護士噉講。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、診所和數字全部虛構；龍目島只是借用的地名）：今天是二月八日星期一，龍目島一個村的新診所啟用。你是記者 Maya，在診所訪問村長 Hasan。目標是問清楚診所的來由、人手、開放時間、服務人數和建造費用。每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼，祝賀新診所啟用，客氣地問可否提問幾句。",
+        "ask": {
+          "id": "Selamat pagi, Pak Hasan. Selamat atas pembukaan klinik ini. Bolehkah saya bertanya sebentar?",
+          "yue": "Hasan 生早晨。恭喜診所啟用。我可唔可以問你幾句？"
+        },
+        "reply": {
+          "id": "Boleh, silakan. Kami sangat senang karena klinik ini akhirnya dibuka.",
+          "yue": "可以，請講。診所終於開咗，我哋好開心。"
+        }
+      },
+      {
+        "cue": "想知道以前居民生病時要到哪裏。",
+        "ask": { "id": "Sebelum ada klinik ini, ke mana warga pergi kalau sakit?", "yue": "未有呢間診所之前，居民病咗會去邊？" },
+        "reply": {
+          "id": "Mereka harus pergi ke rumah sakit di kota. Perjalanannya sekitar satu jam.",
+          "yue": "佢哋要去市區嘅醫院，路程大約一個鐘。"
+        }
+      },
+      {
+        "cue": "問診所現在有甚麼人員工作。",
+        "ask": { "id": "Siapa saja yang bekerja di klinik ini, Pak?", "yue": "村長，呢間診所有啲咩人做嘢？" },
+        "reply": {
+          "id": "Ada dua perawat. Seorang dokter juga akan datang, tetapi hanya setiap hari Rabu.",
+          "yue": "有兩個護士。亦都會有一個醫生嚟，不過淨係逢星期三。"
+        }
+      },
+      {
+        "cue": "問診所的開放時間（包括哪幾天）。",
+        "ask": { "id": "Klinik ini buka pada hari apa saja dan pukul berapa?", "yue": "診所邊幾日開、幾點開？" },
+        "reply": {
+          "id": "Dari hari Senin sampai Sabtu, mulai pukul delapan pagi sampai pukul dua siang.",
+          "yue": "星期一至六，朝早八點開到下晝兩點。"
+        }
+      },
+      {
+        "cue": "問這間診所預計服務多少居民。",
+        "ask": { "id": "Kira-kira berapa banyak warga yang akan dibantu oleh klinik ini?", "yue": "呢間診所大約會幫到幾多居民？" },
+        "reply": {
+          "id": "Sekitar tiga ribu warga. Gedungnya kecil, tetapi sangat penting bagi mereka.",
+          "yue": "大約三千個居民。座樓細細哋，但對佢哋好重要。"
+        }
+      },
+      {
+        "cue": "客氣地問建造診所花了多少錢。",
+        "ask": { "id": "Kalau boleh tahu, berapa biaya pembangunan klinik ini?", "yue": "如果方便講，請問起呢間診所用咗幾多錢？" },
+        "reply": {
+          "id": "Sekitar lima ratus juta rupiah, dari anggaran desa dan dana pemerintah daerah.",
+          "yue": "大約五億印尼盾，來自村嘅預算同地方政府嘅撥款。"
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-08-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Sebelum ada klinik, perjalanan warga ke rumah sakit sekitar ___.",
+        "yue": "照受訪者回答：以前去醫院要幾耐？",
+        "options": ["satu jam", "dua jam", "tiga jam"],
+        "answer": "satu jam"
+      },
+      {
+        "id": "L4-08-1-j2",
+        "type": "fill",
+        "focus": "date",
+        "sentence": "Dokter datang ke klinik setiap hari ___.",
+        "yue": "照受訪者回答：醫生逢星期幾嚟？",
+        "options": ["Rabu", "Senin", "Sabtu"],
+        "answer": "Rabu"
+      },
+      {
+        "id": "L4-08-1-j3",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Maya bertanya, “___”",
+        "yue": "Maya 用邊條問題問建造費用？",
+        "options": [
+          "Berapa biaya pembangunan klinik ini?",
+          "Berapa banyak warga yang akan dibantu oleh klinik ini?",
+          "Pukul berapa klinik ini dibuka?"
+        ],
+        "answer": "Berapa biaya pembangunan klinik ini?"
+      }
+    ]
+  }
+}

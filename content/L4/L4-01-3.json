@@ -1,0 +1,285 @@
+{
+  "id": "L4-01-3",
+  "unit": "L4-01",
+  "title": "寫一封約訪電郵",
+  "words": [
+    {
+      "id": "terhormat",
+      "text": "terhormat",
+      "pron": "têrhormat",
+      "pos": "形容詞",
+      "yue": "尊敬嘅",
+      "en": "honourable; Dear (in letters)",
+      "root": "hormat",
+      "trap": "書信開頭寫 Yang terhormat（縮寫 Yth.），後面接 Bapak 或 Ibu 加名字，不要漏掉稱呼。",
+      "example": { "id": "Para tamu yang terhormat, silakan masuk.", "yue": "各位尊貴嘅來賓，請入場。" }
+    },
+    {
+      "id": "hormat",
+      "text": "hormat",
+      "pos": "名詞",
+      "yue": "尊敬、敬意",
+      "en": "respect",
+      "trap": "書信結尾的 Hormat saya 相當於英文書信的 Yours sincerely／faithfully。",
+      "example": { "id": "Dia menjawab pertanyaan guru dengan hormat.", "yue": "佢好有禮貌噉回答老師嘅問題。" }
+    },
+    {
+      "id": "salam",
+      "text": "salam",
+      "pos": "名詞",
+      "yue": "問候",
+      "en": "greetings, regards",
+      "example": { "id": "Salam untuk keluarga Bapak.", "yue": "先生，代我問候你屋企人。" }
+    },
+    {
+      "id": "perihal",
+      "text": "perihal",
+      "pron": "pêrihal",
+      "pos": "名詞",
+      "yue": "關於；事由",
+      "en": "subject, regarding",
+      "trap": "公函用 Perihal: 標示事由，相當於英文的 Re:；正式電郵的主旨也可以照用。",
+      "example": { "id": "Dia bertanya perihal jadwal rapat.", "yue": "佢問起開會時間表嘅事。" }
+    },
+    {
+      "id": "lampiran",
+      "text": "lampiran",
+      "pos": "名詞",
+      "yue": "附件",
+      "en": "attachment",
+      "root": "lampir",
+      "example": { "id": "Dokumen itu ada dalam lampiran.", "yue": "嗰份文件喺附件度。" }
+    },
+    {
+      "id": "sehubungan-dengan",
+      "text": "sehubungan dengan",
+      "pron": "sêhubungan dêngan",
+      "pos": "短語",
+      "yue": "就…一事",
+      "en": "with regard to",
+      "root": "hubung",
+      "example": { "id": "Sehubungan dengan kasus itu, polisi memeriksa tiga saksi.", "yue": "就嗰單案，警方問咗三個證人。" }
+    },
+    {
+      "id": "konfirmasi",
+      "text": "konfirmasi",
+      "pos": "名詞",
+      "yue": "確認",
+      "en": "confirmation",
+      "example": { "id": "Kami masih menunggu konfirmasi dari polisi.", "yue": "我哋仲等緊警方確認。" }
+    },
+    {
+      "id": "menantikan",
+      "text": "menantikan",
+      "pron": "mênantikan",
+      "pos": "動詞",
+      "yue": "期待、等候",
+      "en": "to await, look forward to",
+      "root": "nanti",
+      "trap": "menantikan 比 menunggu 正式，書信結尾常用。",
+      "example": { "id": "Warga menantikan keputusan pemerintah.", "yue": "居民期待政府嘅決定。" }
+    }
+  ],
+  "forms": [{ "text": "daftar", "yue": "清單、名單" }, { "text": "wawancarai", "yue": "訪問（詞根＋-i）" }],
+  "contrasts": [["r", "l"], ["h", ""], ["m", "n"]],
+  "grammar": {
+    "point": "sehubungan dengan：就…一事；書信格式",
+    "focus": "formal-letter",
+    "explain": "sehubungan dengan 用來交代寫信的緣由，相當於 with regard to。後面接名詞：Sehubungan dengan kasus itu, …。在書信中通常放在正文開首，先講事由，再講要求。詞根是 hubung。\n\n正式電郵的次序：主旨寫 Perihal；稱呼用 Yang terhormat（縮寫 Yth.）加 Bapak 或 Ibu 和名字；介紹身分；用 sehubungan dengan 帶出來意；清楚寫日期、時間、地點和所需時長；請對方確認；最後寫 Hormat saya 和名字。\n\n稱呼之後常寫 Dengan hormat（敬啟者），可以獨立一行，也可以直接接正文。實際寫信時，日期和時間多用數字，例如 10 Maret、pukul 10.00；這裏為了練習，全部寫成文字。",
+    "examples": [
+      {
+        "id": "Sehubungan dengan kejadian itu, kami ingin bertanya kepada polisi.",
+        "yue": "就嗰件事，我哋想向警方查詢。",
+        "gloss": "有關／與／事件／那／我們／想／發問／向／警方"
+      },
+      {
+        "id": "Sehubungan dengan acara besok, jalan di depan kantor akan ditutup.",
+        "yue": "因應聽日嘅活動，辦公室前面條路會封閉。",
+        "gloss": "有關／與／活動／明天／路／在／前面／辦公室／將／被封閉"
+      },
+      {
+        "id": "Dengan hormat, kami mengundang Bapak ke acara redaksi.",
+        "yue": "敬啟者，我哋邀請先生你出席編輯部嘅活動。",
+        "gloss": "以／敬意／我們／邀請／您／到／活動／編輯部"
+      },
+      { "id": "Kami menantikan kunjungan Bapak.", "yue": "我哋期待先生你嚟訪。", "gloss": "我們／期待／到訪／您" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Budi, saya mau mengirim surel kepada Ibu Wati. Apakah Bapak bisa mengeceknya?",
+      "yue": "Budi 生，我想寄電郵畀 Wati 校長。你可唔可以幫我睇一睇？"
+    },
+    { "speaker": "Budi", "id": "Bisa. Surel itu perihal apa?", "yue": "得。封電郵係關於乜嘢事？" },
+    { "speaker": "Maya", "id": "Wawancara tentang hasil program sampah plastik, Pak.", "yue": "係訪問塑膠垃圾計劃嘅成果，Budi 生。" },
+    {
+      "speaker": "Budi",
+      "id": "Baik. Ibu Wati sudah pernah kita wawancarai, tetapi surelnya harus tetap resmi.",
+      "yue": "好。我哋訪問過 Wati 校長，但封電郵依然要正式。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya mulai dengan “Yang terhormat Ibu Wati”, Pak. Daftar pertanyaannya ada dalam lampiran.",
+      "yue": "我用「尊敬嘅 Wati 校長」開頭，Budi 生。問題清單喺附件。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Bagus. Jangan lupa meminta konfirmasi, lalu tutup dengan “Hormat saya”.",
+      "yue": "好。唔好唔記得請佢確認，之後用「Hormat saya」收尾。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-01-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "harus", "yue": "必須" }, { "text": "halus", "yue": "幼滑" }],
+      "answer": "harus"
+    },
+    {
+      "id": "L4-01-3-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Apakah Ibu sudah menerima lampiran itu?",
+      "yue": "女士，你收到嗰個附件未？"
+    },
+    {
+      "id": "L4-01-3-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Mohon konfirmasi jadwal wawancara kita.",
+      "yue": "麻煩確認我哋嘅訪問時間。"
+    },
+    {
+      "id": "L4-01-3-x4",
+      "type": "fill",
+      "focus": "formal-letter",
+      "sentence": "___ dengan banjir kemarin, sekolah itu ditutup.",
+      "yue": "因應尋日嘅水浸，嗰間學校關閉。",
+      "options": ["Sehubungan", "Hubungan", "Perihal"],
+      "answer": "Sehubungan"
+    },
+    {
+      "id": "L4-01-3-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Anak-anak sedang ___ hadiah itu.",
+      "yue": "啲細路期待緊嗰份禮物。（用 me- 形式加 -kan，詞根 nanti）",
+      "answer": "menantikan"
+    },
+    {
+      "id": "L4-01-3-x6",
+      "type": "order",
+      "focus": "sebagai",
+      "yue": "我將嗰張相做附件寄出。",
+      "tokens": ["saya", "mengirim", "foto", "itu", "sebagai", "lampiran"],
+      "answer": "Saya mengirim foto itu sebagai lampiran.",
+      "accept": ["Sebagai lampiran, saya mengirim foto itu."]
+    },
+    {
+      "id": "L4-01-3-x7",
+      "type": "translate",
+      "focus": "formal-letter",
+      "yue": "就嗰次水浸，我哋（唔包括你）想訪問市長。（用 sehubungan dengan；用 me- 形式加 -i，詞根 wawancara）",
+      "answer": "Sehubungan dengan banjir itu, kami ingin mewawancarai wali kota.",
+      "accept": [
+        "Sehubungan dengan banjir tersebut, kami ingin mewawancarai wali kota.",
+        "Sehubungan dengan peristiwa banjir itu, kami ingin mewawancarai wali kota.",
+        "Sehubungan dengan kejadian banjir itu, kami ingin mewawancarai wali kota.",
+        "Kami ingin mewawancarai wali kota sehubungan dengan banjir itu.",
+        "Kami ingin mewawancarai wali kota sehubungan dengan banjir tersebut.",
+        "Sehubungan dengan banjir itu, kami mau mewawancarai wali kota.",
+        "Kami mau mewawancarai wali kota sehubungan dengan banjir itu."
+      ]
+    },
+    {
+      "id": "L4-01-3-x8",
+      "type": "translate",
+      "focus": "formal-letter",
+      "yue": "我期待女士你嘅確認。（用 menantikan）",
+      "answer": "Saya menantikan konfirmasi Ibu.",
+      "accept": [
+        "Saya menantikan konfirmasi dari Ibu.",
+        "Aku menantikan konfirmasi Ibu.",
+        "Aku menantikan konfirmasi dari Ibu."
+      ]
+    },
+    {
+      "id": "L4-01-3-x9",
+      "type": "speak",
+      "focus": "final-h",
+      "text": "Terima kasih atas waktu Ibu. Salam hormat.",
+      "yue": "多謝你抽時間，女士。謹此致意。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：你是記者 Maya。上次報道刊出後，你想在學校評估減塑計劃之後再訪問 Wati 校長。寫一封正式約訪電郵給她，連主旨、稱呼和署名約九行。人物、學校、計劃和日期全部虛構。",
+    "notes": [
+      "建議時間：三月十日（星期三）上午十點，地點是校長辦公室",
+      "聽一名居民說市政府會頒獎給這所學校（沒有任何官方消息，未證實）",
+      "寫信人：Maya，雅加達記者；收件人：Wati 校長",
+      "來意：學校打算三月評估減塑計劃的成果（校方預計第一個星期完成），想再訪問校長一次",
+      "訪問約三十分鐘；問題清單隨電郵附上",
+      "請她在三月五日（星期五）或之前確認",
+      "小販 Agus 說有些學生仍忘記帶水樽（留待訪問時問，約訪信不必寫）"
+    ],
+    "model": [
+      { "id": "Perihal: Wawancara tentang hasil program sampah plastik", "yue": "事由：訪問塑膠垃圾計劃嘅成果" },
+      { "id": "Yang terhormat Ibu Wati,", "yue": "尊敬嘅 Wati 校長：" },
+      { "id": "Dengan hormat, saya Maya, jurnalis dari Jakarta.", "yue": "敬啟者，我叫 Maya，係雅加達嘅記者。" },
+      {
+        "id": "Sehubungan dengan rencana sekolah untuk menilai hasil program sampah plastik pada bulan Maret, saya ingin mewawancarai Ibu sekali lagi.",
+        "yue": "就學校打算喺三月評估塑膠垃圾計劃成果一事，我想再訪問你一次。"
+      },
+      {
+        "id": "Jika Ibu berkenan, wawancara dapat diadakan pada hari Rabu, tanggal sepuluh Maret, pukul sepuluh pagi, di kantor Ibu.",
+        "yue": "如果你願意，訪問可以喺三月十號星期三朝早十點，喺你辦公室進行。"
+      },
+      {
+        "id": "Durasinya sekitar tiga puluh menit, dan daftar pertanyaan saya ada dalam lampiran.",
+        "yue": "訪問大約三十分鐘，我嘅問題清單喺附件。"
+      },
+      { "id": "Mohon konfirmasi dari Ibu paling lambat hari Jumat, tanggal lima Maret.", "yue": "懇請你喺三月五號星期五或之前確認。" },
+      { "id": "Terima kasih atas waktu Ibu. Saya menantikan jawaban Ibu.", "yue": "多謝你抽時間。我期待你嘅回覆。" },
+      { "id": "Hormat saya, Maya", "yue": "Maya 敬上" }
+    ],
+    "checklist": [
+      "主旨和稱呼是否正式（Perihal、Yang terhormat、Ibu 加名字）？",
+      "有沒有交代自己的身分，並用 sehubungan dengan 帶出來意？",
+      "日期、星期、時間、地點和所需時長是否齊全，又和筆記一致？",
+      "請對方確認時，有沒有寫明期限，語氣是用 mohon，而不是命令？",
+      "未證實的得獎消息有沒有刪去？約訪信用不着的資料有沒有略去？",
+      "結尾有沒有 Hormat saya 和署名？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-01-3-j1",
+        "type": "fill",
+        "focus": "formal-letter",
+        "sentence": "___ Ibu Wati,",
+        "yue": "正式電郵開頭稱呼校長，應該用邊個講法？",
+        "options": ["Yang terhormat", "Hormat saya", "Terima kasih"],
+        "answer": "Yang terhormat"
+      },
+      {
+        "id": "L4-01-3-j2",
+        "type": "fill",
+        "focus": "mohon-silakan",
+        "sentence": "___ paling lambat hari Jumat.",
+        "yue": "電郵入面，邊個講法請對方喺星期五或之前確認最得體？",
+        "options": ["Mohon konfirmasi dari Ibu", "Ibu harus menjawab saya", "Cepat jawab surel saya"],
+        "answer": "Mohon konfirmasi dari Ibu"
+      },
+      {
+        "id": "L4-01-3-j3",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Wawancara dapat ___ di kantor Ibu.",
+        "yue": "將「Kami dapat mengadakan wawancara di kantor Ibu.」改成被動：訪問可以喺你辦公室進行。（用 di- 形式加 -kan，詞根 ada）",
+        "answer": "diadakan"
+      }
+    ]
+  }
+}

@@ -10,10 +10,7 @@
       "yue": "通脹",
       "en": "inflation",
       "enBridge": "inflation → inflasi，-tion 變 -si。",
-      "example": {
-        "id": "Inflasi menyebabkan harga barang naik.",
-        "yue": "通脹令貨品價錢上升。"
-      }
+      "example": { "id": "Inflasi menyebabkan harga barang naik.", "yue": "通脹令貨品價錢上升。" }
     },
     {
       "id": "pertumbuhan",
@@ -23,10 +20,7 @@
       "yue": "增長",
       "en": "growth",
       "root": "tumbuh",
-      "example": {
-        "id": "Pertumbuhan penduduk di kota itu sangat cepat.",
-        "yue": "嗰個城市嘅人口增長好快。"
-      }
+      "example": { "id": "Pertumbuhan penduduk di kota itu sangat cepat.", "yue": "嗰個城市嘅人口增長好快。" }
     },
     {
       "id": "ekspor",
@@ -36,10 +30,7 @@
       "yue": "出口",
       "en": "export",
       "enBridge": "export，拼寫改成 ks，字尾沒有 t。",
-      "example": {
-        "id": "Ekspor kopi meningkat tahun ini.",
-        "yue": "今年咖啡出口增加咗。"
-      }
+      "example": { "id": "Ekspor kopi meningkat tahun ini.", "yue": "今年咖啡出口增加咗。" }
     },
     {
       "id": "impor",
@@ -48,10 +39,7 @@
       "yue": "入口",
       "en": "import",
       "enBridge": "import，字尾沒有 t。",
-      "example": {
-        "id": "Impor beras akan dimulai bulan depan.",
-        "yue": "下個月開始入口米。"
-      }
+      "example": { "id": "Impor beras akan dimulai bulan depan.", "yue": "下個月開始入口米。" }
     },
     {
       "id": "pajak",
@@ -59,10 +47,7 @@
       "pos": "名詞",
       "yue": "稅",
       "en": "tax",
-      "example": {
-        "id": "Semua pengusaha harus membayar pajak.",
-        "yue": "所有做生意嘅人都要交稅。"
-      }
+      "example": { "id": "Semua pengusaha harus membayar pajak.", "yue": "所有做生意嘅人都要交稅。" }
     },
     {
       "id": "nilai",
@@ -70,10 +55,7 @@
       "pos": "名詞",
       "yue": "價值、數值",
       "en": "value, figure",
-      "example": {
-        "id": "Nilai rumah itu naik setiap tahun.",
-        "yue": "嗰間屋嘅價值年年都升。"
-      }
+      "example": { "id": "Nilai rumah itu naik setiap tahun.", "yue": "嗰間屋嘅價值年年都升。" }
     },
     {
       "id": "mencapai",
@@ -83,10 +65,7 @@
       "yue": "達到",
       "en": "to reach",
       "root": "capai",
-      "example": {
-        "id": "Jumlah penduduk kota itu mencapai dua juta orang.",
-        "yue": "嗰個城市嘅人口達到二百萬。"
-      },
+      "example": { "id": "Jumlah penduduk kota itu mencapai dua juta orang.", "yue": "嗰個城市嘅人口達到二百萬。" },
       "trap": "詞根 capai：c 在 men- 後保留，不消失。"
     },
     {
@@ -96,27 +75,11 @@
       "yue": "相比",
       "en": "compared (with)",
       "root": "banding",
-      "example": {
-        "id": "Dibandingkan dengan Jakarta, Bogor lebih sepi.",
-        "yue": "同雅加達比，茂物靜啲。"
-      },
+      "example": { "id": "Dibandingkan dengan Jakarta, Bogor lebih sepi.", "yue": "同雅加達比，茂物靜啲。" },
       "trap": "正式寫法是 dibandingkan dengan，後面接比較的對象。"
     }
   ],
-  "contrasts": [
-    [
-      "p",
-      "b"
-    ],
-    [
-      "j",
-      "c"
-    ],
-    [
-      "n",
-      "ng"
-    ]
-  ],
+  "contrasts": [["p", "b"], ["j", "c"], ["n", "ng"]],
   "grammar": {
     "point": "比較數據：mencapai、dibandingkan dengan",
     "focus": "compare-data",
@@ -145,52 +108,23 @@
     ]
   },
   "dialogue": [
-    {
-      "speaker": "Sari",
-      "id": "Rudi, artikel tentang pajak kendaraan sudah selesai?",
-      "yue": "Rudi，嗰篇講車輛稅嘅文章寫完未？"
-    },
-    {
-      "speaker": "Rudi",
-      "id": "Belum. Saya masih mengecek data pajak tahun lalu.",
-      "yue": "未。我仲核對緊舊年嘅稅務資料。"
-    },
-    {
-      "speaker": "Sari",
-      "id": "Apakah pajak untuk mobil impor naik?",
-      "yue": "入口車嘅稅係咪加咗？"
-    },
+    { "speaker": "Sari", "id": "Rudi, artikel tentang pajak kendaraan sudah selesai?", "yue": "Rudi，嗰篇講車輛稅嘅文章寫完未？" },
+    { "speaker": "Rudi", "id": "Belum. Saya masih mengecek data pajak tahun lalu.", "yue": "未。我仲核對緊舊年嘅稅務資料。" },
+    { "speaker": "Sari", "id": "Apakah pajak untuk mobil impor naik?", "yue": "入口車嘅稅係咪加咗？" },
     {
       "speaker": "Rudi",
       "id": "Ya. Dibandingkan dengan tahun lalu, pajaknya naik dua persen.",
       "yue": "係。同舊年比，稅加咗百分之二。"
     },
-    {
-      "speaker": "Sari",
-      "id": "Jangan lupa menulis sumber datanya.",
-      "yue": "記住寫明資料來源。"
-    },
-    {
-      "speaker": "Rudi",
-      "id": "Baik. Nanti saya kirim artikelnya.",
-      "yue": "好。遲啲我傳篇文章畀你。"
-    }
+    { "speaker": "Sari", "id": "Jangan lupa menulis sumber datanya.", "yue": "記住寫明資料來源。" },
+    { "speaker": "Rudi", "id": "Baik. Nanti saya kirim artikelnya.", "yue": "好。遲啲我傳篇文章畀你。" }
   ],
   "exercises": [
     {
       "id": "L3-04-1-x1",
       "type": "minimalPair",
       "focus": "p-b",
-      "options": [
-        {
-          "text": "paku",
-          "yue": "釘"
-        },
-        {
-          "text": "baku",
-          "yue": "標準嘅"
-        }
-      ],
+      "options": [{ "text": "paku", "yue": "釘" }, { "text": "baku", "yue": "標準嘅" }],
       "answer": "paku"
     },
     {
@@ -213,11 +147,7 @@
       "focus": "compare-data",
       "sentence": "Pajak tahun ini lebih rendah ___ dengan tahun lalu.",
       "yue": "今年嘅稅比舊年低。",
-      "options": [
-        "dibandingkan",
-        "sama",
-        "mirip"
-      ],
+      "options": ["dibandingkan", "sama", "mirip"],
       "answer": "dibandingkan"
     },
     {
@@ -233,21 +163,9 @@
       "type": "order",
       "focus": "compare-data",
       "yue": "今個月嘅通脹低過上個月。",
-      "tokens": [
-        "inflasi",
-        "bulan",
-        "ini",
-        "lebih",
-        "rendah",
-        "daripada",
-        "bulan",
-        "lalu"
-      ],
+      "tokens": ["inflasi", "bulan", "ini", "lebih", "rendah", "daripada", "bulan", "lalu"],
       "answer": "Inflasi bulan ini lebih rendah daripada bulan lalu.",
-      "accept": [
-        "Bulan ini inflasi lebih rendah daripada bulan lalu.",
-        "Inflasi lebih rendah bulan ini daripada bulan lalu."
-      ]
+      "accept": ["Bulan ini inflasi lebih rendah daripada bulan lalu.", "Inflasi lebih rendah bulan ini daripada bulan lalu."]
     },
     {
       "id": "L3-04-1-x7",
@@ -397,11 +315,7 @@
         "focus": "big-numbers",
         "sentence": "Nilai ekspor tahun lalu ___ triliun rupiah.",
         "yue": "舊年出口總值係幾多個 triliun？照新聞填。",
-        "options": [
-          "dua puluh",
-          "dua puluh dua",
-          "sepuluh"
-        ],
+        "options": ["dua puluh", "dua puluh dua", "sepuluh"],
         "answer": "dua puluh"
       },
       {
@@ -410,11 +324,7 @@
         "focus": "compare-data",
         "sentence": "Inflasi di kota itu mencapai ___ persen.",
         "yue": "嗰個城市嘅通脹達到百分之幾？照新聞填。",
-        "options": [
-          "lima",
-          "tiga",
-          "sepuluh"
-        ],
+        "options": ["lima", "tiga", "sepuluh"],
         "answer": "lima"
       },
       {
@@ -423,11 +333,7 @@
         "focus": "news",
         "sentence": "Menurut pemerintah setempat, pertumbuhan ekonomi akan tetap baik jika ___ bisa diturunkan.",
         "yue": "當地政府話，乜嘢降低到，經濟增長就會保持良好？照新聞填。",
-        "options": [
-          "inflasi",
-          "ekspor",
-          "nilai impor"
-        ],
+        "options": ["inflasi", "ekspor", "nilai impor"],
         "answer": "inflasi"
       },
       {

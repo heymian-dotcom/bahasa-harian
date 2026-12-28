@@ -10,10 +10,7 @@
       "pos": "名詞",
       "yue": "國會",
       "en": "parliament",
-      "example": {
-        "id": "Anggota parlemen itu mengunjungi sekolah kami.",
-        "yue": "嗰位國會議員嚟我哋學校參觀。"
-      }
+      "example": { "id": "Anggota parlemen itu mengunjungi sekolah kami.", "yue": "嗰位國會議員嚟我哋學校參觀。" }
     },
     {
       "id": "undang-undang",
@@ -21,10 +18,7 @@
       "pos": "名詞",
       "yue": "法例",
       "en": "law, act",
-      "example": {
-        "id": "Undang-undang baru itu sudah diumumkan.",
-        "yue": "嗰條新法例已經公佈咗。"
-      },
+      "example": { "id": "Undang-undang baru itu sudah diumumkan.", "yue": "嗰條新法例已經公佈咗。" },
       "trap": "undang-undang 是「法律」；單獨的 undang 是「邀請」的詞根。"
     },
     {
@@ -34,10 +28,7 @@
       "yue": "草案、設計",
       "en": "draft, bill; design",
       "root": "rancang",
-      "example": {
-        "id": "Parlemen sedang berdiskusi tentang rancangan itu.",
-        "yue": "國會討論緊嗰份草案。"
-      }
+      "example": { "id": "Parlemen sedang berdiskusi tentang rancangan itu.", "yue": "國會討論緊嗰份草案。" }
     },
     {
       "id": "kampanye",
@@ -46,10 +37,7 @@
       "pos": "名詞",
       "yue": "競選、宣傳運動",
       "en": "campaign",
-      "example": {
-        "id": "Kampanye pemilihan akan dimulai bulan depan.",
-        "yue": "競選活動下個月開始。"
-      }
+      "example": { "id": "Kampanye pemilihan akan dimulai bulan depan.", "yue": "競選活動下個月開始。" }
     },
     {
       "id": "kandidat",
@@ -57,10 +45,7 @@
       "pos": "名詞",
       "yue": "候選人",
       "en": "candidate",
-      "example": {
-        "id": "Kandidat itu mengunjungi pasar pagi ini.",
-        "yue": "嗰位候選人今朝去咗街市。"
-      }
+      "example": { "id": "Kandidat itu mengunjungi pasar pagi ini.", "yue": "嗰位候選人今朝去咗街市。" }
     },
     {
       "id": "suara",
@@ -68,10 +53,7 @@
       "pos": "名詞",
       "yue": "聲音；選票",
       "en": "voice; vote",
-      "example": {
-        "id": "Suara guru itu sangat jelas.",
-        "yue": "嗰位老師把聲好清楚。"
-      },
+      "example": { "id": "Suara guru itu sangat jelas.", "yue": "嗰位老師把聲好清楚。" },
       "trap": "選舉新聞中 suara 指「選票」。"
     },
     {
@@ -82,10 +64,7 @@
       "yue": "當選",
       "en": "to be elected",
       "root": "pilih",
-      "example": {
-        "id": "Dia terpilih menjadi wali kota.",
-        "yue": "佢當選做市長。"
-      }
+      "example": { "id": "Dia terpilih menjadi wali kota.", "yue": "佢當選做市長。" }
     },
     {
       "id": "jabatan",
@@ -94,26 +73,10 @@
       "yue": "職位",
       "en": "position, office",
       "root": "jabat",
-      "example": {
-        "id": "Jabatan itu sangat penting.",
-        "yue": "嗰個職位好重要。"
-      }
+      "example": { "id": "Jabatan itu sangat penting.", "yue": "嗰個職位好重要。" }
     }
   ],
-  "contrasts": [
-    [
-      "p",
-      "b"
-    ],
-    [
-      "n",
-      "ng"
-    ],
-    [
-      "t",
-      "d"
-    ]
-  ],
+  "contrasts": [["p", "b"], ["n", "ng"], ["t", "d"]],
   "grammar": {
     "point": "-nya 把動詞和形容詞變成名詞：naiknya、terpilihnya",
     "focus": "nya-nominal",
@@ -147,47 +110,22 @@
       "id": "Made, ada berapa kandidat dalam pemilihan kepala desa itu?",
       "yue": "Made，嗰場村長選舉有幾多個候選人？"
     },
-    {
-      "speaker": "Made",
-      "id": "Tiga orang. Kampanye mereka dimulai kemarin.",
-      "yue": "三個。佢哋嘅競選活動尋日開始咗。"
-    },
-    {
-      "speaker": "Wati",
-      "id": "Apa masalah yang paling penting bagi warga?",
-      "yue": "對居民嚟講，最重要嘅問題係乜？"
-    },
+    { "speaker": "Made", "id": "Tiga orang. Kampanye mereka dimulai kemarin.", "yue": "三個。佢哋嘅競選活動尋日開始咗。" },
+    { "speaker": "Wati", "id": "Apa masalah yang paling penting bagi warga?", "yue": "對居民嚟講，最重要嘅問題係乜？" },
     {
       "speaker": "Made",
       "id": "Naiknya harga beras. Semua kandidat berbicara tentang itu.",
       "yue": "米價上升。個個候選人都有講呢件事。"
     },
-    {
-      "speaker": "Wati",
-      "id": "Kapan warga akan memberikan suara?",
-      "yue": "居民幾時投票？"
-    },
-    {
-      "speaker": "Made",
-      "id": "Hari Minggu. Saya akan datang pagi-pagi.",
-      "yue": "星期日。我會一早就去。"
-    }
+    { "speaker": "Wati", "id": "Kapan warga akan memberikan suara?", "yue": "居民幾時投票？" },
+    { "speaker": "Made", "id": "Hari Minggu. Saya akan datang pagi-pagi.", "yue": "星期日。我會一早就去。" }
   ],
   "exercises": [
     {
       "id": "L3-03-1-x1",
       "type": "minimalPair",
       "focus": "n-ng",
-      "options": [
-        {
-          "text": "dukun",
-          "yue": "巫醫"
-        },
-        {
-          "text": "dukung",
-          "yue": "支持"
-        }
-      ],
+      "options": [{ "text": "dukun", "yue": "巫醫" }, { "text": "dukung", "yue": "支持" }],
       "answer": "dukung"
     },
     {
@@ -210,11 +148,7 @@
       "focus": "nya-nominal",
       "sentence": "___ harga cabai membuat para pembeli senang.",
       "yue": "辣椒跌價，令啲買家好開心。",
-      "options": [
-        "Turunnya",
-        "Turun",
-        "Diturunkan"
-      ],
+      "options": ["Turunnya", "Turun", "Diturunkan"],
       "answer": "Turunnya"
     },
     {
@@ -230,19 +164,9 @@
       "type": "order",
       "focus": "adj-after",
       "yue": "嗰個候選人嘅競選活動進行咗兩個星期。",
-      "tokens": [
-        "kampanye",
-        "kandidat",
-        "itu",
-        "berlangsung",
-        "selama",
-        "dua",
-        "minggu"
-      ],
+      "tokens": ["kampanye", "kandidat", "itu", "berlangsung", "selama", "dua", "minggu"],
       "answer": "Kampanye kandidat itu berlangsung selama dua minggu.",
-      "accept": [
-        "Selama dua minggu, kampanye kandidat itu berlangsung."
-      ]
+      "accept": ["Selama dua minggu, kampanye kandidat itu berlangsung."]
     },
     {
       "id": "L3-03-1-x7",
@@ -366,10 +290,7 @@
         "id": "Rina Dewi, seorang guru dari Padang, terpilih menjadi anggota parlemen dalam pemilihan bulan lalu.",
         "yue": "嚟自巴東嘅老師 Rina Dewi，喺上個月嘅選舉當選為國會議員。"
       },
-      {
-        "id": "Terpilihnya Rina diumumkan oleh petugas pemilihan pada hari Senin.",
-        "yue": "選舉工作人員喺星期一公佈 Rina 當選。"
-      },
+      { "id": "Terpilihnya Rina diumumkan oleh petugas pemilihan pada hari Senin.", "yue": "選舉工作人員喺星期一公佈 Rina 當選。" },
       {
         "id": "Rina mendapat sekitar lima puluh ribu suara, jumlah tertinggi di wilayah itu.",
         "yue": "Rina 攞到大約五萬票，係嗰個地區最多嘅。"
@@ -398,11 +319,7 @@
         "focus": "news",
         "sentence": "Selama kampanye, Rina sering berbicara tentang pendidikan dan naiknya ___.",
         "yue": "除咗教育，Rina 競選時成日講乜嘢上升？照新聞填。",
-        "options": [
-          "biaya sekolah",
-          "harga beras",
-          "harga cabai"
-        ],
+        "options": ["biaya sekolah", "harga beras", "harga cabai"],
         "answer": "biaya sekolah"
       },
       {
@@ -411,11 +328,7 @@
         "focus": "news",
         "sentence": "Menurut Rina, jabatan itu bukan hadiah, melainkan ___.",
         "yue": "Rina 認為嗰個職位唔係禮物，而係乜？照新聞填。",
-        "options": [
-          "tugas",
-          "bantuan",
-          "pilihan"
-        ],
+        "options": ["tugas", "bantuan", "pilihan"],
         "answer": "tugas"
       },
       {
@@ -424,11 +337,7 @@
         "focus": "news",
         "sentence": "Menurut ___, Rina akan mulai bekerja di Jakarta pada bulan Oktober.",
         "yue": "邊個話 Rina 十月開始喺雅加達做嘢？照新聞填。",
-        "options": [
-          "petugas pemilihan",
-          "wartawan",
-          "para guru"
-        ],
+        "options": ["petugas pemilihan", "wartawan", "para guru"],
         "answer": "petugas pemilihan"
       },
       {

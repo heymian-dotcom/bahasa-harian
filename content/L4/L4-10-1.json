@@ -1,0 +1,311 @@
+{
+  "id": "L4-10-1",
+  "unit": "L4-10",
+  "title": "寫錯咗點算",
+  "words": [
+    {
+      "id": "seandainya",
+      "text": "seandainya",
+      "pron": "sêandainya",
+      "pos": "連詞",
+      "yue": "假如（其實唔係）",
+      "en": "if only, supposing (contrary to fact)",
+      "trap": "seandainya 用於不真實或不大可能的情況；一般可能發生的條件用 kalau 或 jika。",
+      "example": { "id": "Seandainya saya punya waktu, saya akan ikut.", "yue": "假如我得閒（其實唔得閒），我就會一齊去。" },
+      "root": "andai"
+    },
+    {
+      "id": "kesalahan",
+      "text": "kesalahan",
+      "pron": "kêsalahan",
+      "pos": "名詞",
+      "yue": "錯誤",
+      "en": "mistake, error",
+      "root": "salah",
+      "example": { "id": "Kesalahan itu sudah diperbaiki.", "yue": "嗰個錯誤已經改正咗。" }
+    },
+    {
+      "id": "ralat",
+      "text": "ralat",
+      "pos": "名詞",
+      "yue": "更正（啟事）",
+      "en": "correction (notice)",
+      "trap": "ralat 指更正錯誤的啟事或更正本身，不是一般的改稿。",
+      "example": { "id": "Ralat itu dimuat hari ini.", "yue": "嗰則更正今日登咗出嚟。" }
+    },
+    {
+      "id": "permintaan-maaf",
+      "text": "permintaan maaf",
+      "pron": "pêrmintaan maaf",
+      "pos": "名詞",
+      "yue": "道歉",
+      "en": "apology",
+      "root": "minta",
+      "example": { "id": "Dia menerima permintaan maaf kami.", "yue": "佢接受咗我哋嘅道歉。" }
+    },
+    {
+      "id": "merevisi",
+      "text": "merevisi",
+      "pron": "mêrévisi",
+      "pos": "動詞",
+      "yue": "修訂",
+      "en": "to revise",
+      "root": "revisi",
+      "enBridge": "revise → merevisi。",
+      "example": { "id": "Penulis itu merevisi laporannya.", "yue": "嗰位作者修訂咗佢份報告。" }
+    },
+    {
+      "id": "mencabut",
+      "text": "mencabut",
+      "pron": "mêncabut",
+      "pos": "動詞",
+      "yue": "撤回；拔",
+      "en": "to retract, withdraw; to pull out",
+      "root": "cabut",
+      "example": { "id": "Pemerintah mencabut izin usaha itu.", "yue": "政府撤銷咗嗰個營業牌照。" }
+    },
+    {
+      "id": "menyesal",
+      "text": "menyesal",
+      "pron": "mênyêsal",
+      "pos": "動詞",
+      "yue": "後悔",
+      "en": "to regret",
+      "root": "sesal",
+      "example": { "id": "Saya menyesal tidak datang kemarin.", "yue": "我後悔尋日冇嚟。" }
+    },
+    {
+      "id": "memperbarui",
+      "text": "memperbarui",
+      "pron": "mêmpêrbarui",
+      "pos": "動詞",
+      "yue": "更新",
+      "en": "to update, renew",
+      "root": "baru",
+      "trap": "規範寫法是 memperbarui（詞根 baru）；你也會見到 memperbaharui，但新聞稿應寫 memperbarui。",
+      "example": { "id": "Kami akan memperbarui data itu.", "yue": "我哋會更新嗰啲資料。" }
+    }
+  ],
+  "forms": [
+    { "text": "situs", "yue": "網站" },
+    { "text": "revisi", "pron": "révisi", "yue": "修訂（名詞；詞根）" },
+    { "text": "cabut", "yue": "撤回；拔（詞根）" },
+    { "text": "perbarui", "pron": "pêrbarui", "yue": "更新（詞根 baru）" }
+  ],
+  "contrasts": [["r", "l"], ["b", "p"]],
+  "grammar": {
+    "point": "seandainya：假如（與事實相反）",
+    "focus": "hypothetical",
+    "explain": "seandainya 表示「假如（其實不是這樣）」，用來說與事實相反或很難發生的情況：Seandainya saya mengecek angka itu, kesalahan ini tidak akan terjadi.\n\n印尼語動詞不變時態，所以「早知當初」和「如果將來」形式一樣，要靠 seandainya 和上下文判斷。一般可能發生的條件仍用 kalau 或 jika。\n\n向受訪者道歉要直接：先承認錯誤，再交代怎樣更正，不要用假設句推卸責任。",
+    "examples": [
+      {
+        "id": "Seandainya saya mengecek angka itu, kesalahan ini tidak akan terjadi.",
+        "yue": "假如我有核對嗰個數字，就唔會出呢個錯。",
+        "gloss": "假如／我／核對／數字／那／錯誤／這／不／會／發生"
+      },
+      {
+        "id": "Seandainya ada waktu lebih banyak, kami akan memeriksa semua data.",
+        "yue": "假如時間多啲，我哋會查晒所有資料。",
+        "gloss": "假如／有／時間／更／多／我們／將／檢查／所有／資料"
+      },
+      { "id": "Kalau ada kesalahan, kami akan memperbaikinya.", "yue": "如果有錯，我哋會改正。", "gloss": "如果／有／錯誤／我們／將／改正它" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Budi, angka di situs kita salah. Yang terbakar bukan empat puluh kios.",
+      "yue": "Budi，我哋網站上面嘅數字錯咗。燒咗嘅唔係四十個檔口。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Maaf, Mbak. Saya sangat menyesal. Angka itu saya ambil dari media sosial.",
+      "yue": "對唔住，Rina 姐。我好後悔。嗰個數字我係喺社交媒體攞嘅。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Seandainya kamu menghubungi kepala pasar, kesalahan ini tidak akan terjadi.",
+      "yue": "假如你有聯絡市場主管，就唔會出呢個錯。"
+    },
+    { "speaker": "Budi", "id": "Apakah kita perlu mencabut beritanya?", "yue": "我哋使唔使撤回篇新聞？" },
+    {
+      "speaker": "Rina",
+      "id": "Tidak. Kita harus merevisi angkanya, lalu menulis ralat dan permintaan maaf.",
+      "yue": "唔使。我哋要修訂個數字，再寫更正同道歉。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik. Saya akan memperbarui artikel itu setelah Maya mengecek angkanya.",
+      "yue": "好。等 Maya 核對咗個數字，我就更新篇文。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-10-1-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rusa", "yue": "鹿" }, { "text": "lusa", "yue": "後日" }],
+      "answer": "lusa"
+    },
+    {
+      "id": "L4-10-1-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Kami akan segera memperbarui berita itu.",
+      "yue": "我哋會即刻更新嗰單新聞。"
+    },
+    {
+      "id": "L4-10-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Ralat itu dimuat pada hari Rabu.",
+      "yue": "嗰則更正喺星期三刊登。"
+    },
+    {
+      "id": "L4-10-1-x4",
+      "type": "fill",
+      "focus": "hypothetical",
+      "sentence": "___ Budi menghubungi polisi, dia tidak akan salah menulis nama itu.",
+      "yue": "假如 Budi 有聯絡警方，佢就唔會寫錯嗰個名。",
+      "options": ["Seandainya", "Setelah", "Meskipun"],
+      "answer": "Seandainya"
+    },
+    {
+      "id": "L4-10-1-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Artikel itu sudah ___ oleh redaksi.",
+      "yue": "嗰篇文已經畀編輯部修訂咗。（用 di- 形式，詞根 revisi）",
+      "answer": "direvisi"
+    },
+    {
+      "id": "L4-10-1-x6",
+      "type": "order",
+      "focus": "harus-perlu",
+      "yue": "編輯部一定要撤回嗰單新聞。",
+      "tokens": ["redaksi", "harus", "mencabut", "berita", "itu"],
+      "answer": "Redaksi harus mencabut berita itu."
+    },
+    {
+      "id": "L4-10-1-x7",
+      "type": "translate",
+      "focus": "news",
+      "yue": "我好後悔寫錯咗個數字。（用 menyesal karena …；寫錯用「menulis angka yang salah」）",
+      "answer": "Saya sangat menyesal karena menulis angka yang salah.",
+      "accept": [
+        "Saya menyesal karena menulis angka yang salah.",
+        "Saya menyesal sekali karena menulis angka yang salah.",
+        "Aku sangat menyesal karena menulis angka yang salah.",
+        "Aku menyesal karena menulis angka yang salah.",
+        "Saya sangat menyesal karena sudah menulis angka yang salah.",
+        "Saya sangat menyesal karena telah menulis angka yang salah.",
+        "Saya menyesal karena sudah menulis angka yang salah.",
+        "Saya menyesal karena telah menulis angka yang salah.",
+        "Saya sangat menyesal karena saya menulis angka yang salah.",
+        "Saya menyesal karena saya menulis angka yang salah."
+      ]
+    },
+    {
+      "id": "L4-10-1-x8",
+      "type": "translate",
+      "focus": "mohon-silakan",
+      "yue": "懇請你接受我哋（唔包括你）嘅道歉。（用 mohon 開頭，「接受」直接用詞根 terima）",
+      "answer": "Mohon terima permintaan maaf kami.",
+      "accept": ["Mohon Anda terima permintaan maaf kami."]
+    },
+    {
+      "id": "L4-10-1-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Permintaan maaf itu harus dimuat bersama ralatnya.",
+      "yue": "嗰個道歉一定要同更正一齊刊登。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、市場和數字全部虛構；巴東只是借用的地名）：今天是三月十七日星期三。昨晚市場發生火警，你們的新聞網站誤報有四十個檔口燒毀。你是記者 Maya，打電話給市場主管 Agus，先道歉，再查清事實。每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼，說明自己來自新聞網站的編輯部，並為寫錯昨晚火警的數字道歉。",
+        "ask": {
+          "id": "Selamat pagi, Pak Agus. Saya Maya dari redaksi situs berita. Kami minta maaf karena telah menulis angka yang salah tentang kebakaran kemarin malam.",
+          "yue": "Agus 生早晨。我係新聞網站編輯部嘅 Maya。我哋寫錯咗尋晚火警嘅數字，向你道歉。"
+        },
+        "reply": {
+          "id": "Ya, saya sudah membacanya. Banyak pedagang bertanya kepada saya karena angka itu.",
+          "yue": "係呀，我睇到喇。好多檔主因為嗰個數字嚟問我。"
+        }
+      },
+      {
+        "cue": "直接查問正確的燒毀檔口數目。",
+        "ask": { "id": "Sebenarnya, berapa kios yang terbakar, Pak?", "yue": "其實燒咗幾多個檔口呀？" },
+        "reply": { "id": "Empat belas kios, bukan empat puluh.", "yue": "十四個檔口，唔係四十個。" }
+      },
+      {
+        "cue": "客氣地問他這個數字是怎樣得來的。",
+        "ask": { "id": "Kalau boleh tahu, bagaimana Bapak menghitung kios itu?", "yue": "如果方便講，請問你係點樣數啲檔口？" },
+        "reply": {
+          "id": "Pagi ini saya menghitungnya bersama petugas. Kami juga mencatat nama semua pedagangnya.",
+          "yue": "今朝我同工作人員一齊數。我哋亦記低咗所有檔主嘅名。"
+        }
+      },
+      {
+        "cue": "問有沒有人傷亡。",
+        "ask": { "id": "Apakah ada korban, Pak?", "yue": "有冇人傷亡呀？" },
+        "reply": {
+          "id": "Tidak ada yang meninggal. Namun, seorang pedagang mengalami luka ringan.",
+          "yue": "冇人死。不過，有一個檔主受咗輕傷。"
+        }
+      },
+      {
+        "cue": "問起火原因是否已經查明。",
+        "ask": { "id": "Apakah polisi sudah mengetahui penyebab kebakaran itu?", "yue": "警方查到起火原因未？" },
+        "reply": { "id": "Belum. Polisi masih menyelidikinya, jadi saya belum bisa berkomentar.", "yue": "未。警方仲查緊，所以我仲未可以評論。" }
+      },
+      {
+        "cue": "告訴他你們會更新報道並刊登更正，然後道謝。",
+        "ask": {
+          "id": "Baik, Pak. Kami akan segera memperbarui berita itu dan menulis ralat. Terima kasih atas waktu Bapak.",
+          "yue": "好。我哋會即刻更新嗰篇新聞，同寫更正。多謝你抽時間。"
+        },
+        "reply": {
+          "id": "Terima kasih. Tolong tulis juga bahwa para pedagang perlu tempat lain untuk bekerja.",
+          "yue": "多謝。麻煩你都寫埋，啲檔主需要另一個地方開工。"
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-10-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Jumlah kios yang terbakar adalah ___ buah.",
+        "yue": "照受訪者回答：實際燒咗幾多個檔口？",
+        "options": ["empat belas", "empat puluh", "empat"],
+        "answer": "empat belas"
+      },
+      {
+        "id": "L4-10-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Menurut Pak Agus, polisi ___ mengetahui penyebab kebakaran.",
+        "yue": "照受訪者回答：起火原因查到未？",
+        "options": ["belum", "sudah", "akan"],
+        "answer": "belum"
+      },
+      {
+        "id": "L4-10-1-j3",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Maya bertanya, “___”",
+        "yue": "Maya 用邊條問題問起火原因？",
+        "options": [
+          "Apakah polisi sudah mengetahui penyebab kebakaran itu?",
+          "Apakah kebakaran itu sudah padam?",
+          "Apakah ada korban kebakaran itu?"
+        ],
+        "answer": "Apakah polisi sudah mengetahui penyebab kebakaran itu?"
+      }
+    ]
+  }
+}

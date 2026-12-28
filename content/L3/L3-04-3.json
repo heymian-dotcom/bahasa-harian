@@ -10,10 +10,7 @@
       "pos": "名詞",
       "yue": "消費者",
       "en": "consumer",
-      "example": {
-        "id": "Konsumen itu meminta uangnya kembali.",
-        "yue": "嗰個消費者要求攞返佢啲錢。"
-      }
+      "example": { "id": "Konsumen itu meminta uangnya kembali.", "yue": "嗰個消費者要求攞返佢啲錢。" }
     },
     {
       "id": "produk",
@@ -21,10 +18,7 @@
       "pos": "名詞",
       "yue": "產品",
       "en": "product",
-      "example": {
-        "id": "Produk ini dibuat di Indonesia.",
-        "yue": "呢件產品喺印尼製造。"
-      }
+      "example": { "id": "Produk ini dibuat di Indonesia.", "yue": "呢件產品喺印尼製造。" }
     },
     {
       "id": "merek",
@@ -33,10 +27,7 @@
       "pos": "名詞",
       "yue": "品牌",
       "en": "brand",
-      "example": {
-        "id": "Merek itu sangat terkenal di Jakarta.",
-        "yue": "嗰個牌子喺雅加達好出名。"
-      }
+      "example": { "id": "Merek itu sangat terkenal di Jakarta.", "yue": "嗰個牌子喺雅加達好出名。" }
     },
     {
       "id": "perdagangan",
@@ -46,10 +37,7 @@
       "yue": "貿易",
       "en": "trade",
       "root": "dagang",
-      "example": {
-        "id": "Perdagangan antara dua negara itu meningkat.",
-        "yue": "嗰兩個國家之間嘅貿易增加咗。"
-      }
+      "example": { "id": "Perdagangan antara dua negara itu meningkat.", "yue": "嗰兩個國家之間嘅貿易增加咗。" }
     },
     {
       "id": "usaha",
@@ -57,10 +45,7 @@
       "pos": "名詞",
       "yue": "生意；努力",
       "en": "business; effort",
-      "example": {
-        "id": "Ibu saya punya usaha makanan.",
-        "yue": "我媽媽有盤食品生意。"
-      },
+      "example": { "id": "Ibu saya punya usaha makanan.", "yue": "我媽媽有盤食品生意。" },
       "trap": "usaha 也可以解「努力」，要看上文。"
     },
     {
@@ -69,10 +54,7 @@
       "pos": "名詞",
       "yue": "資金、本錢",
       "en": "capital",
-      "example": {
-        "id": "Dia perlu modal untuk usaha barunya.",
-        "yue": "佢盤新生意需要本錢。"
-      }
+      "example": { "id": "Dia perlu modal untuk usaha barunya.", "yue": "佢盤新生意需要本錢。" }
     },
     {
       "id": "keuntungan",
@@ -82,10 +64,7 @@
       "yue": "利潤、好處",
       "en": "profit; advantage",
       "root": "untung",
-      "example": {
-        "id": "Toko itu mendapat keuntungan besar bulan ini.",
-        "yue": "嗰間舖頭今個月賺咗好多。"
-      }
+      "example": { "id": "Toko itu mendapat keuntungan besar bulan ini.", "yue": "嗰間舖頭今個月賺咗好多。" }
     },
     {
       "id": "kerugian",
@@ -95,112 +74,47 @@
       "yue": "損失",
       "en": "loss",
       "root": "rugi",
-      "example": {
-        "id": "Banjir menyebabkan kerugian bagi para penjual.",
-        "yue": "水浸令啲賣家蒙受損失。"
-      }
+      "example": { "id": "Banjir menyebabkan kerugian bagi para penjual.", "yue": "水浸令啲賣家蒙受損失。" }
     }
   ],
   "forms": [
-    {
-      "text": "secepatnya",
-      "pron": "sêcêpatnya",
-      "yue": "盡快"
-    },
-    {
-      "text": "sebanyak-banyaknya",
-      "pron": "sêbanyak-banyaknya",
-      "yue": "盡量多"
-    }
+    { "text": "secepatnya", "pron": "sêcêpatnya", "yue": "盡快" },
+    { "text": "sebanyak-banyaknya", "pron": "sêbanyak-banyaknya", "yue": "盡量多" }
   ],
-  "contrasts": [
-    [
-      "r",
-      "l"
-    ],
-    [
-      "n",
-      "l"
-    ],
-    [
-      "k",
-      "g"
-    ]
-  ],
+  "contrasts": [["r", "l"], ["n", "l"], ["k", "g"]],
   "grammar": {
     "point": "se-…-nya：盡量、盡快",
     "focus": "se-nya",
     "explain": "「se- + 形容詞 + -nya」可以表示「盡可能……」。secepatnya 由 cepat（快）而來，意思是「盡快」，常見於工作要求：Tolong kirim secepatnya。\n\n另一種寫法是重疊形容詞：sebanyak-banyaknya（盡量多），詞根 banyak。放在動詞後面：menjual produk sebanyak-banyaknya。\n\n這種格式不是任何形容詞都可以隨意套用，先記住常見的詞。另外，sebaiknya 是「最好……」，意思不同，不要當作「盡量好」。",
     "examples": [
-      {
-        "id": "Tolong kirim laporan itu secepatnya.",
-        "yue": "唔該盡快傳嗰份報告嚟。",
-        "gloss": "請／發送／報告／那／盡快"
-      },
-      {
-        "id": "Kami akan menghubungi Anda secepatnya.",
-        "yue": "我哋會盡快聯絡你。",
-        "gloss": "我們／將／聯絡／您／盡快"
-      },
-      {
-        "id": "Dia mencoba menjual produk sebanyak-banyaknya.",
-        "yue": "佢試吓盡量賣多啲產品。",
-        "gloss": "他／嘗試／售賣／產品／盡量多"
-      },
-      {
-        "id": "Pemerintah mau membantu korban secepatnya.",
-        "yue": "政府想盡快幫助災民。",
-        "gloss": "政府／想／幫助／受害者／盡快"
-      }
+      { "id": "Tolong kirim laporan itu secepatnya.", "yue": "唔該盡快傳嗰份報告嚟。", "gloss": "請／發送／報告／那／盡快" },
+      { "id": "Kami akan menghubungi Anda secepatnya.", "yue": "我哋會盡快聯絡你。", "gloss": "我們／將／聯絡／您／盡快" },
+      { "id": "Dia mencoba menjual produk sebanyak-banyaknya.", "yue": "佢試吓盡量賣多啲產品。", "gloss": "他／嘗試／售賣／產品／盡量多" },
+      { "id": "Pemerintah mau membantu korban secepatnya.", "yue": "政府想盡快幫助災民。", "gloss": "政府／想／幫助／受害者／盡快" }
     ]
   },
   "dialogue": [
-    {
-      "speaker": "Rina",
-      "id": "Agus, sudah mendengar kabar tentang toko ponsel itu?",
-      "yue": "Agus，嗰間手機舖嘅消息，你聽到未？"
-    },
+    { "speaker": "Rina", "id": "Agus, sudah mendengar kabar tentang toko ponsel itu?", "yue": "Agus，嗰間手機舖嘅消息，你聽到未？" },
     {
       "speaker": "Agus",
       "id": "Sudah. Sejumlah konsumen menyatakan bahwa produk dari toko itu cepat rusak.",
       "yue": "聽到。有啲消費者話嗰間舖嘅產品好快就壞。"
     },
-    {
-      "speaker": "Rina",
-      "id": "Merek yang mana? Tolong cek secepatnya.",
-      "yue": "邊個牌子？唔該盡快查吓。"
-    },
+    { "speaker": "Rina", "id": "Merek yang mana? Tolong cek secepatnya.", "yue": "邊個牌子？唔該盡快查吓。" },
     {
       "speaker": "Agus",
       "id": "Saya belum mengetahui mereknya. Saya akan mencari informasi sebanyak-banyaknya.",
       "yue": "我仲未知係咩牌子。我會盡量搵多啲資料。"
     },
-    {
-      "speaker": "Rina",
-      "id": "Baik. Jangan lupa meminta tanggapan pihak toko.",
-      "yue": "好。記住要攞舖頭方面嘅回應。"
-    },
-    {
-      "speaker": "Agus",
-      "id": "Siap. Saya akan menghubungi mereka sore ini.",
-      "yue": "收到。我今日下晝聯絡佢哋。"
-    }
+    { "speaker": "Rina", "id": "Baik. Jangan lupa meminta tanggapan pihak toko.", "yue": "好。記住要攞舖頭方面嘅回應。" },
+    { "speaker": "Agus", "id": "Siap. Saya akan menghubungi mereka sore ini.", "yue": "收到。我今日下晝聯絡佢哋。" }
   ],
   "exercises": [
     {
       "id": "L3-04-3-x1",
       "type": "minimalPair",
       "focus": "n-l",
-      "options": [
-        {
-          "text": "guna",
-          "yue": "用處"
-        },
-        {
-          "text": "gula",
-          "yue": "糖"
-        }
-      ],
+      "options": [{ "text": "guna", "yue": "用處" }, { "text": "gula", "yue": "糖" }],
       "answer": "gula"
     },
     {
@@ -223,11 +137,7 @@
       "focus": "se-nya",
       "sentence": "Atasan menunggu jawaban Anda. Tolong hubungi dia ___.",
       "yue": "上司等緊你回覆。唔該盡快聯絡佢。",
-      "options": [
-        "secepatnya",
-        "sebanyak-banyaknya",
-        "biasanya"
-      ],
+      "options": ["secepatnya", "sebanyak-banyaknya", "biasanya"],
       "answer": "secepatnya"
     },
     {
@@ -243,20 +153,9 @@
       "type": "order",
       "focus": "yang",
       "yue": "消費者可以將壞咗嘅產品退返去舖頭。",
-      "tokens": [
-        "konsumen",
-        "bisa",
-        "mengembalikan",
-        "produk",
-        "yang",
-        "rusak",
-        "ke",
-        "toko"
-      ],
+      "tokens": ["konsumen", "bisa", "mengembalikan", "produk", "yang", "rusak", "ke", "toko"],
       "answer": "Konsumen bisa mengembalikan produk yang rusak ke toko.",
-      "accept": [
-        "Konsumen bisa mengembalikan ke toko produk yang rusak."
-      ]
+      "accept": ["Konsumen bisa mengembalikan ke toko produk yang rusak."]
     },
     {
       "id": "L3-04-3-x7",
@@ -365,11 +264,7 @@
         "focus": "big-numbers",
         "sentence": "Dewi Wati memakai modal ___ juta rupiah.",
         "yue": "Dewi 用咗幾多個百萬做本錢？照新聞填。",
-        "options": [
-          "sepuluh",
-          "lima",
-          "dua puluh"
-        ],
+        "options": ["sepuluh", "lima", "dua puluh"],
         "answer": "sepuluh"
       },
       {
@@ -378,11 +273,7 @@
         "focus": "news",
         "sentence": "Dewi mengalami kerugian karena ___.",
         "yue": "Dewi 起初點解會蝕錢？照新聞填。",
-        "options": [
-          "konsumen belum mengenal mereknya",
-          "modalnya terlalu kecil",
-          "harga kopi turun"
-        ],
+        "options": ["konsumen belum mengenal mereknya", "modalnya terlalu kecil", "harga kopi turun"],
         "answer": "konsumen belum mengenal mereknya"
       },
       {
@@ -391,11 +282,7 @@
         "focus": "news",
         "sentence": "___ menyatakan akan membantu usaha itu menjual produknya ke Singapura dan Malaysia.",
         "yue": "邊個表示會幫佢將產品賣去新加坡同馬來西亞？照新聞填。",
-        "options": [
-          "Dinas Perdagangan",
-          "Petani kopi setempat",
-          "Konsumen di Australia"
-        ],
+        "options": ["Dinas Perdagangan", "Petani kopi setempat", "Konsumen di Australia"],
         "answer": "Dinas Perdagangan"
       },
       {

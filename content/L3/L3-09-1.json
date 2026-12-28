@@ -11,10 +11,7 @@
       "yue": "國際",
       "en": "international",
       "enBridge": "international → internasional。",
-      "example": {
-        "id": "Acara internasional itu berlangsung di Bali.",
-        "yue": "嗰個國際活動喺峇里舉行。"
-      }
+      "example": { "id": "Acara internasional itu berlangsung di Bali.", "yue": "嗰個國際活動喺峇里舉行。" }
     },
     {
       "id": "duta-besar",
@@ -23,10 +20,7 @@
       "pos": "名詞",
       "yue": "大使",
       "en": "ambassador",
-      "example": {
-        "id": "Duta besar itu tinggal di Jakarta.",
-        "yue": "嗰位大使住喺雅加達。"
-      }
+      "example": { "id": "Duta besar itu tinggal di Jakarta.", "yue": "嗰位大使住喺雅加達。" }
     },
     {
       "id": "kerja-sama",
@@ -36,10 +30,7 @@
       "yue": "合作",
       "en": "cooperation",
       "trap": "名詞是 kerja sama，分開寫；動詞是 bekerja sama。",
-      "example": {
-        "id": "Kerja sama itu penting bagi ekonomi.",
-        "yue": "嗰項合作對經濟好重要。"
-      }
+      "example": { "id": "Kerja sama itu penting bagi ekonomi.", "yue": "嗰項合作對經濟好重要。" }
     },
     {
       "id": "kunjungan",
@@ -48,10 +39,7 @@
       "yue": "訪問、探訪",
       "en": "visit",
       "root": "kunjung",
-      "example": {
-        "id": "Warga senang dengan kunjungan gubernur itu.",
-        "yue": "居民對省長嗰次探訪好高興。"
-      }
+      "example": { "id": "Warga senang dengan kunjungan gubernur itu.", "yue": "居民對省長嗰次探訪好高興。" }
     },
     {
       "id": "perbatasan",
@@ -61,10 +49,7 @@
       "yue": "邊境",
       "en": "border",
       "root": "batas",
-      "example": {
-        "id": "Desa itu terletak di dekat perbatasan.",
-        "yue": "嗰條村喺邊境附近。"
-      }
+      "example": { "id": "Desa itu terletak di dekat perbatasan.", "yue": "嗰條村喺邊境附近。" }
     },
     {
       "id": "konflik",
@@ -73,10 +58,7 @@
       "yue": "衝突",
       "en": "conflict",
       "enBridge": "conflict → konflik。",
-      "example": {
-        "id": "Konflik itu menyebabkan banyak warga mengungsi.",
-        "yue": "嗰場衝突令好多居民要走難。"
-      }
+      "example": { "id": "Konflik itu menyebabkan banyak warga mengungsi.", "yue": "嗰場衝突令好多居民要走難。" }
     },
     {
       "id": "perdamaian",
@@ -86,10 +68,7 @@
       "yue": "和平",
       "en": "peace",
       "root": "damai",
-      "example": {
-        "id": "Rakyat menuntut perdamaian.",
-        "yue": "人民要求和平。"
-      }
+      "example": { "id": "Rakyat menuntut perdamaian.", "yue": "人民要求和平。" }
     },
     {
       "id": "sepakat",
@@ -100,51 +79,23 @@
       "en": "to agree (reach agreement)",
       "root": "pakat",
       "trap": "sepakat 指雙方或多方達成一致；個人「同意」某個看法用 setuju。",
-      "example": {
-        "id": "Kami sepakat untuk bertemu besok.",
-        "yue": "我哋傾好聽日見面。"
-      }
+      "example": { "id": "Kami sepakat untuk bertemu besok.", "yue": "我哋傾好聽日見面。" }
     }
   ],
-  "contrasts": [
-    [
-      "t",
-      "d"
-    ],
-    [
-      "p",
-      "b"
-    ],
-    [
-      "k",
-      ""
-    ]
-  ],
+  "contrasts": [["t", "d"], ["p", "b"], ["k", ""]],
   "grammar": {
     "point": "kedua、keduanya：集合數",
     "focus": "kedua",
     "explain": "ke- 加數字有兩種位置，意思不同。放在名詞前，表示「全部幾個」：kedua negara（兩國）、ketiga menteri（那三位部長）。kedua negara 指已知的那兩國；只說數量「兩個國家」就用 dua negara。放在名詞後，表示次序：negara kedua（第二個國家）。\n\nkeduanya 解「兩者、兩個都」，可以單獨使用，代替前面提過的兩個人或物。\n\n「第一」通常說 pertama：kunjungan pertama（首次訪問）。",
     "examples": [
-      {
-        "id": "Kedua negara sepakat untuk bekerja sama.",
-        "yue": "兩國同意合作。",
-        "gloss": "兩個／國家／達成共識／為了／工作／一起"
-      },
-      {
-        "id": "Ini kunjungan kedua saya ke Australia.",
-        "yue": "呢次係我第二次去澳洲探訪。",
-        "gloss": "這／訪問／第二／我／往／澳洲"
-      },
+      { "id": "Kedua negara sepakat untuk bekerja sama.", "yue": "兩國同意合作。", "gloss": "兩個／國家／達成共識／為了／工作／一起" },
+      { "id": "Ini kunjungan kedua saya ke Australia.", "yue": "呢次係我第二次去澳洲探訪。", "gloss": "這／訪問／第二／我／往／澳洲" },
       {
         "id": "Saya punya dua adik. Keduanya masih sekolah.",
         "yue": "我有兩個細佬妹，兩個都仲讀緊書。",
         "gloss": "我／有／兩／弟妹／兩個都／仍／上學"
       },
-      {
-        "id": "Ketiga menteri itu sudah datang.",
-        "yue": "嗰三位部長已經到咗。",
-        "gloss": "三個／部長／那／已經／來"
-      }
+      { "id": "Ketiga menteri itu sudah datang.", "yue": "嗰三位部長已經到咗。", "gloss": "三個／部長／那／已經／來" }
     ]
   },
   "dialogue": [
@@ -153,21 +104,9 @@
       "id": "Andi, besok pukul berapa wawancara dengan duta besar itu?",
       "yue": "Andi，聽日幾點訪問嗰位大使？"
     },
-    {
-      "speaker": "Andi",
-      "id": "Pukul sepuluh, di kantornya.",
-      "yue": "十點，喺佢辦公室。"
-    },
-    {
-      "speaker": "Rina",
-      "id": "Dia mau berbicara tentang apa?",
-      "yue": "佢想講啲咩？"
-    },
-    {
-      "speaker": "Andi",
-      "id": "Tentang kunjungannya ke perbatasan bulan lalu.",
-      "yue": "講佢上個月去邊境探訪嘅事。"
-    },
+    { "speaker": "Andi", "id": "Pukul sepuluh, di kantornya.", "yue": "十點，喺佢辦公室。" },
+    { "speaker": "Rina", "id": "Dia mau berbicara tentang apa?", "yue": "佢想講啲咩？" },
+    { "speaker": "Andi", "id": "Tentang kunjungannya ke perbatasan bulan lalu.", "yue": "講佢上個月去邊境探訪嘅事。" },
     {
       "speaker": "Rina",
       "id": "Jangan lupa menanyakan pendapatnya tentang konflik di perbatasan itu.",
@@ -184,16 +123,7 @@
       "id": "L3-09-1-x1",
       "type": "minimalPair",
       "focus": "t-d",
-      "options": [
-        {
-          "text": "tari",
-          "yue": "舞"
-        },
-        {
-          "text": "dari",
-          "yue": "由、嚟自"
-        }
-      ],
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
       "answer": "tari"
     },
     {
@@ -216,11 +146,7 @@
       "focus": "kedua",
       "sentence": "Pak Hasan punya dua anak. ___ bekerja di Surabaya.",
       "yue": "Hasan 先生有兩個仔女，兩個都喺泗水做嘢。",
-      "options": [
-        "Keduanya",
-        "Kedua",
-        "Dua"
-      ],
+      "options": ["Keduanya", "Kedua", "Dua"],
       "answer": "Keduanya"
     },
     {
@@ -236,13 +162,7 @@
       "type": "order",
       "focus": "kedua",
       "yue": "兩國政府已經達成共識。",
-      "tokens": [
-        "pemerintah",
-        "kedua",
-        "negara",
-        "sudah",
-        "sepakat"
-      ],
+      "tokens": ["pemerintah", "kedua", "negara", "sudah", "sepakat"],
       "answer": "Pemerintah kedua negara sudah sepakat."
     },
     {
@@ -287,10 +207,7 @@
     "kind": "read",
     "brief": "讀一則外交報道（會面、人物和承諾全部虛構）。留意 kedua 出現時指「兩國、雙方」，以及每句話是誰說的。",
     "lines": [
-      {
-        "id": "Indonesia dan Australia sepakat untuk memperluas kerja sama pendidikan.",
-        "yue": "印尼同澳洲同意擴大教育合作。"
-      },
+      { "id": "Indonesia dan Australia sepakat untuk memperluas kerja sama pendidikan.", "yue": "印尼同澳洲同意擴大教育合作。" },
       {
         "id": "Keputusan itu diumumkan di Jakarta, Rabu, setelah kunjungan seorang menteri dari Australia.",
         "yue": "呢個決定喺澳洲一位部長到訪之後，星期三喺雅加達公佈。"
@@ -311,14 +228,8 @@
         "id": "Sementara itu, Duta Besar Australia mengatakan bahwa hubungan kedua negara semakin baik.",
         "yue": "另一方面，澳洲大使話兩國關係愈嚟愈好。"
       },
-      {
-        "id": "Menurut dia, para guru dari kedua negara juga akan saling mengunjungi.",
-        "yue": "佢話，兩國嘅老師亦會互相探訪。"
-      },
-      {
-        "id": "Kedua pihak sepakat untuk bertemu lagi pada bulan Juli.",
-        "yue": "雙方同意七月再會面。"
-      }
+      { "id": "Menurut dia, para guru dari kedua negara juga akan saling mengunjungi.", "yue": "佢話，兩國嘅老師亦會互相探訪。" },
+      { "id": "Kedua pihak sepakat untuk bertemu lagi pada bulan Juli.", "yue": "雙方同意七月再會面。" }
     ],
     "exercises": [
       {
@@ -327,11 +238,7 @@
         "focus": "news",
         "sentence": "Menurut Dewi, ___ mahasiswa Indonesia akan menerima beasiswa.",
         "yue": "Dewi 話有幾多個印尼大學生會獲得獎學金？照新聞填。",
-        "options": [
-          "seratus",
-          "sepuluh",
-          "seribu"
-        ],
+        "options": ["seratus", "sepuluh", "seribu"],
         "answer": "seratus"
       },
       {
@@ -340,11 +247,7 @@
         "focus": "news",
         "sentence": "___ mengatakan bahwa hubungan kedua negara semakin baik.",
         "yue": "邊個話兩國關係愈嚟愈好？照新聞填。",
-        "options": [
-          "Duta Besar Australia",
-          "Dewi",
-          "Menteri dari Australia"
-        ],
+        "options": ["Duta Besar Australia", "Dewi", "Menteri dari Australia"],
         "answer": "Duta Besar Australia"
       },
       {
@@ -353,11 +256,7 @@
         "focus": "news",
         "sentence": "___ dari kedua negara akan saling mengunjungi.",
         "yue": "兩國嘅邊啲人會互相探訪？照新聞填。",
-        "options": [
-          "Para guru",
-          "Para siswa",
-          "Para menteri"
-        ],
+        "options": ["Para guru", "Para siswa", "Para menteri"],
         "answer": "Para guru"
       },
       {
@@ -385,20 +284,8 @@
     ]
   },
   "forms": [
-    {
-      "text": "kedua",
-      "pron": "kêdua",
-      "yue": "第二；（前置）兩個都"
-    },
-    {
-      "text": "ketiga",
-      "pron": "kêtiga",
-      "yue": "第三；三個都"
-    },
-    {
-      "text": "pertama",
-      "pron": "pêrtama",
-      "yue": "第一"
-    }
+    { "text": "kedua", "pron": "kêdua", "yue": "第二；（前置）兩個都" },
+    { "text": "ketiga", "pron": "kêtiga", "yue": "第三；三個都" },
+    { "text": "pertama", "pron": "pêrtama", "yue": "第一" }
   ]
 }

@@ -1,6 +1,6 @@
 # 待核對清單
 
-給印尼語母語者。以下 7 項是課程中沒有十足把握的地方，分布在 7 課。請逐條剔選，並在「核對結果」寫「正確」或寫出應有的寫法。
+給印尼語母語者。以下 10 項是課程中沒有十足把握的地方，分布在 9 課。請逐條剔選，並在「核對結果」寫「正確」或寫出應有的寫法。
 
 *For native speakers of Indonesian: please check each item, tick it, and write “OK” or the correct form after 核對結果.*
 
@@ -59,9 +59,27 @@
   - 位置：`words[0].pron`
   - 核對結果：
 
+## L4-03-3　將數據寫入稿
+
+- [ ] Tiga kelompok itu mendapat masing-masing dua juta rupiah.
+  - masing-masing 放在數字前（mendapat masing-masing dua juta rupiah）和放在動詞前（masing-masing mendapat）是否同樣自然？ ／ Is "mendapat masing-masing dua juta rupiah" as natural as "masing-masing mendapat dua juta rupiah" in news writing?
+  - 位置：`grammar.examples[1].id`
+  - 核對結果：
+
+## L4-10-2　記者操守
+
+- [ ] **independen** — indêpéndên
+  - independen 首尾兩個 e 是否應讀 é（indépéndén），而不是 ê？ ／ Should independen be pronounced with é throughout (indépéndén) rather than schwa in the first and last syllables?
+  - 位置：`words[4].pron`
+  - 核對結果：
+- [ ] **kode etik** — kodê étik
+  - kode 的 e：Wiktionary 標 /ə/（kodê），也有人讀 kodé，請確認。 ／ Is the e in “kode” a schwa (kodê, as Wiktionary gives it) or é (kodé)?
+  - 位置：`words[1].pron`
+  - 核對結果：
+
 ## 附錄：全部標音
 
-以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；L3 無讀音資料的 mênimpa、bêrnama、mêmbênarkan、mênêgaskan、mêngungkapkan、mênurutnya、sêlain、sêbaliknya、têrlibat、mêlamar、mêmpêrluas、sêcêpatnya、sêbanyak、bêrbagai、bêrusia、bêrpêngalaman、pêrayaan、mênghormati、bênarkah、mênyêlidiki、têmukan、mênyêbarkan、lêtusan、mêngévakuasi、pêmanasan、kêkêringan、pêrburuan、mêndêrita、mêmbuktikan、mêrantau、pênghargaan、bêrpêndapat、pênêntang、mêwujudkan、mênyimpulkan；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata。
+以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到讀音資料、請特別留意的有：bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、sêtiap、mênurut、mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、jêlaskan、bêrsihkan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、bêrikan、kêpada、mêngunjungi、mênghubungi、mêngikuti、pêrbaiki、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah、mêlakukan、mêmastikan、mênimpa、bêrnama、mêmbênarkan、mênêgaskan、mêngungkapkan、mênurutnya、sêlain、sêbaliknya、têrlibat、mêlamar、mêmpêrluas、sêcêpatnya、sêbanyak-banyaknya、bêrbagai、bêrusia、bêrpêngalaman、pêrayaan、mênghormati、bênarkah、mênyêlidiki、têmukan、sêlidiki、mênyêbarkan、sêbarkan、sêbanyak、lêtusan、mêngévakuasi、pênyêlamat、pêmanasan、kêkêringan、pêrburuan、mêndêrita、disêbabkan、mêmbuktikan、mêrantau、pênghargaan、bêrpêndapat、pênêntang、mêwujudkan、mênyimpulkan、mêmpêrkênalkan、surél、mêwawancarai、boléhkah、têrhormat、pêrihal、sêhubungan、mêngulangi、sêbêrapa、sêjauh、pênyêbab、mêlaut、mêningkatkan、mêmvérifikasi、pêdagang、mêngumpulkan、mêragukan、sêparuh、sêpênuhnya、mêmbandingkan、warganét、mêngêluhkan、kêluhkan、mêngênang、bêrdukacita、mêrahasiakan、mêmaksa、sêbutkan、sêlanjutnya、mênolong、kêsaksian、mênjêlang、sêlamatkan、têrbawa、mênanggapi、mênghindari、mêndêsak、bêrtanggung、bêrkoméntar、mêrêsmikan、mênêkankan、mênandatangani、rêsmikan、mêmbingungkan、mêngakibatkan、mênéwaskan、mênghancurkan、mêmadamkan、mênyêbut、mênirukan、pêrkêmbangan、bêrulang、sêmula、bêrimbang、mêmihak、mênyêrah、mêrévisi、mênyêsal、mêmpêrbarui、pêrbarui、têrlêpas、mêlanggar、mêliput、mênêrbitkan、mênyêluruh、têrbitkan。
 
 看到不對的，直接圈出來。
 
@@ -151,10 +169,10 @@
 - L3-05-1：bêrbagai、kêmiskinan、kêsênjangan、kêbutuhan
 - L3-05-2：béasiswa、univêrsitas、mêraih、bêrusia、bêrkualitas、bêrpêngalaman
 - L3-05-3：gêréja、pêrayaan、mênghormati、bênarkah
-- L3-06-1：pêlaku、pêncurian、pêmbunuhan、mênyêlidiki、mênêmukan、téwas、sênjata、têmukan、mêninggal
+- L3-06-1：pêlaku、pêncurian、pêmbunuhan、mênyêlidiki、mênêmukan、téwas、sênjata、têmukan、mêninggal、sêlidiki
 - L3-06-2：têrdakwa、pênjara、dênda、têrpidana
 - L3-06-3：sêbaiknya、pênipuan、média sosial、mênyêbarkan、kêliru、sêbarkan
-- L3-07-1：sêbanyak、lêtusan、pêngungsi、mêngévakuasi、pênyêlamatan、bêrat
+- L3-07-1：sêbanyak、lêtusan、pêngungsi、mêngévakuasi、pênyêlamatan、bêrat、pênyêlamat
 - L3-07-2：pêmanasan global、énérgi、kêkêringan、mêlindungi、bêrkêlanjutan
 - L3-07-3：pêrburuan、mêngurangi
 - L3-08-1：gêjala、mênular、pênyakit、pêncêgahan、mêndêrita、disêbabkan
@@ -166,3 +184,33 @@
 - L3-10-1：sêharusnya、éditorial、mênilai、bêrpêndapat、objéktif、pêndukung、pênêntang
 - L3-10-2：pêngalaman、pêrjuangan、sêdêrhana、mêwujudkan
 - L3-10-3：sêcara、mênyimpulkan、rédaksi、édisi
+- L4-01-1：bêrsêdia、bêrkênan、bêrtanya、sêbêntar、mêngganggu、bêrjalan
+- L4-01-2：mêmpêrkênalkan、rêkaman、surél、mêwawancarai、kêbêratan、boléhkah、rêkam、pêr
+- L4-01-3：têrhormat、pêrihal、sêhubungan dêngan、mênantikan
+- L4-02-1：mêngulangi、pêlan、nêlayan、pêndapatan、kêtua
+- L4-02-2：sêbêrapa、sêjauh、pênyêbab、mêngatasi、mêlaut
+- L4-02-3：mêncatat、lêngkap、mênyusun、mêningkatkan
+- L4-03-1：bêrdasarkan、sêsuai、mêmvérifikasi、têrcatat、survéi、vérifikasi、pêdagang、kênaikan、mêngumpulkan
+- L4-03-2：têrnyata、mêragukan、bêrtêntangan、kêbênaran、sêbênarnya、mémang
+- L4-03-3：sêparuh、tabêl、têrdiri、mênghitung
+- L4-04-1：mêrasa、kêcéwa、bêrsêpéda
+- L4-04-2：sêpêndapat、sêpênuhnya、mêndukung、argumén、mêmbandingkan、bêrlaku
+- L4-04-3：réspondén、warganét、bêragam、mêngêluhkan、mênyambut、sêbagian bêsar、kêluhan、kêluhkan
+- L4-05-1：bêrduka、pêrasaan、mênangis、mêngênang、bêrdukacita、kênang、sêmoga、évakuasi
+- L4-05-2：pêrsêtujuan、idéntitas、mêrahasiakan、mêmaksa、bêrhak、kêcuali、sêbutkan
+- L4-05-3：sêlanjutnya、mênolong、kêsaksian、dêtik、mêngingat、mênjêlang、sêlamatkan、têrbawa
+- L4-06-1：mêngajukan、modêrator、sési、mênyinggung、têgas、pênumpang
+- L4-06-2：mênanggapi、mênghindari、koméntar、ênggan、mêndêsak、bêrtanggung jawab、évaluasi、bêrkoméntar、dêsak
+- L4-06-3：mêrêsmikan、mênêkankan、mênyoroti、mênandatangani、kêsêpakatan、targét、rêsmikan、sêjalan
+- L4-07-1：mênarik、pêmbukaan、têpat、mêmbingungkan、têrbakar
+- L4-07-2：kêndati、kêrap、têngah
+- L4-07-3：mêngakibatkan、mênéwaskan、mênghancurkan、têrluka、kêrusakan、mêmadamkan、kêbakaran、pêmadam
+- L4-08-1：mênyêbut、mêngutip、mênirukan、sêraya、pêrawat、sêbut
+- L4-08-2：latar bêlakang、sêjarah、pêrkêmbangan、kêlanjutan、kontéks、bêrulang、sêmula、rêncanakan
+- L4-08-3：bêrimbang、nétral、mêmihak、mênyunting、tênggat、pênyunting
+- L4-09-1：gêlap、têrang、kêras、lêmbut、sêolah-olah、pêrahu、têrlihat、têrdêngar
+- L4-09-2：sênyum、rêndah hati、sêmangat、mênyêrah、têrsênyum、pêmbuat
+- L4-09-3：masa dêpan、kênangan、pêran、génêrasi、mêngabdi、bêrjuang、mêngajar
+- L4-10-1：sêandainya、kêsalahan、pêrmintaan maaf、mêrévisi、mêncabut、mênyêsal、mêmpêrbarui、révisi、pêrbarui
+- L4-10-2：étika、kodê étik、kêpêntingan、indêpéndên、kêpêrcayaan、têkanan、mênjaga、têrlêpas dari、mêlanggar
+- L4-10-3：mêliput、mênêrbitkan、têrbit、mênyêluruh、mêndalam、pênulisan、pênutup、têrbitkan

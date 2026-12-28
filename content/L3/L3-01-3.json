@@ -12,10 +12,7 @@
       "en": "statement, explanation; testimony",
       "root": "terang",
       "trap": "詞根 terang 是「明亮、清楚」。警方 meminta keterangan 是向人了解情況、錄口供，不等於那個人有嫌疑。",
-      "example": {
-        "id": "Polisi meminta keterangan dari saksi.",
-        "yue": "警方向證人攞口供。"
-      }
+      "example": { "id": "Polisi meminta keterangan dari saksi.", "yue": "警方向證人攞口供。" }
     },
     {
       "id": "membenarkan",
@@ -26,10 +23,7 @@
       "en": "to confirm",
       "root": "benar",
       "trap": "詞根 benar（對、真）：membenarkan 是確認一件事是真的。它也可以解「認為某種做法正當」，要看上文。",
-      "example": {
-        "id": "Polisi membenarkan kabar itu.",
-        "yue": "警方證實咗嗰個消息。"
-      }
+      "example": { "id": "Polisi membenarkan kabar itu.", "yue": "警方證實咗嗰個消息。" }
     },
     {
       "id": "menegaskan",
@@ -39,10 +33,7 @@
       "yue": "強調",
       "en": "to stress, affirm",
       "root": "tegas",
-      "example": {
-        "id": "Menteri itu menegaskan bahwa sekolah harus aman.",
-        "yue": "嗰位部長強調學校一定要安全。"
-      }
+      "example": { "id": "Menteri itu menegaskan bahwa sekolah harus aman.", "yue": "嗰位部長強調學校一定要安全。" }
     },
     {
       "id": "mengungkapkan",
@@ -53,10 +44,7 @@
       "en": "to reveal",
       "root": "ungkap",
       "trap": "印尼新聞有時也把 mengungkapkan 當作普通的「說」，不一定是秘密；要看內容是不是首次公開。",
-      "example": {
-        "id": "Saksi itu mengungkapkan fakta baru.",
-        "yue": "嗰個證人透露咗新嘅事實。"
-      }
+      "example": { "id": "Saksi itu mengungkapkan fakta baru.", "yue": "嗰個證人透露咗新嘅事實。" }
     },
     {
       "id": "memperkirakan",
@@ -66,10 +54,7 @@
       "yue": "估計",
       "en": "to estimate, predict",
       "root": "kira",
-      "example": {
-        "id": "Polisi memperkirakan jumlah korban akan meningkat.",
-        "yue": "警方估計傷亡人數會增加。"
-      }
+      "example": { "id": "Polisi memperkirakan jumlah korban akan meningkat.", "yue": "警方估計傷亡人數會增加。" }
     },
     {
       "id": "menurutnya",
@@ -79,10 +64,7 @@
       "yue": "佢認為、據佢講",
       "en": "according to him/her",
       "root": "turut",
-      "example": {
-        "id": "Menurutnya, situasi sudah aman.",
-        "yue": "佢話情況已經安全。"
-      }
+      "example": { "id": "Menurutnya, situasi sudah aman.", "yue": "佢話情況已經安全。" }
     },
     {
       "id": "sementara-itu",
@@ -92,10 +74,7 @@
       "yue": "與此同時",
       "en": "meanwhile",
       "trap": "sementara 單獨用時可以解「暫時」或「而」；加上 itu 放在句首，才是「與此同時」。",
-      "example": {
-        "id": "Sementara itu, warga masih menunggu bantuan.",
-        "yue": "與此同時，居民仲等緊援助。"
-      }
+      "example": { "id": "Sementara itu, warga masih menunggu bantuan.", "yue": "與此同時，居民仲等緊援助。" }
     },
     {
       "id": "demikian",
@@ -105,26 +84,10 @@
       "yue": "如此、就係咁",
       "en": "thus, such",
       "trap": "新聞或報告結尾的 Demikian 意思是「以上就是」。",
-      "example": {
-        "id": "Demikian pernyataan dari pihak sekolah.",
-        "yue": "以上就係校方嘅聲明。"
-      }
+      "example": { "id": "Demikian pernyataan dari pihak sekolah.", "yue": "以上就係校方嘅聲明。" }
     }
   ],
-  "contrasts": [
-    [
-      "n",
-      "ng"
-    ],
-    [
-      "m",
-      "n"
-    ],
-    [
-      "r",
-      "l"
-    ]
-  ],
+  "contrasts": [["n", "ng"], ["m", "n"], ["r", "l"]],
   "grammar": {
     "point": "引述的分寸：mengungkapkan、menegaskan、membenarkan",
     "focus": "source-verbs",
@@ -158,42 +121,17 @@
       "id": "Sudah. Polisi membenarkan bahwa mereka telah menangkap seorang tersangka.",
       "yue": "有。警方證實已經拘捕咗一名嫌疑人。"
     },
-    {
-      "speaker": "Sari",
-      "id": "Apakah mereka mengungkapkan namanya?",
-      "yue": "佢哋有冇透露佢個名？"
-    },
-    {
-      "speaker": "Agus",
-      "id": "Tidak. Mereka menegaskan bahwa bukti masih dicek.",
-      "yue": "冇。佢哋強調啲證據仲核實緊。"
-    },
-    {
-      "speaker": "Sari",
-      "id": "Berapa uang yang hilang?",
-      "yue": "唔見咗幾多錢？"
-    },
-    {
-      "speaker": "Agus",
-      "id": "Korban memperkirakan sekitar lima juta rupiah.",
-      "yue": "受害人估計大約五百萬印尼盾。"
-    }
+    { "speaker": "Sari", "id": "Apakah mereka mengungkapkan namanya?", "yue": "佢哋有冇透露佢個名？" },
+    { "speaker": "Agus", "id": "Tidak. Mereka menegaskan bahwa bukti masih dicek.", "yue": "冇。佢哋強調啲證據仲核實緊。" },
+    { "speaker": "Sari", "id": "Berapa uang yang hilang?", "yue": "唔見咗幾多錢？" },
+    { "speaker": "Agus", "id": "Korban memperkirakan sekitar lima juta rupiah.", "yue": "受害人估計大約五百萬印尼盾。" }
   ],
   "exercises": [
     {
       "id": "L3-01-3-x1",
       "type": "minimalPair",
       "focus": "n-ng",
-      "options": [
-        {
-          "text": "asin",
-          "yue": "鹹"
-        },
-        {
-          "text": "asing",
-          "yue": "外國、陌生"
-        }
-      ],
+      "options": [{ "text": "asin", "yue": "鹹" }, { "text": "asing", "yue": "外國、陌生" }],
       "answer": "asing"
     },
     {
@@ -216,11 +154,7 @@
       "focus": "source-verbs",
       "sentence": "Kabar itu benar. Polisi sudah ___ kabar itu.",
       "yue": "個消息係真嘅。警方已經證實咗。",
-      "options": [
-        "membenarkan",
-        "membantah",
-        "menanyakan"
-      ],
+      "options": ["membenarkan", "membantah", "menanyakan"],
       "answer": "membenarkan"
     },
     {
@@ -236,13 +170,7 @@
       "type": "order",
       "focus": "source-verbs",
       "yue": "政府估計費用會增加。",
-      "tokens": [
-        "pemerintah",
-        "memperkirakan",
-        "biaya",
-        "akan",
-        "meningkat"
-      ],
+      "tokens": ["pemerintah", "memperkirakan", "biaya", "akan", "meningkat"],
       "answer": "Pemerintah memperkirakan biaya akan meningkat."
     },
     {
@@ -251,10 +179,7 @@
       "focus": "source-verbs",
       "yue": "佢話呢間酒店太貴。（用 menurutnya）",
       "answer": "Menurutnya, hotel ini terlalu mahal.",
-      "accept": [
-        "Hotel ini terlalu mahal, menurutnya.",
-        "Hotel ini menurutnya terlalu mahal."
-      ]
+      "accept": ["Hotel ini terlalu mahal, menurutnya.", "Hotel ini menurutnya terlalu mahal."]
     },
     {
       "id": "L3-01-3-x8",
@@ -328,10 +253,7 @@
         "id": "Sebuah jembatan di wilayah Padang telah ditutup sejak Jumat pagi karena rusak.",
         "yue": "巴東地區一條橋因為損毀，由星期五朝早起已經封閉。"
       },
-      {
-        "id": "Polisi setempat membenarkan bahwa jembatan itu rusak akibat banjir.",
-        "yue": "當地警方證實，條橋係因為水浸而損毀。"
-      },
+      { "id": "Polisi setempat membenarkan bahwa jembatan itu rusak akibat banjir.", "yue": "當地警方證實，條橋係因為水浸而損毀。" },
       {
         "id": "Juru bicara pemerintah kota, Joko Hasan, menegaskan bahwa kendaraan tidak boleh lewat.",
         "yue": "市政府發言人 Joko Hasan 強調，車輛唔可以通過。"
@@ -352,10 +274,7 @@
         "id": "Salah satu warga, Lina, meminta pemerintah segera memperbaiki jembatan itu.",
         "yue": "其中一個居民 Lina 要求政府盡快整好條橋。"
       },
-      {
-        "id": "Menurutnya, perjalanan anak-anak ke sekolah sekarang jauh lebih lama.",
-        "yue": "佢話，而家啲細路返學路上要用耐好多時間。"
-      }
+      { "id": "Menurutnya, perjalanan anak-anak ke sekolah sekarang jauh lebih lama.", "yue": "佢話，而家啲細路返學路上要用耐好多時間。" }
     ],
     "exercises": [
       {
@@ -364,11 +283,7 @@
         "focus": "news",
         "sentence": "Jembatan itu rusak akibat ___.",
         "yue": "條橋點解會損毀？照新聞填。",
-        "options": [
-          "banjir",
-          "gempa",
-          "kecelakaan"
-        ],
+        "options": ["banjir", "gempa", "kecelakaan"],
         "answer": "banjir"
       },
       {
@@ -377,11 +292,7 @@
         "focus": "news",
         "sentence": "Menurut ___, biaya untuk memperbaiki jembatan itu cukup tinggi.",
         "yue": "邊個透露維修費用相當高？照新聞填。",
-        "options": [
-          "Joko Hasan",
-          "Lina",
-          "polisi setempat"
-        ],
+        "options": ["Joko Hasan", "Lina", "polisi setempat"],
         "answer": "Joko Hasan"
       },
       {
@@ -390,11 +301,7 @@
         "focus": "news",
         "sentence": "Lina meminta pemerintah segera ___ jembatan itu.",
         "yue": "Lina 要求政府做乜？照新聞填。",
-        "options": [
-          "memperbaiki",
-          "membersihkan",
-          "mengecek"
-        ],
+        "options": ["memperbaiki", "membersihkan", "mengecek"],
         "answer": "memperbaiki"
       },
       {

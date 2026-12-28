@@ -1,0 +1,296 @@
+{
+  "id": "L4-01-2",
+  "unit": "L4-01",
+  "title": "自我介紹同錄音",
+  "words": [
+    {
+      "id": "memperkenalkan",
+      "text": "memperkenalkan",
+      "pron": "mêmpêrkênalkan",
+      "pos": "動詞",
+      "yue": "介紹",
+      "en": "to introduce",
+      "root": "kenal",
+      "trap": "「介紹自己」是 memperkenalkan diri（diri 指自己）；介紹甲給乙，乙用 kepada 帶出。",
+      "example": { "id": "Dia memperkenalkan temannya kepada kami.", "yue": "佢介紹佢個朋友畀我哋識。" }
+    },
+    {
+      "id": "topik",
+      "text": "topik",
+      "pos": "名詞",
+      "yue": "話題、題目",
+      "en": "topic",
+      "example": { "id": "Topik wawancara hari ini adalah lingkungan sekolah.", "yue": "今日訪問嘅題目係學校環境。" }
+    },
+    {
+      "id": "rekaman",
+      "text": "rekaman",
+      "pron": "rêkaman",
+      "pos": "名詞",
+      "yue": "錄音",
+      "en": "recording",
+      "root": "rekam",
+      "trap": "rekaman 是錄下來的東西，錄音、錄影都可以用；動作是 merekam，被動是 direkam。",
+      "example": { "id": "Rekaman itu hanya untuk redaksi.", "yue": "嗰段錄音淨係畀編輯部用。" }
+    },
+    {
+      "id": "surel",
+      "text": "surel",
+      "pron": "surél",
+      "pos": "名詞",
+      "yue": "電郵",
+      "en": "email",
+      "trap": "surel 是 surat elektronik 的縮寫，屬正式用法；口語多直接說 email。",
+      "example": { "id": "Tolong kirim jadwalnya melalui surel.", "yue": "唔該用電郵寄個時間表嚟。" }
+    },
+    {
+      "id": "mewawancarai",
+      "text": "mewawancarai",
+      "pron": "mêwawancarai",
+      "pos": "動詞",
+      "yue": "訪問（某人）",
+      "en": "to interview",
+      "root": "wawancara",
+      "trap": "記者 mewawancarai 受訪者；受訪者 diwawancarai。",
+      "example": { "id": "Kami akan mewawancarai dua orang siswa.", "yue": "我哋會訪問兩個學生。" }
+    },
+    {
+      "id": "durasi",
+      "text": "durasi",
+      "pos": "名詞",
+      "yue": "長度、時長",
+      "en": "duration",
+      "example": { "id": "Durasi film itu dua jam.", "yue": "嗰套電影片長兩個鐘。" }
+    },
+    {
+      "id": "keberatan",
+      "text": "keberatan",
+      "pron": "kêbêratan",
+      "pos": "形容詞",
+      "yue": "介意、反對",
+      "en": "to mind, object",
+      "root": "berat",
+      "trap": "問 Apakah Ibu keberatan…? 時，答 Tidak 表示「不介意」（即同意），不要和拒絕混淆。",
+      "example": { "id": "Warga keberatan dengan rencana itu.", "yue": "居民反對嗰個計劃。" }
+    },
+    {
+      "id": "anonim",
+      "text": "anonim",
+      "pos": "形容詞",
+      "yue": "匿名",
+      "en": "anonymous",
+      "example": { "id": "Penulis surat itu anonim.", "yue": "寫嗰封信嘅人冇具名。" }
+    }
+  ],
+  "forms": [
+    { "text": "bolehkah", "pron": "boléhkah", "yue": "可唔可以（正式）" },
+    { "text": "diri", "yue": "自己" },
+    { "text": "rekam", "pron": "rêkam", "yue": "錄（詞根）" },
+    { "text": "halaman", "yue": "操場、院子；（書）頁" },
+    { "text": "kilogram", "yue": "公斤" },
+    { "text": "per", "pron": "pêr", "yue": "每（單位）" }
+  ],
+  "contrasts": [["k", "g"], ["n", "ng"], ["p", "b"]],
+  "grammar": {
+    "point": "間接問句：Kalau boleh tahu, …；Bolehkah saya …",
+    "focus": "indirect-question",
+    "explain": "直接問 Siapa nama Bapak? 並沒有錯，但採訪開場時在前面加 Kalau boleh tahu（字面是「如果可以知道的話」），語氣會客氣得多。後面照常用疑問詞問句：Kalau boleh tahu, siapa nama Bapak?\n\n想做某件事而要先得到同意，用 Bolehkah saya …?（我可以……嗎）。-kah 是正式的疑問助詞；日常說話也可只用 Boleh saya …?\n\n問對方介不介意，用 Apakah Ibu keberatan jika …? 注意回答：Tidak（不介意）才是同意，對方多會再加一句 Silakan，意思就清楚了。答得含糊時，要再問清楚才可以錄音。",
+    "examples": [
+      { "id": "Kalau boleh tahu, siapa nama Bapak?", "yue": "先生，請問你叫咩名呢？", "gloss": "如果／可以／知道／誰／名字／您" },
+      { "id": "Bolehkah saya merekam wawancara ini?", "yue": "我可唔可以將呢個訪問錄音？", "gloss": "可否／我／錄音／訪問／這" },
+      { "id": "Apakah Ibu keberatan jika saya merekam?", "yue": "女士，我錄音你介唔介意？", "gloss": "是否／您／介意／如果／我／錄音" },
+      {
+        "id": "Kalau boleh tahu, sudah berapa lama Ibu menjadi kepala sekolah?",
+        "yue": "女士，請問你做咗校長幾耐呢？",
+        "gloss": "如果／可以／知道／已經／多少／久／您／成為／首長／學校"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat pagi, Bu Wati. Saya mau memperkenalkan teman saya dari redaksi, Dewi.",
+      "yue": "校長早晨。我想介紹我編輯部嘅同事 Dewi 畀你識。"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Selamat pagi. Silakan duduk. Jadi, topik hari ini program sampah plastik?",
+      "yue": "早晨，請坐。即係今日嘅題目係塑膠垃圾計劃？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Benar, Bu. Apakah Ibu keberatan jika wawancara ini saya rekam?",
+      "yue": "啱呀，校長。我將呢個訪問錄音，你介唔介意？"
+    },
+    { "speaker": "Wati", "id": "Tidak, silakan. Namun, siswa tidak boleh direkam.", "yue": "唔介意，請便。不過，學生就唔可以錄。" },
+    {
+      "speaker": "Maya",
+      "id": "Baik, Bu. Rekamannya hanya untuk redaksi, dan para siswa akan tetap anonim.",
+      "yue": "好，校長。段錄音淨係畀編輯部用，學生亦會保持匿名。"
+    },
+    { "speaker": "Wati", "id": "Terima kasih. Kita bisa mulai sekarang.", "yue": "多謝。我哋而家可以開始。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-01-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kaji", "yue": "研究" }, { "text": "gaji", "yue": "人工、薪水" }],
+      "answer": "gaji"
+    },
+    {
+      "id": "L4-01-2-x2",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Saya akan mengirim surel nanti sore.",
+      "yue": "我今日下晝遲啲會寄電郵。"
+    },
+    {
+      "id": "L4-01-2-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Apakah Bapak keberatan jika saya menulis nama Bapak?",
+      "yue": "先生，我寫你個名，你介唔介意？"
+    },
+    {
+      "id": "L4-01-2-x4",
+      "type": "fill",
+      "focus": "indirect-question",
+      "sentence": "___ saya memperkenalkan diri?",
+      "yue": "我可唔可以介紹下自己？",
+      "options": ["Bolehkah", "Apakah", "Kapan"],
+      "answer": "Bolehkah"
+    },
+    {
+      "id": "L4-01-2-x5",
+      "type": "fill",
+      "focus": "i-verb",
+      "sentence": "Besok saya mau ___ kepala sekolah itu.",
+      "yue": "聽日我想訪問嗰位校長。（用 me- 形式加 -i，詞根 wawancara）",
+      "answer": "mewawancarai"
+    },
+    {
+      "id": "L4-01-2-x6",
+      "type": "order",
+      "focus": "indirect-question",
+      "yue": "請問呢間學校有幾多學生呢？",
+      "tokens": ["kalau", "boleh", "tahu", "berapa", "jumlah", "siswa", "di", "sekolah", "ini"],
+      "answer": "Kalau boleh tahu, berapa jumlah siswa di sekolah ini?",
+      "accept": [
+        "Kalau boleh tahu, jumlah siswa di sekolah ini berapa?",
+        "Kalau boleh tahu, di sekolah ini berapa jumlah siswa?",
+        "Berapa jumlah siswa di sekolah ini kalau boleh tahu?",
+        "Jumlah siswa di sekolah ini berapa kalau boleh tahu?"
+      ]
+    },
+    {
+      "id": "L4-01-2-x7",
+      "type": "translate",
+      "focus": "indirect-question",
+      "yue": "女士，如果我影相，你介唔介意？（用 keberatan）",
+      "answer": "Apakah Ibu keberatan jika saya mengambil foto?",
+      "accept": [
+        "Apakah Ibu keberatan kalau saya mengambil foto?",
+        "Ibu keberatan jika saya mengambil foto?",
+        "Ibu keberatan kalau saya mengambil foto?",
+        "Apakah Anda keberatan jika saya mengambil foto?",
+        "Apakah Anda keberatan kalau saya mengambil foto?",
+        "Bu, apakah Ibu keberatan jika saya mengambil foto?",
+        "Bu, apakah Ibu keberatan kalau saya mengambil foto?",
+        "Jika saya mengambil foto, apakah Ibu keberatan?",
+        "Kalau saya mengambil foto, apakah Ibu keberatan?",
+        "Keberatankah Ibu jika saya mengambil foto?",
+        "Apakah Ibu keberatan jika saya memotret?",
+        "Apakah Ibu keberatan kalau saya memotret?"
+      ]
+    },
+    {
+      "id": "L4-01-2-x8",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "我想保持匿名。（用 ingin）",
+      "answer": "Saya ingin tetap anonim.",
+      "accept": ["Aku ingin tetap anonim."]
+    },
+    {
+      "id": "L4-01-2-x9",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Durasi wawancara ini sekitar tiga puluh menit.",
+      "yue": "呢個訪問嘅時長係大約三十分鐘。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇根據星期三訪問寫成的報道（人物、學校、計劃和數字全部虛構；茂物只是借用的地名）。留意哪些資料出自校長，哪些出自小販和學生。",
+    "lines": [
+      {
+        "id": "Sebuah sekolah di Bogor menyatakan bahwa sampah plastiknya menurun sejak program baru dimulai pada bulan Agustus.",
+        "yue": "茂物一間學校表示，自從八月開始推行新計劃，校內嘅塑膠垃圾減少咗。"
+      },
+      {
+        "id": "Dalam program itu, sekitar enam ratus siswa harus membawa botol minum sendiri.",
+        "yue": "喺呢個計劃之下，大約六百個學生要自己帶水樽。"
+      },
+      { "id": "Gelas plastik juga tidak boleh dipakai lagi oleh para penjual di sekolah.", "yue": "學校嘅小販亦唔可以再用膠杯。" },
+      {
+        "id": "Menurut kepala sekolah itu, Wati, sampah plastik turun dari sekitar lima puluh kilogram menjadi sekitar dua puluh kilogram setiap minggu.",
+        "yue": "據校長 Wati 講，每星期嘅塑膠垃圾由大約五十公斤跌到大約二十公斤。"
+      },
+      {
+        "id": "“Dulu halaman sekolah sangat kotor, tetapi sekarang sudah lebih bersih,” kata Wati pada hari Rabu.",
+        "yue": "「以前學校操場好污糟，但係而家乾淨咗。」Wati 星期三話。"
+      },
+      {
+        "id": "Namun, Agus, seorang penjual di sekolah itu, mengatakan bahwa beberapa siswa masih lupa membawa botol.",
+        "yue": "不過，學校小販 Agus 話，有啲學生仲係會唔記得帶水樽。"
+      },
+      {
+        "id": "Ketika ditanya, seorang siswa yang ingin tetap anonim mengatakan bahwa botolnya terlalu berat.",
+        "yue": "一個想保持匿名嘅學生畀人問到嗰陣話，佢個水樽太重。"
+      },
+      {
+        "id": "Menurut Wati, sekolah akan menilai hasil program itu pada bulan Maret.",
+        "yue": "據 Wati 講，學校會喺三月評估呢個計劃嘅成果。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-01-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekarang sampah plastik di sekolah itu sekitar ___ setiap minggu.",
+        "yue": "照新聞：而家每個星期大約有幾多塑膠垃圾？",
+        "options": ["dua puluh kilogram", "tiga puluh kilogram", "lima puluh kilogram"],
+        "answer": "dua puluh kilogram"
+      },
+      {
+        "id": "L4-01-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, beberapa siswa masih lupa membawa botol.",
+        "yue": "照新聞：邊個話有啲學生仲唔記得帶水樽？",
+        "options": ["Agus", "Wati", "seorang siswa"],
+        "answer": "Agus"
+      },
+      {
+        "id": "L4-01-2-j3",
+        "type": "translate",
+        "focus": "news",
+        "yue": "（照新聞）學校會喺三月評估嗰個計劃嘅成果。（用 me- 形式，詞根 nilai）",
+        "answer": "Sekolah akan menilai hasil program itu pada bulan Maret.",
+        "accept": [
+          "Sekolah akan menilai hasil program tersebut pada bulan Maret.",
+          "Sekolah akan menilai hasil program itu bulan Maret.",
+          "Pada bulan Maret, sekolah akan menilai hasil program itu.",
+          "Pada bulan Maret, sekolah akan menilai hasil program tersebut.",
+          "Bulan Maret sekolah akan menilai hasil program itu.",
+          "Sekolah itu akan menilai hasil program itu pada bulan Maret.",
+          "Sekolah tersebut akan menilai hasil program itu pada bulan Maret.",
+          "Sekolah akan menilai hasil program itu pada Maret.",
+          "Menurut Wati, sekolah akan menilai hasil program itu pada bulan Maret."
+        ]
+      }
+    ]
+  }
+}

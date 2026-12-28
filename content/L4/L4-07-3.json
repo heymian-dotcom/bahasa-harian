@@ -1,0 +1,291 @@
+{
+  "id": "L4-07-3",
+  "unit": "L4-07",
+  "title": "寫突發新聞",
+  "words": [
+    {
+      "id": "mengakibatkan",
+      "text": "mengakibatkan",
+      "pron": "mêngakibatkan",
+      "pos": "動詞",
+      "yue": "導致（壞事）",
+      "en": "to result in",
+      "root": "akibat",
+      "example": { "id": "Banjir itu mengakibatkan jalan ditutup.", "yue": "嗰場水浸令到道路封閉。" }
+    },
+    {
+      "id": "menewaskan",
+      "text": "menewaskan",
+      "pron": "mênéwaskan",
+      "pos": "動詞",
+      "yue": "導致死亡",
+      "en": "to kill (of an accident or disaster)",
+      "root": "tewas",
+      "trap": "menewaskan 的主語是事故、災難或武器，後面直接接死者：menewaskan dua orang。",
+      "example": { "id": "Kecelakaan itu menewaskan seorang pengemudi.", "yue": "嗰宗意外導致一名司機死亡。" }
+    },
+    {
+      "id": "menghancurkan",
+      "text": "menghancurkan",
+      "pron": "mênghancurkan",
+      "pos": "動詞",
+      "yue": "摧毀",
+      "en": "to destroy",
+      "root": "hancur",
+      "example": { "id": "Gempa itu menghancurkan banyak rumah.", "yue": "嗰次地震摧毀咗好多屋。" }
+    },
+    {
+      "id": "terluka",
+      "text": "terluka",
+      "pron": "têrluka",
+      "pos": "動詞",
+      "yue": "受傷",
+      "en": "injured",
+      "root": "luka",
+      "example": { "id": "Tiga siswa terluka dalam kecelakaan itu.", "yue": "三個學生喺嗰宗意外受傷。" }
+    },
+    {
+      "id": "jiwa",
+      "text": "jiwa",
+      "pos": "名詞",
+      "yue": "人命；心靈",
+      "en": "life; soul",
+      "trap": "korban jiwa 專指死亡的人；單說 korban 可以包括受傷者。",
+      "example": { "id": "Tidak ada korban jiwa dalam gempa itu.", "yue": "嗰次地震冇人死亡。" }
+    },
+    {
+      "id": "kerusakan",
+      "text": "kerusakan",
+      "pron": "kêrusakan",
+      "pos": "名詞",
+      "yue": "損毀",
+      "en": "damage",
+      "root": "rusak",
+      "example": { "id": "Polisi memeriksa kerusakan mobil itu.", "yue": "警方檢查嗰架車嘅損毀情況。" }
+    },
+    {
+      "id": "memadamkan",
+      "text": "memadamkan",
+      "pron": "mêmadamkan",
+      "pos": "動詞",
+      "yue": "撲滅",
+      "en": "to extinguish",
+      "root": "padam",
+      "example": { "id": "Petugas berhasil memadamkan api itu.", "yue": "人員成功撲熄咗啲火。" }
+    },
+    {
+      "id": "kebakaran",
+      "text": "kebakaran",
+      "pron": "kêbakaran",
+      "pos": "名詞",
+      "yue": "火警",
+      "en": "fire (incident)",
+      "root": "bakar",
+      "trap": "kebakaran 是「火警」這件事；api 是「火」本身。",
+      "example": { "id": "Kebakaran terjadi di belakang hotel itu.", "yue": "嗰間酒店後面發生火警。" }
+    }
+  ],
+  "forms": [
+    { "text": "padamkan", "yue": "撲滅（詞根＋-kan）" },
+    { "text": "pemadam", "pron": "pêmadam", "yue": "滅火嘅（人、設備）" },
+    { "text": "hancurkan", "yue": "摧毀（詞根＋-kan）" },
+    { "text": "akibatkan", "yue": "導致（詞根＋-kan）" }
+  ],
+  "contrasts": [["k", "g"], ["m", "n"], ["r", "l"]],
+  "grammar": {
+    "point": "mengakibatkan、menewaskan：後果動詞",
+    "focus": "consequence-verbs",
+    "explain": "突發新聞的導語常用後果動詞。menewaskan 後面直接接人：menewaskan dua orang（造成兩人死亡）。mengakibatkan 後面接整個後果：mengakibatkan dua orang tewas。兩者不可混寫，不說 mengakibatkan dua orang。\n\nmenghancurkan 是「摧毀」，語氣很重，只是部分受損時改說 mengakibatkan kerusakan（造成損毀）。\n\n次序是倒金字塔：後果、時間地點、原因、引述。原因未查明就寫 masih diselidiki；死傷數字只寫已證實的。",
+    "examples": [
+      { "id": "Gempa itu menewaskan dua orang.", "yue": "嗰次地震造成兩人死亡。", "gloss": "地震／那／致死／兩／人" },
+      { "id": "Banjir itu mengakibatkan dua orang tewas.", "yue": "嗰場水浸導致兩人死亡。", "gloss": "水災／那／導致／兩／人／死亡" },
+      { "id": "Angin itu menghancurkan sejumlah rumah.", "yue": "嗰陣風摧毀咗一批房屋。", "gloss": "風／那／摧毀／若干／房屋" },
+      { "id": "Hujan itu mengakibatkan kerusakan jalan.", "yue": "嗰場雨導致道路損毀。", "gloss": "雨／那／導致／損毀／道路" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Budi", "id": "Maya, apakah ada korban jiwa dalam kebakaran itu?", "yue": "Maya，嗰場火有冇人死亡？" },
+    {
+      "speaker": "Maya",
+      "id": "Ada, Pak. Seorang pedagang tewas dan dua warga terluka.",
+      "yue": "有，Budi 生。一個小販死咗，兩個居民受傷。"
+    },
+    { "speaker": "Budi", "id": "Bagaimana dengan kerusakan di pasar?", "yue": "街市嘅損毀情況呢？" },
+    {
+      "speaker": "Maya",
+      "id": "Api menghancurkan sekitar enam puluh kios. Petugas pemadam perlu tiga jam untuk memadamkan api.",
+      "yue": "啲火燒毀咗大約六十個檔口。消防員用咗三個鐘先撲熄。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Jangan menulis bahwa listrik mengakibatkan kebakaran itu. Belum ada bukti.",
+      "yue": "唔好寫係電力引致火警。仲未有證據。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik, Pak. Saya akan menulis bahwa penyebabnya masih diselidiki.",
+      "yue": "好嘅，Budi 生。我會寫原因仲調查緊。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-07-3-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "pakar", "yue": "專家" }, { "text": "pagar", "yue": "圍欄" }],
+      "answer": "pagar"
+    },
+    {
+      "id": "L4-07-3-x2",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Petugas pemadam sudah memadamkan api.",
+      "yue": "消防員已經撲熄咗啲火。"
+    },
+    {
+      "id": "L4-07-3-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Kebakaran itu mengakibatkan kerusakan besar.",
+      "yue": "嗰場火造成嚴重損毀。"
+    },
+    {
+      "id": "L4-07-3-x4",
+      "type": "fill",
+      "focus": "consequence-verbs",
+      "sentence": "Kecelakaan itu ___ dua orang.",
+      "yue": "嗰宗意外造成兩人死亡。",
+      "options": ["menewaskan", "mengakibatkan", "menghancurkan"],
+      "answer": "menewaskan"
+    },
+    {
+      "id": "L4-07-3-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Api itu baru bisa ___ pada pagi hari.",
+      "yue": "啲火到朝早先撲得熄。（用 di- 形式加 -kan，詞根 padam）",
+      "answer": "dipadamkan"
+    },
+    {
+      "id": "L4-07-3-x6",
+      "type": "order",
+      "focus": "consequence-verbs",
+      "yue": "嗰場水浸導致三個人受傷。",
+      "tokens": ["banjir", "itu", "mengakibatkan", "tiga", "orang", "terluka"],
+      "answer": "Banjir itu mengakibatkan tiga orang terluka."
+    },
+    {
+      "id": "L4-07-3-x7",
+      "type": "translate",
+      "focus": "consequence-verbs",
+      "yue": "嗰場火燒毀咗嗰間學校。（用 menghancurkan）",
+      "answer": "Kebakaran itu menghancurkan sekolah itu.",
+      "accept": [
+        "Kebakaran tersebut menghancurkan sekolah itu.",
+        "Kebakaran itu menghancurkan gedung sekolah itu.",
+        "Kebakaran itu menghancurkan sekolah tersebut.",
+        "Api itu menghancurkan sekolah itu."
+      ]
+    },
+    {
+      "id": "L4-07-3-x8",
+      "type": "translate",
+      "focus": "numbers",
+      "yue": "有三個人受咗傷。（用 terluka）",
+      "answer": "Tiga orang terluka.",
+      "accept": [
+        "Ada tiga orang terluka.",
+        "Ada tiga orang yang terluka.",
+        "Sebanyak tiga orang terluka.",
+        "Tiga orang telah terluka."
+      ]
+    },
+    {
+      "id": "L4-07-3-x9",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Petugas masih menghitung kerusakan akibat kebakaran.",
+      "yue": "人員仲喺度點算火警造成嘅損毀。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境（人物、街市和數字全部虛構；泗水只是借用的地名）：你是記者 Maya，星期三中午要發一則突發新聞給網站讀者。根據筆記寫約七句，按後果、時地、經過、引述的次序，用字克制。",
+    "notes": [
+      "街市小販 Lina 受訪：「我還不知道怎樣才能再開工。」她的檔口已燒毀",
+      "有居民說起因是電線問題（未證實）",
+      "星期三凌晨約二時起火，地點是泗水一個街市",
+      "現場指揮 Made：消防員約五時撲滅火勢",
+      "一名 60 歲男性小販死亡；姓名未公開，要先通知家屬（Made 說）",
+      "兩名居民受輕傷",
+      "約六十個檔口燒毀；人員仍在點算損毀情況",
+      "到星期三中午，警方仍在調查起火原因"
+    ],
+    "model": [
+      {
+        "id": "Kebakaran di sebuah pasar di Surabaya menewaskan seorang pedagang berusia enam puluh tahun pada Rabu dini hari.",
+        "yue": "星期三凌晨，泗水一個街市火警，一名六十歲小販死亡。"
+      },
+      {
+        "id": "Peristiwa itu juga mengakibatkan dua warga luka ringan dan menghancurkan sekitar enam puluh kios.",
+        "yue": "事件亦導致兩名居民輕傷，大約六十個檔口燒毀。"
+      },
+      {
+        "id": "Menurut Made, petugas di lokasi, kebakaran terjadi sekitar pukul dua dan api baru dapat dipadamkan sekitar pukul lima.",
+        "yue": "現場人員 Made 話，火警大約兩點發生，到大約五點先撲得熄。"
+      },
+      {
+        "id": "Made mengatakan bahwa nama korban belum diumumkan karena keluarganya perlu dihubungi lebih dulu.",
+        "yue": "Made 話，死者姓名仲未公布，因為要先聯絡屋企人。"
+      },
+      {
+        "id": "“Saya belum tahu bagaimana saya bisa bekerja lagi,” kata Lina, seorang pedagang yang kiosnya terbakar.",
+        "yue": "「我仲未知點樣可以再開工。」檔口燒咗嘅小販 Lina 話。"
+      },
+      { "id": "Petugas masih menghitung kerusakan di pasar itu.", "yue": "人員仲喺度點算街市嘅損毀。" },
+      {
+        "id": "Hingga Rabu siang, polisi masih menyelidiki penyebab kebakaran tersebut.",
+        "yue": "直到星期三中午，警方仍然調查緊起火原因。"
+      }
+    ],
+    "checklist": [
+      "導語有沒有先寫最嚴重的後果（有人死亡），並交代甚麼事、地點和時間？",
+      "menewaskan 後面是否直接接死者，mengakibatkan 後面是否接後果？",
+      "時間、死者姓名暫不公布等資料有沒有註明是誰說的？",
+      "電線起火這個未經證實的說法有沒有刪去，原因是否寫成仍在調查？",
+      "用字是否克制，沒有渲染死傷情景，也沒有公開死者姓名？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-07-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句最適合做呢則突發新聞嘅導語？",
+        "options": [
+          "Kebakaran di sebuah pasar di Surabaya menewaskan seorang pedagang.",
+          "Petugas pemadam datang ke sebuah pasar di Surabaya pada Rabu dini hari.",
+          "Polisi masih menyelidiki penyebab kebakaran di sebuah pasar."
+        ],
+        "answer": "Kebakaran di sebuah pasar di Surabaya menewaskan seorang pedagang."
+      },
+      {
+        "id": "L4-07-3-j2",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Sekitar enam puluh kios ___ oleh api.",
+        "yue": "將「Api menghancurkan sekitar enam puluh kios.」改成被動。（用 di- 形式加 -kan，詞根 hancur）",
+        "answer": "dihancurkan"
+      },
+      {
+        "id": "L4-07-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Penyebab kebakaran itu ___.",
+        "yue": "起火原因未證實，應該點寫？",
+        "options": ["masih diselidiki polisi", "pasti masalah listrik", "sudah jelas bagi warga"],
+        "answer": "masih diselidiki polisi"
+      }
+    ]
+  }
+}

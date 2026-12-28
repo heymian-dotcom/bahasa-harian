@@ -1,0 +1,315 @@
+{
+  "id": "L4-05-3",
+  "unit": "L4-05",
+  "title": "重組經過",
+  "words": [
+    {
+      "id": "kronologi",
+      "text": "kronologi",
+      "pos": "名詞",
+      "yue": "事發經過",
+      "en": "chronology, sequence of events",
+      "enBridge": "chronology → kronologi。",
+      "example": { "id": "Polisi sedang menyusun kronologi kejadian.", "yue": "警方整理緊事發經過。" }
+    },
+    {
+      "id": "awalnya",
+      "text": "awalnya",
+      "pos": "副詞",
+      "yue": "起初",
+      "en": "at first",
+      "root": "awal",
+      "example": { "id": "Awalnya, saya tidak percaya.", "yue": "起初我唔信。" }
+    },
+    {
+      "id": "selanjutnya",
+      "text": "selanjutnya",
+      "pron": "sêlanjutnya",
+      "pos": "副詞",
+      "yue": "跟住",
+      "en": "next, subsequently",
+      "root": "lanjut",
+      "example": { "id": "Selanjutnya, kami akan mewawancarai saksi.", "yue": "跟住我哋會訪問目擊者。" }
+    },
+    {
+      "id": "menolong",
+      "text": "menolong",
+      "pron": "mênolong",
+      "pos": "動詞",
+      "yue": "救助、幫助",
+      "en": "to help, rescue",
+      "root": "tolong",
+      "trap": "tolong 作「唔該」時是請人幫忙；menolong 是真正出手相助，常見於意外和災難的敘述。",
+      "example": { "id": "Warga menolong nenek itu.", "yue": "啲居民幫嗰個婆婆。" }
+    },
+    {
+      "id": "kesaksian",
+      "text": "kesaksian",
+      "pron": "kêsaksian",
+      "pos": "名詞",
+      "yue": "證言、親述",
+      "en": "testimony, eyewitness account",
+      "root": "saksi",
+      "example": { "id": "Polisi mencatat kesaksian para korban.", "yue": "警方記錄受害人嘅口供。" }
+    },
+    {
+      "id": "detik",
+      "text": "detik",
+      "pron": "dêtik",
+      "pos": "名詞",
+      "yue": "秒",
+      "en": "second; moment",
+      "example": { "id": "Gempa itu hanya berlangsung beberapa detik.", "yue": "嗰次地震只係持續咗幾秒。" }
+    },
+    {
+      "id": "mengingat",
+      "text": "mengingat",
+      "pron": "mêngingat",
+      "pos": "動詞",
+      "yue": "記得；鑑於",
+      "en": "to remember; considering",
+      "root": "ingat",
+      "trap": "mengingat 放在句首接情況時，可解「鑑於」：Mengingat kondisi itu, …。",
+      "example": { "id": "Saya masih mengingat hari itu.", "yue": "我仲記得嗰日。" }
+    },
+    {
+      "id": "menjelang",
+      "text": "menjelang",
+      "pron": "mênjêlang",
+      "pos": "介詞",
+      "yue": "接近（某時間）",
+      "en": "towards, just before (a time)",
+      "root": "jelang",
+      "trap": "menjelang 指「快到某個時間或事件之前」，不是「之後」。",
+      "example": { "id": "Menjelang sore, pasar itu sudah sepi.", "yue": "就快黃昏，嗰個街市已經冷清晒。" }
+    }
+  ],
+  "forms": [
+    { "text": "ingat", "yue": "記得（詞根）" },
+    { "text": "selamatkan", "pron": "sêlamatkan", "yue": "拯救（詞根＋-kan）" },
+    { "text": "hanyut", "yue": "畀水沖走" },
+    { "text": "arus", "yue": "水流" },
+    { "text": "atap", "yue": "屋頂" },
+    { "text": "terbawa", "pron": "têrbawa", "yue": "畀…帶走" }
+  ],
+  "contrasts": [["l", "r"], ["t", "d"], ["n", "ng"]],
+  "grammar": {
+    "point": "時間次序：awalnya、selanjutnya、menjelang",
+    "focus": "chronology",
+    "explain": "新聞先寫最重要的結果，之後交代經過時才按時間順序。awalnya（起初）開始敘述，selanjutnya（接着）帶出下一步；較短的連接可以用 lalu 或 kemudian，結局可以用 akhirnya。\n\nmenjelang 放在時間前面，表示「快到……的時候」：menjelang pukul tujuh、menjelang malam。\n\n災難中的親述往往記不清確實時間，寫稿時要交代是誰說的，例如 menurut Wati；不能確定的時間寫 sekitar（大約）。",
+    "examples": [
+      {
+        "id": "Awalnya, hanya jalan di depan pasar yang banjir.",
+        "yue": "起初淨係街市前面條路水浸。",
+        "gloss": "起初／只有／道路／在／前面／市場／的／水浸"
+      },
+      { "id": "Selanjutnya, warga pergi ke posko.", "yue": "跟住啲居民去咗救災站。", "gloss": "接着／居民／前往／往／救災站" },
+      { "id": "Menjelang malam, air mulai turun.", "yue": "就快入夜，啲水開始退。", "gloss": "臨近／夜晚／水／開始／下降" },
+      { "id": "Tim evakuasi tiba menjelang pukul tujuh.", "yue": "救援隊喺就快七點嘅時候到。", "gloss": "隊伍／疏散救援／抵達／臨近／時／七" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Ibu Wati, apakah Ibu bersedia bercerita tentang kronologi malam itu?",
+      "yue": "Wati 女士，你願唔願意講下嗰晚嘅經過？"
+    },
+    { "speaker": "Wati", "id": "Awalnya, air di dalam rumah masih rendah.", "yue": "起初屋入面啲水仲好淺。" },
+    { "speaker": "Maya", "id": "Selanjutnya, apa yang terjadi?", "yue": "跟住發生咩事？" },
+    {
+      "speaker": "Wati",
+      "id": "Menjelang pukul tiga, air naik dengan cepat. Pak Hasan datang untuk menolong kami.",
+      "yue": "就快三點嗰陣，啲水升得好快。Hasan 叔嚟幫我哋。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Kalau Ibu tidak keberatan, bagaimana Ibu dan anak Ibu bisa selamat?",
+      "yue": "如果你唔介意，你同個仔女點樣脫險？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Kami menunggu di atap sampai tim evakuasi datang. Dari atas, saya melihat Pak Hasan hanyut.",
+      "yue": "我哋喺屋頂等到救援隊嚟。我喺上面見到 Hasan 叔畀水沖走。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Terima kasih, Bu. Kesaksian Ibu akan saya tulis tanpa nama anak Ibu.",
+      "yue": "多謝你。你嘅親述我會寫出嚟，但唔會寫你個仔女個名。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-05-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "lupa"
+    },
+    {
+      "id": "L4-05-3-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Tim evakuasi datang dari kota.",
+      "yue": "救援隊由市區嚟。"
+    },
+    {
+      "id": "L4-05-3-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Banyak orang masih menunggu di atas jembatan.",
+      "yue": "好多人仲喺條橋上面等緊。"
+    },
+    {
+      "id": "L4-05-3-x4",
+      "type": "fill",
+      "focus": "chronology",
+      "sentence": "___ pukul enam pagi, air mulai turun.",
+      "yue": "就快朝早六點嗰陣，啲水開始退。",
+      "options": ["Menjelang", "Selanjutnya", "Awalnya"],
+      "answer": "Menjelang"
+    },
+    {
+      "id": "L4-05-3-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Warga masih ___ banjir tahun lalu.",
+      "yue": "啲居民仲記得舊年嗰場水浸。（用 meng- 形式，詞根 ingat）",
+      "answer": "mengingat"
+    },
+    {
+      "id": "L4-05-3-x6",
+      "type": "order",
+      "focus": "chronology",
+      "yue": "起初嗰條路啲水仲好淺。",
+      "tokens": ["awalnya", "air", "di", "jalan", "itu", "masih", "rendah"],
+      "answer": "Awalnya, air di jalan itu masih rendah.",
+      "accept": [
+        "Air di jalan itu awalnya masih rendah.",
+        "Air di jalan itu masih rendah awalnya.",
+        "Awalnya, air masih rendah di jalan itu.",
+        "Awalnya, di jalan itu air masih rendah."
+      ]
+    },
+    {
+      "id": "L4-05-3-x7",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "三個細路喺屋頂度獲救。（用 selamatkan 嘅被動同 atap）",
+      "answer": "Tiga anak diselamatkan dari atap.",
+      "accept": [
+        "Tiga orang anak diselamatkan dari atap.",
+        "Tiga anak diselamatkan dari atas atap.",
+        "Tiga orang anak diselamatkan dari atas atap."
+      ]
+    },
+    {
+      "id": "L4-05-3-x8",
+      "type": "translate",
+      "focus": "news",
+      "yue": "嗰架車畀水沖走咗。（用 hanyut）",
+      "answer": "Mobil itu hanyut.",
+      "accept": [
+        "Mobil itu sudah hanyut.",
+        "Mobil itu telah hanyut.",
+        "Mobil itu hanyut dibawa air.",
+        "Mobil itu hanyut dibawa arus.",
+        "Mobil itu hanyut terbawa arus.",
+        "Mobil itu hanyut terbawa air."
+      ]
+    },
+    {
+      "id": "L4-05-3-x9",
+      "type": "speak",
+      "focus": "t-d",
+      "text": "Dalam beberapa detik, air sudah masuk ke rumah.",
+      "yue": "幾秒之內，啲水已經入咗屋。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境（人物、村莊、事件和數字全部虛構；三寶瓏只是借用的地名）：你是記者 Maya；街坊 Wati 主動表示願意再談，你星期一訪問了她。根據筆記，寫一篇給新聞網站讀者看的報道，約七至八句：先寫最重要的結果，再按時間順序重組經過。",
+    "notes": [
+      "市場有人傳 Hasan 那晚一共救了十個人（沒有人能證實）",
+      "村長 Joko：上午八時在橋附近發現 Hasan，已死亡",
+      "Wati（街坊，同意具名，星期一受訪）：凌晨二時水開始入屋，起初水位還低，之後上漲很快",
+      "快到三時，Hasan 來幫忙，協助 Wati 和她八歲的孩子爬上屋頂，然後又去救其他居民；Wati 要求不寫出孩子名字",
+      "Wati 原話：「我還記得他被水流沖走的那一刻。」",
+      "救援隊約早上六時救出 Wati 和孩子",
+      "Hasan：農夫，58 歲，女兒同意公開姓名；事發地點是三寶瓏附近一條村，星期六凌晨，他為救鄰居身亡",
+      "另有傳言指還有一名居民失蹤；到星期一中午，警方仍未證實"
+    ],
+    "model": [
+      {
+        "id": "Hasan, petani berusia lima puluh delapan tahun, meninggal setelah menolong tetangganya saat banjir di sebuah desa dekat Semarang, Sabtu dini hari.",
+        "yue": "58 歲農夫 Hasan 星期六凌晨喺三寶瓏附近一條村水浸期間，幫完街坊之後身亡。"
+      },
+      {
+        "id": "Menurut tetangganya, Wati, air mulai masuk ke rumahnya sekitar pukul dua dan awalnya masih rendah.",
+        "yue": "街坊 Wati 話，大約兩點水開始入屋，起初仲好淺。"
+      },
+      {
+        "id": "Selanjutnya, air naik dengan cepat, dan menjelang pukul tiga, Hasan datang untuk menolong.",
+        "yue": "跟住啲水升得好快，就快三點嗰陣，Hasan 嚟幫手。"
+      },
+      {
+        "id": "Dia membantu Wati dan anaknya naik ke atap, lalu pergi lagi untuk menolong warga lain.",
+        "yue": "佢幫 Wati 同佢個仔女爬上屋頂，之後又再走去幫其他居民。"
+      },
+      {
+        "id": "“Saya masih mengingat detik ketika dia hanyut dibawa arus,” kata Wati.",
+        "yue": "「我仲記得佢畀急流沖走嗰一刻。」Wati 話。"
+      },
+      {
+        "id": "Wati dan anaknya diselamatkan oleh tim evakuasi sekitar pukul enam pagi.",
+        "yue": "大約朝早六點，Wati 同佢個仔女畀救援隊救出。"
+      },
+      {
+        "id": "Menurut kepala desa, Joko, Hasan ditemukan tewas di dekat jembatan pada pukul delapan pagi.",
+        "yue": "村長 Joko 話，朝早八點喺橋附近發現 Hasan，佢已經身亡。"
+      },
+      {
+        "id": "Hingga Senin siang, polisi belum membenarkan kabar bahwa ada warga lain yang hilang.",
+        "yue": "截至星期一中午，警方仍未證實有其他居民失蹤嘅傳言。"
+      }
+    ],
+    "checklist": [
+      "第一句有沒有先寫最重要的結果（誰身亡、何時、何地），而不是由下雨或水入屋說起？",
+      "經過有沒有按時間順序，並用 awalnya、selanjutnya、menjelang 等交代？",
+      "親述和發現遺體的資料有沒有註明是誰說的？",
+      "「救了十個人」這個未經證實的說法有沒有刪去？失蹤傳言如果保留，有沒有寫明警方未證實？",
+      "有沒有略去孩子的名字，語氣有沒有保持克制、不渲染死亡情景？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-05-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句最適合做呢篇報道嘅導語？",
+        "options": [
+          "Seorang petani meninggal setelah menolong tetangganya saat banjir.",
+          "Air mulai masuk ke sebuah rumah sekitar pukul dua.",
+          "Banyak orang di pasar bercerita tentang banjir itu."
+        ],
+        "answer": "Seorang petani meninggal setelah menolong tetangganya saat banjir."
+      },
+      {
+        "id": "L4-05-3-j2",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Wati dan anaknya ___ oleh Pak Hasan.",
+        "yue": "將「Pak Hasan menolong Wati dan anaknya.」改成被動。（用 di- 形式，詞根 tolong）",
+        "answer": "ditolong"
+      },
+      {
+        "id": "L4-05-3-j3",
+        "type": "fill",
+        "focus": "chronology",
+        "sentence": "Dia membantu Wati naik ke atap, ___ pergi lagi.",
+        "yue": "佢幫 Wati 爬上屋頂，之後又再走開。邊個詞接得啱？",
+        "options": ["lalu", "menjelang", "awalnya"],
+        "answer": "lalu"
+      }
+    ]
+  }
+}

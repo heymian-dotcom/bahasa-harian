@@ -1,0 +1,318 @@
+{
+  "id": "L4-05-2",
+  "unit": "L4-05",
+  "title": "私隱同同意",
+  "words": [
+    {
+      "id": "persetujuan",
+      "text": "persetujuan",
+      "pron": "pêrsêtujuan",
+      "pos": "名詞",
+      "yue": "同意",
+      "en": "consent, approval",
+      "root": "setuju",
+      "trap": "見到長詞先找 setuju（同意）：per- ＋ setuju ＋ -an，就是名詞「同意」。",
+      "example": { "id": "Kami sudah mendapat persetujuan dari keluarga korban.", "yue": "我哋已經得到受害人屋企人嘅同意。" }
+    },
+    {
+      "id": "identitas",
+      "text": "identitas",
+      "pron": "idéntitas",
+      "pos": "名詞",
+      "yue": "身分",
+      "en": "identity",
+      "enBridge": "identity → identitas（-ty → -tas）。",
+      "trap": "identitas 不止姓名。寫出學校、地址或父母姓名，也可能令人認出一個孩子；涉及罪案的兒童，這些資料都不應刊出。",
+      "example": { "id": "Polisi belum mengumumkan identitas korban.", "yue": "警方仲未公布受害人嘅身分。" }
+    },
+    {
+      "id": "merahasiakan",
+      "text": "merahasiakan",
+      "pron": "mêrahasiakan",
+      "pos": "動詞",
+      "yue": "保密",
+      "en": "to keep secret",
+      "root": "rahasia",
+      "example": { "id": "Kami akan merahasiakan nama siswa itu.", "yue": "我哋會將嗰個學生嘅名保密。" }
+    },
+    {
+      "id": "trauma",
+      "text": "trauma",
+      "pos": "名詞",
+      "yue": "創傷",
+      "en": "trauma",
+      "enBridge": "trauma → trauma。",
+      "trap": "口語常說 dia masih trauma（佢仲有陰影）。寫稿時不要自行替人診斷，要交代是誰說的。",
+      "example": { "id": "Banyak korban mengalami trauma.", "yue": "好多受害人受到心理創傷。" }
+    },
+    {
+      "id": "privasi",
+      "text": "privasi",
+      "pos": "名詞",
+      "yue": "私隱",
+      "en": "privacy",
+      "enBridge": "privacy → privasi。",
+      "example": { "id": "Wartawan harus menghormati privasi keluarga.", "yue": "記者一定要尊重家屬嘅私隱。" }
+    },
+    {
+      "id": "memaksa",
+      "text": "memaksa",
+      "pron": "mêmaksa",
+      "pos": "動詞",
+      "yue": "強迫",
+      "en": "to force",
+      "root": "paksa",
+      "example": { "id": "Jangan memaksa narasumber untuk berbicara.", "yue": "唔好迫受訪者講嘢。" }
+    },
+    {
+      "id": "rahasia",
+      "text": "rahasia",
+      "pos": "名詞",
+      "yue": "秘密",
+      "en": "secret",
+      "trap": "rahasia 是名詞「秘密」，也可作形容詞「保密的」。動詞「把……保密」用 merahasiakan。",
+      "example": { "id": "Itu rahasia keluarga kami.", "yue": "嗰件事係我哋屋企嘅秘密。" }
+    },
+    {
+      "id": "berhak",
+      "text": "berhak",
+      "pron": "bêrhak",
+      "pos": "動詞",
+      "yue": "有權",
+      "en": "to have the right",
+      "root": "hak",
+      "example": { "id": "Semua orang berhak menolak wawancara.", "yue": "人人都有權拒絕訪問。" }
+    }
+  ],
+  "forms": [
+    { "text": "kecuali", "pron": "kêcuali", "yue": "除非、除咗" },
+    { "text": "sebutkan", "pron": "sêbutkan", "yue": "講出、列出（詞根＋-kan）" },
+    { "text": "rahasiakan", "yue": "保密（詞根＋-kan）" },
+    { "text": "paksa", "yue": "強迫（詞根）" }
+  ],
+  "contrasts": [["p", "b"], ["h", ""], ["k", ""]],
+  "grammar": {
+    "point": "tanpa、kecuali：條件和例外",
+    "focus": "except",
+    "explain": "tanpa 是「沒有、在沒有……的情況下」，後面常直接接名詞：tanpa persetujuan（未經同意）、tanpa izin（未獲准許）。\n\nkecuali 有兩種常見用法。接名詞時是「除了……以外」：Semua orang boleh difoto, kecuali anak itu. 接句子時是「除非」，正式文字多寫 kecuali jika：Nama korban tidak disebutkan, kecuali jika keluarganya setuju.（除非家屬同意，否則不公開姓名。）\n\n寫報道時，沒有公開的資料可以直接交代：Identitas anak itu dirahasiakan（該兒童身分保密）。讀者便知道這是刻意不寫，不是記者漏了。",
+    "examples": [
+      {
+        "id": "Nama korban tidak disebutkan, kecuali jika keluarganya setuju.",
+        "yue": "除非屋企人同意，否則唔會講出受害人個名。",
+        "gloss": "名字／受害者／不／被提及／除了／如果／其家人／同意"
+      },
+      { "id": "Semua orang boleh difoto, kecuali anak itu.", "yue": "除咗嗰個細路，個個都影得。", "gloss": "所有／人／可以／被拍照／除了／孩子／那" },
+      {
+        "id": "Kami tidak akan mengambil foto korban tanpa izin.",
+        "yue": "未得到准許，我哋唔會影受害人。",
+        "gloss": "我們／不／將／拍／照片／受害者／沒有／准許"
+      },
+      {
+        "id": "Berita itu ditulis tanpa persetujuan narasumber.",
+        "yue": "嗰篇新聞未經受訪者同意就寫咗出嚟。",
+        "gloss": "新聞／那／被寫／沒有／同意／受訪者"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, apakah keluarga korban sudah memberikan persetujuan?",
+      "yue": "Maya，死者屋企人畀咗同意未？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Sudah, Pak. Rina setuju nama ayahnya ditulis, tetapi alamatnya tetap rahasia.",
+      "yue": "畀咗喇，Budi 生。Rina 同意寫佢爸爸個名，但係地址要保密。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Bagaimana dengan anak Ibu Wati? Apakah namanya boleh disebutkan?",
+      "yue": "咁 Wati 女士個仔女呢？可唔可以寫出佢個名？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Tidak boleh, Pak. Anak itu masih trauma, dan ibunya meminta kami merahasiakan namanya.",
+      "yue": "唔得，Budi 生。個細路仲有陰影，佢媽媽要求我哋將個名保密。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik. Dia berhak atas privasi. Jangan memaksa mereka untuk bercerita lagi.",
+      "yue": "好。佢有權保有私隱。唔好迫佢哋再講。"
+    },
+    { "speaker": "Maya", "id": "Baik, Pak. Saya juga tidak mengambil foto anak itu.", "yue": "好嘅，Budi 生。我亦冇影嗰個細路。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-05-2-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "paku", "yue": "釘" }, { "text": "baku", "yue": "標準嘅" }],
+      "answer": "baku"
+    },
+    {
+      "id": "L4-05-2-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Alamat rumah korban tetap rahasia.",
+      "yue": "受害人嘅屋企地址繼續保密。"
+    },
+    {
+      "id": "L4-05-2-x3",
+      "type": "dictation",
+      "focus": "final-ptk",
+      "text": "Identitas anak itu tidak boleh disebutkan.",
+      "yue": "嗰個細路嘅身分唔可以講出嚟。"
+    },
+    {
+      "id": "L4-05-2-x4",
+      "type": "fill",
+      "focus": "except",
+      "sentence": "Semua warga di desa itu bisa diwawancarai, ___ anak-anak.",
+      "yue": "條村啲居民個個都可以訪問，除咗細路。",
+      "options": ["kecuali", "tanpa", "untuk"],
+      "answer": "kecuali"
+    },
+    {
+      "id": "L4-05-2-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Kami akan ___ identitas saksi itu.",
+      "yue": "我哋會將嗰個證人嘅身分保密。（用 me- 形式加 -kan，詞根 rahasia）",
+      "answer": "merahasiakan"
+    },
+    {
+      "id": "L4-05-2-x6",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰個細路個名一定要繼續保密。",
+      "tokens": ["nama", "anak", "itu", "harus", "tetap", "rahasia"],
+      "answer": "Nama anak itu harus tetap rahasia.",
+      "accept": ["Nama anak itu tetap harus rahasia."]
+    },
+    {
+      "id": "L4-05-2-x7",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "女士，你有權唔答。（用 berhak）",
+      "answer": "Ibu berhak tidak menjawab.",
+      "accept": [
+        "Ibu berhak untuk tidak menjawab.",
+        "Anda berhak tidak menjawab.",
+        "Anda berhak untuk tidak menjawab.",
+        "Bu, Ibu berhak tidak menjawab.",
+        "Ibu berhak tidak menjawab, Bu."
+      ]
+    },
+    {
+      "id": "L4-05-2-x8",
+      "type": "translate",
+      "focus": "except",
+      "yue": "冇佢嘅同意，我哋（唔包括你）唔會用呢張相。（用 tanpa persetujuan）",
+      "answer": "Kami tidak akan memakai foto ini tanpa persetujuannya.",
+      "accept": [
+        "Tanpa persetujuannya, kami tidak akan memakai foto ini.",
+        "Kami tidak akan memakai foto ini tanpa persetujuan dia.",
+        "Tanpa persetujuan dia, kami tidak akan memakai foto ini.",
+        "Kami tidak akan menggunakan foto ini tanpa persetujuannya.",
+        "Tanpa persetujuannya, kami tidak akan menggunakan foto ini.",
+        "Kami tidak akan menggunakan foto ini tanpa persetujuan dia.",
+        "Tanpa persetujuan dia, kami tidak akan menggunakan foto ini.",
+        "Foto ini tidak akan kami pakai tanpa persetujuannya.",
+        "Tanpa persetujuannya, foto ini tidak akan kami pakai.",
+        "Foto ini tidak akan kami gunakan tanpa persetujuannya.",
+        "Tanpa persetujuannya, foto ini tidak akan kami gunakan."
+      ]
+    },
+    {
+      "id": "L4-05-2-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Jangan memaksa anak itu untuk bercerita.",
+      "yue": "唔好迫嗰個細路講。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇水災死者的報道（人物、村莊、事件和數字全部虛構；三寶瓏只是借用的地名）。留意哪些資料經當事人同意才刊出，哪些刻意不寫，哪些仍未證實。",
+    "lines": [
+      {
+        "id": "Hasan, petani berusia lima puluh delapan tahun, meninggal akibat banjir di sebuah desa dekat Semarang, Sabtu dini hari.",
+        "yue": "58 歲農夫 Hasan 喺星期六凌晨三寶瓏附近一條村嘅水浸中身亡。"
+      },
+      {
+        "id": "Menurut kepala desa, Joko, sekitar empat puluh rumah warga kebanjiran dan sekitar enam puluh orang dievakuasi ke sebuah sekolah.",
+        "yue": "村長 Joko 話，大約四十間民居水浸，大約六十人被疏散到一間學校。"
+      },
+      {
+        "id": "Nama Hasan ditulis dengan persetujuan anaknya, Rina, tetapi alamat keluarga tidak disebutkan.",
+        "yue": "Hasan 個名係得到佢個女 Rina 同意先刊出，但家庭地址冇寫出嚟。"
+      },
+      {
+        "id": "“Ayah saya selalu membantu tetangga, bahkan pada malam banjir itu,” kata Rina.",
+        "yue": "「我爸爸成日幫街坊，連水浸嗰晚都係。」Rina 話。"
+      },
+      {
+        "id": "Seorang tetangga, Wati, mengatakan bahwa Hasan membantu dia dan anaknya naik ke tempat yang lebih tinggi.",
+        "yue": "街坊 Wati 話，Hasan 幫佢同佢個仔女上咗去高啲嘅地方。"
+      },
+      {
+        "id": "Menurut Wati, anaknya yang berusia delapan tahun masih trauma, sehingga nama anak itu dirahasiakan.",
+        "yue": "Wati 話，佢八歲嘅仔女仲有陰影，所以個細路個名保密。"
+      },
+      {
+        "id": "Polisi belum membenarkan kabar bahwa masih ada seorang warga yang hilang.",
+        "yue": "有傳仲有一個居民失蹤，警方未有證實。"
+      },
+      { "id": "Menurut Joko, warga belum boleh pulang sampai kondisi desa aman.", "yue": "Joko 話，要等到條村安全，居民先可以返屋企。" }
+    ],
+    "exercises": [
+      {
+        "id": "L4-05-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Sekitar ___ orang dievakuasi ke sebuah sekolah.",
+        "yue": "照新聞：大約幾多人被疏散到學校？",
+        "options": ["enam puluh", "empat puluh", "lima puluh delapan"],
+        "answer": "enam puluh"
+      },
+      {
+        "id": "L4-05-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Nama ___ dirahasiakan.",
+        "yue": "照新聞：邊個嘅名要保密？",
+        "options": ["anak Wati", "Hasan", "Rina"],
+        "answer": "anak Wati"
+      },
+      {
+        "id": "L4-05-2-j3",
+        "type": "fill",
+        "focus": "source-verbs",
+        "sentence": "Polisi belum membenarkan kabar bahwa ___.",
+        "yue": "照新聞：邊樣嘢警方未有證實？",
+        "options": [
+          "masih ada seorang warga yang hilang",
+          "Hasan membantu tetangganya",
+          "sekitar empat puluh rumah warga kebanjiran"
+        ],
+        "answer": "masih ada seorang warga yang hilang"
+      },
+      {
+        "id": "L4-05-2-j4",
+        "type": "translate",
+        "focus": "di-verb",
+        "yue": "（照新聞）家庭地址冇寫出嚟。（用 sebutkan 嘅被動）",
+        "answer": "Alamat keluarga tidak disebutkan.",
+        "accept": [
+          "Alamat keluarga itu tidak disebutkan.",
+          "Alamat keluarga tersebut tidak disebutkan.",
+          "Alamat keluarganya tidak disebutkan.",
+          "Alamat rumah keluarga tidak disebutkan.",
+          "Alamat rumah keluarga itu tidak disebutkan.",
+          "Alamat rumah tidak disebutkan."
+        ]
+      }
+    ]
+  }
+}

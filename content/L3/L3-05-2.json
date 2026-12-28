@@ -10,10 +10,7 @@
       "yue": "（中小學）學生",
       "en": "school pupil, student",
       "trap": "siswa 指中小學生；大學生用 mahasiswa。",
-      "example": {
-        "id": "Siswa di sekolah itu sangat ramah.",
-        "yue": "嗰間學校啲學生好友善。"
-      }
+      "example": { "id": "Siswa di sekolah itu sangat ramah.", "yue": "嗰間學校啲學生好友善。" }
     },
     {
       "id": "kurikulum",
@@ -22,10 +19,7 @@
       "yue": "課程",
       "en": "curriculum",
       "enBridge": "curriculum → kurikulum。",
-      "example": {
-        "id": "Sekolah kami memakai kurikulum baru.",
-        "yue": "我哋學校用緊新課程。"
-      }
+      "example": { "id": "Sekolah kami memakai kurikulum baru.", "yue": "我哋學校用緊新課程。" }
     },
     {
       "id": "ujian",
@@ -34,10 +28,7 @@
       "yue": "考試",
       "en": "exam",
       "root": "uji",
-      "example": {
-        "id": "Adik saya sedang belajar untuk ujian besok.",
-        "yue": "我細佬／細妹溫緊聽日嘅考試。"
-      }
+      "example": { "id": "Adik saya sedang belajar untuk ujian besok.", "yue": "我細佬／細妹溫緊聽日嘅考試。" }
     },
     {
       "id": "beasiswa",
@@ -46,10 +37,7 @@
       "pos": "名詞",
       "yue": "獎學金",
       "en": "scholarship",
-      "example": {
-        "id": "Kakak saya mendapat beasiswa dari universitas itu.",
-        "yue": "我阿哥／家姐攞到嗰間大學嘅獎學金。"
-      }
+      "example": { "id": "Kakak saya mendapat beasiswa dari universitas itu.", "yue": "我阿哥／家姐攞到嗰間大學嘅獎學金。" }
     },
     {
       "id": "lulus",
@@ -58,10 +46,7 @@
       "yue": "畢業、合格",
       "en": "to pass; to graduate",
       "trap": "lulus 可解「考試合格」，也可解「畢業」：lulus ujian、lulus dari universitas。",
-      "example": {
-        "id": "Hampir semua siswa di sekolah itu lulus.",
-        "yue": "嗰間學校差唔多全部學生都合格。"
-      }
+      "example": { "id": "Hampir semua siswa di sekolah itu lulus.", "yue": "嗰間學校差唔多全部學生都合格。" }
     },
     {
       "id": "universitas",
@@ -71,10 +56,7 @@
       "yue": "大學",
       "en": "university",
       "enBridge": "university → universitas（-ty → -tas）。",
-      "example": {
-        "id": "Universitas itu terletak di dekat stasiun.",
-        "yue": "嗰間大學喺車站附近。"
-      }
+      "example": { "id": "Universitas itu terletak di dekat stasiun.", "yue": "嗰間大學喺車站附近。" }
     },
     {
       "id": "kualitas",
@@ -83,10 +65,7 @@
       "yue": "質素",
       "en": "quality",
       "enBridge": "quality → kualitas（-ty → -tas）。",
-      "example": {
-        "id": "Kualitas air sungai itu menurun.",
-        "yue": "嗰條河嘅水質差咗。"
-      }
+      "example": { "id": "Kualitas air sungai itu menurun.", "yue": "嗰條河嘅水質差咗。" }
     },
     {
       "id": "meraih",
@@ -97,63 +76,23 @@
       "en": "to achieve, win",
       "root": "raih",
       "trap": "meraih 多用於經努力得到的成果（獎項、成績、獎學金），語氣比 mendapat 正式。",
-      "example": {
-        "id": "Dia meraih nilai tinggi dalam ujian itu.",
-        "yue": "佢喺嗰次考試攞到高分。"
-      }
+      "example": { "id": "Dia meraih nilai tinggi dalam ujian itu.", "yue": "佢喺嗰次考試攞到高分。" }
     }
   ],
   "forms": [
-    {
-      "text": "berusia",
-      "pron": "bêrusia",
-      "yue": "年齡係"
-    },
-    {
-      "text": "berkualitas",
-      "pron": "bêrkualitas",
-      "yue": "有質素"
-    },
-    {
-      "text": "berpengalaman",
-      "pron": "bêrpêngalaman",
-      "yue": "有經驗"
-    }
+    { "text": "berusia", "pron": "bêrusia", "yue": "年齡係" },
+    { "text": "berkualitas", "pron": "bêrkualitas", "yue": "有質素" },
+    { "text": "berpengalaman", "pron": "bêrpêngalaman", "yue": "有經驗" }
   ],
-  "contrasts": [
-    [
-      "l",
-      "r"
-    ],
-    [
-      "t",
-      "d"
-    ],
-    [
-      "h",
-      ""
-    ]
-  ],
+  "contrasts": [["l", "r"], ["t", "d"], ["h", ""]],
   "grammar": {
     "point": "ber-＋名詞：具有",
     "focus": "ber-have",
     "explain": "ber- 加名詞常表示「有、帶有」：usia（年齡）→ berusia（年齡是），kualitas → berkualitas（有質素），nama → bernama（名叫）。\n\nberpengalaman（有經驗）的詞根是 alam；先成為 pengalaman（經驗），再加 ber-。\n\n新聞介紹人物時常用 berusia：seorang anak berusia sepuluh tahun（一名十歲小孩）。\n\nber- 也可構成動作動詞（bekerja、berbicara），所以要看詞根和上文。英文橋：universitas、kualitas 的 -tas 通常對應英文的 -ty。",
     "examples": [
-      {
-        "id": "Anaknya berusia sepuluh tahun.",
-        "yue": "佢個細路十歲。",
-        "gloss": "他的孩子／年齡是／十／年"
-      },
-      {
-        "id": "Dokter itu sangat berpengalaman.",
-        "yue": "嗰個醫生好有經驗。",
-        "gloss": "醫生／那／很／有經驗"
-      },
-      {
-        "id": "Kami perlu guru yang berkualitas.",
-        "yue": "我哋需要有質素嘅老師。",
-        "gloss": "我們／需要／老師／的／有質素"
-      },
+      { "id": "Anaknya berusia sepuluh tahun.", "yue": "佢個細路十歲。", "gloss": "他的孩子／年齡是／十／年" },
+      { "id": "Dokter itu sangat berpengalaman.", "yue": "嗰個醫生好有經驗。", "gloss": "醫生／那／很／有經驗" },
+      { "id": "Kami perlu guru yang berkualitas.", "yue": "我哋需要有質素嘅老師。", "gloss": "我們／需要／老師／的／有質素" },
       {
         "id": "Perusahaan itu mencari pekerja yang berpengalaman.",
         "yue": "嗰間公司搵緊有經驗嘅員工。",
@@ -162,21 +101,13 @@
     ]
   },
   "dialogue": [
-    {
-      "speaker": "Rina",
-      "id": "Pak Agus, apa perubahan dalam kurikulum baru?",
-      "yue": "Agus 先生，新課程有咩改變？"
-    },
+    { "speaker": "Rina", "id": "Pak Agus, apa perubahan dalam kurikulum baru?", "yue": "Agus 先生，新課程有咩改變？" },
     {
       "speaker": "Agus",
       "id": "Siswa akan lebih sering berdiskusi, dan tidak akan ada lagi ujian setiap bulan.",
       "yue": "學生會多啲討論，亦唔會再有每個月嘅考試。"
     },
-    {
-      "speaker": "Rina",
-      "id": "Apakah para guru sudah siap?",
-      "yue": "啲老師準備好未？"
-    },
+    { "speaker": "Rina", "id": "Apakah para guru sudah siap?", "yue": "啲老師準備好未？" },
     {
       "speaker": "Agus",
       "id": "Hampir semua guru sudah siap. Mereka juga sangat berpengalaman.",
@@ -198,16 +129,7 @@
       "id": "L3-05-2-x1",
       "type": "minimalPair",
       "focus": "final-h",
-      "options": [
-        {
-          "text": "muda",
-          "yue": "後生"
-        },
-        {
-          "text": "mudah",
-          "yue": "容易"
-        }
-      ],
+      "options": [{ "text": "muda", "yue": "後生" }, { "text": "mudah", "yue": "容易" }],
       "answer": "mudah"
     },
     {
@@ -230,11 +152,7 @@
       "focus": "ber-have",
       "sentence": "Adik Rina seorang anak ___ tujuh tahun.",
       "yue": "Rina 個細佬／細妹係一個七歲嘅細路。",
-      "options": [
-        "berusia",
-        "berkualitas",
-        "bernama"
-      ],
+      "options": ["berusia", "berkualitas", "bernama"],
       "answer": "berusia"
     },
     {
@@ -250,20 +168,9 @@
       "type": "order",
       "focus": "akan",
       "yue": "啲學生下個星期會參加考試。",
-      "tokens": [
-        "para",
-        "siswa",
-        "akan",
-        "mengikuti",
-        "ujian",
-        "minggu",
-        "depan"
-      ],
+      "tokens": ["para", "siswa", "akan", "mengikuti", "ujian", "minggu", "depan"],
       "answer": "Para siswa akan mengikuti ujian minggu depan.",
-      "accept": [
-        "Minggu depan para siswa akan mengikuti ujian.",
-        "Para siswa minggu depan akan mengikuti ujian."
-      ]
+      "accept": ["Minggu depan para siswa akan mengikuti ujian.", "Para siswa minggu depan akan mengikuti ujian."]
     },
     {
       "id": "L3-05-2-x7",
@@ -313,18 +220,12 @@
         "id": "Siswa bernama Putri itu lulus ujian dengan nilai tertinggi di sekolahnya.",
         "yue": "呢個叫 Putri 嘅學生以全校最高分通過考試。"
       },
-      {
-        "id": "Rumahnya jauh dari sekolah, tetapi dia tidak pernah terlambat.",
-        "yue": "佢屋企離學校好遠，但係佢從來未遲到過。"
-      },
+      { "id": "Rumahnya jauh dari sekolah, tetapi dia tidak pernah terlambat.", "yue": "佢屋企離學校好遠，但係佢從來未遲到過。" },
       {
         "id": "“Saya mau menjadi dokter dan membantu warga di desa saya,” kata Putri.",
         "yue": "「我想做醫生，幫我條村啲人。」Putri 話。"
       },
-      {
-        "id": "Beasiswa itu diberikan oleh pemerintah setempat selama empat tahun.",
-        "yue": "嗰份獎學金由當地政府提供，為期四年。"
-      },
+      { "id": "Beasiswa itu diberikan oleh pemerintah setempat selama empat tahun.", "yue": "嗰份獎學金由當地政府提供，為期四年。" },
       {
         "id": "Menurut kepala sekolah, Putri juga sering membantu teman-temannya belajar.",
         "yue": "校長話，Putri 亦成日幫啲同學溫書。"
@@ -345,11 +246,7 @@
         "focus": "di-passive",
         "sentence": "Beasiswa itu diberikan oleh ___.",
         "yue": "獎學金係邊個提供？照新聞填。",
-        "options": [
-          "pemerintah setempat",
-          "kepala sekolah",
-          "warga desa"
-        ],
+        "options": ["pemerintah setempat", "kepala sekolah", "warga desa"],
         "answer": "pemerintah setempat"
       },
       {
@@ -358,11 +255,7 @@
         "focus": "news",
         "sentence": "Putri mau menjadi ___ dan membantu warga di desanya.",
         "yue": "Putri 想做乜嘢？照新聞填。",
-        "options": [
-          "dokter",
-          "guru",
-          "wartawan"
-        ],
+        "options": ["dokter", "guru", "wartawan"],
         "answer": "dokter"
       },
       {
@@ -371,11 +264,7 @@
         "focus": "news",
         "sentence": "Menurut kepala sekolah, Putri sering membantu ___ belajar.",
         "yue": "校長話 Putri 成日幫邊個溫書？照新聞填。",
-        "options": [
-          "teman-temannya",
-          "adik-adiknya",
-          "guru-gurunya"
-        ],
+        "options": ["teman-temannya", "adik-adiknya", "guru-gurunya"],
         "answer": "teman-temannya"
       },
       {

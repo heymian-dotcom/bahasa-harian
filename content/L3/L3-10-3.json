@@ -12,10 +12,7 @@
       "en": "in a ... manner",
       "trap": "secara 加形容詞相當於英文的 -ly：secara resmi（正式地）。",
       "enBridge": "officially → secara resmi。",
-      "example": {
-        "id": "Pemerintah mengumumkan keputusan itu secara resmi.",
-        "yue": "政府正式公佈咗嗰個決定。"
-      }
+      "example": { "id": "Pemerintah mengumumkan keputusan itu secara resmi.", "yue": "政府正式公佈咗嗰個決定。" }
     },
     {
       "id": "ringkasan",
@@ -24,10 +21,7 @@
       "yue": "摘要",
       "en": "summary",
       "root": "ringkas",
-      "example": {
-        "id": "Saya sudah membaca ringkasan laporan itu.",
-        "yue": "我睇咗嗰份報告嘅摘要。"
-      }
+      "example": { "id": "Saya sudah membaca ringkasan laporan itu.", "yue": "我睇咗嗰份報告嘅摘要。" }
     },
     {
       "id": "inti",
@@ -35,10 +29,7 @@
       "pos": "名詞",
       "yue": "核心、重點",
       "en": "core, main point",
-      "example": {
-        "id": "Inti berita itu sangat jelas.",
-        "yue": "嗰單新聞嘅重點好清楚。"
-      }
+      "example": { "id": "Inti berita itu sangat jelas.", "yue": "嗰單新聞嘅重點好清楚。" }
     },
     {
       "id": "menyimpulkan",
@@ -48,10 +39,7 @@
       "yue": "總結",
       "en": "to conclude",
       "root": "simpul",
-      "example": {
-        "id": "Polisi menyimpulkan bahwa kecelakaan itu terjadi karena hujan.",
-        "yue": "警方總結話嗰宗意外係因為落雨而發生。"
-      }
+      "example": { "id": "Polisi menyimpulkan bahwa kecelakaan itu terjadi karena hujan.", "yue": "警方總結話嗰宗意外係因為落雨而發生。" }
     },
     {
       "id": "paragraf",
@@ -60,10 +48,7 @@
       "yue": "段落",
       "en": "paragraph",
       "enBridge": "paragraph → paragraf。",
-      "example": {
-        "id": "Paragraf pertama menjelaskan lokasi kejadian.",
-        "yue": "第一段交代事發地點。"
-      }
+      "example": { "id": "Paragraf pertama menjelaskan lokasi kejadian.", "yue": "第一段交代事發地點。" }
     },
     {
       "id": "redaksi",
@@ -72,10 +57,7 @@
       "pos": "名詞",
       "yue": "編輯部",
       "en": "editorial team, newsroom",
-      "example": {
-        "id": "Rapat redaksi mulai pukul sembilan.",
-        "yue": "編輯部會議九點開始。"
-      }
+      "example": { "id": "Rapat redaksi mulai pukul sembilan.", "yue": "編輯部會議九點開始。" }
     },
     {
       "id": "edisi",
@@ -85,10 +67,7 @@
       "yue": "版、期",
       "en": "edition, issue",
       "enBridge": "edition → edisi。",
-      "example": {
-        "id": "Artikel itu ada di edisi hari Minggu.",
-        "yue": "嗰篇文喺星期日嗰版。"
-      }
+      "example": { "id": "Artikel itu ada di edisi hari Minggu.", "yue": "嗰篇文喺星期日嗰版。" }
     },
     {
       "id": "sudut-pandang",
@@ -96,36 +75,16 @@
       "pos": "名詞",
       "yue": "角度",
       "en": "point of view",
-      "example": {
-        "id": "Kita perlu melihat kasus itu dari sudut pandang korban.",
-        "yue": "我哋需要由受害人嘅角度睇嗰單案。"
-      }
+      "example": { "id": "Kita perlu melihat kasus itu dari sudut pandang korban.", "yue": "我哋需要由受害人嘅角度睇嗰單案。" }
     }
   ],
-  "contrasts": [
-    [
-      "r",
-      "l"
-    ],
-    [
-      "n",
-      "ng"
-    ],
-    [
-      "d",
-      "t"
-    ]
-  ],
+  "contrasts": [["r", "l"], ["n", "ng"], ["d", "t"]],
   "grammar": {
     "point": "secara＋形容詞：副詞；B1 總複習",
     "focus": "secara",
     "explain": "secara 放在形容詞前面，構成說明「怎樣做」的副詞短語：secara resmi（正式地）、secara langsung（直接地）、secara jelas（清楚地）。位置通常在動詞短語之後，也可以放在句首，例如 secara umum（一般來說）。\n\n並非所有形容詞都這樣用；說速度快慢時，通常用 dengan cepat、dengan lambat。\n\n寫摘要時先找 inti（重點）：誰、做了甚麼、結果如何，再交代原因和不同的 sudut pandang。詞根提示：ringkasan → ringkas；menyimpulkan → simpul。",
     "examples": [
-      {
-        "id": "Dia menjawab pertanyaan itu secara langsung.",
-        "yue": "佢直接回答咗嗰個問題。",
-        "gloss": "他／回答／問題／那／以…方式／直接"
-      },
+      { "id": "Dia menjawab pertanyaan itu secara langsung.", "yue": "佢直接回答咗嗰個問題。", "gloss": "他／回答／問題／那／以…方式／直接" },
       {
         "id": "Secara umum, kondisi para pasien sudah baik.",
         "yue": "整體嚟講，啲病人嘅狀況已經良好。",
@@ -136,11 +95,7 @@
         "yue": "嗰份報告清楚解釋咗嗰個問題。",
         "gloss": "報告／那／解釋／問題／該／以…方式／清楚"
       },
-      {
-        "id": "Kedua pihak bertemu secara resmi kemarin.",
-        "yue": "雙方尋日正式會面。",
-        "gloss": "兩個／方面／會面／以…方式／正式／昨天"
-      }
+      { "id": "Kedua pihak bertemu secara resmi kemarin.", "yue": "雙方尋日正式會面。", "gloss": "兩個／方面／會面／以…方式／正式／昨天" }
     ]
   },
   "dialogue": [
@@ -149,47 +104,18 @@
       "id": "Rudi, kamu bisa membuat ringkasan artikel ini untuk edisi besok?",
       "yue": "Rudi，你可唔可以幫呢篇文寫個摘要，聽日嗰期用？"
     },
-    {
-      "speaker": "Rudi",
-      "id": "Bisa. Berapa paragraf?",
-      "yue": "可以。要幾多段？"
-    },
-    {
-      "speaker": "Dewi",
-      "id": "Dua paragraf. Apa intinya menurut kamu?",
-      "yue": "兩段。你覺得重點係乜？"
-    },
-    {
-      "speaker": "Rudi",
-      "id": "Harga tiket kereta akan naik mulai bulan depan.",
-      "yue": "火車飛下個月起加價。"
-    },
-    {
-      "speaker": "Dewi",
-      "id": "Benar. Jangan lupa sudut pandang warga.",
-      "yue": "啱。唔好漏咗市民嘅角度。"
-    },
-    {
-      "speaker": "Rudi",
-      "id": "Baik. Saya juga akan menulis pendapat dua orang warga.",
-      "yue": "好。我亦會寫兩個市民嘅意見。"
-    }
+    { "speaker": "Rudi", "id": "Bisa. Berapa paragraf?", "yue": "可以。要幾多段？" },
+    { "speaker": "Dewi", "id": "Dua paragraf. Apa intinya menurut kamu?", "yue": "兩段。你覺得重點係乜？" },
+    { "speaker": "Rudi", "id": "Harga tiket kereta akan naik mulai bulan depan.", "yue": "火車飛下個月起加價。" },
+    { "speaker": "Dewi", "id": "Benar. Jangan lupa sudut pandang warga.", "yue": "啱。唔好漏咗市民嘅角度。" },
+    { "speaker": "Rudi", "id": "Baik. Saya juga akan menulis pendapat dua orang warga.", "yue": "好。我亦會寫兩個市民嘅意見。" }
   ],
   "exercises": [
     {
       "id": "L3-10-3-x1",
       "type": "minimalPair",
       "focus": "n-ng",
-      "options": [
-        {
-          "text": "dukun",
-          "yue": "巫醫"
-        },
-        {
-          "text": "dukung",
-          "yue": "支持"
-        }
-      ],
+      "options": [{ "text": "dukun", "yue": "巫醫" }, { "text": "dukung", "yue": "支持" }],
       "answer": "dukung"
     },
     {
@@ -212,11 +138,7 @@
       "focus": "secara",
       "sentence": "Menteri menjelaskan kebijakan itu ___ langsung.",
       "yue": "部長直接解釋嗰項政策。",
-      "options": [
-        "secara",
-        "sebagai",
-        "seperti"
-      ],
+      "options": ["secara", "sebagai", "seperti"],
       "answer": "secara"
     },
     {
@@ -232,15 +154,7 @@
       "type": "order",
       "focus": "secara",
       "yue": "編輯部會正式公佈嗰個結果。",
-      "tokens": [
-        "redaksi",
-        "akan",
-        "mengumumkan",
-        "hasil",
-        "itu",
-        "secara",
-        "resmi"
-      ],
+      "tokens": ["redaksi", "akan", "mengumumkan", "hasil", "itu", "secara", "resmi"],
       "answer": "Redaksi akan mengumumkan hasil itu secara resmi.",
       "accept": [
         "Redaksi akan secara resmi mengumumkan hasil itu.",
@@ -342,11 +256,7 @@
         "focus": "news",
         "sentence": "___ mengatakan bahwa dulu banyak pembeli tidak setuju.",
         "yue": "邊個話以前好多顧客唔贊成？照新聞填。",
-        "options": [
-          "Lina",
-          "Joko",
-          "Anggota Sungai Bersih"
-        ],
+        "options": ["Lina", "Joko", "Anggota Sungai Bersih"],
         "answer": "Lina"
       },
       {
@@ -355,11 +265,7 @@
         "focus": "news",
         "sentence": "Sejak bulan Januari, para penjual diminta untuk tidak memberikan ___ kepada pembeli.",
         "yue": "由一月起，檔主被要求唔好畀咩顧客？照新聞填。",
-        "options": [
-          "tas plastik",
-          "sampah",
-          "makanan"
-        ],
+        "options": ["tas plastik", "sampah", "makanan"],
         "answer": "tas plastik"
       },
       {

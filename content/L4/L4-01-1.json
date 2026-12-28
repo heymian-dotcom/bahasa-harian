@@ -1,0 +1,305 @@
+{
+  "id": "L4-01-1",
+  "unit": "L4-01",
+  "title": "開口之前",
+  "words": [
+    {
+      "id": "silakan",
+      "text": "silakan",
+      "pos": "助詞",
+      "yue": "請（隨便、請便）",
+      "en": "please, go ahead",
+      "trap": "silakan 是邀請或准許對方做一件事；請人替你做事要用 tolong 或 mohon。正確拼寫是 silakan，不是常見的誤寫 silahkan。",
+      "example": { "id": "Silakan minum tehnya, Bu.", "yue": "女士，請飲茶。" }
+    },
+    {
+      "id": "mohon",
+      "text": "mohon",
+      "pos": "動詞",
+      "yue": "懇請",
+      "en": "to request (formal)",
+      "trap": "mohon 比 tolong 正式，常見於公告、書信和對官員或受訪者說話；對熟朋友說會顯得太隆重。",
+      "example": { "id": "Mohon kirim jawaban Bapak sebelum hari Jumat.", "yue": "先生，懇請你喺星期五之前寄回覆嚟。" }
+    },
+    {
+      "id": "bersedia",
+      "text": "bersedia",
+      "pron": "bêrsêdia",
+      "pos": "動詞",
+      "yue": "願意",
+      "en": "willing",
+      "root": "sedia",
+      "example": { "id": "Dia bersedia membantu kami.", "yue": "佢願意幫我哋。" }
+    },
+    {
+      "id": "berkenan",
+      "text": "berkenan",
+      "pron": "bêrkênan",
+      "pos": "動詞",
+      "yue": "願意（敬語）",
+      "en": "to be so kind as to",
+      "root": "kenan",
+      "trap": "berkenan 是很客氣的說法，用來說對方或受尊敬的人，不用來說自己；說自己願意用 bersedia。",
+      "example": { "id": "Apakah Bapak berkenan menjawab beberapa pertanyaan?", "yue": "先生，請問你願唔願意答幾條問題呢？" }
+    },
+    {
+      "id": "janji",
+      "text": "janji",
+      "pos": "名詞",
+      "yue": "約定、承諾",
+      "en": "appointment, promise",
+      "trap": "membuat janji 是「約時間」；janji 也可解「承諾」，要看上文下理。",
+      "example": { "id": "Saya sudah membuat janji dengan kepala sekolah.", "yue": "我已經約咗校長。" }
+    },
+    {
+      "id": "bertanya",
+      "text": "bertanya",
+      "pron": "bêrtanya",
+      "pos": "動詞",
+      "yue": "發問",
+      "en": "to ask (a question)",
+      "root": "tanya",
+      "example": { "id": "Wartawan itu bertanya tentang program baru.", "yue": "嗰個記者問起新計劃嘅事。" },
+      "trap": "bertanya 後面不直接接被問的人：「問校長」是 bertanya kepada kepala sekolah。"
+    },
+    {
+      "id": "sebentar",
+      "text": "sebentar",
+      "pron": "sêbêntar",
+      "pos": "副詞",
+      "yue": "一陣",
+      "en": "a moment",
+      "example": { "id": "Saya mau berbicara sebentar dengan Anda.", "yue": "我想同你傾一陣。" }
+    },
+    {
+      "id": "mengganggu",
+      "text": "mengganggu",
+      "pron": "mêngganggu",
+      "pos": "動詞",
+      "yue": "打擾",
+      "en": "to disturb",
+      "root": "ganggu",
+      "example": { "id": "Maaf kalau saya mengganggu, Bu.", "yue": "女士，如果打擾到你，唔好意思。" }
+    }
+  ],
+  "forms": [
+    { "text": "diwawancarai", "yue": "接受訪問、畀人訪問" },
+    { "text": "duduk", "yue": "坐" },
+    { "text": "sini", "yue": "呢度" },
+    { "text": "berjalan", "pron": "bêrjalan", "yue": "行；（計劃）推行" },
+    { "text": "tanya", "yue": "問（詞根）" }
+  ],
+  "contrasts": [["n", "ng"], ["p", "b"], ["r", "l"]],
+  "grammar": {
+    "point": "mohon 和 silakan：客氣的「請」",
+    "focus": "mohon-silakan",
+    "explain": "中文的一個「請」，印尼語要分開說。silakan 是邀請或准許對方做一件事，做不做由對方決定：Silakan masuk（請進）、Silakan duduk（請坐）、Silakan bertanya（請發問）。\n\nmohon 是正式、謙恭的「懇請」，是你向對方提出要求：Mohon tunggu sebentar（麻煩稍等）。Mohon maaf 是正式道歉。日常請人幫忙則用 tolong。\n\n約訪時常用 bersedia（願意）配 diwawancarai：Apakah Bapak bersedia diwawancarai? diwawancarai 的詞根是 wawancara，字面是「被訪問」，中文多說「接受訪問」。想再客氣一些，可以把 bersedia 換成 berkenan。",
+    "examples": [
+      { "id": "Silakan duduk, Pak.", "yue": "先生，請坐。", "gloss": "請便／坐／先生" },
+      { "id": "Mohon tunggu sebentar.", "yue": "麻煩你等一陣。", "gloss": "懇請／等／一會" },
+      { "id": "Saya mohon waktu Ibu sebentar.", "yue": "女士，想麻煩你抽少少時間。", "gloss": "我／懇請／時間／您／一會" },
+      { "id": "Apakah Bapak bersedia diwawancarai?", "yue": "先生，請問你願唔願意接受訪問？", "gloss": "是否／您／願意／接受訪問" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat pagi, maaf mengganggu. Apakah Kepala Sekolah, Ibu Wati, ada di kantor?",
+      "yue": "早晨，唔好意思打擾你。請問校長 Wati 女士喺唔喺辦公室？"
+    },
+    { "speaker": "Rudi", "id": "Ada, Bu. Apakah Ibu sudah membuat janji?", "yue": "喺度呀，女士。請問你約咗未？" },
+    {
+      "speaker": "Maya",
+      "id": "Belum. Saya hanya mau bertanya sebentar tentang program sekolah.",
+      "yue": "未呀。我只係想問一陣學校計劃嘅嘢。"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Baik, mohon tunggu. Saya akan bertanya kepada Ibu Wati.",
+      "yue": "好，麻煩你等等。我去問下 Wati 校長。"
+    },
+    { "speaker": "Rudi", "id": "Silakan masuk. Ibu Wati bersedia bertemu dengan Ibu.", "yue": "請入去。Wati 校長願意見你。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-01-1-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "pagi", "yue": "朝早" }, { "text": "bagi", "yue": "分（嘢）；對…嚟講" }],
+      "answer": "pagi"
+    },
+    {
+      "id": "L4-01-1-x2",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Ibu Wati sedang rapat, mohon tunggu sebentar.",
+      "yue": "Wati 校長開緊會，麻煩你等一陣。"
+    },
+    {
+      "id": "L4-01-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Apakah Bapak berkenan menerima kami besok?",
+      "yue": "先生，請問你聽日願唔願意接見我哋呢？"
+    },
+    {
+      "id": "L4-01-1-x4",
+      "type": "fill",
+      "focus": "mohon-silakan",
+      "sentence": "Kami ___ maaf karena datang terlambat.",
+      "yue": "我哋遲到，懇請原諒。",
+      "options": ["mohon", "silakan", "tolong"],
+      "answer": "mohon"
+    },
+    {
+      "id": "L4-01-1-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Menteri itu belum bersedia ___.",
+      "yue": "嗰位部長仲未願意接受訪問。（用 di- 形式加 -i，詞根 wawancara）",
+      "answer": "diwawancarai"
+    },
+    {
+      "id": "L4-01-1-x6",
+      "type": "order",
+      "focus": "interview",
+      "yue": "我星期五約咗佢。",
+      "tokens": ["saya", "ada", "janji", "dengan", "dia", "hari", "Jumat"],
+      "answer": "Saya ada janji dengan dia hari Jumat.",
+      "accept": [
+        "Hari Jumat saya ada janji dengan dia.",
+        "Saya hari Jumat ada janji dengan dia.",
+        "Saya ada janji hari Jumat dengan dia."
+      ]
+    },
+    {
+      "id": "L4-01-1-x7",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "先生，請問你願唔願意同我哋傾？（用 bersedia；我哋唔包括先生）",
+      "answer": "Apakah Bapak bersedia berbicara dengan kami?",
+      "accept": [
+        "Bapak bersedia berbicara dengan kami?",
+        "Apakah Bapak bersedia untuk berbicara dengan kami?",
+        "Bersediakah Bapak berbicara dengan kami?",
+        "Apakah Bapak bersedia bicara dengan kami?",
+        "Bapak bersedia bicara dengan kami?",
+        "Apakah Anda bersedia berbicara dengan kami?",
+        "Pak, apakah Anda bersedia berbicara dengan kami?",
+        "Apakah Anda bersedia berbicara dengan kami, Pak?",
+        "Pak, apakah Bapak bersedia berbicara dengan kami?",
+        "Apakah Bapak bersedia berbicara dengan kami, Pak?"
+      ]
+    },
+    {
+      "id": "L4-01-1-x8",
+      "type": "translate",
+      "focus": "mohon-silakan",
+      "yue": "懇請你將嗰啲問題寄畀我。（用 mohon 開頭）",
+      "answer": "Mohon kirim pertanyaan itu kepada saya.",
+      "accept": [
+        "Mohon kirimkan pertanyaan itu kepada saya.",
+        "Mohon kirim pertanyaan tersebut kepada saya.",
+        "Mohon kirimkan pertanyaan tersebut kepada saya.",
+        "Mohon kirim pertanyaannya kepada saya.",
+        "Mohon kirimkan pertanyaannya kepada saya.",
+        "Mohon kirim pertanyaan-pertanyaan itu kepada saya.",
+        "Mohon kirimkan pertanyaan-pertanyaan itu kepada saya.",
+        "Mohon kirim pertanyaan-pertanyaan tersebut kepada saya.",
+        "Mohon kirimkan pertanyaan-pertanyaan tersebut kepada saya.",
+        "Mohon kirim pertanyaan itu ke saya.",
+        "Mohon kirimkan pertanyaan itu ke saya.",
+        "Mohon pertanyaan itu dikirim kepada saya.",
+        "Mohon pertanyaan itu dikirimkan kepada saya.",
+        "Mohon Anda mengirim pertanyaan itu kepada saya.",
+        "Mohon Anda mengirimkan pertanyaan itu kepada saya."
+      ]
+    },
+    {
+      "id": "L4-01-1-x9",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Maaf mengganggu, boleh saya bertanya sebentar?",
+      "yue": "唔好意思打擾你，我可唔可以問你一陣？"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、學校和計劃全部虛構；茂物只是借用的地名）：你是記者 Maya，想報道茂物一所學校減少塑膠垃圾的計劃。你沒有預約就到了學校，職員通報後，你走進校長辦公室，見到 Wati 校長。目標是禮貌地開場，約好正式訪問的時間。每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼，介紹自己的名字、職業和來自哪個城市（雅加達），並用正式的道歉說法確認自己有沒有打擾她。",
+        "ask": {
+          "id": "Selamat pagi, Bu. Saya Maya, jurnalis dari Jakarta. Mohon maaf, apakah saya mengganggu?",
+          "yue": "校長早晨。我係 Maya，雅加達嚟嘅記者。唔好意思，我有冇打擾到你？"
+        },
+        "reply": { "id": "Tidak, silakan duduk. Saya masih punya waktu sebentar.", "yue": "冇呀，請坐。我仲有少少時間。" }
+      },
+      {
+        "cue": "說明想寫學校減少塑膠垃圾的計劃，客氣地問她是否願意受訪。",
+        "ask": {
+          "id": "Saya ingin menulis tentang program sekolah untuk mengurangi sampah plastik. Apakah Ibu bersedia diwawancarai?",
+          "yue": "我想寫學校減少塑膠垃圾嘅計劃。請問你願唔願意接受訪問？"
+        },
+        "reply": {
+          "id": "Ya, saya bersedia. Program itu sudah berjalan sejak bulan Agustus. Namun, hari ini saya ada rapat sampai sore.",
+          "yue": "好，我願意。個計劃由八月推行到而家。不過，我今日要開會開到下晝遲啲。"
+        }
+      },
+      {
+        "cue": "她今天要開會。客氣地請她定一個方便的時間做正式訪問。",
+        "ask": { "id": "Baik, Bu. Kapan Ibu punya waktu untuk wawancara?", "yue": "好呀，校長。你幾時有時間做訪問呢？" },
+        "reply": { "id": "Hari Rabu pukul sepuluh pagi saya bisa.", "yue": "星期三朝早十點我得。" }
+      },
+      {
+        "cue": "答應這個時間，告訴她訪問大約要三十分鐘，問她時間夠不夠。",
+        "ask": {
+          "id": "Baik, Bu. Wawancaranya sekitar tiga puluh menit. Apakah waktunya cukup?",
+          "yue": "好呀，校長。個訪問大約三十分鐘。請問時間夠唔夠？"
+        },
+        "reply": { "id": "Cukup. Silakan datang ke sini lagi hari Rabu.", "yue": "夠。星期三請你再嚟呢度。" }
+      },
+      {
+        "cue": "完整覆述約好的日子、時間和地點，並道謝。",
+        "ask": {
+          "id": "Baik, kita bertemu hari Rabu pukul sepuluh pagi di kantor Ibu. Terima kasih banyak, Bu.",
+          "yue": "好，咁我哋星期三朝早十點喺你辦公室見。多謝晒，校長。"
+        },
+        "reply": { "id": "Sama-sama. Kalau ada perubahan, saya akan menghubungi Mbak Maya.", "yue": "唔使客氣。如果有改動，我會聯絡你，Maya。" }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-01-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Hari ini Ibu Wati ada rapat sampai ___.",
+        "yue": "照受訪者回答：校長今日開會開到幾時？",
+        "options": ["sore", "siang", "malam"],
+        "answer": "sore"
+      },
+      {
+        "id": "L4-01-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Ibu Wati bisa diwawancarai hari ___ pukul sepuluh pagi.",
+        "yue": "照受訪者回答：校長星期幾可以受訪？",
+        "options": ["Rabu", "Senin", "Jumat"],
+        "answer": "Rabu"
+      },
+      {
+        "id": "L4-01-1-j3",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Baik, Bu. ___",
+        "yue": "照模擬採訪：校長話今日要開會開到下晝，Maya 跟住點問？",
+        "options": [
+          "Kapan Ibu punya waktu untuk wawancara?",
+          "Mengapa Ibu harus rapat hari ini?",
+          "Apakah kita bisa mulai sekarang?"
+        ],
+        "answer": "Kapan Ibu punya waktu untuk wawancara?"
+      }
+    ]
+  }
+}

@@ -9,10 +9,7 @@
       "pos": "副詞",
       "yue": "只係",
       "en": "only",
-      "example": {
-        "id": "Dia hanya minum air putih.",
-        "yue": "佢只係飲白開水。"
-      }
+      "example": { "id": "Dia hanya minum air putih.", "yue": "佢只係飲白開水。" }
     },
     {
       "id": "maupun",
@@ -20,10 +17,7 @@
       "pos": "連詞",
       "yue": "同埋、以及",
       "en": "as well as, nor",
-      "example": {
-        "id": "Baik ayah maupun ibu saya bekerja di rumah sakit.",
-        "yue": "我爸爸同媽媽都喺醫院做嘢。"
-      },
+      "example": { "id": "Baik ayah maupun ibu saya bekerja di rumah sakit.", "yue": "我爸爸同媽媽都喺醫院做嘢。" },
       "trap": "maupun 通常和 baik 一起用：baik A maupun B。"
     },
     {
@@ -34,10 +28,7 @@
       "yue": "而係",
       "en": "but rather",
       "root": "lain",
-      "example": {
-        "id": "Dia bukan dokter, melainkan mahasiswa.",
-        "yue": "佢唔係醫生，而係大學生。"
-      }
+      "example": { "id": "Dia bukan dokter, melainkan mahasiswa.", "yue": "佢唔係醫生，而係大學生。" }
     },
     {
       "id": "serta",
@@ -46,10 +37,7 @@
       "pos": "連詞",
       "yue": "以及",
       "en": "and, along with",
-      "example": {
-        "id": "Polisi meminta nama serta alamat saksi.",
-        "yue": "警方要求證人提供姓名同地址。"
-      }
+      "example": { "id": "Polisi meminta nama serta alamat saksi.", "yue": "警方要求證人提供姓名同地址。" }
     },
     {
       "id": "selain",
@@ -59,10 +47,7 @@
       "yue": "除咗",
       "en": "besides, apart from",
       "root": "lain",
-      "example": {
-        "id": "Selain bahasa Indonesia, dia juga belajar bahasa Jawa.",
-        "yue": "除咗印尼話，佢仲學埋爪哇話。"
-      }
+      "example": { "id": "Selain bahasa Indonesia, dia juga belajar bahasa Jawa.", "yue": "除咗印尼話，佢仲學埋爪哇話。" }
     },
     {
       "id": "bahkan",
@@ -70,10 +55,7 @@
       "pos": "副詞",
       "yue": "甚至",
       "en": "even",
-      "example": {
-        "id": "Jalan itu sangat macet, bahkan pada malam hari.",
-        "yue": "嗰條路好塞，甚至夜晚都係。"
-      }
+      "example": { "id": "Jalan itu sangat macet, bahkan pada malam hari.", "yue": "嗰條路好塞，甚至夜晚都係。" }
     },
     {
       "id": "kelompok",
@@ -82,10 +64,7 @@
       "pos": "名詞",
       "yue": "組、集團",
       "en": "group",
-      "example": {
-        "id": "Kami bekerja dalam kelompok kecil.",
-        "yue": "我哋分成小組做嘢。"
-      }
+      "example": { "id": "Kami bekerja dalam kelompok kecil.", "yue": "我哋分成小組做嘢。" }
     },
     {
       "id": "umum",
@@ -93,27 +72,11 @@
       "pos": "形容詞",
       "yue": "一般、公眾",
       "en": "general, public",
-      "example": {
-        "id": "Gedung itu dibuka untuk umum.",
-        "yue": "嗰座大樓開放畀公眾。"
-      },
+      "example": { "id": "Gedung itu dibuka untuk umum.", "yue": "嗰座大樓開放畀公眾。" },
       "trap": "untuk umum＝開放給公眾。"
     }
   ],
-  "contrasts": [
-    [
-      "m",
-      "n"
-    ],
-    [
-      "r",
-      "l"
-    ],
-    [
-      "n",
-      "l"
-    ]
-  ],
+  "contrasts": [["m", "n"], ["r", "l"], ["n", "l"]],
   "grammar": {
     "point": "成對連接詞：tidak hanya … tetapi juga、baik … maupun、bukan … melainkan",
     "focus": "paired-conj",
@@ -129,16 +92,8 @@
         "yue": "政府同居民都要幫水災災民。",
         "gloss": "不論／政府／還是／居民／必須／幫助／災民／水災"
       },
-      {
-        "id": "Masalahnya bukan uang, melainkan cuaca.",
-        "yue": "問題唔係錢，而係天氣。",
-        "gloss": "問題／不是／錢／而是／天氣"
-      },
-      {
-        "id": "Selain mahal, tiket itu juga sulit didapat.",
-        "yue": "嗰啲飛除咗貴，仲好難買到。",
-        "gloss": "除了／貴／票／那／也／難／被取得"
-      }
+      { "id": "Masalahnya bukan uang, melainkan cuaca.", "yue": "問題唔係錢，而係天氣。", "gloss": "問題／不是／錢／而是／天氣" },
+      { "id": "Selain mahal, tiket itu juga sulit didapat.", "yue": "嗰啲飛除咗貴，仲好難買到。", "gloss": "除了／貴／票／那／也／難／被取得" }
     ]
   },
   "dialogue": [
@@ -152,21 +107,9 @@
       "id": "Tidak. Acara itu bukan untuk umum, melainkan hanya untuk wartawan.",
       "yue": "唔係。嗰個活動唔係畀公眾，只係畀記者。"
     },
-    {
-      "speaker": "Sari",
-      "id": "Siapa yang akan berbicara?",
-      "yue": "邊個會發言？"
-    },
-    {
-      "speaker": "Joko",
-      "id": "Baik menteri maupun gubernur akan berbicara.",
-      "yue": "部長同省長都會發言。"
-    },
-    {
-      "speaker": "Sari",
-      "id": "Selain mereka, siapa yang akan datang?",
-      "yue": "除咗佢哋，仲有邊個會嚟？"
-    },
+    { "speaker": "Sari", "id": "Siapa yang akan berbicara?", "yue": "邊個會發言？" },
+    { "speaker": "Joko", "id": "Baik menteri maupun gubernur akan berbicara.", "yue": "部長同省長都會發言。" },
+    { "speaker": "Sari", "id": "Selain mereka, siapa yang akan datang?", "yue": "除咗佢哋，仲有邊個會嚟？" },
     {
       "speaker": "Joko",
       "id": "Kepala Dinas Kesehatan serta dua dokter. Bahkan, seorang pasien juga akan bercerita.",
@@ -178,16 +121,7 @@
       "id": "L3-02-2-x1",
       "type": "minimalPair",
       "focus": "n-l",
-      "options": [
-        {
-          "text": "nama",
-          "yue": "名"
-        },
-        {
-          "text": "lama",
-          "yue": "耐、舊"
-        }
-      ],
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
       "answer": "lama"
     },
     {
@@ -210,11 +144,7 @@
       "focus": "paired-conj",
       "sentence": "Baik guru ___ mahasiswa boleh datang.",
       "yue": "老師同大學生都可以嚟。",
-      "options": [
-        "maupun",
-        "melainkan",
-        "tetapi"
-      ],
+      "options": ["maupun", "melainkan", "tetapi"],
       "answer": "maupun"
     },
     {
@@ -230,15 +160,7 @@
       "type": "order",
       "focus": "paired-conj",
       "yue": "佢唔係記者，而係嗰單案嘅證人。",
-      "tokens": [
-        "dia",
-        "bukan",
-        "wartawan",
-        "melainkan",
-        "saksi",
-        "kasus",
-        "itu"
-      ],
+      "tokens": ["dia", "bukan", "wartawan", "melainkan", "saksi", "kasus", "itu"],
       "answer": "Dia bukan wartawan, melainkan saksi kasus itu."
     },
     {
@@ -325,22 +247,13 @@
         "id": "Anggota kelompok itu tidak hanya mengambil sampah, tetapi juga berbicara dengan warga tentang kebersihan.",
         "yue": "小組成員唔止執垃圾，仲會同居民傾衛生問題。"
       },
-      {
-        "id": "Acara itu terbuka untuk umum, baik mahasiswa maupun pekerja.",
-        "yue": "呢個活動開放畀公眾，大學生同打工仔都可以參加。"
-      },
+      { "id": "Acara itu terbuka untuk umum, baik mahasiswa maupun pekerja.", "yue": "呢個活動開放畀公眾，大學生同打工仔都可以參加。" },
       {
         "id": "“Tujuan kami bukan mencari uang, melainkan membersihkan sungai ini,” kata Made, salah satu anggota.",
         "yue": "「我哋嘅目的唔係搵錢，而係清理呢條河。」其中一個成員 Made 話。"
       },
-      {
-        "id": "Selain itu, botol yang masih bagus disimpan, lalu dijual.",
-        "yue": "除此之外，仲好嘅樽會留起，然後賣出去。"
-      },
-      {
-        "id": "Uangnya dipakai untuk membeli makanan serta minuman bagi para anggota.",
-        "yue": "賣樽嘅錢就用嚟買嘢食同嘢飲畀成員。"
-      },
+      { "id": "Selain itu, botol yang masih bagus disimpan, lalu dijual.", "yue": "除此之外，仲好嘅樽會留起，然後賣出去。" },
+      { "id": "Uangnya dipakai untuk membeli makanan serta minuman bagi para anggota.", "yue": "賣樽嘅錢就用嚟買嘢食同嘢飲畀成員。" },
       {
         "id": "Menurut warga setempat, sungai itu sekarang lebih bersih, bahkan sejumlah anak mulai bermain di dekatnya.",
         "yue": "當地居民話，條河而家乾淨咗，甚至有啲細路開始喺附近玩。"
@@ -353,11 +266,7 @@
         "focus": "news",
         "sentence": "Anggota kelompok itu berbicara dengan warga tentang ___.",
         "yue": "小組成員同居民傾咩話題？照新聞填。",
-        "options": [
-          "kebersihan",
-          "uang",
-          "makanan"
-        ],
+        "options": ["kebersihan", "uang", "makanan"],
         "answer": "kebersihan"
       },
       {
@@ -366,11 +275,7 @@
         "focus": "di-passive",
         "sentence": "Botol yang masih bagus disimpan, lalu ___.",
         "yue": "仲好嘅樽留起之後會點處理？照新聞填。",
-        "options": [
-          "dijual",
-          "dibuang",
-          "dikirim"
-        ],
+        "options": ["dijual", "dibuang", "dikirim"],
         "answer": "dijual"
       },
       {
@@ -379,11 +284,7 @@
         "focus": "news",
         "sentence": "Makanan dan minuman itu untuk para ___.",
         "yue": "賣樽嘅錢買嘅嘢食同嘢飲係畀邊個？照新聞填。",
-        "options": [
-          "anggota",
-          "warga",
-          "mahasiswa"
-        ],
+        "options": ["anggota", "warga", "mahasiswa"],
         "answer": "anggota"
       },
       {

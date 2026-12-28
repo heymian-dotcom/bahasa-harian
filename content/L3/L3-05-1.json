@@ -12,10 +12,7 @@
       "en": "various",
       "root": "bagai",
       "trap": "berbagai 後面的名詞不重疊：berbagai masalah，不是 berbagai masalah-masalah。它的詞根是 bagai，不要和 berbagi（分享，詞根 bagi）混淆。",
-      "example": {
-        "id": "Toko itu menjual berbagai barang.",
-        "yue": "嗰間舖賣各種嘢。"
-      }
+      "example": { "id": "Toko itu menjual berbagai barang.", "yue": "嗰間舖賣各種嘢。" }
     },
     {
       "id": "kemiskinan",
@@ -25,10 +22,7 @@
       "yue": "貧窮",
       "en": "poverty",
       "root": "miskin",
-      "example": {
-        "id": "Menteri itu berbicara tentang kemiskinan.",
-        "yue": "嗰位部長講貧窮問題。"
-      }
+      "example": { "id": "Menteri itu berbicara tentang kemiskinan.", "yue": "嗰位部長講貧窮問題。" }
     },
     {
       "id": "miskin",
@@ -36,10 +30,7 @@
       "pos": "形容詞",
       "yue": "窮",
       "en": "poor",
-      "example": {
-        "id": "Banyak keluarga miskin tinggal di kota besar.",
-        "yue": "好多窮家庭住喺大城市。"
-      }
+      "example": { "id": "Banyak keluarga miskin tinggal di kota besar.", "yue": "好多窮家庭住喺大城市。" }
     },
     {
       "id": "kaya",
@@ -47,10 +38,7 @@
       "pos": "形容詞",
       "yue": "有錢",
       "en": "rich",
-      "example": {
-        "id": "Pengusaha kaya itu sering membantu tetangganya.",
-        "yue": "嗰個有錢商人成日幫佢啲鄰居。"
-      }
+      "example": { "id": "Pengusaha kaya itu sering membantu tetangganya.", "yue": "嗰個有錢商人成日幫佢啲鄰居。" }
     },
     {
       "id": "sosial",
@@ -59,10 +47,7 @@
       "yue": "社會嘅",
       "en": "social",
       "enBridge": "social → sosial。",
-      "example": {
-        "id": "Dia tertarik pada masalah sosial.",
-        "yue": "佢對社會問題有興趣。"
-      }
+      "example": { "id": "Dia tertarik pada masalah sosial.", "yue": "佢對社會問題有興趣。" }
     },
     {
       "id": "kesenjangan",
@@ -73,10 +58,7 @@
       "en": "gap, disparity",
       "root": "senjang",
       "trap": "多指社會、經濟上的不平等差距，例如 kesenjangan sosial（社會差距，常指貧富懸殊）。",
-      "example": {
-        "id": "Kesenjangan antara kota dan desa masih besar.",
-        "yue": "城市同鄉村之間嘅差距仲好大。"
-      }
+      "example": { "id": "Kesenjangan antara kota dan desa masih besar.", "yue": "城市同鄉村之間嘅差距仲好大。" }
     },
     {
       "id": "layak",
@@ -85,10 +67,7 @@
       "yue": "合理、像樣",
       "en": "decent, proper",
       "trap": "rumah yang layak 是「適合人住的像樣房子」，不是豪華房子。",
-      "example": {
-        "id": "Mereka belum punya rumah yang layak.",
-        "yue": "佢哋仲未有一間像樣嘅屋。"
-      }
+      "example": { "id": "Mereka belum punya rumah yang layak.", "yue": "佢哋仲未有一間像樣嘅屋。" }
     },
     {
       "id": "kebutuhan",
@@ -98,22 +77,10 @@
       "yue": "需要",
       "en": "need, necessity",
       "root": "butuh",
-      "example": {
-        "id": "Harga berbagai kebutuhan terus naik.",
-        "yue": "各種必需品嘅價錢不斷上升。"
-      }
+      "example": { "id": "Harga berbagai kebutuhan terus naik.", "yue": "各種必需品嘅價錢不斷上升。" }
     }
   ],
-  "contrasts": [
-    [
-      "k",
-      "g"
-    ],
-    [
-      "n",
-      "ng"
-    ]
-  ],
+  "contrasts": [["k", "g"], ["n", "ng"]],
   "grammar": {
     "point": "重疊詞：眾多、各式各樣",
     "focus": "redup",
@@ -124,70 +91,29 @@
         "yue": "啲人喺嗰間辦公室門口等緊。",
         "gloss": "人們／正在／等／在／前面／辦公室／那"
       },
-      {
-        "id": "Rumah-rumah di wilayah itu rusak.",
-        "yue": "嗰個地區啲屋損毀咗。",
-        "gloss": "房子（多間）／在／地區／那／損壞"
-      },
+      { "id": "Rumah-rumah di wilayah itu rusak.", "yue": "嗰個地區啲屋損毀咗。", "gloss": "房子（多間）／在／地區／那／損壞" },
       {
         "id": "Kami membaca berbagai laporan tentang kemiskinan.",
         "yue": "我哋睇咗各種關於貧窮嘅報告。",
         "gloss": "我們／讀／各種／報告／關於／貧窮"
       },
-      {
-        "id": "Rumah di jalan itu besar-besar.",
-        "yue": "嗰條街啲屋間間都好大。",
-        "gloss": "房子／在／街／那／（一間間）很大"
-      }
+      { "id": "Rumah di jalan itu besar-besar.", "yue": "嗰條街啲屋間間都好大。", "gloss": "房子／在／街／那／（一間間）很大" }
     ]
   },
   "dialogue": [
-    {
-      "speaker": "Maya",
-      "id": "Andi, kamu sedang menulis tentang apa?",
-      "yue": "Andi，你寫緊啲乜？"
-    },
-    {
-      "speaker": "Andi",
-      "id": "Tentang kemiskinan dan masalah sosial di desa-desa.",
-      "yue": "寫啲鄉村嘅貧窮同社會問題。"
-    },
-    {
-      "speaker": "Maya",
-      "id": "Siapa narasumber kamu?",
-      "yue": "你訪問邊個？"
-    },
-    {
-      "speaker": "Andi",
-      "id": "Berbagai orang, seperti petani, guru, dan kepala desa.",
-      "yue": "各種人，好似農民、老師同村長。"
-    },
-    {
-      "speaker": "Maya",
-      "id": "Menurut mereka, apa kebutuhan yang paling penting?",
-      "yue": "佢哋覺得最重要嘅需要係乜？"
-    },
-    {
-      "speaker": "Andi",
-      "id": "Air bersih dan sekolah yang layak.",
-      "yue": "乾淨嘅水同像樣嘅學校。"
-    }
+    { "speaker": "Maya", "id": "Andi, kamu sedang menulis tentang apa?", "yue": "Andi，你寫緊啲乜？" },
+    { "speaker": "Andi", "id": "Tentang kemiskinan dan masalah sosial di desa-desa.", "yue": "寫啲鄉村嘅貧窮同社會問題。" },
+    { "speaker": "Maya", "id": "Siapa narasumber kamu?", "yue": "你訪問邊個？" },
+    { "speaker": "Andi", "id": "Berbagai orang, seperti petani, guru, dan kepala desa.", "yue": "各種人，好似農民、老師同村長。" },
+    { "speaker": "Maya", "id": "Menurut mereka, apa kebutuhan yang paling penting?", "yue": "佢哋覺得最重要嘅需要係乜？" },
+    { "speaker": "Andi", "id": "Air bersih dan sekolah yang layak.", "yue": "乾淨嘅水同像樣嘅學校。" }
   ],
   "exercises": [
     {
       "id": "L3-05-1-x1",
       "type": "minimalPair",
       "focus": "k-g",
-      "options": [
-        {
-          "text": "kaya",
-          "yue": "有錢"
-        },
-        {
-          "text": "gaya",
-          "yue": "風格"
-        }
-      ],
+      "options": [{ "text": "kaya", "yue": "有錢" }, { "text": "gaya", "yue": "風格" }],
       "answer": "kaya"
     },
     {
@@ -203,11 +129,7 @@
       "focus": "redup",
       "sentence": "Dua ___ sedang menunggu di kantor kami.",
       "yue": "有兩個人喺我哋辦公室等緊。",
-      "options": [
-        "orang",
-        "orang-orang",
-        "para"
-      ],
+      "options": ["orang", "orang-orang", "para"],
       "answer": "orang"
     },
     {
@@ -223,14 +145,7 @@
       "type": "order",
       "focus": "adj-after",
       "yue": "啲工人需要合理嘅人工。",
-      "tokens": [
-        "para",
-        "pekerja",
-        "perlu",
-        "gaji",
-        "yang",
-        "layak"
-      ],
+      "tokens": ["para", "pekerja", "perlu", "gaji", "yang", "layak"],
       "answer": "Para pekerja perlu gaji yang layak."
     },
     {
@@ -256,9 +171,7 @@
       "focus": "redup",
       "yue": "嗰個社群搞各種社會活動。（用 membuat acara 同 berbagai）",
       "answer": "Komunitas itu membuat berbagai acara sosial.",
-      "accept": [
-        "Komunitas tersebut membuat berbagai acara sosial."
-      ]
+      "accept": ["Komunitas tersebut membuat berbagai acara sosial."]
     },
     {
       "id": "L3-05-1-x8",
@@ -284,10 +197,7 @@
         "id": "Selain makanan, anak-anak mereka juga menerima buku dan pakaian sekolah.",
         "yue": "除咗食物，佢哋啲細路仲收到書同返學嘅衫。"
       },
-      {
-        "id": "Semua barang itu dibeli dengan uang dari para pengusaha setempat.",
-        "yue": "嗰啲物資全部係用當地商人嘅錢買嘅。"
-      },
+      { "id": "Semua barang itu dibeli dengan uang dari para pengusaha setempat.", "yue": "嗰啲物資全部係用當地商人嘅錢買嘅。" },
       {
         "id": "“Setiap keluarga punya hak untuk hidup layak,” kata Dewi, anggota komunitas itu.",
         "yue": "「每個家庭都有權利過像樣嘅生活。」社群成員 Dewi 話。"
@@ -308,11 +218,7 @@
         "focus": "news",
         "sentence": "Sekitar ___ keluarga menerima makanan.",
         "yue": "有幾多個家庭收到食物？照新聞填。",
-        "options": [
-          "lima puluh",
-          "lima belas",
-          "lima ratus"
-        ],
+        "options": ["lima puluh", "lima belas", "lima ratus"],
         "answer": "lima puluh"
       },
       {
@@ -321,11 +227,7 @@
         "focus": "di-passive",
         "sentence": "Barang-barang itu dibeli dengan uang dari ___.",
         "yue": "買物資嘅錢嚟自邊個？照新聞填。",
-        "options": [
-          "para pengusaha",
-          "pemerintah",
-          "anak-anak"
-        ],
+        "options": ["para pengusaha", "pemerintah", "anak-anak"],
         "answer": "para pengusaha"
       },
       {
@@ -334,11 +236,7 @@
         "focus": "news",
         "sentence": "Menurut ___, kesenjangan antara warga kaya dan warga miskin masih tinggi.",
         "yue": "貧富差距仍然好大，係邊個講嘅？照新聞填。",
-        "options": [
-          "pemerintah setempat",
-          "Dewi",
-          "para pengusaha"
-        ],
+        "options": ["pemerintah setempat", "Dewi", "para pengusaha"],
         "answer": "pemerintah setempat"
       },
       {

@@ -6,6 +6,6 @@ export default defineConfig({
   // 相對路徑：放在網站任何子目錄都可以運行。
   base: './',
   plugins: [react(), serviceWorker()],
-  build: { target: ['es2020', 'safari15'], chunkSizeWarningLimit: 1500 },
+  build: { target: ['es2020', 'safari15'], chunkSizeWarningLimit: 2500 },
   test: { include: ['tests/**/*.test.ts'] },
 })

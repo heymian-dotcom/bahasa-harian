@@ -1,0 +1,247 @@
+{
+  "id": "L4-07-2",
+  "unit": "L4-07",
+  "title": "報章常用字",
+  "words": [
+    {
+      "id": "pasalnya",
+      "text": "pasalnya",
+      "pos": "連詞",
+      "yue": "因為（新聞）",
+      "en": "the reason being",
+      "root": "pasal",
+      "trap": "pasalnya 多用來開一個新句，交代上一句的原因；句子中間的「因為」仍用 karena。",
+      "example": { "id": "Warga marah. Pasalnya, jembatan itu belum diperbaiki.", "yue": "居民好嬲，原因係條橋仲未整好。" }
+    },
+    {
+      "id": "kendati",
+      "text": "kendati",
+      "pron": "kêndati",
+      "pos": "連詞",
+      "yue": "儘管",
+      "en": "although",
+      "trap": "意思和 meskipun 相同，較常見於新聞。",
+      "example": { "id": "Kendati sibuk, dia tetap membantu kami.", "yue": "雖然忙，佢都照樣幫我哋。" }
+    },
+    {
+      "id": "lantaran",
+      "text": "lantaran",
+      "pos": "連詞",
+      "yue": "由於",
+      "en": "because of",
+      "trap": "意思近 karena，新聞和口語都見到。",
+      "example": { "id": "Acara itu batal lantaran hujan.", "yue": "個活動因為落雨取消咗。" }
+    },
+    {
+      "id": "kian",
+      "text": "kian",
+      "pos": "副詞",
+      "yue": "愈嚟愈",
+      "en": "increasingly",
+      "trap": "kian 常放在形容詞前，意思近 semakin。",
+      "example": { "id": "Jalan itu kian ramai.", "yue": "嗰條路愈嚟愈旺。" }
+    },
+    {
+      "id": "usai",
+      "text": "usai",
+      "pos": "介詞",
+      "yue": "完結之後",
+      "en": "after",
+      "trap": "字典中 usai 本義是「完結」；新聞常直接用作「……之後」。",
+      "example": { "id": "Usai rapat, menteri itu menjawab pertanyaan.", "yue": "開完會之後，嗰位部長回答提問。" }
+    },
+    {
+      "id": "silam",
+      "text": "silam",
+      "pos": "形容詞",
+      "yue": "（時間）以前",
+      "en": "ago, past",
+      "trap": "silam 放在時間後面：tiga tahun silam，用法和 lalu 相近。",
+      "example": { "id": "Peristiwa itu terjadi tiga tahun silam.", "yue": "嗰件事喺三年前發生。" }
+    },
+    {
+      "id": "kerap",
+      "text": "kerap",
+      "pron": "kêrap",
+      "pos": "副詞",
+      "yue": "經常",
+      "en": "often",
+      "example": { "id": "Daerah itu kerap banjir.", "yue": "嗰一帶成日水浸。" }
+    },
+    {
+      "id": "tengah",
+      "text": "tengah",
+      "pron": "têngah",
+      "pos": "副詞",
+      "yue": "正在；中間",
+      "en": "in the middle of (doing); middle",
+      "trap": "放在動詞前解「正在」，意思同 sedang；di tengah kota 則是「在市中心」。",
+      "example": { "id": "Pemerintah tengah menyusun rencana baru.", "yue": "政府正喺度制訂新計劃。" }
+    }
+  ],
+  "contrasts": [["p", "t"], ["k", "g"], ["l", "n"]],
+  "grammar": {
+    "point": "kian、kendati、pasalnya、tengah：新聞體同義詞",
+    "focus": "news-register",
+    "explain": "印尼新聞喜歡換用較書面的同義詞，先要認得：pasalnya ≈ karena，kendati ≈ meskipun，kian ≈ semakin，usai ≈ setelah，kerap ≈ sering，tengah ≈ sedang。\n\npasalnya 通常用來開新的一句，解釋上一句：Warga khawatir. Pasalnya, air terus naik. 不要用它代替句子中間的 karena。\n\n自己寫稿時不必堆砌；用簡單而肯定的詞，通常更清楚。",
+    "examples": [
+      { "id": "Warga khawatir. Pasalnya, air terus naik.", "yue": "居民好擔心，因為啲水一直升。", "gloss": "居民／擔心／原因是／水／一直／上升" },
+      { "id": "Harga beras kian tinggi.", "yue": "米價愈嚟愈高。", "gloss": "價格／米／越來越／高" },
+      { "id": "Kendati hujan, mereka tetap bekerja.", "yue": "雖然落雨，佢哋照做嘢。", "gloss": "儘管／下雨／他們／仍然／工作" },
+      { "id": "Polisi tengah menyelidiki kasus itu.", "yue": "警方正喺度調查嗰單案。", "gloss": "警方／正在／調查／案件／那" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Budi", "id": "Maya, kamu sudah membaca laporan tentang pasar itu?", "yue": "Maya，你睇咗嗰篇街市報道未？" },
+    { "speaker": "Maya", "id": "Sudah, Pak. “Pasalnya” artinya apa?", "yue": "睇咗喇，Budi 生。「pasalnya」係咩意思？" },
+    {
+      "speaker": "Budi",
+      "id": "Artinya hampir sama dengan “karena”, tetapi biasanya untuk membuka kalimat baru.",
+      "yue": "意思同「karena」差唔多，不過通常用嚟開新嘅一句。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bagaimana dengan “kian”? Apakah sama dengan “semakin”?",
+      "yue": "咁「kian」呢？係咪同「semakin」一樣？"
+    },
+    { "speaker": "Budi", "id": "Benar. “Usai” juga hampir sama dengan “setelah”.", "yue": "啱。「usai」亦同「setelah」差唔多。" },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Kalau menulis sendiri, saya akan memakai kata yang sederhana saja.",
+      "yue": "好。我自己寫稿嗰陣，用簡單嘅詞就得。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-07-2-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
+      "answer": "lama"
+    },
+    {
+      "id": "L4-07-2-x2",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Warga kerap mengeluhkan harga yang kian tinggi.",
+      "yue": "居民成日投訴愈嚟愈高嘅價錢。"
+    },
+    {
+      "id": "L4-07-2-x3",
+      "type": "dictation",
+      "focus": "n-l",
+      "text": "Peristiwa itu terjadi dua tahun silam.",
+      "yue": "嗰件事喺兩年前發生。"
+    },
+    {
+      "id": "L4-07-2-x4",
+      "type": "fill",
+      "focus": "news-register",
+      "sentence": "___ sudah malam, petugas masih bekerja.",
+      "yue": "雖然已經夜晚，啲人員仲喺度做嘢。",
+      "options": ["Kendati", "Lantaran", "Usai"],
+      "answer": "Kendati"
+    },
+    {
+      "id": "L4-07-2-x5",
+      "type": "fill",
+      "focus": "ter-verb",
+      "sentence": "Pasar itu ___ kemarin malam.",
+      "yue": "嗰個街市尋晚着火。（用 ter- 形式，詞根 bakar）",
+      "answer": "terbakar"
+    },
+    {
+      "id": "L4-07-2-x6",
+      "type": "order",
+      "focus": "news-register",
+      "yue": "開完嗰個會，市長即刻返屋企。",
+      "tokens": ["wali", "kota", "langsung", "pulang", "usai", "rapat", "itu"],
+      "answer": "Wali kota langsung pulang usai rapat itu.",
+      "accept": ["Usai rapat itu, wali kota langsung pulang."]
+    },
+    {
+      "id": "L4-07-2-x7",
+      "type": "translate",
+      "focus": "news-register",
+      "yue": "好多居民因為水浸要去避難。（用 lantaran）",
+      "answer": "Banyak warga harus mengungsi lantaran banjir.",
+      "accept": ["Lantaran banjir, banyak warga harus mengungsi.", "Banyak warga harus mengungsi lantaran ada banjir."]
+    },
+    {
+      "id": "L4-07-2-x8",
+      "type": "translate",
+      "focus": "news-register",
+      "yue": "嗰個城市愈嚟愈乾淨。（用 kian）",
+      "answer": "Kota itu kian bersih.",
+      "accept": ["Kota tersebut kian bersih."]
+    },
+    {
+      "id": "L4-07-2-x9",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Kendati sibuk, para pedagang tetap ramah.",
+      "yue": "雖然忙，啲小販依然好友善。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇街市起火後的報道（人物、街市和數字全部虛構；泗水只是借用的地名）。留意 usai、kendati、pasalnya、kian、lantaran、silam 這些新聞詞。",
+    "lines": [
+      {
+        "id": "Seorang pedagang meninggal dan sekitar enam puluh kios terbakar di sebuah pasar di Surabaya, Rabu dini hari.",
+        "yue": "星期三凌晨，泗水一個街市起火，一名小販死亡，大約六十個檔口燒咗。"
+      },
+      {
+        "id": "Menurut petugas di lokasi, Made, api baru padam usai petugas bekerja selama tiga jam.",
+        "yue": "現場人員 Made 話，人員做咗三個鐘之後，火先至熄。"
+      },
+      { "id": "Kendati api sudah padam, para pedagang belum boleh masuk ke lokasi.", "yue": "雖然火已經熄咗，啲小販仲未可以入去現場。" },
+      { "id": "Pasalnya, polisi tengah memeriksa lokasi itu.", "yue": "原因係警方正喺度檢查現場。" },
+      { "id": "“Semua barang saya terbakar,” kata Lina, seorang pedagang.", "yue": "「我啲貨全部燒晒。」小販 Lina 話。" },
+      { "id": "Lina kian khawatir lantaran dia tidak punya pendapatan lain.", "yue": "Lina 愈嚟愈擔心，因為佢冇其他收入。" },
+      {
+        "id": "Menurut warga setempat, pasar itu juga pernah terbakar dua tahun silam.",
+        "yue": "當地居民話，呢個街市兩年前亦試過着火。"
+      },
+      { "id": "Hingga Rabu siang, penyebabnya masih diselidiki polisi.", "yue": "直到星期三中午，警方仍然調查緊起火原因。" }
+    ],
+    "exercises": [
+      {
+        "id": "L4-07-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Api baru padam usai petugas bekerja selama ___ jam.",
+        "yue": "照新聞：人員做咗幾多個鐘，火先熄？",
+        "options": ["tiga", "dua", "lima"],
+        "answer": "tiga"
+      },
+      {
+        "id": "L4-07-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Para pedagang belum boleh masuk. Pasalnya, ___.",
+        "yue": "照新聞：點解小販仲未可以入去？",
+        "options": ["polisi tengah memeriksa lokasi itu", "api di pasar itu belum padam", "Lina tidak punya pendapatan lain"],
+        "answer": "polisi tengah memeriksa lokasi itu"
+      },
+      {
+        "id": "L4-07-2-j3",
+        "type": "fill",
+        "focus": "news-register",
+        "sentence": "___ kian khawatir lantaran tidak punya pendapatan lain.",
+        "yue": "照新聞：邊個因為冇其他收入而愈嚟愈擔心？",
+        "options": ["Lina", "Made", "Seorang warga setempat"],
+        "answer": "Lina"
+      },
+      {
+        "id": "L4-07-2-j4",
+        "type": "fill",
+        "focus": "news-register",
+        "sentence": "Menurut warga setempat, pasar itu juga pernah terbakar dua tahun ___.",
+        "yue": "照新聞：居民話個街市兩年「前」都燒過，邊個詞啱？",
+        "options": ["silam", "usai", "kian"],
+        "answer": "silam"
+      }
+    ]
+  }
+}

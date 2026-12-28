@@ -1,0 +1,293 @@
+{
+  "id": "L4-10-2",
+  "unit": "L4-10",
+  "title": "記者操守",
+  "words": [
+    {
+      "id": "etika",
+      "text": "etika",
+      "pron": "étika",
+      "pos": "名詞",
+      "yue": "道德、操守",
+      "en": "ethics",
+      "enBridge": "ethics → etika。",
+      "example": { "id": "Kami sedang belajar tentang etika wartawan.", "yue": "我哋學緊記者操守。" }
+    },
+    {
+      "id": "kode-etik",
+      "text": "kode etik",
+      "pron": "kodê étik",
+      "pos": "名詞",
+      "yue": "專業守則",
+      "en": "code of ethics",
+      "trap": "kode etik 是固定組合，kode 在前，etik 在後。",
+      "example": { "id": "Setiap anggota harus mengikuti kode etik.", "yue": "每個會員都要遵守專業守則。" }
+    },
+    {
+      "id": "kepentingan",
+      "text": "kepentingan",
+      "pron": "kêpêntingan",
+      "pos": "名詞",
+      "yue": "利益",
+      "en": "interest (vested)",
+      "root": "penting",
+      "trap": "konflik kepentingan 是「利益衝突」；這裏的 kepentingan 指利益，不只是「重要性」。",
+      "example": { "id": "Dia tidak punya kepentingan dalam kasus itu.", "yue": "佢同嗰單案冇利益關係。" }
+    },
+    {
+      "id": "suap",
+      "text": "suap",
+      "pos": "名詞",
+      "yue": "賄賂",
+      "en": "bribe",
+      "example": { "id": "Pejabat itu diduga menerima suap.", "yue": "嗰個官員涉嫌收賄。" }
+    },
+    {
+      "id": "independen",
+      "text": "independen",
+      "pron": "indêpéndên",
+      "pos": "形容詞",
+      "yue": "獨立",
+      "en": "independent",
+      "enBridge": "independent → independen。",
+      "example": { "id": "Lembaga itu harus independen.", "yue": "嗰個機構一定要獨立。" }
+    },
+    {
+      "id": "kepercayaan",
+      "text": "kepercayaan",
+      "pron": "kêpêrcayaan",
+      "pos": "名詞",
+      "yue": "信任；信仰",
+      "en": "trust; belief",
+      "root": "percaya",
+      "trap": "kepercayaan 可解「信任」或「信仰」，看上下文。",
+      "example": { "id": "Kepercayaan pembaca sangat penting bagi kami.", "yue": "讀者嘅信任對我哋好重要。" }
+    },
+    {
+      "id": "tekanan",
+      "text": "tekanan",
+      "pron": "têkanan",
+      "pos": "名詞",
+      "yue": "壓力",
+      "en": "pressure",
+      "root": "tekan",
+      "example": { "id": "Tekanan di kantor itu sangat tinggi.", "yue": "嗰間辦公室嘅壓力好大。" }
+    },
+    {
+      "id": "menjaga",
+      "text": "menjaga",
+      "pron": "mênjaga",
+      "pos": "動詞",
+      "yue": "維持、守護",
+      "en": "to guard, maintain",
+      "root": "jaga",
+      "example": { "id": "Kita harus menjaga lingkungan.", "yue": "我哋一定要保護環境。" }
+    }
+  ],
+  "forms": [
+    { "text": "terlepas dari", "pron": "têrlêpas dari", "yue": "不論、撇開" },
+    { "text": "jaga", "yue": "維持、守護（詞根）" },
+    { "text": "melanggar", "pron": "mêlanggar", "yue": "違反" },
+    { "text": "langgar", "yue": "違反（詞根）" }
+  ],
+  "contrasts": [["p", "b"], ["k", "g"], ["n", "ng"]],
+  "grammar": {
+    "point": "terlepas dari：不論；殊途同歸的正式表達",
+    "focus": "regardless",
+    "explain": "terlepas dari 表示「不論、撇開…不談」（regardless of），後面接名詞或短語：Terlepas dari alasannya, kesalahan itu harus diperbaiki. 意思是理由成立與否，結論都一樣。\n\n後面要接兩種相反情況時，常說 terlepas dari benar atau tidaknya（不論是真是假）。\n\n它是正式寫法，多見於評論和聲明。要表示「雖然」仍用 meskipun：meskipun 後面接句子，terlepas dari 後面接名詞短語。",
+    "examples": [
+      {
+        "id": "Terlepas dari alasannya, kesalahan itu harus diperbaiki.",
+        "yue": "不論原因係乜，嗰個錯誤都要改正。",
+        "gloss": "不論／原因／錯誤／那／必須／被改正"
+      },
+      {
+        "id": "Terlepas dari tekanan apa pun, kami harus menjaga etika.",
+        "yue": "不論有咩壓力，我哋都一定要守住操守。",
+        "gloss": "不論／壓力／任何／我們／必須／維持／操守"
+      },
+      {
+        "id": "Terlepas dari benar atau tidaknya kabar itu, kami harus mengeceknya.",
+        "yue": "不論嗰個消息係真定假，我哋都要核實。",
+        "gloss": "不論／真／或／否／消息／那／我們／必須／核對它"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Mbak, seorang pedagang mau memberi saya uang supaya nama kiosnya ditulis dulu.",
+      "yue": "Rina 姐，有個檔主想畀錢我，叫我先寫佢個檔名。"
+    },
+    { "speaker": "Rina", "id": "Jangan terima. Itu suap.", "yue": "唔好收。噉係賄賂。" },
+    {
+      "speaker": "Budi",
+      "id": "Sudah saya tolak. Teman saya juga punya kios di pasar itu.",
+      "yue": "我已經拒絕咗。另外，我有個朋友喺嗰個街市都有檔口。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Itu konflik kepentingan. Maya saja yang menulis tentang kios teman kamu.",
+      "yue": "噉就有利益衝突。你朋友個檔口嘅部分，交畀 Maya 寫。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik, Mbak. Saya mengerti. Kita harus tetap independen.",
+      "yue": "好，Rina 姐。我明白。我哋要保持獨立。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Benar. Kepercayaan pembaca jauh lebih penting daripada tenggat.",
+      "yue": "啱。讀者嘅信任遠比截稿期重要。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-10-2-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [{ "text": "paku", "yue": "釘" }, { "text": "baku", "yue": "標準嘅" }],
+      "answer": "baku"
+    },
+    {
+      "id": "L4-10-2-x2",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Wartawan harus menjaga kepercayaan pembaca.",
+      "yue": "記者一定要守住讀者嘅信任。"
+    },
+    {
+      "id": "L4-10-2-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Penyunting itu sering mendapat tekanan menjelang tenggat.",
+      "yue": "嗰位編輯成日喺臨近截稿期嗰陣受到壓力。"
+    },
+    {
+      "id": "L4-10-2-x4",
+      "type": "fill",
+      "focus": "regardless",
+      "sentence": "___ alasannya, wartawan tidak boleh menerima suap.",
+      "yue": "不論原因係乜，記者都唔可以收賄。",
+      "options": ["Terlepas dari", "Karena", "Sehubungan dengan"],
+      "answer": "Terlepas dari"
+    },
+    {
+      "id": "L4-10-2-x5",
+      "type": "fill",
+      "focus": "me-verb",
+      "sentence": "Berita itu tidak ___ kode etik.",
+      "yue": "嗰單新聞冇違反專業守則。（用 me- 形式，詞根 langgar）",
+      "answer": "melanggar"
+    },
+    {
+      "id": "L4-10-2-x6",
+      "type": "order",
+      "focus": "harus-perlu",
+      "yue": "記者一定要保持獨立。",
+      "tokens": ["wartawan", "harus", "tetap", "independen"],
+      "answer": "Wartawan harus tetap independen."
+    },
+    {
+      "id": "L4-10-2-x7",
+      "type": "translate",
+      "focus": "news",
+      "yue": "嗰個記者唔肯收賄賂。（用 me- 形式，詞根 tolak；賄賂唔使加 itu）",
+      "answer": "Wartawan itu menolak suap.",
+      "accept": [
+        "Wartawan tersebut menolak suap.",
+        "Wartawan itu menolak menerima suap.",
+        "Wartawan tersebut menolak menerima suap."
+      ]
+    },
+    {
+      "id": "L4-10-2-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "公眾嘅信任好重要。（公眾用 masyarakat；好用 sangat）",
+      "answer": "Kepercayaan masyarakat sangat penting.",
+      "accept": ["Kepercayaan dari masyarakat sangat penting."]
+    },
+    {
+      "id": "L4-10-2-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Wartawan yang menjaga etika bisa mendapat kepercayaan pembaca.",
+      "yue": "守住操守嘅記者可以得到讀者嘅信任。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇關於網站更正火警報道的新聞（人物、機構和數字全部虛構；巴東只是借用的地名）。留意網站怎樣交代錯誤，以及哪些話是誰說的。",
+    "lines": [
+      {
+        "id": "Redaksi sebuah situs berita di Padang meminta maaf karena salah menulis jumlah kios yang terbakar di sebuah pasar.",
+        "yue": "巴東一個新聞網站嘅編輯部，因為寫錯一個街市燒毀檔口嘅數目而道歉。"
+      },
+      {
+        "id": "Berita pada hari Selasa malam menyebut empat puluh kios, padahal hanya empat belas kios yang terbakar.",
+        "yue": "星期二晚嘅新聞話四十個檔口，但其實淨係燒咗十四個。"
+      },
+      {
+        "id": "Menurut penyunting situs itu, Rina, angka tersebut diambil dari media sosial tanpa diverifikasi.",
+        "yue": "據網站編輯 Rina 講，嗰個數字係由社交媒體攞嘅，冇經核實。"
+      },
+      {
+        "id": "“Terlepas dari tekanan tenggat, setiap angka harus dicek sebelum berita dimuat,” tandas Rina.",
+        "yue": "「不論截稿壓力幾大，每個數字喺新聞發布之前都要核對，」Rina 斬釘截鐵噉話。"
+      },
+      {
+        "id": "Dia menambahkan bahwa kesalahan itu tidak terkait dengan suap atau kepentingan pribadi.",
+        "yue": "佢補充，嗰個錯誤同賄賂或者私人利益冇關。"
+      },
+      { "id": "Ralat dan permintaan maaf sudah dimuat di situs itu pada hari Rabu.", "yue": "更正同道歉已經喺星期三喺網站刊登。" },
+      {
+        "id": "Dewi, seorang peneliti media, mengatakan bahwa ralat yang cepat dan jelas dapat membantu menjaga kepercayaan pembaca.",
+        "yue": "傳媒研究員 Dewi 話，又快又清楚嘅更正有助守住讀者嘅信任。"
+      },
+      {
+        "id": "“Media yang independen juga harus terbuka tentang kesalahannya,” imbuhnya.",
+        "yue": "「獨立嘅傳媒亦都要坦白面對自己嘅錯，」佢補充。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-10-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Rina, kesalahan itu tidak terkait dengan ___.",
+        "yue": "照新聞：Rina 話嗰個錯誤同咩冇關？",
+        "options": ["suap", "tekanan tenggat", "media sosial"],
+        "answer": "suap"
+      },
+      {
+        "id": "L4-10-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Angka yang salah itu diambil dari ___.",
+        "yue": "照新聞：嗰個錯嘅數字係喺邊度攞嘅？",
+        "options": ["media sosial", "kepala pasar", "polisi"],
+        "answer": "media sosial"
+      },
+      {
+        "id": "L4-10-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, ralat yang cepat dapat membantu menjaga kepercayaan pembaca.",
+        "yue": "照新聞：邊個話快啲更正有助守住讀者信任？",
+        "options": ["Dewi", "Rina", "Budi"],
+        "answer": "Dewi"
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "words[4].pron",
+      "reason": "independen 首尾兩個 e 是否應讀 é（indépéndén），而不是 ê？ ／ Should independen be pronounced with é throughout (indépéndén) rather than schwa in the first and last syllables?"
+    },
+    {
+      "path": "words[1].pron",
+      "reason": "kode 的 e：Wiktionary 標 /ə/（kodê），也有人讀 kodé，請確認。 ／ Is the e in “kode” a schwa (kodê, as Wiktionary gives it) or é (kodé)?"
+    }
+  ]
+}

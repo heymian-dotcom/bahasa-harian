@@ -1,0 +1,295 @@
+{
+  "id": "L4-02-1",
+  "unit": "L4-02",
+  "title": "唔好意思，你意思係…",
+  "words": [
+    {
+      "id": "maksud",
+      "text": "maksud",
+      "pos": "名詞",
+      "yue": "意思、用意",
+      "en": "meaning, intention",
+      "trap": "maksud 是說話人或句子想表達的意思；查一個詞的字義通常用 arti。單獨說 Apa maksud Bapak? 可能像在質問。",
+      "example": { "id": "Saya tidak mengerti maksud pertanyaan itu.", "yue": "我唔明嗰條問題想問咩。" }
+    },
+    {
+      "id": "misalnya",
+      "text": "misalnya",
+      "pos": "副詞",
+      "yue": "例如",
+      "en": "for example",
+      "trap": "misalnya 常放在例子前面帶出例子；名詞「例子」用 contoh。",
+      "example": { "id": "Banyak barang sekarang lebih mahal, misalnya ikan.", "yue": "而家好多嘢都貴咗，例如魚。" }
+    },
+    {
+      "id": "contoh",
+      "text": "contoh",
+      "pos": "名詞",
+      "yue": "例子",
+      "en": "example",
+      "example": { "id": "Ini contoh pertanyaan yang baik.", "yue": "呢條係一個好問題嘅例子。" }
+    },
+    {
+      "id": "artinya",
+      "text": "artinya",
+      "pos": "短語",
+      "yue": "意思即係",
+      "en": "that means",
+      "root": "arti",
+      "trap": "artinya 用來解釋前面一句的結果或意思；追問時可說 Artinya …? 來確認自己的理解。",
+      "example": { "id": "Pasar itu tutup, artinya kita harus pergi ke toko lain.", "yue": "個街市閂咗，即係話我哋要去第二間舖。" }
+    },
+    {
+      "id": "mengulangi",
+      "text": "mengulangi",
+      "pron": "mêngulangi",
+      "pos": "動詞",
+      "yue": "重複",
+      "en": "to repeat",
+      "root": "ulang",
+      "example": { "id": "Guru itu mengulangi pertanyaannya.", "yue": "嗰位老師將佢嘅問題重複一次。" }
+    },
+    {
+      "id": "pelan",
+      "text": "pelan",
+      "pron": "pêlan",
+      "pos": "形容詞",
+      "yue": "慢、輕聲",
+      "en": "slow; soft (voice)",
+      "trap": "berbicara pelan 可指講得慢，也可指講得小聲，要看上文下理。",
+      "example": { "id": "Kakek berjalan sangat pelan.", "yue": "爺爺行得好慢。" }
+    },
+    {
+      "id": "rinci",
+      "text": "rinci",
+      "pos": "形容詞",
+      "yue": "詳細",
+      "en": "detailed",
+      "example": { "id": "Kami perlu data yang rinci.", "yue": "我哋需要詳細嘅數據。" }
+    },
+    {
+      "id": "lanjut",
+      "text": "lanjut",
+      "pos": "形容詞",
+      "yue": "進一步",
+      "en": "further",
+      "trap": "「進一步、更詳細」通常說 lebih lanjut。",
+      "example": { "id": "Untuk informasi lebih lanjut, hubungi redaksi.", "yue": "想知多啲詳情，請聯絡編輯部。" }
+    }
+  ],
+  "forms": [
+    { "text": "nelayan", "pron": "nêlayan", "yue": "漁民" },
+    { "text": "pendapatan", "pron": "pêndapatan", "yue": "收入" },
+    { "text": "tangkapan", "yue": "漁獲、捉到嘅嘢" },
+    { "text": "ulangi", "yue": "重複（詞根＋-i）" },
+    { "text": "kali", "yue": "次" },
+    { "text": "ketua", "pron": "kêtua", "yue": "組長、會長" }
+  ],
+  "contrasts": [["l", "n"], ["p", "b"], ["r", "l"]],
+  "grammar": {
+    "point": "請對方解釋：maksud、misalnya、artinya",
+    "focus": "clarify",
+    "explain": "受訪者的話不清楚時，不要猜，要追問。最穩妥的是覆述自己的理解請對方確認：Maksud Bapak, harga ikan turun?（你的意思是魚價跌了？）。單獨一句 Apa maksud Bapak? 可能像在質問，宜避免。\n\n想要例子，問 Bisa memberikan contoh?；想聽詳細一點，問 Bisa dijelaskan lebih lanjut?（字面是「可否被進一步解釋」，用 di- 被動，聽起來不像在指責對方說得不好）。\n\n對方舉例時常用 misalnya，下結論或換個講法時常用 artinya。maksud 指說話人想表達的意思，arti 指詞語本身的意義。沒聽清楚可請對方重複：Maaf, bisa diulangi?",
+    "examples": [
+      { "id": "Maksud Ibu, sekolah itu akan ditutup?", "yue": "女士，你嘅意思係嗰間學校會閂？", "gloss": "意思／您／學校／那／將／被關閉" },
+      { "id": "Bisa dijelaskan lebih lanjut, Pak?", "yue": "先生，可唔可以再講清楚啲？", "gloss": "可以／被解釋／更／進一步／先生" },
+      { "id": "Bisa memberikan contoh dari program itu?", "yue": "嗰項計劃，可唔可以舉個例？", "gloss": "可以／給／例子／從／計劃／那" },
+      {
+        "id": "Kantor tutup besok, artinya rapat kita batal.",
+        "yue": "辦公室聽日唔開，即係話我哋個會取消。",
+        "gloss": "辦公室／關閉／明天／意思是／會議／我們／取消"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, hari ini kamu akan mewawancarai juru bicara kelompok nelayan itu, ya?",
+      "yue": "Maya，你今日會訪問嗰個漁民小組嘅發言人，係咪？"
+    },
+    { "speaker": "Maya", "id": "Ya, Pak. Tetapi dia berbicara sangat cepat.", "yue": "係呀，Budi 生。不過佢講嘢好快。" },
+    {
+      "speaker": "Budi",
+      "id": "Kamu bisa meminta dia berbicara lebih pelan. Jangan takut mengulangi pertanyaan.",
+      "yue": "你可以請佢講慢啲。唔好怕重複問題。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Kalau jawabannya tidak jelas, saya akan bertanya lebih lanjut dan meminta contoh.",
+      "yue": "好。如果佢答得唔清楚，我會再追問，請佢舉例。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Bagus. Datanya harus rinci, misalnya pendapatan setiap hari.",
+      "yue": "好。資料要詳細，例如每日嘅收入。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-02-1-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
+      "answer": "lama"
+    },
+    {
+      "id": "L4-02-1-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Maaf, bisa diulangi sekali lagi, Pak?",
+      "yue": "先生，唔好意思，可唔可以再講多一次？"
+    },
+    {
+      "id": "L4-02-1-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Tolong berbicara lebih pelan, Bu.",
+      "yue": "女士，唔該講慢啲。"
+    },
+    {
+      "id": "L4-02-1-x4",
+      "type": "fill",
+      "focus": "clarify",
+      "sentence": "___ Bapak, nelayan tidak pergi ke laut setiap hari?",
+      "yue": "先生，你嘅意思係漁民唔係日日出海？",
+      "options": ["Maksud", "Contoh", "Rinci"],
+      "answer": "Maksud"
+    },
+    {
+      "id": "L4-02-1-x5",
+      "type": "fill",
+      "focus": "i-verb",
+      "sentence": "Tolong ___ angka itu, Pak.",
+      "yue": "先生，唔該將嗰個數字重複一次。（用詞根加 -i，唔使加 me-；詞根 ulang）",
+      "answer": "ulangi"
+    },
+    {
+      "id": "L4-02-1-x6",
+      "type": "order",
+      "focus": "clarify",
+      "yue": "唔好意思，我仲未明你嘅意思，先生。",
+      "tokens": ["maaf", "saya", "belum", "mengerti", "maksud", "Bapak"],
+      "answer": "Maaf, saya belum mengerti maksud Bapak.",
+      "accept": ["Saya belum mengerti maksud Bapak, maaf.", "Maaf, maksud Bapak belum saya mengerti."]
+    },
+    {
+      "id": "L4-02-1-x7",
+      "type": "translate",
+      "focus": "clarify",
+      "yue": "即係話，佢哋嘅收入跌咗。（用 artinya 開頭）",
+      "answer": "Artinya, pendapatan mereka turun.",
+      "accept": [
+        "Artinya, pendapatan mereka menurun.",
+        "Artinya, pendapatan mereka sudah turun.",
+        "Artinya, pendapatan mereka sudah menurun.",
+        "Artinya pendapatan mereka telah turun.",
+        "Artinya pendapatan mereka telah menurun."
+      ]
+    },
+    {
+      "id": "L4-02-1-x8",
+      "type": "translate",
+      "focus": "clarify",
+      "yue": "先生，可唔可以舉個例？（用 bisa 同 memberikan）",
+      "answer": "Bisa Bapak memberikan contoh?",
+      "accept": [
+        "Bapak bisa memberikan contoh?",
+        "Apakah Bapak bisa memberikan contoh?",
+        "Bisakah Bapak memberikan contoh?",
+        "Bisa memberikan contoh, Pak?",
+        "Pak, bisa memberikan contoh?",
+        "Bisa Bapak memberikan contohnya?",
+        "Bisa Anda memberikan contoh?",
+        "Anda bisa memberikan contoh?",
+        "Apakah Anda bisa memberikan contoh?",
+        "Bisakah Anda memberikan contoh?",
+        "Bisa memberikan satu contoh, Pak?",
+        "Bisa Bapak memberikan satu contoh?"
+      ]
+    },
+    {
+      "id": "L4-02-1-x9",
+      "type": "speak",
+      "focus": "clarify",
+      "text": "Maksud Bapak, pendapatan nelayan terus menurun?",
+      "yue": "先生，你嘅意思係漁民嘅收入一直跌？"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、地區和數字全部虛構；望加錫只是借用的地名）：你是記者 Maya，想報道望加錫沿岸一個地區的漁民收入下跌。受訪者 Hasan 是當地一個漁民小組的發言人，已同意受訪。目標是把籠統的說法追問到具體的例子和數字。每次只問一件事。",
+    "turns": [
+      {
+        "cue": "先多謝他願意受訪，然後問這一區漁民現在的情況怎樣。",
+        "ask": {
+          "id": "Terima kasih sudah bersedia diwawancarai, Pak Hasan. Bagaimana kondisi nelayan di daerah ini sekarang?",
+          "yue": "Hasan 生，多謝你願意接受訪問。呢一區嘅漁民而家情況點呀？"
+        },
+        "reply": { "id": "Sulit, Mbak. Sejak bulan Oktober, pendapatan kami turun terus.", "yue": "好艱難呀。由十月起，我哋嘅收入一直跌。" }
+      },
+      {
+        "cue": "他只說收入下跌。客氣地請他再詳細解釋。",
+        "ask": { "id": "Bisa dijelaskan lebih lanjut, Pak?", "yue": "先生，可唔可以再講詳細啲？" },
+        "reply": {
+          "id": "Dulu setiap nelayan mendapat sekitar seratus lima puluh ribu rupiah setiap hari. Sekarang hanya sekitar sembilan puluh ribu, karena tangkapan kami menurun.",
+          "yue": "以前每個漁民每日賺大約十五萬印尼盾。而家得大約九萬，因為我哋嘅漁獲少咗。"
+        }
+      },
+      {
+        "cue": "用自己的話覆述，確認他是指捕到的魚少了。",
+        "ask": { "id": "Maksud Bapak, jumlah ikan yang didapat sekarang lebih kecil?", "yue": "先生，你嘅意思係而家捉到嘅魚少咗？" },
+        "reply": {
+          "id": "Benar. Dulu setiap nelayan mendapat sekitar dua puluh kilogram setiap kali pergi ke laut. Sekarang hanya sekitar sepuluh kilogram.",
+          "yue": "啱。以前每個漁民每次出海捉到大約二十公斤。而家得大約十公斤。"
+        }
+      },
+      {
+        "cue": "問他認為漁獲為甚麼減少。",
+        "ask": { "id": "Menurut Bapak, mengapa tangkapan nelayan menurun?", "yue": "先生，你覺得點解漁民嘅漁獲少咗呢？" },
+        "reply": { "id": "Menurut saya, air laut semakin kotor. Cuaca juga sering tidak baik.", "yue": "我覺得海水愈嚟愈污糟。天氣亦經常唔好。" }
+      },
+      {
+        "cue": "「海水愈來愈髒」太籠統。請他舉一個例子。",
+        "ask": { "id": "Bisa memberikan contoh tentang air laut yang kotor, Pak?", "yue": "先生，海水污糟呢一點，可唔可以舉個例？" },
+        "reply": {
+          "id": "Misalnya, kami sering mendapat sampah plastik, bukan ikan. Cuaca yang tidak baik juga membuat kami tidak bisa pergi ke laut setiap hari.",
+          "yue": "例如我哋成日撈到膠垃圾，唔係魚。天氣唔好亦令我哋冇辦法日日出海。"
+        }
+      },
+      {
+        "cue": "承接他最後一句，問現在每星期出海多少次。",
+        "ask": { "id": "Sekarang nelayan pergi ke laut berapa kali setiap minggu, Pak?", "yue": "先生，而家漁民每星期出海幾多次？" },
+        "reply": { "id": "Biasanya hanya tiga kali. Dulu enam kali.", "yue": "通常得三次。以前有六次。" }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-02-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Sekarang setiap nelayan mendapat sekitar ___ kilogram setiap kali pergi ke laut.",
+        "yue": "照受訪者回答：而家每個漁民每次出海大約捉到幾多公斤魚？",
+        "options": ["sepuluh", "dua puluh", "tiga puluh"],
+        "answer": "sepuluh"
+      },
+      {
+        "id": "L4-02-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Sekarang nelayan biasanya pergi ke laut ___ setiap minggu.",
+        "yue": "照受訪者回答：漁民而家通常每星期出海幾多次？",
+        "options": ["tiga kali", "enam kali", "dua kali"],
+        "answer": "tiga kali"
+      },
+      {
+        "id": "L4-02-1-j3",
+        "type": "fill",
+        "focus": "clarify",
+        "sentence": "Air laut semakin kotor, Pak? ___",
+        "yue": "Hasan 話海水愈嚟愈污糟，想請佢舉例，應該點問？",
+        "options": ["Bisa memberikan contoh?", "Bisa berbicara lebih pelan?", "Bisa mengulangi angka itu?"],
+        "answer": "Bisa memberikan contoh?"
+      }
+    ]
+  }
+}

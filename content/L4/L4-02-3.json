@@ -1,0 +1,292 @@
+{
+  "id": "L4-02-3",
+  "unit": "L4-02",
+  "title": "由筆記到段落",
+  "words": [
+    {
+      "id": "catatan",
+      "text": "catatan",
+      "pos": "名詞",
+      "yue": "筆記",
+      "en": "notes",
+      "root": "catat",
+      "example": { "id": "Catatan wartawan itu sangat rinci.", "yue": "嗰個記者嘅筆記好詳細。" }
+    },
+    {
+      "id": "poin",
+      "text": "poin",
+      "pos": "名詞",
+      "yue": "重點",
+      "en": "point",
+      "enBridge": "point → poin。",
+      "example": { "id": "Ada tiga poin penting dalam laporan itu.", "yue": "嗰份報告有三個重點。" }
+    },
+    {
+      "id": "mencatat",
+      "text": "mencatat",
+      "pron": "mêncatat",
+      "pos": "動詞",
+      "yue": "記錄",
+      "en": "to note down, record",
+      "root": "catat",
+      "example": { "id": "Dia mencatat nama setiap narasumber.", "yue": "佢記低每個受訪者嘅名。" }
+    },
+    {
+      "id": "lengkap",
+      "text": "lengkap",
+      "pron": "lêngkap",
+      "pos": "形容詞",
+      "yue": "齊全",
+      "en": "complete",
+      "example": { "id": "Data dari dinas itu belum lengkap.", "yue": "嗰個部門嘅數據仲未齊全。" }
+    },
+    {
+      "id": "singkat",
+      "text": "singkat",
+      "pos": "形容詞",
+      "yue": "簡短",
+      "en": "brief, short",
+      "example": { "id": "Jawaban menteri itu sangat singkat.", "yue": "嗰位部長嘅回答好簡短。" }
+    },
+    {
+      "id": "urutan",
+      "text": "urutan",
+      "pos": "名詞",
+      "yue": "次序",
+      "en": "order, sequence",
+      "root": "urut",
+      "example": { "id": "Urutan kejadian itu belum jelas.", "yue": "嗰件事嘅先後次序仲未清楚。" }
+    },
+    {
+      "id": "kalimat",
+      "text": "kalimat",
+      "pos": "名詞",
+      "yue": "句子",
+      "en": "sentence",
+      "trap": "kalimat 是「句子」；「詞」是 kata。",
+      "example": { "id": "Kalimat ini terlalu panjang.", "yue": "呢句太長。" }
+    },
+    {
+      "id": "menyusun",
+      "text": "menyusun",
+      "pron": "mênyusun",
+      "pos": "動詞",
+      "yue": "編排、組織",
+      "en": "to arrange, compose",
+      "root": "susun",
+      "example": { "id": "Kami sedang menyusun jadwal wawancara.", "yue": "我哋編排緊訪問時間表。" }
+    }
+  ],
+  "forms": [
+    { "text": "catat", "yue": "記錄（詞根）" },
+    { "text": "susun", "yue": "編排（詞根）" },
+    { "text": "meningkatkan", "pron": "mêningkatkan", "yue": "提高、增加" }
+  ],
+  "contrasts": [["p", "t"], ["k", "g"], ["m", "n"]],
+  "grammar": {
+    "point": "dengan＋動詞：藉着；一句一個重點",
+    "focus": "dengan-means",
+    "explain": "dengan 加動詞表示「藉着做某事」，相當於英文的 by + -ing：Nelayan mendapat uang dengan menjual ikan.（漁民靠賣魚賺錢）。後面多用 me- 動詞的主動形式。\n\n句子開首也可以先講方法：Dengan menyusun catatan, saya bisa menulis lebih cepat. 這時後半句的主語通常就是做那個動作的人。\n\n由筆記寫成段落時，先按重要次序排列重點，再一句寫一個重點。報道的第一句通常交代最重要的消息：誰、做甚麼、甚麼時候；背景和引述放在後面。",
+    "examples": [
+      {
+        "id": "Wartawan itu memeriksa informasi dengan menghubungi polisi.",
+        "yue": "嗰個記者聯絡警方嚟核對資料。",
+        "gloss": "記者／那／檢查／資訊／藉着／聯絡／警方"
+      },
+      {
+        "id": "Anda bisa membantu nelayan dengan membeli ikan mereka.",
+        "yue": "你可以透過買漁民啲魚嚟幫佢哋。",
+        "gloss": "您／可以／幫助／漁民／藉着／買／魚／他們"
+      },
+      {
+        "id": "Pemerintah ingin meningkatkan pendapatan warga dengan membuka lapangan kerja.",
+        "yue": "政府想透過創造職位嚟提高居民收入。",
+        "gloss": "政府／想／提高／收入／居民／藉着／開創／就業機會"
+      },
+      {
+        "id": "Dengan menyusun catatan, saya bisa menulis lebih cepat.",
+        "yue": "整理好筆記，我就可以寫得快啲。",
+        "gloss": "藉着／編排／筆記／我／可以／寫／更／快"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Budi, catatan saya sudah lengkap, tetapi urutannya belum jelas.",
+      "yue": "Budi 生，我嘅筆記齊晒，不過次序仲未清楚。"
+    },
+    { "speaker": "Budi", "id": "Kamu bisa mulai dengan memilih poin yang paling penting.", "yue": "你可以由揀最重要嘅重點開始。" },
+    {
+      "speaker": "Maya",
+      "id": "Poin itu adalah pertemuan pemerintah dengan nelayan, Pak.",
+      "yue": "嗰個重點係政府同漁民開會，Budi 生。"
+    },
+    { "speaker": "Budi", "id": "Baik. Tulis satu poin dalam satu kalimat.", "yue": "好。一句寫一個重點。" },
+    { "speaker": "Maya", "id": "Apakah semua angka yang saya catat harus masuk?", "yue": "我記低嘅數字係咪全部都要寫入去？" },
+    {
+      "speaker": "Budi",
+      "id": "Tidak. Dengan memilih angka yang penting saja, kamu bisa membuat berita itu tetap singkat.",
+      "yue": "唔使。淨係揀重要嘅數字，你就可以令篇新聞保持簡短。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-02-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kilap", "yue": "光澤" }, { "text": "kilat", "yue": "閃電" }],
+      "answer": "kilat"
+    },
+    {
+      "id": "L4-02-3-x2",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Tolong catat tiga angka itu dengan lengkap.",
+      "yue": "唔該將嗰三個數字完整噉記低。"
+    },
+    {
+      "id": "L4-02-3-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Kalimat pertama harus singkat dan jelas.",
+      "yue": "第一句要簡短清楚。"
+    },
+    {
+      "id": "L4-02-3-x4",
+      "type": "fill",
+      "focus": "dengan-means",
+      "sentence": "Kami memeriksa angka itu ___ menghubungi dinas terkait.",
+      "yue": "我哋藉住聯絡相關部門嚟核對嗰個數字。",
+      "options": ["dengan", "oleh", "pada"],
+      "answer": "dengan"
+    },
+    {
+      "id": "L4-02-3-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Wartawan itu sedang ___ catatannya.",
+      "yue": "嗰個記者整理緊佢嘅筆記。（用 me- 形式，詞根 susun）",
+      "answer": "menyusun"
+    },
+    {
+      "id": "L4-02-3-x6",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰啲重點嘅次序要清楚。",
+      "tokens": ["urutan", "poin", "itu", "harus", "jelas"],
+      "answer": "Urutan poin itu harus jelas."
+    },
+    {
+      "id": "L4-02-3-x7",
+      "type": "translate",
+      "focus": "dengan-means",
+      "yue": "佢哋靠賣魚增加收入。（用 dengan 同 meningkatkan）",
+      "answer": "Mereka meningkatkan pendapatan dengan menjual ikan.",
+      "accept": [
+        "Mereka meningkatkan pendapatan mereka dengan menjual ikan.",
+        "Dengan menjual ikan, mereka meningkatkan pendapatan.",
+        "Dengan menjual ikan, mereka meningkatkan pendapatan mereka.",
+        "Mereka meningkatkan pendapatannya dengan menjual ikan."
+      ]
+    },
+    {
+      "id": "L4-02-3-x8",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "我嘅筆記仲未齊全。",
+      "answer": "Catatan saya belum lengkap.",
+      "accept": ["Catatan saya masih belum lengkap.", "Catatanku belum lengkap.", "Catatanku masih belum lengkap."]
+    },
+    {
+      "id": "L4-02-3-x9",
+      "type": "speak",
+      "focus": "dengan-means",
+      "text": "Dengan mencatat poin penting, saya bisa menyusun kalimat yang singkat.",
+      "yue": "記低重點，我就可以寫出簡短嘅句子。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：你是記者 Maya。漁民收入下跌的報道刊出後，市政府確認了與漁民開會的日期。根據下面的筆記寫一則跟進消息給一般讀者，約七句。人物、地區、日期和數字全部虛構；望加錫只是借用的地名。",
+    "notes": [
+      "Hasan：小組有四十名漁民，他是小組的發言人",
+      "Hasan 說，漁民會在會上提交需要清單；他們希望得到援助，以及一項清理沙灘的計劃",
+      "市政府發言人 Sari 確認：一月十三日（星期三）與漁民開會，地點是市政府辦公室，目的是為收入下跌尋找解決方法",
+      "一名居民說有公司把垃圾倒進海裏（沒有任何證據，未能查證）",
+      "Hasan：十月起，每個漁民每天的收入由約十五萬印尼盾跌至約九萬",
+      "Sari：收入下跌的成因仍在查核",
+      "Hasan 說他的兒子剛中學畢業（閒談，與事件無關）"
+    ],
+    "model": [
+      {
+        "id": "Pemerintah Kota Makassar akan bertemu dengan para nelayan pada hari Rabu, tanggal tiga belas Januari, untuk mencari solusi atas menurunnya pendapatan mereka.",
+        "yue": "望加錫市政府會喺一月十三號星期三同漁民開會，為佢哋收入下跌搵解決方法。"
+      },
+      {
+        "id": "Menurut juru bicara pemerintah kota, Sari, pertemuan itu akan diadakan di kantor pemerintah kota.",
+        "yue": "據市政府發言人 Sari 講，會議會喺市政府辦公室舉行。"
+      },
+      {
+        "id": "Juru bicara kelompok nelayan, Hasan, mengatakan bahwa sejak bulan Oktober pendapatan setiap nelayan turun dari sekitar seratus lima puluh ribu rupiah menjadi sekitar sembilan puluh ribu rupiah setiap hari.",
+        "yue": "漁民小組發言人 Hasan 話，由十月起，每個漁民每日嘅收入由大約十五萬印尼盾跌到大約九萬。"
+      },
+      { "id": "Dalam kelompok itu ada empat puluh orang nelayan.", "yue": "嗰個小組有四十個漁民。" },
+      {
+        "id": "Menurut Hasan, para nelayan akan menyampaikan daftar kebutuhan mereka dalam pertemuan tersebut.",
+        "yue": "Hasan 話，漁民會喺會上提交佢哋嘅需要清單。"
+      },
+      {
+        "id": "“Kami berharap ada bantuan dan program untuk membersihkan pantai,” ujar Hasan.",
+        "yue": "「我哋希望有援助，同清理沙灘嘅計劃。」Hasan 話。"
+      },
+      {
+        "id": "Sementara itu, Sari mengatakan bahwa pemerintah masih menyelidiki penyebab masalah tersebut.",
+        "yue": "另一方面，Sari 話政府仲查緊問題嘅成因。"
+      }
+    ],
+    "checklist": [
+      "第一句有沒有先寫最重要的新消息（開會的日期和目的）？",
+      "是否一句只寫一個重點，次序由重要到次要？",
+      "收入數字和發言有沒有註明是誰說的（menurut、mengatakan、ujar）？",
+      "有沒有刪去未能查證的倒垃圾說法，以及無關的閒談？",
+      "有沒有清楚寫出成因仍在查核，而沒有當成已有結論？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-02-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___.",
+        "yue": "邊句最適合做呢則跟進消息嘅第一句？",
+        "options": [
+          "Pemerintah kota akan bertemu dengan nelayan untuk mencari solusi",
+          "Hasan adalah kepala kelompok nelayan itu",
+          "Pertemuan itu akan diadakan di kantor"
+        ],
+        "answer": "Pemerintah kota akan bertemu dengan nelayan untuk mencari solusi"
+      },
+      {
+        "id": "L4-02-3-j2",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Pertemuan itu akan ___ di kantor pemerintah kota.",
+        "yue": "將「Pemerintah akan mengadakan pertemuan itu di kantor pemerintah kota.」改成被動：會議會喺市政府辦公室舉行。（用 di- 形式，保留 -kan，詞根 ada）",
+        "answer": "diadakan"
+      },
+      {
+        "id": "L4-02-3-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___.",
+        "yue": "照筆記，邊句未能查證，唔應該寫入報道？",
+        "options": [
+          "Sebuah perusahaan membuang sampah ke laut",
+          "Pemerintah masih menyelidiki penyebab masalah itu",
+          "Nelayan berharap ada bantuan"
+        ],
+        "answer": "Sebuah perusahaan membuang sampah ke laut"
+      }
+    ]
+  }
+}

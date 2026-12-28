@@ -1,0 +1,304 @@
+{
+  "id": "L4-05-1",
+  "unit": "L4-05",
+  "title": "面對失去親人嘅人",
+  "words": [
+    {
+      "id": "turut",
+      "text": "turut",
+      "pos": "動詞",
+      "yue": "一同、亦",
+      "en": "also, to join in",
+      "trap": "turut 表示「一起、也參與其中」。慰問時的固定說法是 turut berdukacita。",
+      "example": { "id": "Kami turut senang mendengar kabar itu.", "yue": "聽到嗰個消息，我哋都替你開心。" }
+    },
+    {
+      "id": "berduka",
+      "text": "berduka",
+      "pron": "bêrduka",
+      "pos": "動詞",
+      "yue": "哀傷",
+      "en": "to mourn, be grieving",
+      "root": "duka",
+      "trap": "慰問的固定詞 berdukacita 在字典連寫；日常亦常見分寫 berduka cita。",
+      "example": { "id": "Keluarga itu masih berduka.", "yue": "嗰家人仲喺哀傷之中。" }
+    },
+    {
+      "id": "perasaan",
+      "text": "perasaan",
+      "pron": "pêrasaan",
+      "pos": "名詞",
+      "yue": "感受、心情",
+      "en": "feeling",
+      "root": "rasa",
+      "trap": "事故發生不久，不宜劈頭就問 Bagaimana perasaan Ibu?，受訪者會覺得記者只想要眼淚。",
+      "example": { "id": "Dia belum bisa menjelaskan perasaannya.", "yue": "佢仲未講得出自己嘅感受。" }
+    },
+    {
+      "id": "sabar",
+      "text": "sabar",
+      "pos": "形容詞",
+      "yue": "有耐性、忍耐",
+      "en": "patient",
+      "trap": "對哀傷的人說 sabar，是請對方堅忍、撐住，不是嫌對方心急。",
+      "example": { "id": "Kami akan menunggu dengan sabar.", "yue": "我哋會耐心噉等。" }
+    },
+    {
+      "id": "kuat",
+      "text": "kuat",
+      "pos": "形容詞",
+      "yue": "強、堅強",
+      "en": "strong",
+      "example": { "id": "Nenek saya masih kuat.", "yue": "我阿嫲仲好壯健。" }
+    },
+    {
+      "id": "menangis",
+      "text": "menangis",
+      "pron": "mênangis",
+      "pos": "動詞",
+      "yue": "喊",
+      "en": "to cry",
+      "root": "tangis",
+      "example": { "id": "Anak kecil itu menangis di sekolah.", "yue": "嗰個細路喺學校喊。" }
+    },
+    {
+      "id": "mengenang",
+      "text": "mengenang",
+      "pron": "mêngênang",
+      "pos": "動詞",
+      "yue": "懷念",
+      "en": "to remember, commemorate",
+      "root": "kenang",
+      "trap": "mengenang 用於回想、紀念人和往事，不是一般的「記得要做某事」。",
+      "example": { "id": "Kami mengenang dia sebagai orang yang baik.", "yue": "喺我哋記憶入面，佢係一個好人。" }
+    },
+    {
+      "id": "almarhum",
+      "text": "almarhum",
+      "pos": "名詞",
+      "yue": "已故（男）",
+      "en": "the late (man)",
+      "trap": "almarhum 指男性死者，女性用 almarhumah。這兩個詞帶伊斯蘭背景；對非穆斯林死者，報道常改用較中性的 mendiang。",
+      "example": { "id": "Almarhum adalah seorang petani.", "yue": "死者生前係一個農夫。" }
+    }
+  ],
+  "forms": [
+    { "text": "berdukacita", "pron": "bêrdukacita", "yue": "哀悼" },
+    { "text": "almarhumah", "yue": "已故（女）" },
+    { "text": "kenang", "pron": "kênang", "yue": "懷念（詞根）" },
+    { "text": "semoga", "pron": "sêmoga", "yue": "但願" },
+    { "text": "evakuasi", "pron": "évakuasi", "yue": "疏散、撤離（名詞；詞根）" }
+  ],
+  "contrasts": [["r", "l"], ["d", "t"], ["ng", "n"]],
+  "grammar": {
+    "point": "turut berdukacita：先慰問，後發問",
+    "focus": "condolence",
+    "explain": "採訪失去親人的人，次序是：先表明身分，再慰問，然後才徵求同意發問。最穩妥的慰問句是 Kami turut berdukacita（我們深表哀悼）。可以用 atas meninggalnya … 交代為誰哀悼。\n\nturut 是「一同」，berdukacita 是「哀悼」。其後常接一句祝願，用 semoga（但願）開頭：Semoga keluarga Ibu tetap kuat.\n\n提問要用邀請式，讓對方可以拒絕：Apakah Ibu bersedia bercerita? 再加一句 Ibu tidak perlu menjawab kalau belum siap（未準備好可以不答）。不要追問死狀，也不要催促。",
+    "examples": [
+      {
+        "id": "Kami turut berdukacita atas meninggalnya ayah Ibu.",
+        "yue": "女士，對於你爸爸離世，我哋深表哀悼。",
+        "gloss": "我們／一同／哀悼／對／去世／父親／您"
+      },
+      { "id": "Semoga keluarga Ibu tetap kuat.", "yue": "希望女士你一家人繼續堅強。", "gloss": "但願／家人／您／保持／堅強" },
+      {
+        "id": "Apakah Ibu bersedia bercerita tentang almarhum?",
+        "yue": "女士，你願唔願意講下已故嗰位先生嘅事？",
+        "gloss": "是否／您／願意／講述／關於／已故者"
+      },
+      { "id": "Ibu tidak perlu menjawab kalau belum siap.", "yue": "女士，如果你未準備好，唔使答。", "gloss": "您／不／必／回答／如果／未／準備好" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, keluarga korban banjir itu masih berduka. Kamu harus sabar.",
+      "yue": "Maya，嗰個水浸死者嘅屋企人仲喺哀傷之中。你一定要有耐性。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik, Pak. Sebelum bertanya, saya akan menyampaikan bahwa kami turut berdukacita.",
+      "yue": "好嘅，Budi 生。發問之前，我會先表示我哋深切哀悼。"
+    },
+    { "speaker": "Budi", "id": "Bagus. Jangan langsung menanyakan perasaannya.", "yue": "好。唔好一開口就問佢有咩感受。" },
+    { "speaker": "Maya", "id": "Bagaimana kalau dia menangis, Pak?", "yue": "如果佢喊呢，Budi 生？" },
+    {
+      "speaker": "Budi",
+      "id": "Tunggu dengan sabar. Dia tidak perlu menjawab kalau belum siap.",
+      "yue": "耐心噉等。佢未準備好就唔使答。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Saya juga akan bertanya bagaimana keluarga ingin mengenang almarhum.",
+      "yue": "好。我亦會問屋企人想點樣懷念死者。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-05-1-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tari", "yue": "舞" }, { "text": "dari", "yue": "由、嚟自" }],
+      "answer": "dari"
+    },
+    {
+      "id": "L4-05-1-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Kami turut berdukacita atas kejadian ini, Pak.",
+      "yue": "先生，對於今次嘅事，我哋深表哀悼。"
+    },
+    {
+      "id": "L4-05-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Setelah evakuasi, para warga tidur di sekolah.",
+      "yue": "疏散之後，啲居民喺學校瞓。"
+    },
+    {
+      "id": "L4-05-1-x4",
+      "type": "fill",
+      "focus": "condolence",
+      "sentence": "Kami ___ berdukacita atas meninggalnya suami Ibu.",
+      "yue": "女士，對於你丈夫離世，我哋深表哀悼。",
+      "options": ["turut", "terus", "harus"],
+      "answer": "turut"
+    },
+    {
+      "id": "L4-05-1-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Seluruh keluarga akan ___ almarhumah.",
+      "yue": "全家人都會懷念佢（已故嗰位女士）。（用 me- 形式，詞根 kenang）",
+      "answer": "mengenang"
+    },
+    {
+      "id": "L4-05-1-x6",
+      "type": "order",
+      "focus": "condolence",
+      "yue": "希望先生你一家人繼續忍耐落去。",
+      "tokens": ["semoga", "keluarga", "Bapak", "tetap", "sabar"],
+      "answer": "Semoga keluarga Bapak tetap sabar.",
+      "accept": ["Keluarga Bapak semoga tetap sabar."]
+    },
+    {
+      "id": "L4-05-1-x7",
+      "type": "translate",
+      "focus": "condolence",
+      "yue": "女士，你願唔願意講下已故嗰位女士嘅事？（用 bersedia、bercerita、almarhumah）",
+      "answer": "Apakah Ibu bersedia bercerita tentang almarhumah?",
+      "accept": [
+        "Ibu bersedia bercerita tentang almarhumah?",
+        "Bersediakah Ibu bercerita tentang almarhumah?",
+        "Apakah Ibu bersedia untuk bercerita tentang almarhumah?",
+        "Apakah Anda bersedia bercerita tentang almarhumah?",
+        "Bu, apakah Ibu bersedia bercerita tentang almarhumah?",
+        "Apakah Ibu bersedia bercerita tentang almarhumah, Bu?",
+        "Apakah Ibu bersedia bercerita mengenai almarhumah?",
+        "Apa Ibu bersedia bercerita tentang almarhumah?"
+      ]
+    },
+    {
+      "id": "L4-05-1-x8",
+      "type": "translate",
+      "focus": "kita-kami",
+      "yue": "我哋（唔包括你）一同哀悼。（用 turut）",
+      "answer": "Kami turut berdukacita.",
+      "accept": ["Kami turut berduka cita.", "Kami turut berduka."]
+    },
+    {
+      "id": "L4-05-1-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Kalau Ibu belum kuat, kita bisa berbicara besok.",
+      "yue": "女士，如果你仲未頂得住，我哋可以聽日先傾。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、村莊和水災全部虛構；三寶瓏只是借用的地名）：星期六凌晨，三寶瓏附近一條村水浸，58 歲農夫 Hasan 身亡。你是記者 Maya，星期日在臨時安置點見到他的女兒 Rina。Rina 住在市內，那晚不在村裏；她事前已答應見面。語氣要輕，每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼，介紹自己的名字和職業，然後代表編輯部對她父親離世表示哀悼。先不要提問。",
+        "ask": {
+          "id": "Selamat siang, Mbak Rina. Saya Maya, jurnalis dari Jakarta. Kami turut berdukacita atas meninggalnya ayah Mbak.",
+          "yue": "Rina 小姐，午安。我係 Maya，雅加達嘅記者。對於你爸爸離世，我哋深表哀悼。"
+        },
+        "reply": {
+          "id": "Terima kasih, Mbak Maya. Silakan duduk. Keluarga kami masih sangat berduka.",
+          "yue": "多謝你，Maya。請坐。我哋屋企人仲好傷心。"
+        }
+      },
+      {
+        "cue": "客氣地問她是否願意講父親的事，同時讓她知道未準備好可以不答。",
+        "ask": {
+          "id": "Apakah Mbak bersedia bercerita tentang almarhum? Kalau belum siap, Mbak tidak perlu menjawab.",
+          "yue": "你願唔願意講下伯父嘅事？如果未準備好，唔使答。"
+        },
+        "reply": { "id": "Saya bersedia. Saya ingin orang tahu bahwa ayah saya orang baik.", "yue": "我願意。我想大家知道我爸爸係一個好人。" }
+      },
+      {
+        "cue": "她說父親是好人。承接這句，問她希望記住一個怎樣的父親。",
+        "ask": { "id": "Mbak ingin mengenang almarhum sebagai orang yang seperti apa?", "yue": "你想記住伯父係一個點樣嘅人？" },
+        "reply": {
+          "id": "Sebagai petani yang sabar. Dia selalu membantu tetangga, bahkan pada malam banjir itu.",
+          "yue": "一個好有耐性嘅農夫。佢成日幫街坊，連水浸嗰晚都係。"
+        }
+      },
+      {
+        "cue": "她提到水浸那晚。客氣地問鄰居有沒有告訴她甚麼。",
+        "ask": { "id": "Kalau boleh tahu, apa kata tetangga tentang malam itu?", "yue": "可唔可以問下，街坊點講嗰晚嘅事？" },
+        "reply": {
+          "id": "Menurut Ibu Wati, ayah saya membantu dia dan anaknya naik ke tempat yang lebih tinggi. Setelah itu, ayah saya pergi lagi dan tidak kembali.",
+          "yue": "Wati 女士話，我爸爸幫佢同佢個仔女上咗去高啲嘅地方。之後爸爸又再走開，就冇返嚟。"
+        }
+      },
+      {
+        "cue": "她講到這裏哭了。不要催她，先道歉，再問她要不要休息一下。",
+        "ask": { "id": "Maaf, Mbak. Apakah Mbak mau beristirahat sebentar?", "yue": "唔好意思。你想唔想抖一陣？" },
+        "reply": { "id": "Tidak apa-apa, saya masih kuat. Silakan lanjut.", "yue": "唔緊要，我仲頂得住。繼續啦。" }
+      },
+      {
+        "cue": "刊登前徵求同意：可不可以在新聞中寫出她父親的姓名和年齡。",
+        "ask": { "id": "Bolehkah kami menulis nama dan umur ayah Mbak dalam berita?", "yue": "我哋可唔可以喺新聞度寫你爸爸嘅名同年紀？" },
+        "reply": {
+          "id": "Boleh. Nama ayah saya Hasan, umurnya lima puluh delapan tahun. Namun, tolong jangan menulis alamat rumah kami.",
+          "yue": "可以。我爸爸叫 Hasan，五十八歲。不過，唔該唔好寫我哋屋企嘅地址。"
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-05-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Menurut Ibu Wati, Pak Hasan membantu dia dan ___.",
+        "yue": "照受訪者回答：Wati 話 Pak Hasan 幫咗佢同邊個？",
+        "options": ["anaknya", "suaminya", "ibunya"],
+        "answer": "anaknya"
+      },
+      {
+        "id": "L4-05-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Menurut Rina, ___ tidak boleh ditulis dalam berita.",
+        "yue": "照受訪者回答：邊樣資料唔可以喺新聞度寫出嚟？",
+        "options": ["alamat rumah keluarganya", "nama ayahnya", "umur ayahnya"],
+        "answer": "alamat rumah keluarganya"
+      },
+      {
+        "id": "L4-05-1-j3",
+        "type": "fill",
+        "focus": "condolence",
+        "sentence": "Maaf, Mbak. ___",
+        "yue": "照模擬採訪：受訪者喊嘅時候，邊句最得體？",
+        "options": [
+          "Apakah Mbak mau beristirahat sebentar?",
+          "Mengapa Mbak masih menangis sekarang?",
+          "Apakah Mbak bisa menjawab lebih cepat?"
+        ],
+        "answer": "Apakah Mbak mau beristirahat sebentar?"
+      }
+    ]
+  }
+}

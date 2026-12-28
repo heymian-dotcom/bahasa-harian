@@ -1,0 +1,280 @@
+{
+  "id": "L4-02-2",
+  "unit": "L4-02",
+  "title": "有幾嚴重？",
+  "words": [
+    {
+      "id": "seberapa",
+      "text": "seberapa",
+      "pron": "sêbêrapa",
+      "pos": "疑問詞",
+      "yue": "幾（程度）",
+      "en": "how (big, much)",
+      "trap": "seberapa 後面多接形容詞，問程度：seberapa besar、seberapa sering。問實際數目通常用 berapa。",
+      "example": { "id": "Seberapa besar kota itu?", "yue": "嗰個城市有幾大？" }
+    },
+    {
+      "id": "sejauh",
+      "text": "sejauh",
+      "pron": "sêjauh",
+      "pos": "介詞",
+      "yue": "去到幾…；就…而言",
+      "en": "as far as; to what extent",
+      "root": "jauh",
+      "enBridge": "sejauh mana ≈ to what extent；sejauh ini ≈ so far。",
+      "example": { "id": "Sejauh ini, semua orang aman.", "yue": "到目前為止，所有人都安全。" }
+    },
+    {
+      "id": "penyebab",
+      "text": "penyebab",
+      "pron": "pênyêbab",
+      "pos": "名詞",
+      "yue": "成因",
+      "en": "cause",
+      "root": "sebab",
+      "example": { "id": "Polisi belum tahu penyebab kecelakaan itu.", "yue": "警方仲未知道嗰宗意外嘅成因。" }
+    },
+    {
+      "id": "solusi",
+      "text": "solusi",
+      "pos": "名詞",
+      "yue": "解決方法",
+      "en": "solution",
+      "enBridge": "solution → solusi。",
+      "example": { "id": "Kami masih mencari solusi.", "yue": "我哋仲搵緊解決方法。" }
+    },
+    {
+      "id": "langkah",
+      "text": "langkah",
+      "pos": "名詞",
+      "yue": "步驟、措施",
+      "en": "step, measure",
+      "example": { "id": "Apa langkah pertama kita?", "yue": "我哋第一步係乜嘢？" }
+    },
+    {
+      "id": "tantangan",
+      "text": "tantangan",
+      "pos": "名詞",
+      "yue": "挑戰",
+      "en": "challenge",
+      "root": "tantang",
+      "example": { "id": "Tantangan terbesar kami adalah biaya.", "yue": "我哋最大嘅挑戰係費用。" }
+    },
+    {
+      "id": "upaya",
+      "text": "upaya",
+      "pos": "名詞",
+      "yue": "努力、措施",
+      "en": "effort",
+      "trap": "upaya 較正式，新聞常見，意思接近 usaha。",
+      "example": { "id": "Upaya itu belum berhasil.", "yue": "嗰番努力仲未成功。" }
+    },
+    {
+      "id": "harapan",
+      "text": "harapan",
+      "pos": "名詞",
+      "yue": "希望",
+      "en": "hope",
+      "root": "harap",
+      "example": { "id": "Itu harapan semua warga.", "yue": "嗰個係全體居民嘅希望。" }
+    }
+  ],
+  "forms": [
+    { "text": "mengatasi", "pron": "mêngatasi", "yue": "解決、應付" },
+    { "text": "atasi", "yue": "解決（詞根＋-i）" },
+    { "text": "melaut", "pron": "mêlaut", "yue": "出海" },
+    { "text": "saja", "yue": "淨係；（apa saja）有邊啲" },
+    { "text": "harapkan", "yue": "希望（詞根＋-kan）" }
+  ],
+  "contrasts": [["k", ""], ["h", ""], ["n", "ng"]],
+  "grammar": {
+    "point": "seberapa、sejauh mana：程度問句",
+    "focus": "degree-question",
+    "explain": "問程度用 seberapa 加形容詞，相當於英文的 how + adjective：Seberapa besar dampaknya?（影響有多大？）。\n\nsejauh mana 相當於 to what extent，問事情做到甚麼地步：Sejauh mana pemerintah membantu?。sejauh ini 是另一個固定說法，意思是「到目前為止」，受訪官員常用。\n\n想請對方列出幾項內容，用 apa saja：Apa saja langkahnya?（有哪些措施？）。「解決問題」說 mengatasi masalah，詞根是 atas。問程度和清單的問題，比單問可否更容易得到具體答案。",
+    "examples": [
+      { "id": "Seberapa besar dampak banjir itu?", "yue": "嗰場水浸嘅影響有幾大？", "gloss": "多少／大／影響／水災／那" },
+      { "id": "Sejauh mana pemerintah sudah membantu warga?", "yue": "政府幫居民幫到咩程度？", "gloss": "到／哪裏／政府／已經／幫助／居民" },
+      {
+        "id": "Apa saja langkah untuk mengatasi masalah itu?",
+        "yue": "有邊啲措施解決嗰個問題？",
+        "gloss": "甚麼／（列舉）／措施／為了／解決／問題／那"
+      },
+      { "id": "Sejauh ini, belum ada solusi.", "yue": "到目前為止仲未有解決方法。", "gloss": "到／現在／尚未／有／解決方法" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Bu Sari, seberapa besar masalah nelayan di daerah itu?",
+      "yue": "Sari 女士，嗰一區漁民嘅問題有幾大？"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Cukup besar. Karena itu, kami sedang menyelidiki penyebabnya.",
+      "yue": "都幾大。所以我哋查緊成因。"
+    },
+    { "speaker": "Maya", "id": "Sejauh mana pemerintah sudah membantu mereka?", "yue": "政府幫佢哋幫到咩程度？" },
+    {
+      "speaker": "Sari",
+      "id": "Sejauh ini, kami sudah berbicara dengan dua puluh nelayan.",
+      "yue": "到目前為止，我哋已經同二十個漁民傾過。"
+    },
+    { "speaker": "Maya", "id": "Apa saja langkah pemerintah bulan depan?", "yue": "下個月政府有咩措施？" },
+    {
+      "speaker": "Sari",
+      "id": "Kami akan berdiskusi dengan para nelayan untuk mencari solusi.",
+      "yue": "我哋會同漁民討論，搵解決方法。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-02-2-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kota", "yue": "城市" }, { "text": "kotak", "yue": "盒" }],
+      "answer": "kota"
+    },
+    {
+      "id": "L4-02-2-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Langkah itu sudah mengubah kehidupan nelayan.",
+      "yue": "嗰項措施已經改變咗漁民嘅生活。"
+    },
+    {
+      "id": "L4-02-2-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Harapan nelayan adalah tangkapan mereka meningkat lagi.",
+      "yue": "漁民嘅希望係漁獲再次增加。"
+    },
+    {
+      "id": "L4-02-2-x4",
+      "type": "fill",
+      "focus": "degree-question",
+      "sentence": "___ mana upaya itu sudah berhasil?",
+      "yue": "嗰啲努力去到幾成功？",
+      "options": ["Sejauh", "Seberapa", "Sebanyak"],
+      "answer": "Sejauh"
+    },
+    {
+      "id": "L4-02-2-x5",
+      "type": "fill",
+      "focus": "i-verb",
+      "sentence": "Pemerintah harus ___ tantangan itu.",
+      "yue": "政府一定要應付嗰個挑戰。（用 me- 形式加 -i，詞根 atas）",
+      "answer": "mengatasi"
+    },
+    {
+      "id": "L4-02-2-x6",
+      "type": "order",
+      "focus": "degree-question",
+      "yue": "天氣對漁民嘅影響有幾大？",
+      "tokens": ["seberapa", "besar", "dampak", "cuaca", "bagi", "nelayan"],
+      "answer": "Seberapa besar dampak cuaca bagi nelayan?",
+      "accept": ["Dampak cuaca bagi nelayan seberapa besar?", "Bagi nelayan, seberapa besar dampak cuaca?"]
+    },
+    {
+      "id": "L4-02-2-x7",
+      "type": "translate",
+      "focus": "5w1h",
+      "yue": "嗰個問題嘅成因係乜嘢？（用 penyebab）",
+      "answer": "Apa penyebab masalah itu?",
+      "accept": [
+        "Apakah penyebab masalah itu?",
+        "Penyebab masalah itu apa?",
+        "Apa penyebab dari masalah itu?",
+        "Apa penyebab masalah tersebut?",
+        "Apakah penyebab masalah tersebut?",
+        "Penyebab masalah tersebut apa?",
+        "Apa yang menjadi penyebab masalah itu?"
+      ]
+    },
+    {
+      "id": "L4-02-2-x8",
+      "type": "translate",
+      "focus": "degree-question",
+      "yue": "政府有邊啲措施？（用 apa saja 同 langkah）",
+      "answer": "Apa saja langkah pemerintah?",
+      "accept": [
+        "Langkah pemerintah apa saja?",
+        "Apa saja langkah dari pemerintah?",
+        "Apa saja langkah-langkah pemerintah?",
+        "Langkah-langkah pemerintah apa saja?",
+        "Apa saja langkah yang diambil pemerintah?",
+        "Apa saja langkah yang dilakukan pemerintah?"
+      ]
+    },
+    {
+      "id": "L4-02-2-x9",
+      "type": "speak",
+      "focus": "degree-question",
+      "text": "Seberapa besar harapan Bapak kepada pemerintah?",
+      "yue": "先生，你對政府嘅期望有幾大？"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇根據漁民小組發言人 Hasan 和市政府發言人 Sari 的訪問寫成的報道（人物、地區和數字全部虛構；望加錫只是借用的地名）。分清哪些是漁民的說法，哪些是政府的回應。",
+    "lines": [
+      {
+        "id": "Pendapatan nelayan di sebuah daerah pantai di Makassar menurun sejak bulan Oktober.",
+        "yue": "望加錫一個沿岸地區嘅漁民收入由十月起下跌。"
+      },
+      {
+        "id": "Menurut juru bicara kelompok nelayan, Hasan, pendapatan setiap nelayan turun dari sekitar seratus lima puluh ribu rupiah menjadi sekitar sembilan puluh ribu rupiah setiap hari.",
+        "yue": "據漁民小組發言人 Hasan 講，每個漁民每日嘅收入由大約十五萬印尼盾跌到大約九萬。"
+      },
+      {
+        "id": "Dia mengatakan bahwa tangkapan setiap nelayan juga menurun dari sekitar dua puluh kilogram menjadi sekitar sepuluh kilogram setiap kali melaut.",
+        "yue": "佢話每個漁民每次出海嘅漁獲，亦由大約二十公斤跌到大約十公斤。"
+      },
+      {
+        "id": "“Laut yang kotor dan cuaca yang tidak baik menjadi tantangan besar bagi kami,” ujar Hasan.",
+        "yue": "「污糟嘅海同唔好嘅天氣，係我哋嘅大挑戰。」Hasan 話。"
+      },
+      { "id": "Ada empat puluh orang nelayan dalam kelompok itu.", "yue": "嗰個小組有四十個漁民。" },
+      {
+        "id": "Sementara itu, juru bicara pemerintah kota, Sari, mengatakan bahwa pemerintah masih menyelidiki penyebab masalah itu.",
+        "yue": "另一方面，市政府發言人 Sari 話，政府仲查緊問題嘅成因。"
+      },
+      {
+        "id": "Menurut Sari, pemerintah akan berdiskusi dengan para nelayan bulan depan untuk mencari solusi.",
+        "yue": "Sari 話，政府下個月會同漁民討論，搵解決方法。"
+      },
+      {
+        "id": "Hasan berharap upaya untuk membersihkan pantai dapat segera dimulai.",
+        "yue": "Hasan 希望清理沙灘嘅工作可以快啲開始。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-02-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut ___, pemerintah masih menyelidiki penyebab masalah itu.",
+        "yue": "照新聞：邊個話政府仲查緊成因？",
+        "options": ["Sari", "Hasan", "Maya"],
+        "answer": "Sari"
+      },
+      {
+        "id": "L4-02-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Pemerintah akan berdiskusi dengan para nelayan ___.",
+        "yue": "照新聞：政府幾時會同漁民討論？",
+        "options": ["bulan depan", "bulan Oktober", "minggu depan"],
+        "answer": "bulan depan"
+      },
+      {
+        "id": "L4-02-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Hasan berharap upaya untuk ___ dapat segera dimulai.",
+        "yue": "照新聞：Hasan 希望邊樣工作快啲開始？",
+        "options": ["membersihkan pantai", "menyelidiki masalah itu", "berdiskusi dengan pemerintah"],
+        "answer": "membersihkan pantai"
+      }
+    ]
+  }
+}

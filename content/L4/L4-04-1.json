@@ -1,0 +1,296 @@
+{
+  "id": "L4-04-1",
+  "unit": "L4-04",
+  "title": "你覺得點？",
+  "words": [
+    {
+      "id": "merasa",
+      "text": "merasa",
+      "pron": "mêrasa",
+      "pos": "動詞",
+      "yue": "覺得",
+      "en": "to feel",
+      "root": "rasa",
+      "trap": "merasa 多直接接形容詞；要表達對事情的意見，用 menurut saya 或 berpendapat 較清楚。",
+      "example": { "id": "Saya merasa senang hari ini.", "yue": "我今日覺得好開心。" }
+    },
+    {
+      "id": "ragu",
+      "text": "ragu",
+      "pos": "形容詞",
+      "yue": "猶豫、懷疑",
+      "en": "hesitant, doubtful",
+      "example": { "id": "Dia masih ragu untuk berbicara.", "yue": "佢仲猶豫緊講唔講。" }
+    },
+    {
+      "id": "yakin",
+      "text": "yakin",
+      "pos": "形容詞",
+      "yue": "肯定、有信心",
+      "en": "sure, confident",
+      "example": { "id": "Saya yakin dia akan datang.", "yue": "我肯定佢會嚟。" }
+    },
+    {
+      "id": "khawatir",
+      "text": "khawatir",
+      "pos": "形容詞",
+      "yue": "擔心",
+      "en": "worried",
+      "trap": "常配 akan、terhadap，也常見 tentang。",
+      "example": { "id": "Ibu khawatir terhadap kesehatan anaknya.", "yue": "媽媽擔心佢個細路嘅健康。" }
+    },
+    {
+      "id": "kecewa",
+      "text": "kecewa",
+      "pron": "kêcéwa",
+      "pos": "形容詞",
+      "yue": "失望",
+      "en": "disappointed",
+      "trap": "常配 dengan，也可配 terhadap、kepada。",
+      "example": { "id": "Warga kecewa dengan keputusan itu.", "yue": "居民對嗰個決定好失望。" }
+    },
+    {
+      "id": "puas",
+      "text": "puas",
+      "pos": "形容詞",
+      "yue": "滿意",
+      "en": "satisfied",
+      "trap": "「對…滿意」常說 puas dengan。",
+      "example": { "id": "Pembeli itu puas dengan pelayanan kami.", "yue": "嗰個客滿意我哋嘅服務。" }
+    },
+    {
+      "id": "marah",
+      "text": "marah",
+      "pos": "形容詞",
+      "yue": "嬲",
+      "en": "angry",
+      "trap": "對人生氣常用 marah kepada。",
+      "example": { "id": "Dia marah kepada temannya.", "yue": "佢嬲緊佢個朋友。" }
+    },
+    {
+      "id": "bangga",
+      "text": "bangga",
+      "pos": "形容詞",
+      "yue": "自豪",
+      "en": "proud",
+      "trap": "常配 dengan、akan 或 terhadap。",
+      "example": { "id": "Ayah bangga dengan anaknya.", "yue": "爸爸以佢個細路為榮。" }
+    }
+  ],
+  "forms": [
+    { "text": "rasakan", "yue": "感受（詞根＋-kan）" },
+    { "text": "uji coba", "yue": "試行" },
+    { "text": "bersepeda", "pron": "bêrsêpéda", "yue": "踩單車" }
+  ],
+  "contrasts": [["r", "l"], ["b", "p"], ["k", "g"]],
+  "grammar": {
+    "point": "merasa＋感受；terhadap／dengan 的搭配",
+    "focus": "feelings",
+    "explain": "merasa 加形容詞表示「覺得…」：Saya merasa puas. 日常也可省略 merasa，直接說 Saya puas.\n\n感受的對象用介詞帶出：puas dengan、kecewa dengan、marah kepada、khawatir akan／terhadap、bangga dengan。部分詞可配多於一個介詞，以上是常見配搭。\n\n街頭訪問應讓受訪者自己說出感受。問 Apa yang Ibu rasakan?（你有甚麼感受？），比 Ibu kecewa, bukan?（你很失望吧？）中立得多，不會替對方預設答案。",
+    "examples": [
+      {
+        "id": "Apa yang Bapak rasakan tentang keputusan itu?",
+        "yue": "先生，你對嗰個決定有咩感受？",
+        "gloss": "甚麼／（關係詞）／您／感受／關於／決定／那"
+      },
+      { "id": "Kami merasa bangga dengan sekolah ini.", "yue": "我哋以呢間學校為榮。", "gloss": "我們／覺得／自豪／與／學校／這" },
+      { "id": "Pembeli itu marah kepada penjual.", "yue": "嗰個客嬲緊個賣家。", "gloss": "顧客／那／生氣／對／賣家" },
+      { "id": "Banyak warga khawatir akan banjir.", "yue": "好多居民擔心水浸。", "gloss": "很多／居民／擔心／對於／水災" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Andi, menurut kamu, bagaimana hari tanpa mobil yang pertama ini?",
+      "yue": "Andi，第一次無車日，你覺得點呀？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Saya bangga dengan kota saya. Udara di jalan ini lebih bersih.",
+      "yue": "我以我個城市為榮。呢條街啲空氣清新咗。"
+    },
+    { "speaker": "Maya", "id": "Apakah semua orang puas?", "yue": "係咪個個都滿意？" },
+    {
+      "speaker": "Andi",
+      "id": "Tidak. Seorang pengemudi taksi marah karena harus mencari jalan lain.",
+      "yue": "唔係。有個的士司機好嬲，因為要搵第二條路行。"
+    },
+    { "speaker": "Maya", "id": "Kamu yakin uji coba ini akan berhasil?", "yue": "你有冇信心今次試行會成功？" },
+    {
+      "speaker": "Andi",
+      "id": "Saya yakin, tetapi pemerintah harus mendengar pendapat orang yang kecewa.",
+      "yue": "我有信心，不過政府要聽下啲失望嘅人嘅意見。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-04-1-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "rupa"
+    },
+    {
+      "id": "L4-04-1-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Banyak warga bangga dengan kota mereka.",
+      "yue": "好多居民以自己嘅城市為榮。"
+    },
+    {
+      "id": "L4-04-1-x3",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Beberapa pengemudi merasa kecewa dengan uji coba itu.",
+      "yue": "有幾個司機對嗰次試行覺得失望。"
+    },
+    {
+      "id": "L4-04-1-x4",
+      "type": "fill",
+      "focus": "feelings",
+      "sentence": "Penjual itu ___ khawatir tentang tempat parkir.",
+      "yue": "嗰個小販覺得擔心泊車位嘅問題。",
+      "options": ["merasa", "puas", "yakin"],
+      "answer": "merasa"
+    },
+    {
+      "id": "L4-04-1-x5",
+      "type": "fill",
+      "focus": "di-verb",
+      "sentence": "Dampak program itu mulai ___ oleh warga.",
+      "yue": "居民開始感受到嗰個計劃嘅影響（被動句）。（用 di- 形式加 -kan，詞根 rasa）",
+      "answer": "dirasakan"
+    },
+    {
+      "id": "L4-04-1-x6",
+      "type": "order",
+      "focus": "feelings",
+      "yue": "我仲未肯定嗰個數字。",
+      "tokens": ["saya", "belum", "yakin", "dengan", "angka", "itu"],
+      "answer": "Saya belum yakin dengan angka itu.",
+      "accept": ["Dengan angka itu saya belum yakin."]
+    },
+    {
+      "id": "L4-04-1-x7",
+      "type": "translate",
+      "focus": "feelings",
+      "yue": "佢對個結果非常滿意。（用 puas）",
+      "answer": "Dia sangat puas dengan hasilnya.",
+      "accept": [
+        "Dia puas sekali dengan hasilnya.",
+        "Dia sangat puas dengan hasil itu.",
+        "Dia puas sekali dengan hasil itu.",
+        "Ia sangat puas dengan hasilnya.",
+        "Ia sangat puas dengan hasil itu.",
+        "Dia sangat puas terhadap hasilnya.",
+        "Dia sangat puas terhadap hasil itu.",
+        "Dia merasa sangat puas dengan hasilnya.",
+        "Dia merasa sangat puas dengan hasil itu."
+      ]
+    },
+    {
+      "id": "L4-04-1-x8",
+      "type": "translate",
+      "focus": "feelings",
+      "yue": "先生，點解你覺得失望呢？（用 merasa）",
+      "answer": "Mengapa Bapak merasa kecewa?",
+      "accept": [
+        "Kenapa Bapak merasa kecewa?",
+        "Mengapa Anda merasa kecewa?",
+        "Kenapa Anda merasa kecewa?",
+        "Pak, mengapa Bapak merasa kecewa?",
+        "Mengapa Bapak merasa kecewa, Pak?",
+        "Pak, mengapa Anda merasa kecewa?",
+        "Mengapa Anda merasa kecewa, Pak?"
+      ]
+    },
+    {
+      "id": "L4-04-1-x9",
+      "type": "speak",
+      "focus": "feelings",
+      "text": "Apakah Ibu yakin warga akan puas?",
+      "yue": "女士，你肯唔肯定居民會滿意？"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、計劃和日子全部虛構；萬隆只是借用的地名）：萬隆市中心一條街首次試行星期日無車日（hari tanpa mobil）。你是記者 Maya，在街上訪問賣食物的 Lina。目標是問出她前後的感受和具體原因。問題要中立，每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼，表明身分，客氣地問可否就無車日問她幾句。",
+        "ask": {
+          "id": "Selamat pagi, Bu. Saya Maya, jurnalis. Boleh saya bertanya sebentar tentang hari tanpa mobil?",
+          "yue": "早晨，女士。我係記者 Maya。我可唔可以就無車日問你幾句？"
+        },
+        "reply": {
+          "id": "Boleh. Saya menjual makanan di jalan ini, jadi dampaknya juga saya rasakan.",
+          "yue": "可以呀。我喺呢條街賣嘢食，所以都感受到影響。"
+        }
+      },
+      {
+        "cue": "用中立的問法，請她說出對這次試行的感受。",
+        "ask": { "id": "Apa yang Ibu rasakan tentang uji coba ini?", "yue": "你對今次試行有咩感受呀？" },
+        "reply": { "id": "Sebelum uji coba, saya ragu karena takut pembeli tidak akan datang.", "yue": "試行之前，我好猶豫，因為驚啲客唔嚟。" }
+      },
+      {
+        "cue": "她只說了試行前的想法。問她現在覺得怎樣。",
+        "ask": { "id": "Bagaimana dengan sekarang, Bu?", "yue": "咁而家你覺得點呀？" },
+        "reply": {
+          "id": "Sekarang saya cukup puas. Banyak orang berjalan kaki dan bersepeda, lalu membeli makanan saya.",
+          "yue": "而家我幾滿意。好多人行路同踩單車，跟住幫我買嘢食。"
+        }
+      },
+      {
+        "cue": "問有沒有令她擔心的地方。",
+        "ask": { "id": "Apakah ada hal yang membuat Ibu khawatir?", "yue": "有冇啲乜嘢令你擔心？" },
+        "reply": { "id": "Ada. Pembeli yang datang naik mobil sulit mencari tempat parkir.", "yue": "有呀。揸車嚟嘅客好難搵位泊車。" }
+      },
+      {
+        "cue": "問她認為政府應該做甚麼。",
+        "ask": { "id": "Menurut Ibu, apa yang harus dilakukan pemerintah?", "yue": "你覺得政府應該做啲乜？" },
+        "reply": {
+          "id": "Pemerintah harus menyiapkan tempat parkir. Kalau sudah ada, saya akan merasa lebih yakin.",
+          "yue": "政府要安排泊車位。有咗嘅話，我就會更加有信心。"
+        }
+      },
+      {
+        "cue": "道謝，並徵求同意在報道中寫出她的名字。",
+        "ask": { "id": "Terima kasih, Bu. Bolehkah saya menulis nama Ibu dalam berita?", "yue": "多謝你，女士。我可唔可以喺新聞入面寫你個名？" },
+        "reply": { "id": "Boleh. Tulis saja Lina.", "yue": "可以。寫 Lina 就得。" }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-04-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Sebelum uji coba, Bu Lina merasa ___.",
+        "yue": "照受訪者回答：試行之前 Lina 有咩感覺？",
+        "options": ["ragu", "bangga", "marah"],
+        "answer": "ragu"
+      },
+      {
+        "id": "L4-04-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Bu Lina ingin pemerintah menyiapkan ___.",
+        "yue": "照受訪者回答：Lina 希望政府安排乜嘢？",
+        "options": ["tempat parkir", "tempat sampah", "jalan baru"],
+        "answer": "tempat parkir"
+      },
+      {
+        "id": "L4-04-1-j3",
+        "type": "fill",
+        "focus": "feelings",
+        "sentence": "Saya mau tahu pendapat Ibu. ___",
+        "yue": "想問 Lina 嘅感受，但唔替佢預設答案，邊句最好？",
+        "options": [
+          "Apa yang Ibu rasakan tentang uji coba ini?",
+          "Ibu pasti kecewa dengan uji coba ini, bukan?",
+          "Ibu marah kepada pemerintah, bukan?"
+        ],
+        "answer": "Apa yang Ibu rasakan tentang uji coba ini?"
+      }
+    ]
+  }
+}

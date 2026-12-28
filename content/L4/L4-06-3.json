@@ -1,0 +1,306 @@
+{
+  "id": "L4-06-3",
+  "unit": "L4-06",
+  "title": "寫記者會稿",
+  "words": [
+    {
+      "id": "dalam-rangka",
+      "text": "dalam rangka",
+      "pos": "短語",
+      "yue": "為咗、藉…之際",
+      "en": "as part of, on the occasion of",
+      "trap": "官方稿常用 dalam rangka 堆出長句。寫新聞時多數可以改用 untuk，或直接刪去。",
+      "example": { "id": "Pameran itu diadakan dalam rangka Hari Pendidikan.", "yue": "嗰個展覽係為咗教育日而舉辦。" }
+    },
+    {
+      "id": "meresmikan",
+      "text": "meresmikan",
+      "pron": "mêrêsmikan",
+      "pos": "動詞",
+      "yue": "主持啟用、揭幕",
+      "en": "to inaugurate",
+      "root": "resmi",
+      "example": { "id": "Gubernur meresmikan rumah sakit baru.", "yue": "省長主持新醫院啟用。" }
+    },
+    {
+      "id": "menekankan",
+      "text": "menekankan",
+      "pron": "mênêkankan",
+      "pos": "動詞",
+      "yue": "強調",
+      "en": "to stress",
+      "root": "tekan",
+      "example": { "id": "Dokter itu menekankan pentingnya olahraga.", "yue": "嗰位醫生強調運動嘅重要性。" }
+    },
+    {
+      "id": "menyoroti",
+      "text": "menyoroti",
+      "pron": "mênyoroti",
+      "pos": "動詞",
+      "yue": "聚焦、關注",
+      "en": "to highlight, spotlight",
+      "root": "sorot",
+      "example": { "id": "Artikel itu menyoroti kehidupan petani.", "yue": "嗰篇文章聚焦農民嘅生活。" }
+    },
+    {
+      "id": "hadir",
+      "text": "hadir",
+      "pos": "動詞",
+      "yue": "出席",
+      "en": "to attend, be present",
+      "trap": "hadir 後常用 dalam 或 di 帶出場合；直接接賓語要用 menghadiri。",
+      "example": { "id": "Para menteri hadir dalam pertemuan itu.", "yue": "各位部長出席咗嗰次會議。" }
+    },
+    {
+      "id": "menandatangani",
+      "text": "menandatangani",
+      "pron": "mênandatangani",
+      "pos": "動詞",
+      "yue": "簽署",
+      "en": "to sign",
+      "root": "tanda tangan",
+      "example": { "id": "Kedua menteri menandatangani dokumen itu.", "yue": "兩位部長簽署咗嗰份文件。" }
+    },
+    {
+      "id": "kesepakatan",
+      "text": "kesepakatan",
+      "pron": "kêsêpakatan",
+      "pos": "名詞",
+      "yue": "協議",
+      "en": "agreement",
+      "root": "sepakat",
+      "example": { "id": "Kedua pihak sudah mencapai kesepakatan.", "yue": "雙方已經達成協議。" }
+    },
+    {
+      "id": "target",
+      "text": "target",
+      "pron": "targét",
+      "pos": "名詞",
+      "yue": "目標",
+      "en": "target",
+      "enBridge": "target → target（é）。",
+      "example": { "id": "Kami belum mencapai target itu.", "yue": "我哋仲未達到嗰個目標。" }
+    }
+  ],
+  "forms": [
+    { "text": "resmikan", "pron": "rêsmikan", "yue": "主持啟用（詞根＋-kan）" },
+    { "text": "hadiri", "yue": "出席（詞根＋-i）" },
+    { "text": "tandatangani", "yue": "簽署（詞根＋-i）" },
+    { "text": "soroti", "yue": "聚焦（詞根＋-i）" },
+    { "text": "sejalan", "pron": "sêjalan", "yue": "（sejalan dengan）和…一致" }
+  ],
+  "contrasts": [["k", ""], ["h", ""], ["r", "l"]],
+  "grammar": {
+    "point": "dalam rangka、sejalan：場合與目的",
+    "focus": "occasion",
+    "explain": "dalam rangka 表示「作為……的一部分、值……之際」，多見於官方活動：dalam rangka Hari Pendidikan。sejalan dengan 表示「與……一致、配合」：sejalan dengan rencana pemerintah。兩者後面都接名詞；dalam rangka 亦可接動詞。\n\n官方稿往往由 dalam rangka 開頭，把對市民最有用的資訊壓在後面。記者改寫時，先寫市民受甚麼影響，例如甚麼時候可以乘車；活動名義和儀式放在後面。\n\n若只是表示目的，用 untuk 更簡潔。",
+    "examples": [
+      {
+        "id": "Acara itu diadakan dalam rangka Hari Kesehatan.",
+        "yue": "嗰個活動係為咗健康日而舉辦。",
+        "gloss": "活動／那／被舉辦／值此／日／健康"
+      },
+      {
+        "id": "Warga membersihkan sungai dalam rangka mencegah banjir.",
+        "yue": "居民為咗防止水浸而清理條河。",
+        "gloss": "居民／清潔／河／為了／防止／水災"
+      },
+      { "id": "Rencana itu sejalan dengan program pemerintah.", "yue": "嗰個計劃同政府嘅項目一致。", "gloss": "計劃／那／一致／與／項目／政府" },
+      {
+        "id": "Untuk mencegah banjir, warga membersihkan sungai.",
+        "yue": "為咗防水浸，居民清理條河。",
+        "gloss": "為了／防止／水災／居民／清潔／河"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak, tulisan saya dimulai dengan “dalam rangka meningkatkan pelayanan”.",
+      "yue": "Budi 生，我篇稿係用「為提升服務」開頭。"
+    },
+    { "speaker": "Budi", "id": "Itu terlalu panjang. Apa yang paling penting bagi warga?", "yue": "太長喇。對市民嚟講，最緊要係咩？" },
+    { "speaker": "Maya", "id": "Mereka bisa naik bus baru mulai hari ini, Pak.", "yue": "由今日起佢哋可以搭新巴士，Budi 生。" },
+    {
+      "speaker": "Budi",
+      "id": "Mulai saja dengan itu. Setelah itu, tulis siapa yang meresmikan jalurnya.",
+      "yue": "就用呢點開頭。之後寫邊個主持路線啟用。"
+    },
+    { "speaker": "Maya", "id": "Bagaimana dengan kesepakatan yang ditandatangani wali kota?", "yue": "市長簽嘅嗰份協議呢？" },
+    {
+      "speaker": "Budi",
+      "id": "Tulis di paragraf lain, dan jangan lupa menyoroti pengemudi yang khawatir.",
+      "yue": "寫喺另一段。仲有，唔好唔記得交代擔心緊嘅司機。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-06-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "kota", "yue": "城市" }, { "text": "kotak", "yue": "盒" }],
+      "answer": "kota"
+    },
+    {
+      "id": "L4-06-3-x2",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Rumah sakit baru itu sudah diresmikan.",
+      "yue": "嗰間新醫院已經啟用咗。"
+    },
+    {
+      "id": "L4-06-3-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Para warga yang hadir sangat ramah.",
+      "yue": "出席嘅居民好友善。"
+    },
+    {
+      "id": "L4-06-3-x4",
+      "type": "fill",
+      "focus": "occasion",
+      "sentence": "Rencana itu ___ dengan kebijakan pemerintah.",
+      "yue": "嗰個計劃同政府嘅政策一致。",
+      "options": ["sejalan", "selama", "sebelum"],
+      "answer": "sejalan"
+    },
+    {
+      "id": "L4-06-3-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Wali kota akan ___ jembatan itu besok.",
+      "yue": "市長聽日會主持嗰條橋啟用。（用 me- 形式加 -kan，詞根 resmi）",
+      "answer": "meresmikan"
+    },
+    {
+      "id": "L4-06-3-x6",
+      "type": "order",
+      "focus": "numbers",
+      "yue": "大約二百人出席咗嗰個活動。",
+      "tokens": ["sekitar", "dua", "ratus", "orang", "hadir", "dalam", "acara", "itu"],
+      "answer": "Sekitar dua ratus orang hadir dalam acara itu.",
+      "accept": ["Dalam acara itu hadir sekitar dua ratus orang.", "Dalam acara itu sekitar dua ratus orang hadir."]
+    },
+    {
+      "id": "L4-06-3-x7",
+      "type": "translate",
+      "focus": "i-verb",
+      "yue": "嗰兩間公司尋日簽咗協議。（用 menandatangani）",
+      "answer": "Kedua perusahaan itu menandatangani kesepakatan kemarin.",
+      "accept": [
+        "Kemarin kedua perusahaan itu menandatangani kesepakatan.",
+        "Kedua perusahaan itu kemarin menandatangani kesepakatan.",
+        "Kedua perusahaan itu telah menandatangani kesepakatan kemarin.",
+        "Kedua perusahaan itu sudah menandatangani kesepakatan kemarin.",
+        "Dua perusahaan itu menandatangani kesepakatan kemarin.",
+        "Kemarin dua perusahaan itu menandatangani kesepakatan.",
+        "Kedua perusahaan tersebut menandatangani kesepakatan kemarin.",
+        "Kemarin kedua perusahaan tersebut menandatangani kesepakatan.",
+        "Kedua perusahaan itu menandatangani sebuah kesepakatan kemarin."
+      ]
+    },
+    {
+      "id": "L4-06-3-x8",
+      "type": "translate",
+      "focus": "nya-nominal",
+      "yue": "校長強調保安嘅重要性。（用 menekankan pentingnya）",
+      "answer": "Kepala sekolah menekankan pentingnya keamanan.",
+      "accept": ["Kepala sekolah itu menekankan pentingnya keamanan."]
+    },
+    {
+      "id": "L4-06-3-x9",
+      "type": "speak",
+      "focus": "final-ptk",
+      "text": "Laporan itu menyoroti target pemerintah tahun ini.",
+      "yue": "嗰份報告聚焦政府今年嘅目標。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境（人物、城市、路線和數字全部虛構）：四月五日星期一，新巴士路線啟用。市政府的新聞稿以官腔開頭。你是記者 Maya，根據筆記寫一篇給市民看的報道，約八至九句，先寫對市民有甚麼影響。",
+    "notes": [
+      "新聞稿第一句：「為了提升公共交通服務，市政府舉行啟用儀式」（官腔，不必照搬）",
+      "有網民說明年車費會加價（沒有官方消息，未證實）",
+      "市長 Andi 四月五日（星期一）主持啟用新巴士路線：市中心經街市到大學；市民即日起可以乘坐",
+      "共 12 輛巴士，每 15 分鐘一班；車費 5,000 盾，中小學生和大學生 3,000 盾",
+      "儀式上市長與巴士公司簽署協議，強調巴士必須安全、乾淨",
+      "發言人 Sari：這條路線配合市政府減少塞車的計劃",
+      "小型巴士司機 Joko：擔心失去乘客",
+      "目標：六個月內每日 5,000 名乘客；路線預算約 200 億盾，仍在檢討"
+    ],
+    "model": [
+      {
+        "id": "Mulai hari Senin, warga bisa naik bus baru dari pusat kota ke universitas lewat pasar.",
+        "yue": "由星期一起，市民可以搭新巴士由市中心經街市去大學。"
+      },
+      {
+        "id": "Jalur baru itu diresmikan oleh Wali Kota Andi pada tanggal lima April.",
+        "yue": "呢條新路線四月五號由市長 Andi 主持啟用。"
+      },
+      { "id": "Ada dua belas bus di jalur itu, dan bus datang setiap lima belas menit.", "yue": "路線上有十二架巴士，每十五分鐘一班。" },
+      {
+        "id": "Tarifnya lima ribu rupiah, tetapi siswa dan mahasiswa hanya membayar tiga ribu rupiah.",
+        "yue": "車費五千盾，但中小學生同大學生只需畀三千盾。"
+      },
+      {
+        "id": "Dalam acara itu, wali kota juga menandatangani kesepakatan dengan perusahaan bus dan menekankan bahwa bus harus aman dan bersih.",
+        "yue": "喺儀式上，市長亦同巴士公司簽咗協議，並強調巴士一定要安全、乾淨。"
+      },
+      {
+        "id": "Menurut juru bicara pemerintah kota, Sari, jalur itu sejalan dengan rencana pemerintah untuk mengurangi lalu lintas yang macet.",
+        "yue": "市政府發言人 Sari 話，條路線配合市政府減少塞車嘅計劃。"
+      },
+      {
+        "id": "Pemerintah berharap ada lima ribu penumpang setiap hari dalam enam bulan.",
+        "yue": "政府希望六個月內每日有五千個乘客。"
+      },
+      {
+        "id": "Namun, Joko, seorang pengemudi bus kecil, khawatir akan kehilangan penumpang.",
+        "yue": "不過，小巴司機 Joko 擔心會流失乘客。"
+      },
+      {
+        "id": "Sementara itu, anggaran jalur tersebut, sekitar dua puluh miliar rupiah, masih dievaluasi.",
+        "yue": "另外，條路線大約二百億盾嘅預算仲喺度檢討緊。"
+      }
+    ],
+    "checklist": [
+      "第一句有沒有先寫市民受到的影響（何時起可乘搭、由哪裏到哪裏），而不是 dalam rangka 或儀式？",
+      "啟用日期、班次、兩種車費和目標數字是否和筆記一致？",
+      "「路線配合市政府計劃」的說法有沒有註明是發言人說的？",
+      "有沒有寫出受影響司機的聲音，以及預算仍在檢討？",
+      "未經證實的加價傳言有沒有刪去？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-06-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句最適合做呢篇報道嘅導語？",
+        "options": [
+          "Mulai hari Senin, warga bisa naik bus baru ke universitas.",
+          "Dalam rangka meningkatkan pelayanan, pemerintah mengadakan acara.",
+          "Pada hari Senin, wali kota menandatangani sebuah dokumen."
+        ],
+        "answer": "Mulai hari Senin, warga bisa naik bus baru ke universitas."
+      },
+      {
+        "id": "L4-06-3-j2",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Jalur baru itu ___ oleh wali kota.",
+        "yue": "將「Wali kota meresmikan jalur baru itu.」改成被動。（用 di- 形式加 -kan，詞根 resmi）",
+        "answer": "diresmikan"
+      },
+      {
+        "id": "L4-06-3-j3",
+        "type": "fill",
+        "focus": "occasion",
+        "sentence": "___ meningkatkan pelayanan bus, pemerintah membuka jalur baru.",
+        "yue": "將官腔嘅 dalam rangka 改成簡潔嘅講法。",
+        "options": ["Untuk", "Sejalan", "Selama"],
+        "answer": "Untuk"
+      }
+    ]
+  }
+}

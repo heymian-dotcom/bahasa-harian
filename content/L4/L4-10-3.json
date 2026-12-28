@@ -1,0 +1,307 @@
+{
+  "id": "L4-10-3",
+  "unit": "L4-10",
+  "title": "你嘅第一篇完整報道",
+  "words": [
+    {
+      "id": "liputan",
+      "text": "liputan",
+      "pos": "名詞",
+      "yue": "採訪報道",
+      "en": "news coverage",
+      "root": "liput",
+      "example": { "id": "Liputan tentang banjir itu sangat lengkap.", "yue": "嗰輯水浸報道好齊全。" }
+    },
+    {
+      "id": "meliput",
+      "text": "meliput",
+      "pron": "mêliput",
+      "pos": "動詞",
+      "yue": "採訪報道（動詞）",
+      "en": "to cover (news)",
+      "root": "liput",
+      "trap": "meliput 指到場採訪並報道一件事；訪問某一個人用 mewawancarai。",
+      "example": { "id": "Besok saya akan meliput rapat pemerintah.", "yue": "聽日我會去採訪政府會議。" }
+    },
+    {
+      "id": "menerbitkan",
+      "text": "menerbitkan",
+      "pron": "mênêrbitkan",
+      "pos": "動詞",
+      "yue": "出版、發表",
+      "en": "to publish",
+      "root": "terbit",
+      "trap": "詞根 terbit 的 t 消失：menerbitkan。",
+      "example": { "id": "Lembaga itu menerbitkan buku baru.", "yue": "嗰個機構出版咗本新書。" }
+    },
+    {
+      "id": "terbit",
+      "text": "terbit",
+      "pron": "têrbit",
+      "pos": "動詞",
+      "yue": "出版；（日）升",
+      "en": "to be published; to rise (sun)",
+      "trap": "terbit 是書或刊物「出版」，也說太陽升起；這裏的 ter 是詞根的一部分。",
+      "example": { "id": "Buku itu terbit bulan lalu.", "yue": "嗰本書上個月出版。" }
+    },
+    {
+      "id": "menyeluruh",
+      "text": "menyeluruh",
+      "pron": "mênyêluruh",
+      "pos": "形容詞",
+      "yue": "全面",
+      "en": "comprehensive",
+      "root": "seluruh",
+      "example": { "id": "Kami membuat laporan yang menyeluruh.", "yue": "我哋做咗份全面嘅報告。" }
+    },
+    {
+      "id": "mendalam",
+      "text": "mendalam",
+      "pron": "mêndalam",
+      "pos": "形容詞",
+      "yue": "深入",
+      "en": "in-depth",
+      "root": "dalam",
+      "example": { "id": "Dia menulis artikel yang mendalam tentang pendidikan.", "yue": "佢寫咗篇有關教育嘅深入文章。" }
+    },
+    {
+      "id": "penulisan",
+      "text": "penulisan",
+      "pron": "pênulisan",
+      "pos": "名詞",
+      "yue": "寫作",
+      "en": "writing (the process)",
+      "root": "tulis",
+      "trap": "penulisan 是寫的過程或寫法；寫出來的東西是 tulisan，寫的人是 penulis。",
+      "example": { "id": "Penulisan artikel itu perlu waktu.", "yue": "寫嗰篇文需要時間。" }
+    },
+    {
+      "id": "penutup",
+      "text": "penutup",
+      "pron": "pênutup",
+      "pos": "名詞",
+      "yue": "結尾",
+      "en": "closing, ending",
+      "root": "tutup",
+      "example": { "id": "Penutup berita itu menjelaskan rencana pemerintah.", "yue": "篇新聞嘅結尾交代政府嘅計劃。" }
+    }
+  ],
+  "forms": [{ "text": "liput", "yue": "採訪報道（詞根）" }, { "text": "terbitkan", "pron": "têrbitkan", "yue": "出版、發表（詞根＋-kan）" }],
+  "contrasts": [["r", "l"], ["t", "d"], ["m", "n"]],
+  "grammar": {
+    "point": "總複習：由採訪到發稿",
+    "focus": "final-report",
+    "explain": "一篇完整報道的次序：導語（最重要的最新消息）→ 事件細節和數字 → 當事人引述 → 官方說法 → 背景、更正或後續。\n\n寫完逐項核對。時間：有沒有寫清楚哪一天、是否前後一致？來源：預告和評價是誰說的？引述動詞：kata、ujar 最穩妥，tutur、tandas、papar 各有語氣。轉換一方用 adapun 或 namun。\n\n未經證實的話不寫；曾經寫錯的地方要清楚更正，不可悄悄改掉。",
+    "examples": [
+      {
+        "id": "Liputan ini terbit setelah semua angka diverifikasi.",
+        "yue": "呢篇報道喺所有數字核實之後先出。",
+        "gloss": "報道／這／出版／之後／全部／數字／被核實"
+      },
+      { "id": "Menurut polisi, kasus itu masih diselidiki.", "yue": "據警方講，件案仲調查緊。", "gloss": "根據／警方／案件／那／仍然／被調查" },
+      {
+        "id": "Adapun mengenai jumlah kerugian, belum ada data resmi.",
+        "yue": "至於損失金額，仲未有官方數字。",
+        "gloss": "至於／關於／數額／損失／尚未／有／數據／官方"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, liputan kedua tentang kebakaran itu akan terbit kapan?",
+      "yue": "Maya，嗰單火警嘅第二篇報道幾時出？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Sore ini, Mbak. Saya sudah meliput kondisi para pedagang hari ini.",
+      "yue": "今日下晝，Rina 姐。我今日已經去採訪咗啲檔主嘅情況。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Bagus. Laporannya harus menyeluruh, bukan hanya cerita satu pedagang.",
+      "yue": "好。報道一定要全面，唔好淨係得一個檔主嘅故事。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya juga sudah mewawancarai Kepala Dinas Perdagangan. Untuk penutup, saya akan menulis tentang ralat kita.",
+      "yue": "我亦訪問咗貿易部門嘅主管。結尾我會寫返我哋嘅更正。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Baik. Kami akan menerbitkannya setelah saya menyunting naskah kamu.",
+      "yue": "好。等我改完你份稿就發布。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-10-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "rupa", "yue": "樣" }, { "text": "lupa", "yue": "唔記得" }],
+      "answer": "lupa"
+    },
+    {
+      "id": "L4-10-3-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Kami ingin membuat liputan yang mendalam.",
+      "yue": "我哋想做深入嘅報道。"
+    },
+    {
+      "id": "L4-10-3-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Penulisan penutup berita itu belum selesai.",
+      "yue": "嗰篇新聞嘅結尾仲未寫完。"
+    },
+    {
+      "id": "L4-10-3-x4",
+      "type": "fill",
+      "focus": "adapun",
+      "sentence": "Para pedagang sudah mulai bekerja lagi. ___ penyebab kebakaran masih diselidiki oleh polisi.",
+      "yue": "啲檔主已經重新開工。至於起火原因，警方仲查緊。",
+      "options": ["Adapun", "Karena", "Sehingga"],
+      "answer": "Adapun"
+    },
+    {
+      "id": "L4-10-3-x5",
+      "type": "fill",
+      "focus": "me-men",
+      "sentence": "Redaksi akan ___ artikel itu sore ini.",
+      "yue": "編輯部今日下晝會發布嗰篇文。（用 me- 形式加 -kan，詞根 terbit）",
+      "answer": "menerbitkan"
+    },
+    {
+      "id": "L4-10-3-x6",
+      "type": "order",
+      "focus": "me-verb",
+      "yue": "嗰個記者尋日採訪咗個會議。",
+      "tokens": ["wartawan", "itu", "meliput", "rapat", "kemarin"],
+      "answer": "Wartawan itu meliput rapat kemarin.",
+      "accept": ["Kemarin wartawan itu meliput rapat.", "Wartawan itu kemarin meliput rapat."]
+    },
+    {
+      "id": "L4-10-3-x7",
+      "type": "translate",
+      "focus": "di-verb",
+      "yue": "嗰篇報道尋日刊登咗。（報道用 liputan；用 di- 形式，詞根 muat）",
+      "answer": "Liputan itu dimuat kemarin.",
+      "accept": [
+        "Liputan tersebut dimuat kemarin.",
+        "Kemarin liputan itu dimuat.",
+        "Kemarin liputan tersebut dimuat.",
+        "Liputan itu sudah dimuat kemarin.",
+        "Liputan itu telah dimuat kemarin."
+      ]
+    },
+    {
+      "id": "L4-10-3-x8",
+      "type": "translate",
+      "focus": "harus-perlu",
+      "yue": "我哋（唔包括你）嘅報道一定要全面。（用 liputan 同 harus）",
+      "answer": "Liputan kami harus menyeluruh.",
+      "accept": []
+    },
+    {
+      "id": "L4-10-3-x9",
+      "type": "speak",
+      "focus": "t-d",
+      "text": "Liputan kedua itu akan terbit sore ini.",
+      "yue": "第二篇報道今日下晝出。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：火警一星期後的三月二十三日星期二，你是記者 Maya。為新聞網站寫一篇完整的跟進報道，約八至九句，給一般讀者看。人物、市場和數字全部虛構；巴東只是借用的地名。",
+    "notes": [
+      "三月十六日星期二晚約九時起火，約兩小時後撲滅",
+      "結果：十四個檔口燒毀，一名檔主輕傷（網站當晚誤寫四十個，翌日已更正）",
+      "三月二十二日星期一起，十四名檔主在市場停車場臨時擺賣",
+      "檔主 Joko：「顧客還沒有以前那麼多，但我們要繼續工作。」",
+      "貿易部門主管 Lina：部門計劃四月開始修理檔口",
+      "Lina：「我們會幫助檔主，直到他們的檔口可以使用。」",
+      "起火原因：警方仍在調查",
+      "有人傳是有人縱火（沒有任何證據，未證實）"
+    ],
+    "model": [
+      {
+        "id": "Satu minggu setelah kebakaran di sebuah pasar di Padang, empat belas pedagang yang kehilangan kios kini mulai bekerja lagi.",
+        "yue": "巴東一個街市火警一星期後，十四個冇咗檔口嘅檔主而家重新開工。"
+      },
+      {
+        "id": "Sejak hari Senin, tanggal dua puluh dua Maret, mereka menjual barang di halaman parkir pasar.",
+        "yue": "由三月二十二日星期一起，佢哋喺街市停車場擺賣。"
+      },
+      {
+        "id": "Kebakaran yang terjadi pada tanggal enam belas Maret itu menghancurkan empat belas kios, dan seorang pedagang mengalami luka ringan.",
+        "yue": "三月十六日嗰場火燒毀咗十四個檔口，一個檔主受咗輕傷。"
+      },
+      {
+        "id": "Kebakaran itu mulai sekitar pukul sembilan malam, dan api baru padam sekitar dua jam kemudian.",
+        "yue": "大約夜晚九點起火，大約兩個鐘之後先至熄。"
+      },
+      {
+        "id": "“Pembeli belum sebanyak dulu, tetapi kami harus tetap bekerja,” tutur Joko, salah satu pedagang.",
+        "yue": "「客仲未有以前咁多，但我哋都要繼續做嘢，」其中一個檔主 Joko 噉講。"
+      },
+      {
+        "id": "Menurut Kepala Dinas Perdagangan Lina, dinas akan memperbaiki kios-kios itu mulai bulan April.",
+        "yue": "據貿易部門主管 Lina 講，部門會喺四月開始整返嗰啲檔口。"
+      },
+      {
+        "id": "“Kami akan membantu para pedagang sampai kios mereka bisa dipakai lagi,” ujarnya.",
+        "yue": "「我哋會幫啲檔主，直到佢哋嘅檔口可以再用，」佢話。"
+      },
+      { "id": "Adapun penyebab kebakaran itu masih diselidiki oleh polisi.", "yue": "至於起火原因，警方仲調查緊。" },
+      {
+        "id": "Sebagai catatan, berita pertama situs ini pada malam kejadian menyebut empat puluh kios; angka yang benar adalah empat belas.",
+        "yue": "特此一提：本網站喺事發當晚嘅第一篇新聞話係四十個檔口，正確數字係十四個。"
+      }
+    ],
+    "checklist": [
+      "導語有沒有先寫最新消息和受影響的人數？",
+      "日期、時間和數字是否前後一致，又和筆記相符？",
+      "引述和預告有沒有寫明是誰說的？",
+      "轉到另一項資料時，有沒有用 adapun 或 namun？",
+      "未證實的縱火傳聞有沒有刪去？",
+      "之前寫錯的數字有沒有清楚交代？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-10-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句做跟進報道嘅導語最好？",
+        "options": [
+          "Empat belas pedagang yang kehilangan kios kini mulai bekerja lagi.",
+          "Pasar di Padang itu sangat ramai setiap hari.",
+          "Kabarnya ada orang yang menyebabkan kebakaran itu."
+        ],
+        "answer": "Empat belas pedagang yang kehilangan kios kini mulai bekerja lagi."
+      },
+      {
+        "id": "L4-10-3-j2",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Kios-kios itu akan ___ mulai bulan April.",
+        "yue": "將「Dinas akan memperbaiki kios-kios itu mulai bulan April.」改成被動。（用 di- 形式）",
+        "answer": "diperbaiki"
+      },
+      {
+        "id": "L4-10-3-j3",
+        "type": "fill",
+        "focus": "final-report",
+        "sentence": "___",
+        "yue": "照筆記，邊句寫起火原因最恰當？",
+        "answer": "Penyebab kebakaran itu masih diselidiki oleh polisi.",
+        "options": [
+          "Penyebab kebakaran itu masih diselidiki oleh polisi.",
+          "Polisi sudah mengetahui penyebab kebakaran itu.",
+          "Menurut media sosial, ada orang yang menyebabkan kebakaran itu."
+        ]
+      }
+    ]
+  }
+}

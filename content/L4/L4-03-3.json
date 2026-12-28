@@ -1,0 +1,282 @@
+{
+  "id": "L4-03-3",
+  "unit": "L4-03",
+  "title": "將數據寫入稿",
+  "words": [
+    {
+      "id": "masing-masing",
+      "text": "masing-masing",
+      "pos": "代詞",
+      "yue": "各自、分別",
+      "en": "each, respectively",
+      "trap": "常放在數字前表示「各」：masing-masing dua puluh orang（各二十人）；也可放在動詞前：mereka masing-masing membawa satu tabel。",
+      "example": { "id": "Rudi dan Wati masing-masing membawa satu tabel.", "yue": "Rudi 同 Wati 各自帶咗一個表格。" }
+    },
+    {
+      "id": "rata-rata",
+      "text": "rata-rata",
+      "pos": "名詞",
+      "yue": "平均",
+      "en": "average",
+      "example": { "id": "Rata-rata harga jeruk dua puluh ribu rupiah.", "yue": "橙嘅平均價係兩萬印尼盾。" }
+    },
+    {
+      "id": "separuh",
+      "text": "separuh",
+      "pron": "sêparuh",
+      "pos": "名詞",
+      "yue": "一半",
+      "en": "half",
+      "root": "paruh",
+      "example": { "id": "Separuh siswa sudah pulang.", "yue": "一半學生已經返咗屋企。" }
+    },
+    {
+      "id": "mayoritas",
+      "text": "mayoritas",
+      "pos": "名詞",
+      "yue": "大多數",
+      "en": "majority",
+      "enBridge": "majority → mayoritas。",
+      "example": { "id": "Mayoritas warga setuju dengan rencana itu.", "yue": "大多數居民贊成嗰個計劃。" }
+    },
+    {
+      "id": "minoritas",
+      "text": "minoritas",
+      "pos": "名詞",
+      "yue": "少數",
+      "en": "minority",
+      "enBridge": "minority → minoritas。",
+      "example": { "id": "Mereka adalah kelompok minoritas.", "yue": "佢哋係少數群體。" }
+    },
+    {
+      "id": "grafik",
+      "text": "grafik",
+      "pos": "名詞",
+      "yue": "圖表",
+      "en": "graph, chart",
+      "enBridge": "graphic／graph → grafik。",
+      "example": { "id": "Grafik itu menunjukkan harga cabai.", "yue": "嗰個圖表顯示辣椒價錢。" }
+    },
+    {
+      "id": "total",
+      "text": "total",
+      "pos": "名詞",
+      "yue": "總數",
+      "en": "total",
+      "example": { "id": "Total biaya acara itu lima juta rupiah.", "yue": "嗰個活動嘅總費用係五百萬印尼盾。" }
+    },
+    {
+      "id": "tabel",
+      "text": "tabel",
+      "pron": "tabêl",
+      "pos": "名詞",
+      "yue": "表格",
+      "en": "table (of data)",
+      "trap": "tabel 是資料表格；家具的「枱」是 meja。",
+      "example": { "id": "Semua angka ada dalam tabel.", "yue": "所有數字都喺表格入面。" }
+    }
+  ],
+  "forms": [
+    { "text": "terdiri", "pron": "têrdiri", "yue": "（terdiri atas）由…組成" },
+    { "text": "menghitung", "pron": "mênghitung", "yue": "計算" },
+    { "text": "hitung", "yue": "計（詞根）" }
+  ],
+  "contrasts": [["t", "d"], ["r", "l"], ["p", "t"]],
+  "grammar": {
+    "point": "masing-masing、rata-rata：分配和平均",
+    "focus": "distributive",
+    "explain": "masing-masing 表示「各自、分別」。說每一方各有多少時，可放在數字前：Dua tim itu terdiri atas masing-masing lima orang.（兩隊各五人），或放在動詞前：Mereka masing-masing membawa satu tabel. 也可以放在名詞前：masing-masing pedagang（每個商販）。\n\nrata-rata 是「平均」：rata-rata harga beras 或 harga rata-rata。口語中 rata-rata 也可指「大多」，寫數據時宜只用於平均值。\n\n說組成用 terdiri atas（也常見 terdiri dari）。寫比例時可用 separuh（一半）、mayoritas（大多數）、minoritas（少數），最好同時給出實際數字，讓讀者自己判斷。",
+    "examples": [
+      { "id": "Tim itu terdiri atas lima orang.", "yue": "嗰隊由五個人組成。", "gloss": "隊／那／組成／自／五／人" },
+      {
+        "id": "Tiga kelompok itu mendapat masing-masing dua juta rupiah.",
+        "yue": "嗰三個小組各得兩百萬印尼盾。",
+        "gloss": "三／組／那／得到／各／二／百萬／盾"
+      },
+      { "id": "Rata-rata pendapatan mereka naik.", "yue": "佢哋嘅平均收入上升。", "gloss": "平均／收入／他們／上升" },
+      { "id": "Petugas sedang menghitung total biaya.", "yue": "職員計緊總費用。", "gloss": "職員／正在／計算／總／費用" }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Budi, total pedagang dalam survei itu tiga puluh orang.",
+      "yue": "Budi 生，嗰個調查嘅商販總數係三十人。"
+    },
+    { "speaker": "Budi", "id": "Mereka dari berapa pasar?", "yue": "佢哋嚟自幾多個街市？" },
+    { "speaker": "Maya", "id": "Tiga pasar, masing-masing sepuluh orang.", "yue": "三個街市，各十個人。" },
+    { "speaker": "Budi", "id": "Apakah kamu sudah menghitung harga rata-rata?", "yue": "你計咗平均價未？" },
+    { "speaker": "Maya", "id": "Sudah, Pak. Tabel dan grafiknya ada dalam lampiran.", "yue": "計咗喇，Budi 生。表格同圖表喺附件。" },
+    { "speaker": "Budi", "id": "Baik. Dalam berita, tulis angka yang penting saja.", "yue": "好。新聞入面淨係寫重要嘅數字。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-03-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [{ "text": "serap", "pron": "sêrap", "yue": "吸收" }, { "text": "serat", "pron": "sêrat", "yue": "纖維" }],
+      "answer": "serat"
+    },
+    {
+      "id": "L4-03-3-x2",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Total pedagang tercatat dalam tabel itu.",
+      "yue": "商販總數記錄咗喺嗰個表格度。"
+    },
+    {
+      "id": "L4-03-3-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Separuh pedagang di pasar itu menjual cabai.",
+      "yue": "嗰個街市一半商販賣辣椒。"
+    },
+    {
+      "id": "L4-03-3-x4",
+      "type": "fill",
+      "focus": "distributive",
+      "sentence": "Tiga petugas itu ___ memeriksa sepuluh formulir.",
+      "yue": "嗰三個職員各檢查十份表格。",
+      "options": ["masing-masing", "mayoritas", "separuh"],
+      "answer": "masing-masing"
+    },
+    {
+      "id": "L4-03-3-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Kami sedang ___ harga rata-rata.",
+      "yue": "我哋計緊平均價。（用 me- 形式，詞根 hitung）",
+      "answer": "menghitung"
+    },
+    {
+      "id": "L4-03-3-x6",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰個少數群體唔贊成。",
+      "tokens": ["kelompok", "minoritas", "itu", "tidak", "setuju"],
+      "answer": "Kelompok minoritas itu tidak setuju."
+    },
+    {
+      "id": "L4-03-3-x7",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "呢個圖表好清楚。",
+      "answer": "Grafik ini sangat jelas.",
+      "accept": ["Grafik ini jelas sekali.", "Grafik ini jelas."]
+    },
+    {
+      "id": "L4-03-3-x8",
+      "type": "translate",
+      "focus": "distributive",
+      "yue": "平均收入跌咗。（用 rata-rata 同 pendapatan）",
+      "answer": "Rata-rata pendapatan turun.",
+      "accept": [
+        "Pendapatan rata-rata turun.",
+        "Rata-rata pendapatan menurun.",
+        "Pendapatan rata-rata menurun.",
+        "Rata-rata pendapatan sudah turun.",
+        "Pendapatan rata-rata sudah turun.",
+        "Rata-rata pendapatan sudah menurun.",
+        "Pendapatan rata-rata sudah menurun.",
+        "Rata-rata pendapatan telah turun.",
+        "Pendapatan rata-rata telah turun."
+      ]
+    },
+    {
+      "id": "L4-03-3-x9",
+      "type": "speak",
+      "focus": "distributive",
+      "text": "Mayoritas warga setuju, tetapi separuh pedagang belum setuju.",
+      "yue": "大多數居民贊成，但一半商販仲未贊成。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：你是記者 Maya。根據下面的筆記和貿易局調查，寫一則街市物價消息給一般讀者，約八句。人物、部門、調查、價格和傳言全部虛構；日惹只是借用的地名。",
+    "notes": [
+      "貿易局調查：十二月第一個星期，三個街市，各十名商販（共三十人）；比較基準是十一月第一個星期",
+      "商販 Wati：因為下雨，村裏的辣椒運到街市慢了",
+      "米平均價：一公斤一萬二升到一萬三盾；橙維持兩萬盾",
+      "三十名商販中，二十一人說客人現在買辣椒的量少了；其餘九人說沒有看到改變",
+      "一名顧客說有些商販故意囤積辣椒（沒有證據，未能查證）",
+      "社交媒體稱米價兩萬盾：與部門數據不符",
+      "辣椒平均價：一公斤四萬升到五萬印尼盾"
+    ],
+    "model": [
+      {
+        "id": "Harga cabai rata-rata di tiga pasar di Yogyakarta naik dari empat puluh ribu menjadi lima puluh ribu rupiah per kilogram.",
+        "yue": "日惹三個街市嘅辣椒平均價，由每公斤四萬升到五萬印尼盾。"
+      },
+      {
+        "id": "Angka itu tercatat dalam survei Dinas Perdagangan pada minggu pertama bulan Desember dan dibandingkan dengan minggu pertama bulan November.",
+        "yue": "呢個數字記錄喺貿易局十二月第一個星期嘅調查度，係同十一月第一個星期比較。"
+      },
+      {
+        "id": "Dalam survei tersebut, petugas bertanya kepada tiga puluh pedagang, yaitu sepuluh orang di setiap pasar.",
+        "yue": "喺嗰個調查入面，職員問咗三十個商販，即係每個街市十個。"
+      },
+      {
+        "id": "Rata-rata harga beras juga naik dari dua belas ribu menjadi tiga belas ribu rupiah, tetapi harga jeruk tetap dua puluh ribu rupiah.",
+        "yue": "米嘅平均價亦由一萬二升到一萬三印尼盾，不過橙價維持兩萬。"
+      },
+      {
+        "id": "Mayoritas pedagang, yaitu dua puluh satu orang, mengatakan bahwa pembeli sekarang membeli cabai dalam jumlah lebih kecil.",
+        "yue": "大多數商販，即二十一人，話客人而家買辣椒嘅分量少咗。"
+      },
+      { "id": "Sembilan pedagang lain mengatakan bahwa mereka tidak melihat perubahan.", "yue": "另外九個商販話冇見到有改變。" },
+      {
+        "id": "Menurut seorang pedagang, Wati, hujan membuat cabai dari desa lebih lambat sampai di pasar.",
+        "yue": "據一位商販 Wati 講，落雨令農村嚟嘅辣椒遲咗運到街市。"
+      },
+      {
+        "id": "Sementara itu, kabar di media sosial bahwa harga beras sudah mencapai dua puluh ribu rupiah ternyata tidak sesuai dengan data dinas.",
+        "yue": "另一方面，社交媒體話米價已經去到兩萬盾嘅傳言，原來同部門數據唔一致。"
+      }
+    ],
+    "checklist": [
+      "導語有沒有先寫最重要的變化（辣椒平均價的升幅）？",
+      "有沒有交代數據來自哪個部門、哪個時間，以及和甚麼時候比較？",
+      "平均值、人數和「大多數」有沒有和筆記一致？說法不同的九名商販有沒有交代？",
+      "下雨的說法有沒有註明是哪位商販說的？",
+      "沒有證據的囤貨指控有沒有刪去？傳言有沒有寫明和數據不符？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-03-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___.",
+        "yue": "邊句最適合做呢則物價消息嘅第一句？",
+        "options": [
+          "Harga cabai rata-rata di tiga pasar naik",
+          "Petugas bertanya kepada tiga puluh pedagang",
+          "Harga jeruk tetap dua puluh ribu rupiah"
+        ],
+        "answer": "Harga cabai rata-rata di tiga pasar naik"
+      },
+      {
+        "id": "L4-03-3-j2",
+        "type": "fill",
+        "focus": "distributive",
+        "sentence": "___ pedagang mengatakan bahwa pembeli sekarang membeli cabai dalam jumlah lebih kecil.",
+        "yue": "三十個商販入面有二十一個噉講。應該用邊個詞？",
+        "options": ["Mayoritas", "Minoritas", "Separuh"],
+        "answer": "Mayoritas"
+      },
+      {
+        "id": "L4-03-3-j3",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Harga rata-rata itu ___ oleh petugas dinas.",
+        "yue": "將「Petugas dinas menghitung harga rata-rata itu.」改成被動：嗰個平均價係由部門職員計嘅。（用 di- 形式，詞根 hitung）",
+        "answer": "dihitung"
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "grammar.examples[1].id",
+      "reason": "masing-masing 放在數字前（mendapat masing-masing dua juta rupiah）和放在動詞前（masing-masing mendapat）是否同樣自然？ ／ Is \"mendapat masing-masing dua juta rupiah\" as natural as \"masing-masing mendapat dua juta rupiah\" in news writing?"
+    }
+  ]
+}

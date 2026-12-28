@@ -1,0 +1,297 @@
+{
+  "id": "L4-03-1",
+  "unit": "L4-03",
+  "title": "根據邊個？",
+  "words": [
+    {
+      "id": "berdasarkan",
+      "text": "berdasarkan",
+      "pron": "bêrdasarkan",
+      "pos": "介詞",
+      "yue": "根據",
+      "en": "based on",
+      "root": "dasar",
+      "trap": "berdasarkan 後面接資料、文件、調查；引述某個人的話用 menurut。",
+      "example": { "id": "Berdasarkan data dinas, harga ikan turun.", "yue": "根據部門嘅數據，魚價跌咗。" }
+    },
+    {
+      "id": "sesuai",
+      "text": "sesuai",
+      "pron": "sêsuai",
+      "pos": "形容詞",
+      "yue": "符合",
+      "en": "in accordance with, matching",
+      "trap": "「與…相符」寫 sesuai dengan。",
+      "example": { "id": "Harga itu sesuai dengan data kami.", "yue": "嗰個價錢同我哋嘅數據一致。" }
+    },
+    {
+      "id": "akurat",
+      "text": "akurat",
+      "pos": "形容詞",
+      "yue": "準確",
+      "en": "accurate",
+      "enBridge": "accurate → akurat。",
+      "example": { "id": "Angka dalam laporan itu harus akurat.", "yue": "嗰份報告入面嘅數字一定要準確。" }
+    },
+    {
+      "id": "memverifikasi",
+      "text": "memverifikasi",
+      "pron": "mêmvérifikasi",
+      "pos": "動詞",
+      "yue": "核實",
+      "en": "to verify",
+      "root": "verifikasi",
+      "enBridge": "verification → verifikasi；加 mem- 就是動詞 memverifikasi。",
+      "example": { "id": "Wartawan harus memverifikasi informasi itu.", "yue": "記者一定要核實嗰個資訊。" }
+    },
+    {
+      "id": "asal",
+      "text": "asal",
+      "pos": "名詞",
+      "yue": "來源、出處",
+      "en": "origin, source",
+      "example": { "id": "Kami belum tahu asal foto itu.", "yue": "我哋仲未知道嗰張相嘅出處。" }
+    },
+    {
+      "id": "tercatat",
+      "text": "tercatat",
+      "pron": "têrcatat",
+      "pos": "動詞",
+      "yue": "有記錄",
+      "en": "recorded",
+      "root": "catat",
+      "example": { "id": "Namanya tercatat dalam daftar itu.", "yue": "佢個名記錄咗喺嗰份名單度。" }
+    },
+    {
+      "id": "statistik",
+      "text": "statistik",
+      "pos": "名詞",
+      "yue": "統計",
+      "en": "statistics",
+      "enBridge": "statistics → statistik。",
+      "example": { "id": "Badan itu mengumumkan statistik penduduk.", "yue": "嗰個機構公布人口統計。" }
+    },
+    {
+      "id": "survei",
+      "text": "survei",
+      "pron": "survéi",
+      "pos": "名詞",
+      "yue": "調查（問卷）",
+      "en": "survey",
+      "enBridge": "survey → survei。",
+      "example": { "id": "Dinas itu mengadakan survei di pasar.", "yue": "嗰個部門喺街市做調查。" }
+    }
+  ],
+  "forms": [
+    { "text": "verifikasi", "pron": "vérifikasi", "yue": "核實（名詞；詞根）" },
+    { "text": "pedagang", "pron": "pêdagang", "yue": "商販、小販" },
+    { "text": "kenaikan", "pron": "kênaikan", "yue": "升幅、上升" },
+    { "text": "mengumpulkan", "pron": "mêngumpulkan", "yue": "收集" },
+    { "text": "kumpulkan", "yue": "收集（詞根＋-kan）" }
+  ],
+  "contrasts": [["k", "g"], ["t", "d"], ["l", "r"]],
+  "grammar": {
+    "point": "berdasarkan 和 sesuai dengan",
+    "focus": "based-on",
+    "explain": "berdasarkan 相當於 based on，後面接資料、調查、文件或法例：Berdasarkan survei itu, …。引述人的說法用 menurut：Menurut Pak Rudi, …。\n\nsesuai dengan 表示「符合、與…一致」，常用來核對說法和資料：Angka itu tidak sesuai dengan data resmi.\n\n寫物價時分清詞性：kenaikan 是名詞（升幅、上升），naik 和 meningkat 是動詞：kenaikan harga cabai；harga cabai naik。",
+    "examples": [
+      {
+        "id": "Berdasarkan laporan polisi, jalan itu sudah aman.",
+        "yue": "根據警方報告，嗰條路已經安全。",
+        "gloss": "根據／報告／警方／道路／那／已經／安全"
+      },
+      { "id": "Keputusan itu tidak sesuai dengan undang-undang.", "yue": "嗰個決定唔符合法例。", "gloss": "決定／那／不／符合／與／法律" },
+      {
+        "id": "Kenaikan harga beras menjadi masalah bagi warga.",
+        "yue": "米價上升成為居民嘅問題。",
+        "gloss": "上升／價格／米／成為／問題／對於／居民"
+      },
+      {
+        "id": "Berdasarkan statistik itu, jumlah penduduk terus meningkat.",
+        "yue": "根據嗰個統計，人口一直增加。",
+        "gloss": "根據／統計／那／數目／居民／持續／增加"
+      }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Budi", "id": "Maya, dari mana asal angka tentang harga beras ini?", "yue": "Maya，呢個米價數字係邊度嚟㗎？" },
+    { "speaker": "Maya", "id": "Dari media sosial, Pak.", "yue": "由社交媒體嚟嘅，Budi 生。" },
+    { "speaker": "Budi", "id": "Jangan dipakai dulu. Kamu harus memverifikasinya.", "yue": "暫時唔好用住。你一定要核實。" },
+    { "speaker": "Maya", "id": "Baik, Pak. Saya akan menghubungi Dinas Perdagangan.", "yue": "好，Budi 生。我會聯絡貿易局。" },
+    {
+      "speaker": "Budi",
+      "id": "Bagus. Angka kita harus akurat dan sesuai dengan data resmi.",
+      "yue": "好。我哋嘅數字要準確，亦要同官方數據一致。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-03-1-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tua", "yue": "老、舊" }, { "text": "dua", "yue": "二" }],
+      "answer": "dua"
+    },
+    {
+      "id": "L4-03-1-x2",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Berdasarkan statistik, kenaikan harga cabai cukup tinggi.",
+      "yue": "根據統計，辣椒嘅價錢升幅幾大。"
+    },
+    {
+      "id": "L4-03-1-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Wartawan harus memverifikasi asal foto itu.",
+      "yue": "記者一定要核實嗰張相嘅出處。"
+    },
+    {
+      "id": "L4-03-1-x4",
+      "type": "fill",
+      "focus": "based-on",
+      "sentence": "___ Pak Rudi, angka itu tidak akurat.",
+      "yue": "據 Rudi 生講，嗰個數字唔準確。",
+      "options": ["Menurut", "Berdasarkan", "Sesuai"],
+      "answer": "Menurut"
+    },
+    {
+      "id": "L4-03-1-x5",
+      "type": "fill",
+      "focus": "based-on",
+      "sentence": "Laporan itu tidak ___ dengan fakta.",
+      "yue": "嗰份報告同事實唔一致。",
+      "options": ["sesuai", "berdasarkan", "akurat"],
+      "answer": "sesuai"
+    },
+    {
+      "id": "L4-03-1-x6",
+      "type": "order",
+      "focus": "me-mem",
+      "yue": "我哋核實緊嗰個數據。",
+      "tokens": ["kami", "sedang", "memverifikasi", "data", "itu"],
+      "answer": "Kami sedang memverifikasi data itu."
+    },
+    {
+      "id": "L4-03-1-x7",
+      "type": "translate",
+      "focus": "ter-verb",
+      "yue": "嗰個數字喺統計入面有記錄。（用 tercatat）",
+      "answer": "Angka itu tercatat dalam statistik.",
+      "accept": [
+        "Angka itu tercatat di statistik.",
+        "Angka tersebut tercatat dalam statistik.",
+        "Angka tersebut tercatat di statistik.",
+        "Dalam statistik, angka itu tercatat.",
+        "Angka itu tercatat di dalam statistik."
+      ]
+    },
+    {
+      "id": "L4-03-1-x8",
+      "type": "translate",
+      "focus": "based-on",
+      "yue": "根據嗰個調查，米價升咗。（用 berdasarkan）",
+      "answer": "Berdasarkan survei itu, harga beras naik.",
+      "accept": [
+        "Berdasarkan survei itu, harga beras sudah naik.",
+        "Berdasarkan survei itu, harga beras telah naik.",
+        "Berdasarkan survei itu, harga beras meningkat.",
+        "Berdasarkan survei itu, harga beras sudah meningkat.",
+        "Berdasarkan survei tersebut, harga beras naik.",
+        "Berdasarkan survei tersebut, harga beras sudah naik.",
+        "Berdasarkan survei tersebut, harga beras meningkat.",
+        "Harga beras naik berdasarkan survei itu."
+      ]
+    },
+    {
+      "id": "L4-03-1-x9",
+      "type": "speak",
+      "focus": "based-on",
+      "text": "Apakah angka itu sesuai dengan data resmi?",
+      "yue": "嗰個數字同唔同官方數據一致？"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、部門、調查和價格全部虛構；日惹只是借用的地名）：你是記者 Maya，訪問日惹市貿易局（Dinas Perdagangan）職員 Rudi，查證街市食品價格上升的說法。目標是弄清每個數字的來源、調查方法和比較基準。每次只問一件事。",
+    "turns": [
+      {
+        "cue": "打招呼後問：說辣椒價格上升，是根據甚麼資料？",
+        "ask": {
+          "id": "Selamat pagi, Pak Rudi. Dinas menyatakan bahwa harga cabai naik. Itu berdasarkan data apa, Pak?",
+          "yue": "Rudi 生早晨。貿易局話辣椒價錢升咗。嗰個講法係根據乜嘢數據呢？"
+        },
+        "reply": {
+          "id": "Berdasarkan survei kami di tiga pasar pada minggu pertama bulan Desember.",
+          "yue": "根據我哋十二月第一個星期喺三個街市做嘅調查。"
+        }
+      },
+      {
+        "cue": "他提到調查。請他說明資料是怎樣收集的。",
+        "ask": { "id": "Bagaimana data dalam survei itu dikumpulkan?", "yue": "嗰個調查嘅數據係點樣收集㗎？" },
+        "reply": {
+          "id": "Petugas kami bertanya langsung kepada tiga puluh pedagang. Semua harga tercatat dalam formulir.",
+          "yue": "我哋嘅職員直接問咗三十個商販。所有價錢都記錄喺表格度。"
+        }
+      },
+      {
+        "cue": "客氣地問辣椒價格實際由多少升到多少。",
+        "ask": { "id": "Kalau boleh tahu, harga cabai naik dari berapa menjadi berapa, Pak?", "yue": "先生，想請問辣椒價錢由幾多升到幾多呢？" },
+        "reply": { "id": "Dari empat puluh ribu menjadi lima puluh ribu rupiah per kilogram.", "yue": "一公斤由四萬升到五萬印尼盾。" }
+      },
+      {
+        "cue": "他沒有說比較的時間。問這個升幅是和哪個月份的價格比較。",
+        "ask": { "id": "Angka itu dibandingkan dengan harga pada bulan apa, Pak?", "yue": "先生，嗰個數字係同邊個月嘅價錢比較？" },
+        "reply": {
+          "id": "Dengan harga pada minggu pertama bulan November. Harga beras juga naik, dari dua belas ribu menjadi tiga belas ribu rupiah.",
+          "yue": "同十一月第一個星期嘅價錢比。米價亦升咗，由一萬二升到一萬三印尼盾。"
+        }
+      },
+      {
+        "cue": "提出社交媒體說米價已到兩萬盾，問這是否和他的資料相符。",
+        "ask": {
+          "id": "Di media sosial, ada yang mengatakan harga beras sudah dua puluh ribu rupiah. Apakah itu sesuai dengan data Bapak?",
+          "yue": "社交媒體上有人話米價已經去到兩萬盾。同你嘅數據一唔一致？"
+        },
+        "reply": { "id": "Tidak. Angka itu tidak akurat, dan kami belum tahu asalnya.", "yue": "唔一致。嗰個數字唔準確，我哋亦未知道係邊度嚟。" }
+      },
+      {
+        "cue": "請他把調查資料寄給你，讓你可以核實。",
+        "ask": {
+          "id": "Apakah Bapak bisa mengirim data survei itu supaya kami bisa memverifikasinya?",
+          "yue": "你可唔可以將嗰個調查數據寄畀我哋，等我哋可以核實？"
+        },
+        "reply": { "id": "Bisa. Saya akan mengirimnya melalui surel sore ini.", "yue": "可以。我今日下晝用電郵寄。" }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-03-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Survei itu dilakukan di ___ pasar.",
+        "yue": "照受訪者回答：調查喺幾多個街市做？",
+        "options": ["tiga", "dua", "lima"],
+        "answer": "tiga"
+      },
+      {
+        "id": "L4-03-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Harga beras naik menjadi ___ rupiah.",
+        "yue": "照受訪者回答：米價升到幾多？",
+        "options": ["tiga belas ribu", "dua belas ribu", "dua puluh ribu"],
+        "answer": "tiga belas ribu"
+      },
+      {
+        "id": "L4-03-1-j3",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Harga cabai naik, Pak? ___",
+        "yue": "想知道「辣椒價錢升咗」呢個講法嘅資料來源，應該點問？",
+        "options": ["Berdasarkan data apa?", "Sampai kapan harga itu akan naik?", "Siapa yang membeli cabai itu?"],
+        "answer": "Berdasarkan data apa?"
+      }
+    ]
+  }
+}

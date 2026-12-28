@@ -1,0 +1,298 @@
+{
+  "id": "L4-06-1",
+  "unit": "L4-06",
+  "title": "舉手發問",
+  "words": [
+    {
+      "id": "mengajukan",
+      "text": "mengajukan",
+      "pron": "mêngajukan",
+      "pos": "動詞",
+      "yue": "提出",
+      "en": "to put forward, submit",
+      "root": "aju",
+      "trap": "mengajukan pertanyaan 是正式的「提出問題」，日常說 bertanya 即可。",
+      "example": { "id": "Warga mengajukan pertanyaan kepada gubernur.", "yue": "居民向省長提出問題。" }
+    },
+    {
+      "id": "giliran",
+      "text": "giliran",
+      "pos": "名詞",
+      "yue": "輪到、次序",
+      "en": "turn",
+      "root": "gilir",
+      "example": { "id": "Sekarang giliran Anda.", "yue": "而家到你喇。" }
+    },
+    {
+      "id": "moderator",
+      "text": "moderator",
+      "pron": "modêrator",
+      "pos": "名詞",
+      "yue": "主持",
+      "en": "moderator",
+      "enBridge": "moderator → moderator（e 讀 ê）。",
+      "example": { "id": "Moderator membuka sesi tanya jawab.", "yue": "主持宣布問答環節開始。" }
+    },
+    {
+      "id": "hadirin",
+      "text": "hadirin",
+      "pos": "名詞",
+      "yue": "在場人士",
+      "en": "audience, those present",
+      "root": "hadir",
+      "trap": "hadirin 本身已指「在場的各位」，不要寫 para hadirin。",
+      "example": { "id": "Moderator meminta hadirin duduk.", "yue": "主持請在場人士坐低。" }
+    },
+    {
+      "id": "sesi",
+      "text": "sesi",
+      "pron": "sési",
+      "pos": "名詞",
+      "yue": "環節",
+      "en": "session",
+      "enBridge": "session → sesi（é）。",
+      "example": { "id": "Sesi pertama mulai pukul sembilan.", "yue": "第一節九點開始。" }
+    },
+    {
+      "id": "menyinggung",
+      "text": "menyinggung",
+      "pron": "mênyinggung",
+      "pos": "動詞",
+      "yue": "提及；冒犯",
+      "en": "to touch on; to offend",
+      "root": "singgung",
+      "trap": "menyinggung 後接話題是「提及」；接人或人的感受（menyinggung perasaan）是「冒犯」。",
+      "example": { "id": "Dia tidak menyinggung masalah biaya.", "yue": "佢冇提到費用問題。" }
+    },
+    {
+      "id": "tegas",
+      "text": "tegas",
+      "pron": "têgas",
+      "pos": "形容詞",
+      "yue": "明確、堅決",
+      "en": "firm, clear-cut",
+      "example": { "id": "Polisi mengambil langkah tegas.", "yue": "警方採取咗堅決嘅行動。" }
+    },
+    {
+      "id": "mikrofon",
+      "text": "mikrofon",
+      "pos": "名詞",
+      "yue": "咪",
+      "en": "microphone",
+      "enBridge": "microphone → mikrofon。",
+      "example": { "id": "Silakan pakai mikrofon ini.", "yue": "請用呢支咪。" }
+    }
+  ],
+  "forms": [
+    { "text": "ajukan", "yue": "提出（詞根＋-kan）" },
+    { "text": "singgung", "yue": "提及（詞根）" },
+    { "text": "jalur", "yue": "路線、行車線" },
+    { "text": "penumpang", "pron": "pênumpang", "yue": "乘客" },
+    { "text": "tarif", "yue": "收費、車資" }
+  ],
+  "contrasts": [["g", "k"], ["r", "l"], ["t", "d"]],
+  "grammar": {
+    "point": "mengajukan pertanyaan：記者會發問程序",
+    "focus": "press-qa",
+    "explain": "記者會通常由 moderator 主持。開放發問（sesi tanya jawab）後，要等主持點名，輪到自己（giliran saya）才說話。\n\n發問格式：先道謝，報上姓名和身分，再說明問題給誰：Saya ingin mengajukan pertanyaan kepada Bapak Wali Kota. 一條問題只問一個重點。\n\nmengajukan 的詞根是 aju。想再追問，可用 Boleh saya bertanya satu hal lagi? 引回剛才的話，可用 Bapak menyinggung …（您提到……）。",
+    "examples": [
+      {
+        "id": "Saya ingin mengajukan pertanyaan kepada Bapak Wali Kota.",
+        "yue": "我想向市長先生提出問題。",
+        "gloss": "我／想／提出／問題／向／先生／市長"
+      },
+      { "id": "Boleh saya bertanya satu hal lagi?", "yue": "我可唔可以再問多一樣嘢？", "gloss": "可以／我／發問／一／事／再" },
+      {
+        "id": "Dalam pernyataan itu, Bapak menyinggung tarif baru.",
+        "yue": "先生你喺嗰份聲明入面提到新收費。",
+        "gloss": "在／聲明／那／您／提及／收費／新"
+      },
+      { "id": "Sekarang giliran jurnalis dari Bandung.", "yue": "而家輪到萬隆嚟嘅記者。", "gloss": "現在／輪次／記者／來自／Bandung" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Lina", "id": "Hadirin, sekarang kita mulai sesi tanya jawab.", "yue": "各位，而家我哋開始問答環節。" },
+    { "speaker": "Lina", "id": "Setiap jurnalis boleh mengajukan satu pertanyaan.", "yue": "每位記者可以提出一條問題。" },
+    { "speaker": "Maya", "id": "Ibu Moderator, kapan giliran saya?", "yue": "主持，幾時輪到我？" },
+    {
+      "speaker": "Lina",
+      "id": "Setelah jurnalis di depan. Nanti silakan pakai mikrofon itu.",
+      "yue": "前面嗰位記者之後。到時請用嗰支咪。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik. Saya ingin bertanya tentang jalur bus yang disinggung Bapak Wali Kota.",
+      "yue": "好。我想問市長提到嘅嗰條巴士路線。"
+    },
+    { "speaker": "Lina", "id": "Silakan, tetapi pertanyaannya harus singkat.", "yue": "可以，但係條問題要簡短。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-06-1-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [{ "text": "kali", "yue": "次、河" }, { "text": "gali", "yue": "掘" }],
+      "answer": "gali"
+    },
+    {
+      "id": "L4-06-1-x2",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Silakan sebutkan nama Anda sebelum bertanya.",
+      "yue": "請你喺發問之前講出你個名。"
+    },
+    {
+      "id": "L4-06-1-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Sesi tanya jawab sudah selesai.",
+      "yue": "問答環節已經完咗。"
+    },
+    {
+      "id": "L4-06-1-x4",
+      "type": "fill",
+      "focus": "press-qa",
+      "sentence": "Saya ingin ___ pertanyaan tentang tarif bus.",
+      "yue": "我想就巴士車費提出問題。",
+      "options": ["mengajukan", "menjawab", "mengirim"],
+      "answer": "mengajukan"
+    },
+    {
+      "id": "L4-06-1-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Mengapa Bapak tidak ___ masalah itu?",
+      "yue": "先生，點解你冇提到嗰個問題？（用 me- 形式，詞根 singgung）",
+      "answer": "menyinggung"
+    },
+    {
+      "id": "L4-06-1-x6",
+      "type": "order",
+      "focus": "press-qa",
+      "yue": "而家輪到泗水嚟嘅記者。",
+      "tokens": ["sekarang", "giliran", "jurnalis", "dari", "Surabaya"],
+      "answer": "Sekarang giliran jurnalis dari Surabaya.",
+      "accept": ["Giliran jurnalis dari Surabaya sekarang."]
+    },
+    {
+      "id": "L4-06-1-x7",
+      "type": "translate",
+      "focus": "press-qa",
+      "yue": "我可唔可以提出多一條問題？（用 boleh saya ... ajukan）",
+      "answer": "Boleh saya ajukan satu pertanyaan lagi?",
+      "accept": [
+        "Bolehkah saya ajukan satu pertanyaan lagi?",
+        "Boleh saya mengajukan satu pertanyaan lagi?",
+        "Bolehkah saya mengajukan satu pertanyaan lagi?",
+        "Boleh saya ajukan sebuah pertanyaan lagi?",
+        "Bolehkah saya ajukan sebuah pertanyaan lagi?",
+        "Apakah saya boleh mengajukan satu pertanyaan lagi?",
+        "Apakah boleh saya ajukan satu pertanyaan lagi?"
+      ]
+    },
+    {
+      "id": "L4-06-1-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "市長嘅答覆好明確。（用 tegas）",
+      "answer": "Jawaban wali kota sangat tegas.",
+      "accept": [
+        "Jawaban wali kota itu sangat tegas.",
+        "Jawaban dari wali kota sangat tegas.",
+        "Jawaban wali kota tegas sekali.",
+        "Jawaban wali kota itu tegas sekali.",
+        "Jawaban wali kota tegas."
+      ]
+    },
+    {
+      "id": "L4-06-1-x9",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Kami akan menunggu giliran kami.",
+      "yue": "我哋會等到輪到我哋。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "interview",
+    "brief": "虛構情境（人物、城市、路線和金額全部虛構）：星期二市政府舉行記者會，Wali Kota Andi 公布新巴士路線。你是記者 Maya，主持 Lina 點到你發問。一條問題只問一個重點。",
+    "turns": [
+      {
+        "cue": "主持點到你。先向主持道謝，報上姓名和身分，表示想向市長提問。這一步先不問內容。",
+        "ask": {
+          "id": "Terima kasih, Ibu Lina. Saya Maya, jurnalis dari Jakarta. Saya ingin mengajukan pertanyaan kepada Bapak Wali Kota.",
+          "yue": "多謝你，Lina 女士。我係 Maya，雅加達嘅記者。我想向市長提出問題。"
+        },
+        "reply": {
+          "id": "Silakan, Mbak Maya. Saya siap menjawab pertanyaan tentang jalur bus baru.",
+          "yue": "請講，Maya 小姐。我準備好回答新巴士路線嘅問題。"
+        }
+      },
+      {
+        "cue": "客氣地請他說明新路線由哪裏到哪裏。",
+        "ask": { "id": "Bisa Bapak jelaskan, jalur baru itu dari mana ke mana?", "yue": "可唔可以請你講下，條新路線由邊度去邊度？" },
+        "reply": {
+          "id": "Jalur itu dari pusat kota ke universitas, lewat pasar. Kami menyiapkan dua belas bus.",
+          "yue": "條路線由市中心經街市去大學。我哋準備咗十二架巴士。"
+        }
+      },
+      {
+        "cue": "他提到有十二架巴士。接着問車費是多少。",
+        "ask": { "id": "Lalu, berapa tarif busnya, Pak?", "yue": "市長，咁巴士車費幾多？" },
+        "reply": {
+          "id": "Lima ribu rupiah. Untuk siswa dan mahasiswa, tarifnya tiga ribu rupiah.",
+          "yue": "五千盾。中小學生同大學生就收三千盾。"
+        }
+      },
+      {
+        "cue": "問這條路線甚麼時候啟用。",
+        "ask": { "id": "Kapan jalur itu akan dibuka?", "yue": "條路線幾時開通？" },
+        "reply": {
+          "id": "Pada tanggal lima April. Kami berharap ada lima ribu penumpang setiap hari dalam enam bulan.",
+          "yue": "四月五號。我哋希望六個月內每日有五千個乘客。"
+        }
+      },
+      {
+        "cue": "表示還有一條問題，問這條路線的預算是多少。",
+        "ask": { "id": "Satu pertanyaan lagi, Pak. Berapa anggaran untuk jalur baru ini?", "yue": "仲有一條問題，市長。呢條新路線嘅預算係幾多？" },
+        "reply": {
+          "id": "Sekitar dua puluh miliar rupiah. Juru bicara kami akan menjelaskan anggaran itu secara lengkap.",
+          "yue": "大約二百億盾。我哋嘅發言人會完整交代預算。"
+        }
+      },
+      {
+        "cue": "道謝，結束發問。",
+        "ask": { "id": "Baik, terima kasih atas jawaban Bapak.", "yue": "好，多謝市長回答。" },
+        "reply": { "id": "Sama-sama. Pertanyaan lain bisa dikirim melalui surel.", "yue": "唔使客氣。其他問題可以用電郵寄過嚟。" }
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-06-1-j1",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Tarif bus untuk mahasiswa ___ rupiah.",
+        "yue": "照受訪者回答：大學生車費幾多？",
+        "options": ["tiga ribu", "lima ribu", "dua ribu"],
+        "answer": "tiga ribu"
+      },
+      {
+        "id": "L4-06-1-j2",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Wali kota berharap ada lima ribu penumpang setiap hari dalam ___ bulan.",
+        "yue": "照受訪者回答：市長希望幾多個月內做到每日五千個乘客？",
+        "options": ["enam", "lima", "dua belas"],
+        "answer": "enam"
+      },
+      {
+        "id": "L4-06-1-j3",
+        "type": "fill",
+        "focus": "interview",
+        "sentence": "Anggaran jalur baru itu sekitar ___ rupiah.",
+        "yue": "照受訪者回答：條新路線嘅預算大約幾多？",
+        "options": ["dua puluh miliar", "dua belas miliar", "lima miliar"],
+        "answer": "dua puluh miliar"
+      }
+    ]
+  }
+}

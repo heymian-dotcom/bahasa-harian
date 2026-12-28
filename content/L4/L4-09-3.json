@@ -1,0 +1,294 @@
+{
+  "id": "L4-09-3",
+  "unit": "L4-09",
+  "title": "寫一篇人物稿",
+  "words": [
+    {
+      "id": "masa-lalu",
+      "text": "masa lalu",
+      "pos": "名詞",
+      "yue": "過去",
+      "en": "the past",
+      "example": { "id": "Dia tidak suka bercerita tentang masa lalu.", "yue": "佢唔鍾意講過去嘅事。" }
+    },
+    {
+      "id": "masa-depan",
+      "text": "masa depan",
+      "pron": "masa dêpan",
+      "pos": "名詞",
+      "yue": "將來",
+      "en": "the future",
+      "example": { "id": "Pendidikan penting untuk masa depan anak.", "yue": "教育對細路嘅將來好重要。" }
+    },
+    {
+      "id": "kenangan",
+      "text": "kenangan",
+      "pron": "kênangan",
+      "pos": "名詞",
+      "yue": "回憶",
+      "en": "memory, remembrance",
+      "root": "kenang",
+      "trap": "kenangan 是留在心裏的往事；說「記憶力」不用這個詞。",
+      "example": { "id": "Saya punya banyak kenangan di desa itu.", "yue": "我喺嗰條村有好多回憶。" }
+    },
+    {
+      "id": "peran",
+      "text": "peran",
+      "pron": "pêran",
+      "pos": "名詞",
+      "yue": "角色",
+      "en": "role",
+      "example": { "id": "Ibu punya peran penting dalam keluarga.", "yue": "阿媽喺屋企有重要嘅角色。" }
+    },
+    {
+      "id": "inspirasi",
+      "text": "inspirasi",
+      "pos": "名詞",
+      "yue": "啟發",
+      "en": "inspiration",
+      "enBridge": "inspiration → inspirasi。",
+      "example": { "id": "Kisah hidupnya menjadi inspirasi bagi warga.", "yue": "佢嘅人生故事成為居民嘅啟發。" }
+    },
+    {
+      "id": "generasi",
+      "text": "generasi",
+      "pron": "génêrasi",
+      "pos": "名詞",
+      "yue": "一代",
+      "en": "generation",
+      "enBridge": "generation → generasi。",
+      "example": { "id": "Generasi muda perlu mengenal budayanya sendiri.", "yue": "年青一代需要認識自己嘅文化。" }
+    },
+    {
+      "id": "mengabdi",
+      "text": "mengabdi",
+      "pron": "mêngabdi",
+      "pos": "動詞",
+      "yue": "奉獻",
+      "en": "to devote oneself, serve",
+      "root": "abdi",
+      "trap": "mengabdi 帶有為別人或社會服務的敬意，不用來說一般打工。",
+      "example": { "id": "Dokter itu mengabdi di desa selama dua puluh tahun.", "yue": "嗰位醫生喺村裏面奉獻咗二十年。" }
+    },
+    {
+      "id": "berjuang",
+      "text": "berjuang",
+      "pron": "bêrjuang",
+      "pos": "動詞",
+      "yue": "奮鬥",
+      "en": "to struggle, fight for",
+      "root": "juang",
+      "example": { "id": "Mereka berjuang untuk mendapat pendidikan.", "yue": "佢哋為讀書機會而奮鬥。" }
+    }
+  ],
+  "forms": [{ "text": "mengajar", "pron": "mêngajar", "yue": "教書、教" }, { "text": "ajarkan", "yue": "教（詞根＋-kan）" }],
+  "contrasts": [["d", "t"], ["p", "b"], ["n", "ng"]],
+  "grammar": {
+    "point": "由 masa lalu 到 masa depan：敘事結構",
+    "focus": "profile-structure",
+    "explain": "人物稿常見的次序是：眼前的場景 → 主角現在做甚麼 → masa lalu（過去和轉折）→ 引述 → masa depan（將來）。讀者先看到人，再知道他的經歷。\n\n時間詞是段落之間的路標：kini、setiap（現在）；dulu、ketika、sepuluh tahun lalu（過去）；di masa depan、nanti（將來）。印尼語動詞不變時態，沒有時間詞，讀者很容易分不清先後。\n\n少用 hebat、luar biasa 一類的讚語；寫出他做了甚麼、說了甚麼，讓讀者自己判斷。",
+    "examples": [
+      {
+        "id": "Dulu, dia hanya seorang petani di desa kecil.",
+        "yue": "以前佢只係細村裏面一個農夫。",
+        "gloss": "以前／他／只是／一個／農夫／在／村／小"
+      },
+      { "id": "Kini, dia mengajar anak-anak di desanya.", "yue": "而家佢喺自己條村教啲細路。", "gloss": "現在／他／教導／孩子們／在／他的村" },
+      {
+        "id": "Di masa depan, dia ingin membangun sekolah kecil.",
+        "yue": "將來佢想起一間細學校。",
+        "gloss": "在／時候／前面／他／想／建造／學校／小"
+      },
+      {
+        "id": "Ketika masih muda, dia berjuang untuk keluarganya.",
+        "yue": "後生嗰陣，佢為屋企人奮鬥。",
+        "gloss": "當／仍然／年輕／他／奮鬥／為了／他的家人"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, cerita tentang Pak Wayan akan dimulai dengan apa?",
+      "yue": "Maya，Wayan 伯個故仔你打算用乜嘢開頭？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Dengan suasana hari Sabtu, ketika dia mengajar tiga anak muda.",
+      "yue": "用星期六嘅情景開頭，即係佢教三個後生仔嗰陣。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Setelah itu, baru tulis tentang masa lalunya. Peran ayahnya juga penting.",
+      "yue": "之後先講佢嘅過去。佢爸爸嘅角色都好重要。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya akan menutup artikel itu dengan harapannya untuk masa depan.",
+      "yue": "我會用佢對將來嘅期望做篇稿嘅結尾。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Bagus. Tulis fakta saja; kisahnya sudah bisa menjadi inspirasi.",
+      "yue": "好。寫事實就夠，佢嘅經歷本身已經可以啟發人。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-09-3-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [{ "text": "tahan", "yue": "頂住、扣留" }, { "text": "dahan", "yue": "樹枝" }],
+      "answer": "dahan"
+    },
+    {
+      "id": "L4-09-3-x2",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Kenangan tentang ayahnya masih sangat kuat.",
+      "yue": "佢對爸爸嘅回憶依然好深。"
+    },
+    {
+      "id": "L4-09-3-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Perahu pertamanya dibuat bersama ayahnya.",
+      "yue": "佢第一隻船係同爸爸一齊整嘅。"
+    },
+    {
+      "id": "L4-09-3-x4",
+      "type": "fill",
+      "focus": "profile-structure",
+      "sentence": "Dulu jalan itu rusak, tetapi ___ sudah bagus.",
+      "yue": "以前嗰條路爛晒，但係而家已經好好。",
+      "options": ["kini", "dulu", "besok"],
+      "answer": "kini"
+    },
+    {
+      "id": "L4-09-3-x5",
+      "type": "fill",
+      "focus": "me-meng",
+      "sentence": "Sudah dua puluh tahun dia ___ di sekolah desa itu.",
+      "yue": "佢喺嗰間村校教書已經二十年。（用 meng- 形式，詞根 ajar）",
+      "answer": "mengajar"
+    },
+    {
+      "id": "L4-09-3-x6",
+      "type": "order",
+      "focus": "profile-structure",
+      "yue": "過去，呢條河好乾淨。",
+      "tokens": ["di", "masa", "lalu", "sungai", "ini", "sangat", "bersih"],
+      "answer": "Di masa lalu, sungai ini sangat bersih.",
+      "accept": ["Sungai ini sangat bersih di masa lalu.", "Sungai ini di masa lalu sangat bersih."]
+    },
+    {
+      "id": "L4-09-3-x7",
+      "type": "translate",
+      "focus": "profile-structure",
+      "yue": "嗰位老師為年青一代奉獻。（用 mengabdi 同 untuk）",
+      "answer": "Guru itu mengabdi untuk generasi muda.",
+      "accept": ["Guru tersebut mengabdi untuk generasi muda."]
+    },
+    {
+      "id": "L4-09-3-x8",
+      "type": "translate",
+      "focus": "profile-structure",
+      "yue": "以前佢係漁民，而家佢教後生仔。（用 dulu 同 kini；後生仔用 anak muda）",
+      "answer": "Dulu dia nelayan, kini dia mengajar anak muda.",
+      "accept": [
+        "Dulu dia seorang nelayan, kini dia mengajar anak muda.",
+        "Dulu dia nelayan, kini mengajar anak muda.",
+        "Dulu dia seorang nelayan, kini mengajar anak muda.",
+        "Dulu dia nelayan, tetapi kini dia mengajar anak muda.",
+        "Dulu dia seorang nelayan, tetapi kini dia mengajar anak muda.",
+        "Dulu dia adalah seorang nelayan, kini dia mengajar anak muda.",
+        "Dulu dia nelayan, dan kini dia mengajar anak muda.",
+        "Dulu dia seorang nelayan, dan kini dia mengajar anak muda.",
+        "Dulu dia nelayan, kini dia mengajar anak-anak muda.",
+        "Dulu dia seorang nelayan, kini dia mengajar anak-anak muda."
+      ]
+    },
+    {
+      "id": "L4-09-3-x9",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Mereka berjuang untuk masa depan generasi muda.",
+      "yue": "佢哋為年青一代嘅將來奮鬥。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：你是記者 Maya，要為週末版寫一篇約八句的人物稿，介紹老工匠 Wayan 傳授手藝的一面，寫法和上一篇特寫不同：以星期六的教學場面開頭。人物、村莊和數字全部虛構；峇里只是借用的地名。",
+    "notes": [
+      "十五歲起跟父親學造船；現年六十八歲",
+      "學員 Made 說，Wayan 師傅啟發了他",
+      "星期六上午：三個年輕人坐在海邊，圍着一隻未造好的木船；Wayan 在教他們切木",
+      "Wayan：「只要我雙手還有力，我就會教年輕一代。」",
+      "大約十年前訂單減少，幾乎放棄",
+      "現在逢星期六教三人，不收錢",
+      "希望他們將來能自己造船",
+      "聽漁民說政府會在村裏建木船博物館（沒有官方消息，未證實）"
+    ],
+    "model": [
+      {
+        "id": "Pada Sabtu pagi, tiga anak muda duduk di pantai, di sekitar sebuah perahu kayu yang belum selesai.",
+        "yue": "星期六朝早，三個後生仔喺海邊圍住一隻仲未整好嘅木船坐。"
+      },
+      {
+        "id": "Di tengah mereka, Wayan yang berusia enam puluh delapan tahun sedang mengajar mereka memotong kayu.",
+        "yue": "喺佢哋中間，六十八歲嘅 Wayan 教緊佢哋切木。"
+      },
+      { "id": "Kini, kegiatan itu diadakan setiap hari Sabtu, tanpa biaya.", "yue": "而家呢個活動逢星期六舉行，唔收錢。" },
+      {
+        "id": "Dulu, Wayan sendiri belajar dari ayahnya ketika umurnya lima belas tahun.",
+        "yue": "以前，Wayan 自己係十五歲嗰陣跟爸爸學嘅。"
+      },
+      {
+        "id": "Sekitar sepuluh tahun lalu, dia hampir menyerah karena tidak banyak lagi orang yang memesan perahu kayu.",
+        "yue": "大約十年前，因為訂木船嘅人冇以前咁多，佢差啲放棄。"
+      },
+      {
+        "id": "“Selama tangan saya masih kuat, saya akan mengajar generasi muda,” kata Wayan.",
+        "yue": "「只要我對手仲有力，我就會教年青一代，」Wayan 話。"
+      },
+      {
+        "id": "Made, salah satu dari tiga anak muda itu, mengatakan bahwa Wayan menjadi inspirasi baginya.",
+        "yue": "三個後生仔之一嘅 Made 話，Wayan 啟發咗佢。"
+      },
+      { "id": "Wayan berharap di masa depan mereka dapat membuat perahu sendiri.", "yue": "Wayan 希望佢哋將來可以自己整船。" }
+    ],
+    "checklist": ["開頭有沒有用看得見的場景帶讀者進入現場？", "由現在轉到過去、再到將來，每次有沒有清楚的時間詞？", "引述和學員的話有沒有寫明是誰說的？", "未證實的博物館傳聞有沒有刪去？", "有沒有用細節代替過度的讚美？"],
+    "exercises": [
+      {
+        "id": "L4-09-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___",
+        "yue": "邊句最適合做呢篇人物稿嘅場景開頭？",
+        "options": [
+          "Pada Sabtu pagi, tiga anak muda duduk di sekitar sebuah perahu.",
+          "Wayan adalah orang yang paling baik di desa itu.",
+          "Perahu kayu sangat penting bagi semua orang di Indonesia."
+        ],
+        "answer": "Pada Sabtu pagi, tiga anak muda duduk di sekitar sebuah perahu."
+      },
+      {
+        "id": "L4-09-3-j2",
+        "type": "fill",
+        "focus": "source-verbs",
+        "sentence": "“Saya akan mengajar generasi muda,” ___ Wayan.",
+        "yue": "邊個引述動詞最中立？",
+        "options": ["kata", "tandas", "papar"],
+        "answer": "kata"
+      },
+      {
+        "id": "L4-09-3-j3",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Cara memotong kayu ___ oleh Wayan setiap hari Sabtu.",
+        "yue": "將「Wayan mengajarkan cara memotong kayu setiap hari Sabtu.」改成被動。（用 di- 形式加 -kan，詞根 ajar）",
+        "answer": "diajarkan"
+      }
+    ]
+  }
+}

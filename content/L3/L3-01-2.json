@@ -9,10 +9,7 @@
       "pos": "連詞",
       "yue": "即係",
       "en": "namely, that is",
-      "example": {
-        "id": "Dia mengundang dua orang, yaitu Budi dan Sari.",
-        "yue": "佢邀請咗兩個人，即係 Budi 同 Sari。"
-      }
+      "example": { "id": "Dia mengundang dua orang, yaitu Budi dan Sari.", "yue": "佢邀請咗兩個人，即係 Budi 同 Sari。" }
     },
     {
       "id": "yakni",
@@ -21,10 +18,7 @@
       "yue": "即係（書面）",
       "en": "namely (formal)",
       "trap": "yakni 和 yaitu 意思一樣，只是書面味更重，日常聊天很少用。",
-      "example": {
-        "id": "Ada satu masalah penting, yakni kebersihan.",
-        "yue": "有一個重要問題，即係衛生。"
-      }
+      "example": { "id": "Ada satu masalah penting, yakni kebersihan.", "yue": "有一個重要問題，即係衛生。" }
     },
     {
       "id": "kepala",
@@ -34,10 +28,7 @@
       "yue": "頭；主管",
       "en": "head; chief",
       "trap": "kepala 放在機構名前面就是「主管」：kepala sekolah（校長）、Kepala Dinas Kesehatan（衛生局局長）。",
-      "example": {
-        "id": "Kepala sekolah itu sedang rapat.",
-        "yue": "嗰位校長開緊會。"
-      }
+      "example": { "id": "Kepala sekolah itu sedang rapat.", "yue": "嗰位校長開緊會。" }
     },
     {
       "id": "dinas",
@@ -46,10 +37,7 @@
       "yue": "（政府）部門",
       "en": "government agency (local)",
       "trap": "dinas 多指省、市、縣的政府部門；印尼語次序是「dinas + 工作範圍」：Dinas Pendidikan（教育局）。",
-      "example": {
-        "id": "Dia bekerja di Dinas Pendidikan.",
-        "yue": "佢喺教育局做嘢。"
-      }
+      "example": { "id": "Dia bekerja di Dinas Pendidikan.", "yue": "佢喺教育局做嘢。" }
     },
     {
       "id": "badan",
@@ -58,10 +46,7 @@
       "yue": "機構；身體",
       "en": "agency; body",
       "trap": "日常說的 badan 多數指身體：Badan saya panas.（我身體發熱。）",
-      "example": {
-        "id": "Badan pemerintah itu sedang mengecek data.",
-        "yue": "嗰個政府機構核對緊資料。"
-      }
+      "example": { "id": "Badan pemerintah itu sedang mengecek data.", "yue": "嗰個政府機構核對緊資料。" }
     },
     {
       "id": "lembaga",
@@ -70,10 +55,7 @@
       "pos": "名詞",
       "yue": "機構、組織",
       "en": "institution, organization",
-      "example": {
-        "id": "Lembaga itu membantu warga desa.",
-        "yue": "嗰個組織幫助啲村民。"
-      }
+      "example": { "id": "Lembaga itu membantu warga desa.", "yue": "嗰個組織幫助啲村民。" }
     },
     {
       "id": "salah-satu",
@@ -82,10 +64,7 @@
       "yue": "其中一個",
       "en": "one of",
       "trap": "這裏的 salah 不是「錯」。後面的名詞不用重疊：salah satu warga。說人時也可以用 salah seorang。",
-      "example": {
-        "id": "Dia salah satu saksi.",
-        "yue": "佢係其中一個證人。"
-      }
+      "example": { "id": "Dia salah satu saksi.", "yue": "佢係其中一個證人。" }
     },
     {
       "id": "bernama",
@@ -95,26 +74,10 @@
       "yue": "名叫",
       "en": "named",
       "root": "nama",
-      "example": {
-        "id": "Saya punya seekor kucing bernama Putri.",
-        "yue": "我有隻貓叫 Putri。"
-      }
+      "example": { "id": "Saya punya seekor kucing bernama Putri.", "yue": "我有隻貓叫 Putri。" }
     }
   ],
-  "contrasts": [
-    [
-      "p",
-      "b"
-    ],
-    [
-      "k",
-      "g"
-    ],
-    [
-      "l",
-      "n"
-    ]
-  ],
+  "contrasts": [["p", "b"], ["k", "g"], ["l", "n"]],
   "grammar": {
     "point": "yaitu／yakni：即是；同位語",
     "focus": "yaitu",
@@ -138,52 +101,23 @@
     ]
   },
   "dialogue": [
-    {
-      "speaker": "Dewi",
-      "id": "Rudi, siapa narasumber kita besok?",
-      "yue": "Rudi，我哋聽日嘅受訪者係邊個？"
-    },
-    {
-      "speaker": "Rudi",
-      "id": "Pak Hasan, Kepala Dinas Lingkungan Hidup Bandung.",
-      "yue": "萬隆環境局局長 Hasan 先生。"
-    },
-    {
-      "speaker": "Dewi",
-      "id": "Siapa lagi yang bisa kita hubungi?",
-      "yue": "我哋仲可以聯絡邊個？"
-    },
+    { "speaker": "Dewi", "id": "Rudi, siapa narasumber kita besok?", "yue": "Rudi，我哋聽日嘅受訪者係邊個？" },
+    { "speaker": "Rudi", "id": "Pak Hasan, Kepala Dinas Lingkungan Hidup Bandung.", "yue": "萬隆環境局局長 Hasan 先生。" },
+    { "speaker": "Dewi", "id": "Siapa lagi yang bisa kita hubungi?", "yue": "我哋仲可以聯絡邊個？" },
     {
       "speaker": "Rudi",
       "id": "Ada dua orang, yaitu Bu Lina dan Pak Joko dari Lembaga Sungai Bersih.",
       "yue": "有兩個人，即係 Sungai Bersih 組織嘅 Lina 女士同 Joko 先生。"
     },
-    {
-      "speaker": "Dewi",
-      "id": "Apa tugas lembaga itu?",
-      "yue": "嗰個組織負責做咩？"
-    },
-    {
-      "speaker": "Rudi",
-      "id": "Lembaga itu membantu warga membersihkan sungai.",
-      "yue": "嗰個組織幫居民清理條河。"
-    }
+    { "speaker": "Dewi", "id": "Apa tugas lembaga itu?", "yue": "嗰個組織負責做咩？" },
+    { "speaker": "Rudi", "id": "Lembaga itu membantu warga membersihkan sungai.", "yue": "嗰個組織幫居民清理條河。" }
   ],
   "exercises": [
     {
       "id": "L3-01-2-x1",
       "type": "minimalPair",
       "focus": "n-l",
-      "options": [
-        {
-          "text": "nama",
-          "yue": "名"
-        },
-        {
-          "text": "lama",
-          "yue": "耐、舊"
-        }
-      ],
+      "options": [{ "text": "nama", "yue": "名" }, { "text": "lama", "yue": "耐、舊" }],
       "answer": "nama"
     },
     {
@@ -206,11 +140,7 @@
       "focus": "yaitu",
       "sentence": "Dia sedang belajar dua bahasa, ___ bahasa Indonesia dan bahasa Jawa.",
       "yue": "佢學緊兩種語言，即係印尼語同爪哇語。",
-      "options": [
-        "yaitu",
-        "adalah",
-        "bernama"
-      ],
+      "options": ["yaitu", "adalah", "bernama"],
       "answer": "yaitu"
     },
     {
@@ -226,14 +156,7 @@
       "type": "order",
       "focus": "news-a2",
       "yue": "其中一個組織幫緊啲居民。",
-      "tokens": [
-        "salah satu",
-        "lembaga",
-        "sedang",
-        "membantu",
-        "para",
-        "warga"
-      ],
+      "tokens": ["salah satu", "lembaga", "sedang", "membantu", "para", "warga"],
       "answer": "Salah satu lembaga sedang membantu para warga."
     },
     {
@@ -294,14 +217,8 @@
         "id": "“Makanan yang dijual di pasar harus bersih dan aman,” ujar Kepala Dinas Kesehatan Semarang, Rina Wati.",
         "yue": "「街市賣嘅食物一定要乾淨同安全。」三寶瓏衛生局局長 Rina Wati 話。"
       },
-      {
-        "id": "Menurut dia, para penjual perlu memakai air bersih ketika memasak.",
-        "yue": "佢話，檔主煮嘢嗰陣需要用乾淨嘅水。"
-      },
-      {
-        "id": "Dinas itu dibantu oleh sebuah lembaga bernama Rumah Sehat.",
-        "yue": "衛生局得到一個叫 Rumah Sehat 嘅組織協助。"
-      },
+      { "id": "Menurut dia, para penjual perlu memakai air bersih ketika memasak.", "yue": "佢話，檔主煮嘢嗰陣需要用乾淨嘅水。" },
+      { "id": "Dinas itu dibantu oleh sebuah lembaga bernama Rumah Sehat.", "yue": "衛生局得到一個叫 Rumah Sehat 嘅組織協助。" },
       {
         "id": "Lembaga itu akan memberikan informasi tentang kebersihan kepada para penjual.",
         "yue": "嗰個組織會向檔主提供有關衛生嘅資料。"
@@ -310,10 +227,7 @@
         "id": "Salah satu penjual ikan, Agus, mengaku senang dengan rencana itu.",
         "yue": "其中一個魚檔檔主 Agus 話，佢對呢個計劃感到高興。"
       },
-      {
-        "id": "Bulan depan, petugas juga akan mengunjungi sejumlah sekolah.",
-        "yue": "下個月，工作人員亦會到訪多間學校。"
-      }
+      { "id": "Bulan depan, petugas juga akan mengunjungi sejumlah sekolah.", "yue": "下個月，工作人員亦會到訪多間學校。" }
     ],
     "exercises": [
       {
@@ -322,11 +236,7 @@
         "focus": "news",
         "sentence": "Rina Wati adalah Kepala Dinas ___ Semarang.",
         "yue": "Rina Wati 係邊個部門嘅局長？照新聞填。",
-        "options": [
-          "Kesehatan",
-          "Pendidikan",
-          "Lingkungan Hidup"
-        ],
+        "options": ["Kesehatan", "Pendidikan", "Lingkungan Hidup"],
         "answer": "Kesehatan"
       },
       {
@@ -335,11 +245,7 @@
         "focus": "news",
         "sentence": "Rumah Sehat adalah nama sebuah ___.",
         "yue": "Rumah Sehat 係咩嘅名？照新聞填。",
-        "options": [
-          "lembaga",
-          "rumah sakit",
-          "pasar"
-        ],
+        "options": ["lembaga", "rumah sakit", "pasar"],
         "answer": "lembaga"
       },
       {
@@ -348,11 +254,7 @@
         "focus": "news",
         "sentence": "Menurut ___, para penjual perlu memakai air bersih.",
         "yue": "邊個話檔主要用乾淨嘅水？照新聞填。",
-        "options": [
-          "Rina Wati",
-          "Agus",
-          "Rumah Sehat"
-        ],
+        "options": ["Rina Wati", "Agus", "Rumah Sehat"],
         "answer": "Rina Wati"
       },
       {

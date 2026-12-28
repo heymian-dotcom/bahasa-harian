@@ -1,0 +1,297 @@
+{
+  "id": "L4-04-3",
+  "unit": "L4-04",
+  "title": "綜合多個意見",
+  "words": [
+    {
+      "id": "responden",
+      "text": "responden",
+      "pron": "réspondén",
+      "pos": "名詞",
+      "yue": "受訪者（調查）",
+      "en": "respondent",
+      "enBridge": "respondent → responden。",
+      "example": { "id": "Survei itu mendapat jawaban dari seratus responden.", "yue": "嗰個調查收到一百個受訪者嘅回答。" }
+    },
+    {
+      "id": "warganet",
+      "text": "warganet",
+      "pron": "warganét",
+      "pos": "名詞",
+      "yue": "網民",
+      "en": "netizen",
+      "trap": "warganet 是 warga 加 internet 的合成詞。網民的留言不能代表整體民意。",
+      "example": { "id": "Warganet menyebarkan foto itu.", "yue": "網民傳開嗰張相。" }
+    },
+    {
+      "id": "beragam",
+      "text": "beragam",
+      "pron": "bêragam",
+      "pos": "形容詞",
+      "yue": "多種多樣",
+      "en": "varied, diverse",
+      "root": "ragam",
+      "example": { "id": "Pandangan para siswa sangat beragam.", "yue": "學生嘅觀點好多樣。" }
+    },
+    {
+      "id": "sisanya",
+      "text": "sisanya",
+      "pos": "名詞",
+      "yue": "其餘",
+      "en": "the rest",
+      "root": "sisa",
+      "example": { "id": "Dua orang setuju, sisanya menolak.", "yue": "兩個人贊成，其餘嘅反對。" }
+    },
+    {
+      "id": "mengeluhkan",
+      "text": "mengeluhkan",
+      "pron": "mêngêluhkan",
+      "pos": "動詞",
+      "yue": "投訴",
+      "en": "to complain about",
+      "root": "keluh",
+      "trap": "mengeluhkan 直接接投訴的事情，不加 tentang。",
+      "example": { "id": "Warga mengeluhkan asap kendaraan.", "yue": "居民投訴車輛噴出嚟嘅煙。" }
+    },
+    {
+      "id": "menyambut",
+      "text": "menyambut",
+      "pron": "mênyambut",
+      "pos": "動詞",
+      "yue": "迎接；對…作出回應",
+      "en": "to welcome, respond to",
+      "root": "sambut",
+      "example": { "id": "Siswa menyambut tamu di depan sekolah.", "yue": "學生喺學校門口迎接來賓。" }
+    },
+    {
+      "id": "antusias",
+      "text": "antusias",
+      "pos": "形容詞",
+      "yue": "熱烈、熱心",
+      "en": "enthusiastic",
+      "example": { "id": "Warga sangat antusias mengikuti acara itu.", "yue": "居民好熱心噉參加嗰個活動。" }
+    },
+    {
+      "id": "sebagian-besar",
+      "text": "sebagian besar",
+      "pron": "sêbagian bêsar",
+      "pos": "短語",
+      "yue": "大部分",
+      "en": "most, the majority",
+      "root": "bagi",
+      "example": { "id": "Sebagian besar siswa naik bus.", "yue": "大部分學生搭巴士。" }
+    }
+  ],
+  "forms": [
+    { "text": "pula", "yue": "亦、也" },
+    { "text": "keluhan", "pron": "kêluhan", "yue": "投訴、不滿" },
+    { "text": "keluhkan", "pron": "kêluhkan", "yue": "投訴（詞根＋-kan）" },
+    { "text": "sambut", "yue": "迎接、回應（詞根）" }
+  ],
+  "contrasts": [["r", "l"], ["b", "p"], ["ny", "n"]],
+  "grammar": {
+    "point": "ada yang … ada pula yang …：有人…亦有人…",
+    "focus": "ada-yang",
+    "explain": "ada yang … ada pula yang … 用來並列兩種不同的人或意見：「有些…亦有些…」。pula 解「也、另一方面」：Ada yang mendukung, ada pula yang menolak.\n\n綜合意見時，先給整體情況（tanggapan yang beragam、sebagian besar），再交代其餘（sisanya），最後舉出各方理由。\n\n數字要和用詞相配：過半才說 sebagian besar。街頭問到的少數人和網上留言，都不能寫成全體居民的意見，稿中要交代問了多少人、在哪裏問。",
+    "examples": [
+      {
+        "id": "Ada yang naik bus, ada pula yang berjalan kaki.",
+        "yue": "有人搭巴士，亦有人行路。",
+        "gloss": "有／者／乘／巴士／有／亦／者／行走／腳"
+      },
+      { "id": "Ada yang senang, ada pula yang masih khawatir.", "yue": "有人高興，亦有人仲擔心。", "gloss": "有／者／高興／有／亦／者／仍然／擔心" },
+      {
+        "id": "Tiga puluh persen siswa naik sepeda, sisanya naik bus.",
+        "yue": "三成學生踩單車，其餘搭巴士。",
+        "gloss": "三十／百分比／學生／乘／單車／其餘／乘／巴士"
+      },
+      { "id": "Warganet menyambut berita itu dengan antusias.", "yue": "網民熱烈回應嗰個消息。", "gloss": "網民／回應／消息／那／以／熱烈" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Dewi", "id": "Maya, bagaimana hasil survei kecil kita?", "yue": "Maya，我哋個小型調查結果點呀？" },
+    {
+      "speaker": "Maya",
+      "id": "Jawaban warga beragam. Sebagian besar responden mendukung uji coba itu.",
+      "yue": "居民嘅答案各有不同。大部分受訪者支持今次試行。"
+    },
+    { "speaker": "Dewi", "id": "Bagaimana dengan sisanya?", "yue": "其餘嗰啲呢？" },
+    { "speaker": "Maya", "id": "Ada yang menolak, ada pula yang masih ragu.", "yue": "有人反對，亦有人仲猶豫。" },
+    { "speaker": "Dewi", "id": "Apa yang paling sering dikeluhkan?", "yue": "最多人投訴啲乜嘢？" },
+    {
+      "speaker": "Maya",
+      "id": "Tempat parkir. Warganet juga mengeluhkan masalah yang sama.",
+      "yue": "泊車位。網民亦投訴同一個問題。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L4-04-3-x1",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [{ "text": "nyata", "yue": "真實" }, { "text": "nata", "yue": "椰果" }],
+      "answer": "nyata"
+    },
+    {
+      "id": "L4-04-3-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Penjual itu menyambut pembeli dengan antusias.",
+      "yue": "嗰個小販熱情招呼客人。"
+    },
+    {
+      "id": "L4-04-3-x3",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Banyak warganet mengeluhkan harga tiket.",
+      "yue": "好多網民投訴票價。"
+    },
+    {
+      "id": "L4-04-3-x4",
+      "type": "fill",
+      "focus": "ada-yang",
+      "sentence": "Ada yang setuju, ada ___ yang menolak.",
+      "yue": "有人贊成，亦有人反對。",
+      "options": ["pula", "sisanya", "beragam"],
+      "answer": "pula"
+    },
+    {
+      "id": "L4-04-3-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Warga sering ___ jadwal bus.",
+      "yue": "居民成日投訴巴士時間表。（用 me- 形式加 -kan，詞根 keluh）",
+      "answer": "mengeluhkan"
+    },
+    {
+      "id": "L4-04-3-x6",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "佢哋嘅意見好多樣。",
+      "tokens": ["pendapat", "mereka", "sangat", "beragam"],
+      "answer": "Pendapat mereka sangat beragam.",
+      "accept": ["Sangat beragam pendapat mereka."]
+    },
+    {
+      "id": "L4-04-3-x7",
+      "type": "translate",
+      "focus": "ada-yang",
+      "yue": "大部分受訪者係學生。（用 siswa）",
+      "answer": "Sebagian besar responden adalah siswa.",
+      "accept": [
+        "Sebagian besar responden siswa.",
+        "Sebagian besar responden itu adalah siswa.",
+        "Sebagian besar dari responden adalah siswa.",
+        "Sebagian besar dari responden siswa.",
+        "Sebagian besar responden merupakan siswa."
+      ]
+    },
+    {
+      "id": "L4-04-3-x8",
+      "type": "translate",
+      "focus": "news",
+      "yue": "居民熱烈歡迎嗰個新計劃。（用 menyambut 同 antusias）",
+      "answer": "Warga menyambut program baru itu dengan antusias.",
+      "accept": [
+        "Warga menyambut program baru tersebut dengan antusias.",
+        "Warga menyambut rencana baru itu dengan antusias.",
+        "Warga menyambut rencana baru tersebut dengan antusias.",
+        "Para warga menyambut program baru itu dengan antusias.",
+        "Warga dengan antusias menyambut program baru itu.",
+        "Warga dengan antusias menyambut rencana baru itu.",
+        "Warga sangat antusias menyambut program baru itu.",
+        "Warga menyambut dengan antusias program baru itu."
+      ]
+    },
+    {
+      "id": "L4-04-3-x9",
+      "type": "speak",
+      "focus": "ada-yang",
+      "text": "Ada yang sudah menjawab, sisanya belum memberikan jawaban.",
+      "yue": "有人已經答咗，其餘嘅仲未答。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "write",
+    "brief": "虛構情境：你是記者 Maya。根據下面的街頭訪問和網上反應筆記，寫一則綜合各方意見的消息給一般讀者，約七句。人物、計劃和數字全部虛構；萬隆只是借用的地名。",
+    "notes": [
+      "支持者的理由：空氣較清新、可以踩單車",
+      "編輯部在無車日首個星期日，在該街問了五十人",
+      "市政府發言人 Joko：試行三個月後評估",
+      "結果：三十人支持，十五人反對，五人仍猶豫",
+      "一個匿名帳戶稱該街所有店舖生意大跌（沒有任何證據，未能查證）",
+      "反對或不滿的理由：要走較遠的路、難找泊車位",
+      "網民反應：有人熱烈歡迎，有人投訴",
+      "提醒自己：只是小型街頭調查，不代表全市居民"
+    ],
+    "model": [
+      {
+        "id": "Sejumlah warga Bandung memberikan tanggapan yang beragam terhadap uji coba hari tanpa mobil di pusat kota.",
+        "yue": "一啲萬隆居民對市中心嘅無車日試行有唔同回應。"
+      },
+      {
+        "id": "Dari lima puluh responden yang ditanya redaksi di lokasi pada hari Minggu pertama uji coba, tiga puluh orang mendukung program itu.",
+        "yue": "試行首個星期日，編輯部喺現場問咗五十個受訪者，當中三十人支持呢個計劃。"
+      },
+      {
+        "id": "Sisanya terdiri atas lima belas orang yang menolak dan lima orang yang masih ragu.",
+        "yue": "其餘包括十五個反對同五個仲猶豫嘅人。"
+      },
+      {
+        "id": "Ada yang senang karena udara lebih bersih dan mereka bisa bersepeda, ada pula yang mengeluhkan sulitnya mencari tempat parkir dan jalan yang lebih jauh.",
+        "yue": "有人高興，因為空氣清新咗，又可以踩單車；亦有人投訴好難搵位泊車，同埋要行遠啲嘅路。"
+      },
+      {
+        "id": "Di media sosial, sejumlah warganet menyambut program itu dengan antusias, tetapi ada juga yang menyampaikan keluhan.",
+        "yue": "喺社交媒體，有啲網民熱烈歡迎個計劃，但亦有人提出投訴。"
+      },
+      {
+        "id": "Menurut juru bicara pemerintah kota, Joko, uji coba itu akan dinilai setelah tiga bulan.",
+        "yue": "據市政府發言人 Joko 講，今次試行會喺三個月後評估。"
+      },
+      {
+        "id": "Survei kecil redaksi ini tidak menunjukkan pendapat seluruh warga kota.",
+        "yue": "編輯部呢個小型調查並唔代表全市居民嘅意見。"
+      }
+    ],
+    "checklist": [
+      "導語有沒有先交代整體反應，而不是只寫一方？",
+      "三十、十五、五的數字有沒有和筆記一致？有沒有交代問了多少人、何時、在哪裏問？",
+      "支持和反對的理由有沒有平衡地寫出（ada yang … ada pula yang …）？",
+      "匿名帳戶的說法有沒有刪去？",
+      "有沒有說明這個小型調查不代表全市居民？"
+    ],
+    "exercises": [
+      {
+        "id": "L4-04-3-j1",
+        "type": "fill",
+        "focus": "lead-choice",
+        "sentence": "___.",
+        "yue": "邊句最適合做呢則綜合消息嘅導語？",
+        "options": [
+          "Warga memberikan tanggapan yang beragam terhadap uji coba itu",
+          "Semua warga mendukung uji coba itu",
+          "Lima orang masih ragu"
+        ],
+        "answer": "Warga memberikan tanggapan yang beragam terhadap uji coba itu"
+      },
+      {
+        "id": "L4-04-3-j2",
+        "type": "fill",
+        "focus": "ada-yang",
+        "sentence": "___ responden, yaitu tiga puluh dari lima puluh orang, mendukung program itu.",
+        "yue": "五十個受訪者有三十個支持。應該用邊個講法？",
+        "options": ["Sebagian besar", "Separuh", "Minoritas"],
+        "answer": "Sebagian besar"
+      },
+      {
+        "id": "L4-04-3-j3",
+        "type": "fill",
+        "focus": "di-verb",
+        "sentence": "Uji coba itu akan ___ setelah tiga bulan.",
+        "yue": "將「Pemerintah akan menilai uji coba itu setelah tiga bulan.」改成被動：今次試行會喺三個月後接受評估。（用 di- 形式，詞根 nilai）",
+        "answer": "dinilai"
+      }
+    ]
+  }
+}

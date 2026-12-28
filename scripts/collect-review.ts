@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import type { Lesson, Syllabus } from '../src/lib/types.ts'
 import { resolvePath } from '../src/lib/validate/lesson.ts'
 import { readContent } from './read-content.ts'
+import unverified from './pron-unverified.json' with { type: 'json' }
 
 const content = readContent()
 const lessons = Object.values(content.lessons) as Lesson[]
@@ -30,9 +31,8 @@ const sections = lessons
     return `## ${l.id}　${l.title}\n\n${rows.join('\n')}`
   })
 
-/** 2026-12-28 用 Wiktionary 的印尼語資料（kaikki.org）逐詞比對時，查不到條目的詞。 */
-const NO_ENTRY =
-  'bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；L2 無讀音資料的 mêmêsan、mêncari、mêncoba、mênolak、mênyéwa、mêngêcék、têrsêdia、pênonton、kêbêrsihan、kêbanjiran、kêsiangan、mênyiapkan、mênaikkan、mêngêmbalikan、mênyêlêsaikan、mêminjamkan、mêmbêlikan、mêncarikan、mêmbêri、mêngunjungi、mênghubungi、mêngikuti、bêrcêrita、têrbêsar、têrtinggi、têrmahal、sêtinggi、sêmahal、mêningkat、mêngênal、mênanyakan、mêngumumkan、pêtugas、mêngungsi、mêlaporkan、mênyampaikan、sêjumlah；L3 無讀音資料的 mênimpa、bêrnama、mêmbênarkan、mênêgaskan、mêngungkapkan、mênurutnya、sêlain、sêbaliknya、têrlibat、mêlamar、mêmpêrluas、sêcêpatnya、sêbanyak、bêrbagai、bêrusia、bêrpêngalaman、pêrayaan、mênghormati、bênarkah、mênyêlidiki、têmukan、mênyêbarkan、lêtusan、mêngévakuasi、pêmanasan、kêkêringan、pêrburuan、mêndêrita、mêmbuktikan、mêrantau、pênghargaan、bêrpêndapat、pênêntang、mêwujudkan、mênyimpulkan；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata'
+/** 用 Wiktionary 的印尼語資料（kaikki.org）逐詞比對時，查不到讀音的詞。 */
+const NO_ENTRY = unverified.join('、')
 
 /** 全部含 e 的詞，按課列出標音，方便一眼掃過。 */
 const prons = (content.syllabus as Syllabus).units
@@ -57,7 +57,7 @@ ${sections.join('\n\n')}
 
 ## 附錄：全部標音
 
-以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：${NO_ENTRY}。
+以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到讀音資料、請特別留意的有：${NO_ENTRY}。
 
 看到不對的，直接圈出來。
 

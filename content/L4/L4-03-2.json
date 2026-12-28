@@ -1,0 +1,268 @@
+{
+  "id": "L4-03-2",
+  "unit": "L4-03",
+  "title": "原來唔係噉",
+  "words": [
+    {
+      "id": "ternyata",
+      "text": "ternyata",
+      "pron": "têrnyata",
+      "pos": "副詞",
+      "yue": "原來",
+      "en": "it turns out",
+      "root": "nyata",
+      "trap": "ternyata 用於查明之後，結果和原先以為的不同。",
+      "example": { "id": "Alamat itu ternyata salah.", "yue": "原來嗰個地址係錯嘅。" }
+    },
+    {
+      "id": "justru",
+      "text": "justru",
+      "pos": "副詞",
+      "yue": "反而、偏偏",
+      "en": "instead, on the contrary; precisely",
+      "example": { "id": "Harga itu tidak turun, justru naik.", "yue": "個價冇跌，反而升咗。" }
+    },
+    {
+      "id": "rupanya",
+      "text": "rupanya",
+      "pos": "副詞",
+      "yue": "睇嚟、原來",
+      "en": "apparently; so it seems",
+      "root": "rupa",
+      "trap": "rupanya 是說話人憑所見推斷，較口語；報道寫查證結果用 ternyata。",
+      "example": { "id": "Rupanya dia lupa membawa surat itu.", "yue": "睇嚟佢唔記得帶嗰封信。" }
+    },
+    {
+      "id": "kabarnya",
+      "text": "kabarnya",
+      "pos": "副詞",
+      "yue": "聽講",
+      "en": "reportedly, I hear",
+      "root": "kabar",
+      "trap": "kabarnya 是未經證實的傳聞；新聞應避免使用，或清楚註明未獲證實。",
+      "example": { "id": "Kabarnya menteri akan datang besok.", "yue": "聽講部長聽日會嚟。" }
+    },
+    {
+      "id": "meragukan",
+      "text": "meragukan",
+      "pron": "mêragukan",
+      "pos": "動詞",
+      "yue": "令人懷疑；懷疑",
+      "en": "to doubt; doubtful",
+      "root": "ragu",
+      "example": { "id": "Polisi meragukan keterangan saksi itu.", "yue": "警方懷疑嗰個證人嘅口供。" }
+    },
+    {
+      "id": "bertentangan",
+      "text": "bertentangan",
+      "pron": "bêrtêntangan",
+      "pos": "動詞",
+      "yue": "互相矛盾",
+      "en": "to contradict, conflict",
+      "root": "tentang",
+      "example": { "id": "Keterangan kedua saksi itu saling bertentangan.", "yue": "嗰兩個證人嘅講法互相矛盾。" }
+    },
+    {
+      "id": "kebenaran",
+      "text": "kebenaran",
+      "pron": "kêbênaran",
+      "pos": "名詞",
+      "yue": "真相",
+      "en": "truth",
+      "root": "benar",
+      "example": { "id": "Wartawan mencari kebenaran.", "yue": "記者尋求真相。" }
+    },
+    {
+      "id": "bohong",
+      "text": "bohong",
+      "pos": "形容詞",
+      "yue": "講大話",
+      "en": "untrue; lying",
+      "trap": "bohong 是很重的指控；沒有證明對方存心欺騙時，報道寫 tidak benar 或 tidak akurat。",
+      "example": { "id": "Dia tidak bohong.", "yue": "佢冇講大話。" }
+    }
+  ],
+  "forms": [
+    { "text": "ragukan", "yue": "懷疑（詞根＋-kan）" },
+    { "text": "sebenarnya", "pron": "sêbênarnya", "yue": "其實" },
+    { "text": "memang", "pron": "mémang", "yue": "的確、真係" }
+  ],
+  "contrasts": [["p", "b"], ["n", "ng"], ["r", "l"]],
+  "grammar": {
+    "point": "ternyata、justru、rupanya：和預期不同",
+    "focus": "contrary",
+    "explain": "ternyata 用來帶出查證後的發現，常和先前的說法不同：Foto itu ternyata diambil tahun lalu.\n\njustru 表示「反而、偏偏」，指出和預期相反的情況：Harga tidak turun, justru naik.\n\nrupanya 是說話人憑眼前情況推斷「看來、原來」，多用於對話。kabarnya 只是聽聞，不能當作事實寫進報道；如必須提及傳言，要講明未獲證實或查證結果。",
+    "examples": [
+      { "id": "Dokumen itu ternyata tidak resmi.", "yue": "原來嗰份文件唔係官方嘅。", "gloss": "文件／那／原來／不／正式" },
+      { "id": "Dia tidak takut, justru senang.", "yue": "佢唔驚，反而好開心。", "gloss": "他／不／害怕／反而／高興" },
+      { "id": "Rupanya kantor itu sudah tutup.", "yue": "睇嚟嗰間辦公室已經閂咗。", "gloss": "看來／辦公室／那／已經／關閉" },
+      {
+        "id": "Kabarnya jalan itu akan ditutup, tetapi belum ada konfirmasi.",
+        "yue": "聽講嗰條路會封，不過仲未有確認。",
+        "gloss": "據聞／道路／那／將／被關閉／但是／尚未／有／確認"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Maya, kabarnya harga beras sudah dua puluh ribu rupiah. Benarkah?",
+      "yue": "Maya，聽講米價已經去到兩萬盾。係咪真㗎？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya meragukan kabar itu. Angkanya bertentangan dengan data dinas.",
+      "yue": "我懷疑呢個傳言。個數字同部門嘅數據有矛盾。"
+    },
+    { "speaker": "Dewi", "id": "Rupanya banyak orang percaya. Apakah pesan itu bohong?", "yue": "睇嚟好多人信咗。嗰條訊息係咪假㗎？" },
+    {
+      "speaker": "Maya",
+      "id": "Angkanya memang tidak benar. Sebenarnya, harga beras sekitar tiga belas ribu rupiah.",
+      "yue": "個數字的確唔啱。其實米價大約一萬三印尼盾。"
+    },
+    { "speaker": "Dewi", "id": "Jadi, kebenarannya harus kita tulis dengan jelas.", "yue": "所以，我哋要清楚寫出真相。" }
+  ],
+  "exercises": [
+    {
+      "id": "L4-03-2-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [{ "text": "marah", "yue": "嬲" }, { "text": "malah", "yue": "反而" }],
+      "answer": "malah"
+    },
+    {
+      "id": "L4-03-2-x2",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Kabarnya pasar itu akan ditutup, tetapi belum ada bukti.",
+      "yue": "聽講嗰個街市會關閉，不過仲未有證據。"
+    },
+    {
+      "id": "L4-03-2-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Angka dalam dua laporan itu bertentangan.",
+      "yue": "嗰兩份報告入面嘅數字有矛盾。"
+    },
+    {
+      "id": "L4-03-2-x4",
+      "type": "fill",
+      "focus": "contrary",
+      "sentence": "Warga takut harga beras naik tinggi, tetapi ___ kenaikannya kecil.",
+      "yue": "居民驚米價大升，但原來升幅好細。",
+      "options": ["ternyata", "kabarnya", "supaya"],
+      "answer": "ternyata"
+    },
+    {
+      "id": "L4-03-2-x5",
+      "type": "fill",
+      "focus": "kan-verb",
+      "sentence": "Banyak orang ___ data baru itu.",
+      "yue": "好多人懷疑嗰啲新數據。（用 me- 形式加 -kan，詞根 ragu）",
+      "answer": "meragukan"
+    },
+    {
+      "id": "L4-03-2-x6",
+      "type": "order",
+      "focus": "kean-noun",
+      "yue": "我哋仲未知道嗰單新聞嘅真相。",
+      "tokens": ["kami", "belum", "tahu", "kebenaran", "berita", "itu"],
+      "answer": "Kami belum tahu kebenaran berita itu.",
+      "accept": ["Kebenaran berita itu belum kami tahu."]
+    },
+    {
+      "id": "L4-03-2-x7",
+      "type": "translate",
+      "focus": "tidak-bukan",
+      "yue": "佢冇講大話。",
+      "answer": "Dia tidak bohong.",
+      "accept": ["Dia tidak berbohong.", "Ia tidak bohong.", "Ia tidak berbohong."]
+    },
+    {
+      "id": "L4-03-2-x8",
+      "type": "translate",
+      "focus": "contrary",
+      "yue": "原來嗰張相喺另一個城市影嘅。（用 ternyata 同 diambil）",
+      "answer": "Foto itu ternyata diambil di kota lain.",
+      "accept": [
+        "Ternyata foto itu diambil di kota lain.",
+        "Foto tersebut ternyata diambil di kota lain.",
+        "Ternyata foto tersebut diambil di kota lain."
+      ]
+    },
+    {
+      "id": "L4-03-2-x9",
+      "type": "speak",
+      "focus": "contrary",
+      "text": "Rupanya kabar itu tidak benar.",
+      "yue": "睇嚟嗰個傳言唔係真嘅。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一篇查證米價傳言的報道（傳言、人物、部門和價格全部虛構；日惹只是借用的地名）。分清傳言、查到的數據和商販的說法。",
+    "lines": [
+      {
+        "id": "Sebuah pesan di media sosial menyatakan bahwa harga beras di Yogyakarta sudah mencapai dua puluh ribu rupiah per kilogram.",
+        "yue": "社交媒體上一條訊息聲稱，日惹嘅米價已經去到每公斤兩萬印尼盾。"
+      },
+      {
+        "id": "Pesan itu disebarkan oleh banyak orang dan membuat sejumlah warga takut.",
+        "yue": "嗰條訊息畀好多人傳開，令一啲居民好驚。"
+      },
+      {
+        "id": "Berdasarkan survei Dinas Perdagangan di tiga pasar, harga beras ternyata sekitar tiga belas ribu rupiah.",
+        "yue": "根據貿易局喺三個街市做嘅調查，米價原來大約係一萬三印尼盾。"
+      },
+      {
+        "id": "“Kabar itu bertentangan dengan data kami,” ujar petugas dinas, Rudi.",
+        "yue": "「嗰個傳言同我哋嘅數據有矛盾。」部門職員 Rudi 話。"
+      },
+      {
+        "id": "Menurut Rudi, harga beras memang naik, tetapi hanya seribu rupiah sejak bulan November.",
+        "yue": "據 Rudi 講，米價的確升咗，但由十一月起只係升咗一千盾。"
+      },
+      {
+        "id": "Seorang pedagang, Wati, mengatakan bahwa harga cabai justru naik jauh lebih tinggi.",
+        "yue": "商販 Wati 話，反而係辣椒價錢升得多好多。"
+      },
+      {
+        "id": "Menurut Wati, hujan membuat cabai dari desa lebih lambat sampai di pasar.",
+        "yue": "Wati 話，落雨令農村嚟嘅辣椒遲咗運到街市。"
+      },
+      {
+        "id": "Hingga hari Jumat, orang yang menulis pesan itu belum dapat dihubungi.",
+        "yue": "截至星期五，仍然聯絡唔到寫嗰條訊息嘅人。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L4-03-2-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut survei dinas, harga beras sekitar ___ rupiah.",
+        "yue": "照新聞：調查發現米價大約幾多？",
+        "options": ["tiga belas ribu", "dua puluh ribu", "seribu"],
+        "answer": "tiga belas ribu"
+      },
+      {
+        "id": "L4-03-2-j2",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Menurut Wati, harga ___ justru naik jauh lebih tinggi.",
+        "yue": "照新聞：Wati 話乜嘢嘅價錢反而升得多好多？",
+        "options": ["cabai", "beras", "ikan"],
+        "answer": "cabai"
+      },
+      {
+        "id": "L4-03-2-j3",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "___ mengatakan bahwa kabar itu bertentangan dengan data dinas.",
+        "yue": "照新聞：邊個話傳言同部門數據有矛盾？",
+        "options": ["Rudi", "Wati", "Orang yang menulis pesan itu"],
+        "answer": "Rudi"
+      }
+    ]
+  }
+}

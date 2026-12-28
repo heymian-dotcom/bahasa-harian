@@ -85,7 +85,11 @@
       "example": { "id": "Posko itu terletak di dekat masjid.", "yue": "嗰個救災站喺清真寺附近。" }
     }
   ],
-  "forms": [{ "text": "ringan", "yue": "輕" }, { "text": "berat", "pron": "bêrat", "yue": "重" }],
+  "forms": [
+    { "text": "ringan", "yue": "輕" },
+    { "text": "berat", "pron": "bêrat", "yue": "重" },
+    { "text": "penyelamat", "pron": "pênyêlamat", "yue": "拯救人員" }
+  ],
   "contrasts": [["p", "b"], ["n", "ng"], ["t", "k"]],
   "grammar": {
     "point": "sebanyak：數量句",
@@ -100,7 +104,7 @@
   },
   "dialogue": [
     { "speaker": "Maya", "id": "Budi, bagaimana situasi di lokasi gempa?", "yue": "Budi，地震現場情況點呀？" },
-    { "speaker": "Budi", "id": "Tim penyelamatan masih mencari warga yang hilang.", "yue": "拯救隊仲搵緊失蹤嘅居民。" },
+    { "speaker": "Budi", "id": "Tim penyelamat masih mencari warga yang hilang.", "yue": "拯救隊仲搵緊失蹤嘅居民。" },
     { "speaker": "Maya", "id": "Berapa pengungsi yang ada di posko?", "yue": "救災站有幾多災民？" },
     { "speaker": "Budi", "id": "Kira-kira seratus orang.", "yue": "大約一百個人。" },
     { "speaker": "Maya", "id": "Apakah mereka sudah menerima bantuan?", "yue": "佢哋收到援助未？" },
@@ -118,8 +122,8 @@
       "id": "L3-07-1-x2",
       "type": "dictation",
       "focus": "n-ng",
-      "text": "Tim penyelamatan datang pada malam hari.",
-      "yue": "拯救隊夜晚嚟到。"
+      "text": "Proses penyelamatan berlangsung hingga malam hari.",
+      "yue": "拯救過程持續到夜晚。"
     },
     {
       "id": "L3-07-1-x3",
@@ -178,7 +182,7 @@
       "id": "L3-07-1-x8",
       "type": "speak",
       "focus": "final-ptk",
-      "text": "Tim penyelamatan berangkat setelah letusan itu.",
+      "text": "Tim penyelamat berangkat setelah letusan itu.",
       "yue": "拯救隊喺嗰次爆發之後出發。"
     }
   ],
@@ -195,7 +199,7 @@
         "yue": "三條村共有八百個居民已經疏散到學校同政府大樓。"
       },
       {
-        "id": "Tim penyelamatan juga mengevakuasi sejumlah warga yang sakit dan anak-anak dengan mobil.",
+        "id": "Tim penyelamat juga mengevakuasi sejumlah warga yang sakit dan anak-anak dengan mobil.",
         "yue": "拯救隊亦用車撤走咗一批有病嘅居民同細路。"
       },
       {
