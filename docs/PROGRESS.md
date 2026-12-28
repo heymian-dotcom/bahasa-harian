@@ -26,6 +26,6 @@
 - iPhone 未加到主畫面時，「今日」會提示先加，因為瀏覽器和主畫面版本的進度分開儲存。
 
 ## 下一步
+- L2（A2）：分配表已定（`content/syllabus.json`），標音已核對；逐課寫 `content/L2/`，見 `docs/PLAN.md` 最後一節。
 - 用真手機試發音、錄音、加到主畫面，按結果修正。
 - 請印尼語母語者核對 `docs/REVIEW.md`，改好後推送。
-- L2 開始時：在 `syllabus.json` 加 level 和 unit，照 `docs/CONTENT-GUIDE.md` 寫。

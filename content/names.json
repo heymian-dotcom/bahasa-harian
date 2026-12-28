@@ -26,5 +26,12 @@
   {"text": "Australia"},
   {"text": "Hong Kong"},
   {"text": "Malaysia"},
-  {"text": "Singapura"}
+  {"text": "Singapura"},
+  {"text": "Semarang", "pron": "Sêmarang"},
+  {"text": "Makassar"},
+  {"text": "Aceh", "pron": "Acéh"},
+  {"text": "Lombok"},
+  {"text": "Padang"},
+  {"text": "Putri"},
+  {"text": "Dian"}
 ]
