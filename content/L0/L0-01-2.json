@@ -11,7 +11,7 @@
     {
       "id": "baik", "text": "baik", "pos": "形容詞", "yue": "好；（人）好好", "en": "good, kind",
       "trap": "讀兩個音節 ba-ik，不是英文 bike。",
-      "example": { "id": "Itu guru baik.", "yue": "嗰位係好老師。" }
+      "example": { "id": "Bapak Budi baik.", "yue": "Budi 先生人好好。" }
     },
     {
       "id": "dua", "text": "dua", "pos": "數詞", "yue": "二、兩", "en": "two",
@@ -39,7 +39,7 @@
     },
     {
       "id": "bapak", "text": "bapak", "pos": "稱呼", "yue": "爸爸；先生（尊稱）", "en": "father; sir, Mr",
-      "trap": "一個詞裏有 b 又有 p：b 震動聲帶，p 不震動也不送氣。",
+      "trap": "一個詞裏有 b 又有 p：b 震動聲帶，p 不震動也不送氣。當面叫人時，日常多縮短成 Pak。",
       "example": { "id": "Itu Bapak Budi.", "yue": "嗰位係 Budi 先生。" }
     }
   ],
@@ -63,7 +63,7 @@
   "exercises": [
     {
       "id": "L0-01-2-x1", "type": "minimalPair", "focus": "p-b",
-      "options": [{ "text": "pagi", "yue": "朝早" }, { "text": "bagi", "yue": "分、為咗" }],
+      "options": [{ "text": "pagi", "yue": "朝早" }, { "text": "bagi", "yue": "分（嘢）；對…嚟講" }],
       "answer": "pagi"
     },
     {
@@ -100,10 +100,17 @@
     { "id": "L0-01-2-x7", "type": "dictation", "focus": "t-d", "text": "Dua buku tua.", "yue": "兩本舊書。" },
     { "id": "L0-01-2-x8", "type": "dictation", "focus": "k-g", "text": "Tiga guru.", "yue": "三位老師。" },
     {
-      "id": "L0-01-2-x9", "type": "order", "focus": "t-d",
+      "id": "L0-01-2-x9", "type": "order", "focus": "adj-after",
       "yue": "呢啲係三本舊書。", "tokens": ["ini", "tiga", "buku", "tua"], "answer": "Ini tiga buku tua."
     },
-    { "id": "L0-01-2-x10", "type": "translate", "focus": "k-g", "yue": "呢杯係咖啡。", "answer": "Ini kopi." },
+    {
+      "id": "L0-01-2-x10", "type": "translate", "focus": "noun-sentence",
+      "yue": "呢杯係咖啡。", "answer": "Ini kopi.",
+      "accept": ["Ini adalah kopi", "Ini secangkir kopi", "Ini segelas kopi"]
+    },
     { "id": "L0-01-2-x11", "type": "speak", "focus": "k-g", "text": "Dua kopi, tiga kue.", "yue": "兩杯咖啡，三件糕。" }
+  ],
+  "needsReview": [
+    { "path": "words[0].example.id", "reason": "初段課文用全寫 Bapak／Ibu 直接稱呼對方（Pagi, Bapak!），因為 Pak／Bu 到第四單元才教。請確認這樣說只是較正式，不會聽來不自然。" }
   ]
 }

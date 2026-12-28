@@ -1,0 +1,332 @@
+{
+  "id": "L1-08-2",
+  "unit": "L1-08",
+  "title": "平啲得唔得？",
+  "words": [
+    {
+      "id": "mahal",
+      "text": "mahal",
+      "pos": "形容詞",
+      "yue": "貴",
+      "en": "expensive",
+      "example": {
+        "id": "Hotel itu mahal.",
+        "yue": "嗰間酒店好貴。"
+      }
+    },
+    {
+      "id": "murah",
+      "text": "murah",
+      "pos": "形容詞",
+      "yue": "平",
+      "en": "cheap",
+      "example": {
+        "id": "Restoran ini murah.",
+        "yue": "呢間餐廳好平。"
+      }
+    },
+    {
+      "id": "lebih",
+      "text": "lebih",
+      "pron": "lêbih",
+      "pos": "副詞",
+      "yue": "更、…啲",
+      "en": "more",
+      "yueBridge": "lebih murah ＝ 平啲。粵語的「啲」放在形容詞後面，lebih 放在前面。",
+      "example": {
+        "id": "Kaus itu lebih besar.",
+        "yue": "嗰件 T 恤大啲。"
+      }
+    },
+    {
+      "id": "terlalu",
+      "text": "terlalu",
+      "pron": "têrlalu",
+      "pos": "副詞",
+      "yue": "太",
+      "en": "too",
+      "example": {
+        "id": "Terlalu mahal, Pak.",
+        "yue": "太貴喇，先生。"
+      }
+    },
+    {
+      "id": "daripada",
+      "text": "daripada",
+      "pos": "介詞",
+      "yue": "比、過",
+      "en": "than",
+      "yueBridge": "lebih murah daripada ＝「平過」，語序也是：平／過／的士。",
+      "trap": "標準語比較用 daripada；口語也常聽到只說 dari，寫作時用 daripada。",
+      "example": {
+        "id": "Bus lebih murah daripada taksi.",
+        "yue": "巴士平過的士。"
+      }
+    },
+    {
+      "id": "boleh",
+      "text": "boleh",
+      "pron": "boléh",
+      "pos": "動詞",
+      "yue": "可以、准",
+      "en": "may, be allowed",
+      "trap": "boleh 是「准唔准」；bisa 是「做唔做到、識唔識」。口語有時混用。",
+      "example": {
+        "id": "Boleh coba kaus ini?",
+        "yue": "可唔可以試呢件 T 恤？"
+      }
+    },
+    {
+      "id": "coba",
+      "text": "coba",
+      "pos": "動詞",
+      "yue": "試",
+      "en": "to try",
+      "example": {
+        "id": "Saya mau coba baju itu.",
+        "yue": "我想試嗰件衫。"
+      },
+      "trap": "書面語的完整動詞是 mencoba；口語和指令多用 coba。"
+    },
+    {
+      "id": "sekali",
+      "text": "sekali",
+      "pron": "sêkali",
+      "pos": "副詞",
+      "yue": "好、非常（放後面）",
+      "en": "very (after the adjective)",
+      "trap": "sekali 放在形容詞後（bagus sekali），sangat 放在前（sangat bagus）。",
+      "example": {
+        "id": "Kaus ini bagus sekali.",
+        "yue": "呢件 T 恤好靚。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "h",
+      ""
+    ],
+    [
+      "n",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "lebih … daripada（比較）；terlalu（太）",
+    "explain": "比較兩樣東西：A + lebih + 形容詞 + daripada + B。Hotel ini lebih murah daripada hotel itu＝呢間酒店平過嗰間。上文清楚的話，可以只說 lebih murah（平啲）。\n\nterlalu 是「太」，放在形容詞前，帶有「過了頭」的意思：terlalu mahal。\n\n想講價，問 Boleh kurang?（可唔可以減少少？）。要試穿或試用，說 Boleh coba?",
+    "focus": "lebih-terlalu",
+    "examples": [
+      {
+        "id": "Bus lebih murah daripada taksi.",
+        "yue": "巴士平過的士。",
+        "gloss": "巴士／更／便宜／比／的士"
+      },
+      {
+        "id": "Kaus ini terlalu kecil.",
+        "yue": "呢件 T 恤太細。",
+        "gloss": "T 恤／這／太／小"
+      },
+      {
+        "id": "Boleh kurang, Bu?",
+        "yue": "老闆娘，可唔可以平啲？",
+        "gloss": "可以／少／女士"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak, boleh coba kaus ini?",
+      "yue": "先生，可唔可以試呢件 T 恤？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Boleh, Mbak. Kaus itu bagus sekali.",
+      "yue": "可以，小姐。嗰件 T 恤好靚。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Berapa harganya?",
+      "yue": "幾多錢？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Delapan puluh ribu rupiah.",
+      "yue": "八萬印尼盾。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Terlalu mahal, Pak. Boleh kurang?",
+      "yue": "太貴喇，先生。可唔可以平啲？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Boleh. Tujuh puluh ribu, Mbak.",
+      "yue": "可以。七萬啦，小姐。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-08-2-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "marah",
+          "yue": "嬲"
+        },
+        {
+          "text": "malah",
+          "yue": "反而"
+        }
+      ],
+      "answer": "marah"
+    },
+    {
+      "id": "L1-08-2-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "muda",
+          "yue": "後生"
+        },
+        {
+          "text": "mudah",
+          "yue": "容易"
+        }
+      ],
+      "answer": "mudah"
+    },
+    {
+      "id": "L1-08-2-x3",
+      "type": "dictation",
+      "focus": "lebih-terlalu",
+      "text": "Ini terlalu mahal.",
+      "yue": "呢個太貴喇。"
+    },
+    {
+      "id": "L1-08-2-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Boleh kurang, Pak?",
+      "yue": "先生，可唔可以平啲？"
+    },
+    {
+      "id": "L1-08-2-x5",
+      "type": "fill",
+      "focus": "lebih-terlalu",
+      "sentence": "Taksi lebih mahal ___ bus.",
+      "yue": "的士貴過巴士。",
+      "options": [
+        "daripada",
+        "dengan",
+        "untuk"
+      ],
+      "answer": "daripada"
+    },
+    {
+      "id": "L1-08-2-x6",
+      "type": "fill",
+      "focus": "lebih-terlalu",
+      "sentence": "Kaus ini ___ besar. Saya mau kaus kecil.",
+      "yue": "呢件 T 恤太大。我想要細嘅。",
+      "answer": "terlalu"
+    },
+    {
+      "id": "L1-08-2-x7",
+      "type": "order",
+      "focus": "lebih-terlalu",
+      "yue": "呢間酒店平過嗰間酒店。",
+      "tokens": [
+        "hotel",
+        "ini",
+        "lebih",
+        "murah",
+        "daripada",
+        "hotel",
+        "itu"
+      ],
+      "answer": "Hotel ini lebih murah daripada hotel itu.",
+      "accept": [
+        "Daripada hotel itu hotel ini lebih murah"
+      ]
+    },
+    {
+      "id": "L1-08-2-x8",
+      "type": "order",
+      "focus": "market",
+      "yue": "我可唔可以試嗰件衫？",
+      "tokens": [
+        "boleh",
+        "saya",
+        "coba",
+        "baju",
+        "itu"
+      ],
+      "answer": "Boleh saya coba baju itu?",
+      "accept": [
+        "Saya boleh coba baju itu",
+        "Baju itu boleh saya coba"
+      ]
+    },
+    {
+      "id": "L1-08-2-x9",
+      "type": "translate",
+      "focus": "lebih-terlalu",
+      "yue": "嗰架車好貴。",
+      "answer": "Mobil itu mahal sekali.",
+      "accept": [
+        "Mobil itu sangat mahal",
+        "Mahal sekali mobil itu",
+        "Mobil itu mahal"
+      ]
+    },
+    {
+      "id": "L1-08-2-x10",
+      "type": "translate",
+      "focus": "market",
+      "yue": "可唔可以平啲呀？",
+      "answer": "Boleh kurang?",
+      "accept": [
+        "Bisa kurang?",
+        "Boleh kurang, Pak?",
+        "Boleh kurang, Bu?",
+        "Bisa kurang, Pak?",
+        "Bisa kurang, Bu?",
+        "Boleh kurang, Mbak?",
+        "Boleh kurang, Mas?",
+        "Bisa kurang, Mbak?",
+        "Bisa kurang, Mas?",
+        "Harganya boleh kurang?",
+        "Harganya bisa kurang?",
+        "Boleh kurang harganya?",
+        "Bisa kurang harganya?",
+        "Boleh kurang tidak?",
+        "Bisa kurang tidak?",
+        "Apakah boleh kurang?",
+        "Boleh lebih murah?",
+        "Bisa lebih murah?",
+        "Bisa lebih murah, Pak?",
+        "Bisa lebih murah, Bu?",
+        "Boleh lebih murah, Pak?",
+        "Boleh lebih murah, Bu?",
+        "Bisa lebih murah lagi?",
+        "Boleh lebih murah sedikit?",
+        "Bisa lebih murah sedikit?"
+      ]
+    },
+    {
+      "id": "L1-08-2-x11",
+      "type": "speak",
+      "focus": "lebih-terlalu",
+      "text": "Terlalu mahal, Bu. Boleh kurang?",
+      "yue": "太貴喇，老闆娘。可唔可以平啲？"
+    }
+  ]
+}

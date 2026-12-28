@@ -24,7 +24,7 @@
     },
     {
       "id": "jurnalis", "text": "jurnalis", "pos": "名詞", "yue": "記者", "en": "journalist",
-      "enBridge": "來自 journalist，字尾 -ist 變成 -is。",
+      "enBridge": "和 journalist 同源，字尾 -ist 寫成 -is。",
       "example": { "id": "Saya jurnalis.", "yue": "我係記者。" }
     },
     {
@@ -45,7 +45,7 @@
   "contrasts": [["t", "d"], ["p", "b"], ["a", "e"]],
   "grammar": {
     "point": "apa 問物，siapa 問人",
-    "explain": "apa 是「甚麼」，siapa 是「誰」。印尼語把名字當成人的一部分，所以問名字用 siapa：Siapa nama Anda?\n\n疑問詞可以放句首，也可以留在原位：Siapa nama Anda? 和 Nama Anda siapa? 都對。後者的語序和中文「您的名字是誰」接近，對你來說最自然。\n\n這兩種問法都不用加「嗎」或助動詞，不必像英文那樣倒裝。",
+    "explain": "apa 是「甚麼」，siapa 是「誰」。問名字時，印尼語當作在問人，所以用 siapa：Siapa nama Anda?\n\n疑問詞可以放句首，也可以留在原位：Siapa nama Anda? 和 Nama Anda siapa? 都對。後者把疑問詞留在原位，和中文的習慣一樣。\n\n兩種問法都不用加助動詞，也不用像英文那樣倒裝。",
     "focus": "apa-siapa",
     "examples": [
       { "id": "Ini apa?", "yue": "呢個係乜嘢？", "gloss": "這／甚麼" },
@@ -84,21 +84,22 @@
     {
       "id": "L1-01-2-x7", "type": "order", "focus": "noun-sentence",
       "yue": "我都係由澳洲嚟嘅記者。", "tokens": ["saya", "juga", "jurnalis", "dari", "Australia"],
-      "answer": "Saya juga jurnalis dari Australia.", "accept": ["Saya jurnalis dari Australia juga"]
+      "answer": "Saya juga jurnalis dari Australia.", "accept": ["Saya jurnalis dari Australia juga", "Saya jurnalis juga dari Australia"]
     },
     {
       "id": "L1-01-2-x8", "type": "order", "focus": "noun-sentence",
-      "yue": "我朋友個名叫 Budi。", "tokens": ["nama", "teman", "saya", "Budi"], "answer": "Nama teman saya Budi."
+      "yue": "我朋友個名叫 Budi。", "tokens": ["nama", "teman", "saya", "Budi"], "answer": "Nama teman saya Budi.",
+      "accept": ["Budi nama teman saya"]
     },
     {
       "id": "L1-01-2-x9", "type": "translate", "focus": "apa-siapa",
       "yue": "你由邊度嚟？", "answer": "Anda dari mana?",
-      "accept": ["Dari mana Anda?", "Kamu dari mana?", "Dari mana kamu?", "Anda berasal dari mana?", "Dari mana asal Anda?", "Asal Anda dari mana?"]
+      "accept": ["Dari mana Anda?", "Bapak dari mana?", "Ibu dari mana?", "Kamu dari mana?", "Dari mana kamu?", "Anda berasal dari mana?", "Kamu berasal dari mana?", "Dari mana Anda berasal?", "Dari mana asal Anda?", "Asal Anda dari mana?", "Dari mana asal kamu?", "Asal kamu dari mana?", "Dari mana asalmu?", "Anda datang dari mana?", "Kamu datang dari mana?"]
     },
     {
       "id": "L1-01-2-x10", "type": "translate", "focus": "noun-sentence",
       "yue": "我都係老師。", "answer": "Saya juga guru.",
-      "accept": ["Saya guru juga", "Saya juga seorang guru", "Aku juga guru"]
+      "accept": ["Saya guru juga", "Saya juga seorang guru", "Saya seorang guru juga", "Saya juga adalah guru", "Aku juga guru", "Aku guru juga", "Aku juga seorang guru"]
     },
     {
       "id": "L1-01-2-x11", "type": "speak", "focus": "t-d",

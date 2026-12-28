@@ -1,0 +1,137 @@
+{
+  "id": "L1-02-3",
+  "unit": "L1-02",
+  "title": "一個人，一隻貓",
+  "words": [
+    {
+      "id": "buah", "text": "buah", "pos": "量詞", "yue": "個、件、架（物件量詞）", "en": "classifier for objects; fruit",
+      "trap": "buah 本身解「水果」；放在數字和物件之間就是量詞。字尾 h 要讀出來。",
+      "example": { "id": "Ada dua buah kursi.", "yue": "有兩張櫈。" }
+    },
+    {
+      "id": "ekor", "text": "ekor", "pron": "ékor", "pos": "量詞", "yue": "隻（動物量詞）", "en": "classifier for animals; tail",
+      "yueBridge": "用法近似「隻」，但魚也用 ekor：seekor ikan 是「一條魚」。",
+      "example": { "id": "Ada tiga ekor ikan.", "yue": "有三條魚。" }
+    },
+    {
+      "id": "ada", "text": "ada", "pos": "動詞", "yue": "有、存在", "en": "there is, there are",
+      "yueBridge": "Ada dua orang 和「有兩個人」的次序一樣。",
+      "example": { "id": "Ada banyak orang.", "yue": "有好多人。" }
+    },
+    {
+      "id": "anjing", "text": "anjing", "pos": "名詞", "yue": "狗", "en": "dog",
+      "trap": "拿 anjing 來叫人是很粗俗的髒話，只用來指動物。",
+      "example": { "id": "Itu anjing saya.", "yue": "嗰隻係我隻狗。" }
+    },
+    {
+      "id": "ikan", "text": "ikan", "pos": "名詞", "yue": "魚", "en": "fish",
+      "example": { "id": "Itu ikan apa?", "yue": "嗰條係咩魚？" }
+    },
+    {
+      "id": "mobil", "text": "mobil", "pos": "名詞", "yue": "車、私家車", "en": "car",
+      "trap": "是汽車，不是手提電話（mobile）。",
+      "example": { "id": "Itu mobil guru saya.", "yue": "嗰架係我老師架車。" }
+    },
+    {
+      "id": "kursi", "text": "kursi", "pos": "名詞", "yue": "櫈、椅", "en": "chair, seat",
+      "example": { "id": "Ada berapa kursi?", "yue": "有幾多張櫈？" }
+    },
+    {
+      "id": "ratus", "text": "ratus", "pos": "數詞", "yue": "百", "en": "hundred",
+      "trap": "一百是 seratus，不說 satu ratus。",
+      "example": { "id": "Ada dua ratus orang.", "yue": "有二百個人。" }
+    }
+  ],
+  "forms": [
+    { "text": "seorang", "pron": "sêorang", "yue": "一個（人）" },
+    { "text": "seekor", "pron": "sêékor", "yue": "一隻" },
+    { "text": "sebuah", "pron": "sêbuah", "yue": "一個、一件" },
+    { "text": "seratus", "pron": "sêratus", "yue": "一百" }
+  ],
+  "contrasts": [["k", "g"], ["n", "ng"], ["k", ""]],
+  "grammar": {
+    "point": "數詞 + 量詞：orang / ekor / buah",
+    "explain": "數東西時的次序是「數字 + 量詞 + 名詞」，和中文一樣：dua ekor kucing（兩隻貓）。人用 orang，動物用 ekor，物件用 buah。\n\n「一」和量詞合寫成前綴 se-：seorang（一個人）、seekor（一隻）、sebuah（一個、一件）。「一百」同樣寫成 seratus。\n\n日常口語常省略量詞，dua kucing 也可以。另外，前面有數字時，名詞本身不用改成複數。",
+    "focus": "classifiers",
+    "examples": [
+      { "id": "Ada seorang guru.", "yue": "有一個老師。", "gloss": "有／一個（人）／老師" },
+      { "id": "Ada dua ekor kucing.", "yue": "有兩隻貓。", "gloss": "有／二／隻／貓" },
+      { "id": "Ada sebuah mobil.", "yue": "有一架車。", "gloss": "有／一輛／汽車" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Selamat siang, Ibu Lina. Anjing Ibu ada berapa ekor?", "yue": "午安，Lina 女士。你有幾多隻狗呀？" },
+    { "speaker": "Lina", "id": "Ada lima ekor. Ada juga dua ekor kucing.", "yue": "有五隻，亦都有兩隻貓。" },
+    { "speaker": "Maya", "id": "Itu mobil Ibu?", "yue": "嗰架係你架車？" },
+    { "speaker": "Lina", "id": "Bukan, itu mobil teman saya. Dia seorang guru.", "yue": "唔係，嗰架係我朋友架車。佢係老師。" },
+    { "speaker": "Maya", "id": "Baik. Ada empat orang. Ada berapa buah kursi?", "yue": "好。有四個人，有幾多張櫈呢？" },
+    { "speaker": "Lina", "id": "Ada sebelas buah. Cukup!", "yue": "有十一張，夠喇！" }
+  ],
+  "exercises": [
+    {
+      "id": "L1-02-3-x1", "type": "minimalPair", "focus": "k-g",
+      "options": [{ "text": "kaji", "yue": "研究" }, { "text": "gaji", "yue": "人工、薪水" }],
+      "answer": "gaji"
+    },
+    {
+      "id": "L1-02-3-x2", "type": "minimalPair", "focus": "n-ng",
+      "options": [{ "text": "dukun", "yue": "巫醫" }, { "text": "dukung", "yue": "支持" }],
+      "answer": "dukung"
+    },
+    { "id": "L1-02-3-x3", "type": "dictation", "focus": "n-ng", "text": "Ada dua ekor anjing.", "yue": "有兩隻狗。" },
+    { "id": "L1-02-3-x4", "type": "dictation", "focus": "classifiers", "text": "Ada sebuah kursi.", "yue": "有一張櫈。" },
+    {
+      "id": "L1-02-3-x5", "type": "fill", "focus": "classifiers",
+      "sentence": "Ada tiga ___ ikan.", "yue": "有三條魚。",
+      "options": ["ekor", "orang", "buah"], "answer": "ekor"
+    },
+    {
+      "id": "L1-02-3-x6", "type": "fill", "focus": "classifiers",
+      "sentence": "Ada dua ___ mobil.", "yue": "有兩架車。", "answer": "buah", "accept": ["unit"]
+    },
+    {
+      "id": "L1-02-3-x7", "type": "order", "focus": "classifiers",
+      "yue": "有五個老師。", "tokens": ["ada", "lima", "orang", "guru"], "answer": "Ada lima orang guru.",
+      "accept": ["Guru ada lima orang", "Ada guru lima orang"]
+    },
+    {
+      "id": "L1-02-3-x8", "type": "order", "focus": "classifiers",
+      "yue": "有一百張櫈。", "tokens": ["ada", "seratus", "buah", "kursi"], "answer": "Ada seratus buah kursi.",
+      "accept": ["Kursi ada seratus buah", "Ada kursi seratus buah"]
+    },
+    {
+      "id": "L1-02-3-x9", "type": "translate", "focus": "classifiers",
+      "yue": "有兩隻貓。", "answer": "Ada dua ekor kucing.",
+      "accept": ["Ada dua kucing", "Kucing ada dua ekor", "Kucing ada dua", "Ada kucing dua ekor", "Ada kucing dua"]
+    },
+    {
+      "id": "L1-02-3-x10", "type": "translate", "focus": "numbers",
+      "yue": "有二百個人。", "answer": "Ada dua ratus orang."
+    },
+    {
+      "id": "L1-02-3-x11", "type": "speak", "focus": "n-ng",
+      "text": "Ada seekor anjing besar.", "yue": "有一隻大狗。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你在街上訪問一位市民。記錄受訪者資料：先問姓名，再問年齡，最後問電話號碼，方便之後跟進。",
+    "exercises": [
+      {
+        "id": "L1-02-3-j1", "type": "translate", "focus": "apa-siapa",
+        "yue": "唔好意思，你叫咩名？", "answer": "Maaf, siapa nama Anda?",
+        "accept": ["Maaf, nama Anda siapa?", "Maaf, siapa nama Bapak?", "Maaf, siapa nama Ibu?", "Maaf, nama Bapak siapa?", "Maaf, nama Ibu siapa?", "Permisi, siapa nama Anda?", "Permisi, nama Anda siapa?", "Maaf, siapa nama kamu?", "Maaf, nama kamu siapa?", "Maaf, siapa namamu?"]
+      },
+      {
+        "id": "L1-02-3-j2", "type": "translate", "focus": "numbers",
+        "yue": "你幾多歲？", "answer": "Umur Anda berapa?",
+        "accept": ["Berapa umur Anda?", "Anda umur berapa?", "Anda berumur berapa?", "Umur Anda berapa tahun?", "Berapa tahun umur Anda?", "Berapa usia Anda?", "Usia Anda berapa?", "Anda berusia berapa?", "Berapa umur Bapak?", "Berapa umur Ibu?", "Umur Bapak berapa?", "Umur Ibu berapa?", "Berapa usia Bapak?", "Berapa usia Ibu?", "Usia Bapak berapa?", "Usia Ibu berapa?", "Umur kamu berapa?", "Berapa umur kamu?", "Kamu umur berapa?", "Kamu berumur berapa?", "Umurmu berapa?", "Berapa umurmu?", "Usia kamu berapa?", "Berapa usia kamu?", "Berapa usiamu?"]
+      },
+      {
+        "id": "L1-02-3-j3", "type": "translate", "focus": "numbers",
+        "yue": "你嘅電話號碼係幾多？", "answer": "Nomor telepon Anda berapa?",
+        "accept": ["Berapa nomor telepon Anda?", "Nomor telepon Bapak berapa?", "Nomor telepon Ibu berapa?", "Berapa nomor telepon Bapak?", "Berapa nomor telepon Ibu?", "Nomor HP Anda berapa?", "Berapa nomor HP Anda?", "Berapa nomor HP Bapak?", "Berapa nomor HP Ibu?", "Nomor telepon kamu berapa?", "Berapa nomor telepon kamu?", "Berapa nomor teleponmu?"]
+      }
+    ]
+  }
+}

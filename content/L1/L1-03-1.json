@@ -1,0 +1,309 @@
+{
+  "id": "L1-03-1",
+  "unit": "L1-03",
+  "title": "呢本書、嗰張枱",
+  "words": [
+    {
+      "id": "meja",
+      "text": "meja",
+      "pron": "méja",
+      "pos": "名詞",
+      "yue": "枱",
+      "en": "table, desk",
+      "example": {
+        "id": "Meja ini besar.",
+        "yue": "呢張枱好大。"
+      }
+    },
+    {
+      "id": "tas",
+      "text": "tas",
+      "pos": "名詞",
+      "yue": "袋",
+      "en": "bag",
+      "example": {
+        "id": "Ini tas saya.",
+        "yue": "呢個係我個袋。"
+      }
+    },
+    {
+      "id": "baju",
+      "text": "baju",
+      "pos": "名詞",
+      "yue": "衫",
+      "en": "clothes, shirt",
+      "example": {
+        "id": "Baju itu baru.",
+        "yue": "嗰件衫係新嘅。"
+      }
+    },
+    {
+      "id": "kamar",
+      "text": "kamar",
+      "pos": "名詞",
+      "yue": "房",
+      "en": "room",
+      "trap": "kamar 是房間，kamera 才是相機，不要混淆。",
+      "example": {
+        "id": "Kamar saya kecil.",
+        "yue": "我間房好細。"
+      }
+    },
+    {
+      "id": "kecil",
+      "text": "kecil",
+      "pron": "kêcil",
+      "pos": "形容詞",
+      "yue": "細",
+      "en": "small",
+      "example": {
+        "id": "Anjing itu masih kecil.",
+        "yue": "嗰隻狗仲好細。"
+      }
+    },
+    {
+      "id": "bagus",
+      "text": "bagus",
+      "pos": "形容詞",
+      "yue": "靚、好",
+      "en": "good, nice",
+      "trap": "bagus 多用來稱讚東西或事情做得好；回答「最近好嗎」用 baik。",
+      "example": {
+        "id": "Buku ini bagus.",
+        "yue": "呢本書好好。"
+      }
+    },
+    {
+      "id": "panjang",
+      "text": "panjang",
+      "pos": "形容詞",
+      "yue": "長",
+      "en": "long",
+      "example": {
+        "id": "Jalan ini panjang.",
+        "yue": "呢條路好長。"
+      }
+    },
+    {
+      "id": "pendek",
+      "text": "pendek",
+      "pron": "péndék",
+      "pos": "形容詞",
+      "yue": "短",
+      "en": "short",
+      "example": {
+        "id": "Baju ini pendek.",
+        "yue": "呢件衫好短。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "c",
+      "j"
+    ],
+    [
+      "p",
+      "b"
+    ],
+    [
+      "n",
+      "ng"
+    ]
+  ],
+  "grammar": {
+    "point": "ini / itu 的位置",
+    "explain": "ini 是「呢個」，itu 是「嗰個」。放在名詞前面，它們是句子的主語：Ini buku，即「呢個係書」。\n\n放在名詞後面，就變成「呢本」、「嗰張」：buku ini 是「呢本書」。位置和中文、英文都相反，要特別留意。\n\n後面再加形容詞，就是完整句子，中間不用「係」：Buku ini bagus（呢本書好好）。比較一下：Ini tas baru 是「呢個係新袋」，Tas ini baru 是「呢個袋係新嘅」。",
+    "focus": "ini-itu",
+    "examples": [
+      {
+        "id": "Ini meja.",
+        "yue": "呢張係枱。",
+        "gloss": "這／桌子"
+      },
+      {
+        "id": "Meja ini besar.",
+        "yue": "呢張枱好大。",
+        "gloss": "桌子／這／大"
+      },
+      {
+        "id": "Itu tas baru.",
+        "yue": "嗰個係新袋。",
+        "gloss": "那／袋／新"
+      },
+      {
+        "id": "Tas itu baru.",
+        "yue": "嗰個袋係新嘅。",
+        "gloss": "袋／那／新"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Ini kamar saya.",
+      "yue": "呢間係我間房。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Kamar ini bagus.",
+      "yue": "呢間房好靚。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Terima kasih. Kamar ini tidak besar.",
+      "yue": "多謝。呢間房唔大。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Meja itu panjang. Itu meja baru?",
+      "yue": "嗰張枱好長。嗰張係咪新枱？"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Bukan, itu meja lama.",
+      "yue": "唔係，嗰張係舊枱。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-03-1-x1",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [
+        {
+          "text": "cari",
+          "yue": "搵"
+        },
+        {
+          "text": "jari",
+          "yue": "手指"
+        }
+      ],
+      "answer": "jari"
+    },
+    {
+      "id": "L1-03-1-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "paku",
+          "yue": "釘"
+        },
+        {
+          "text": "baku",
+          "yue": "標準嘅"
+        }
+      ],
+      "answer": "baku"
+    },
+    {
+      "id": "L1-03-1-x3",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Meja itu panjang.",
+      "yue": "嗰張枱好長。"
+    },
+    {
+      "id": "L1-03-1-x4",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Baju ini pendek.",
+      "yue": "呢件衫好短。"
+    },
+    {
+      "id": "L1-03-1-x5",
+      "type": "fill",
+      "focus": "ini-itu",
+      "sentence": "Buku ___ bagus.",
+      "yue": "呢本書好好。",
+      "options": [
+        "ini",
+        "itu",
+        "apa"
+      ],
+      "answer": "ini"
+    },
+    {
+      "id": "L1-03-1-x6",
+      "type": "fill",
+      "focus": "noun-sentence",
+      "sentence": "Kamar saya ___.",
+      "yue": "我間房好細。",
+      "answer": "kecil"
+    },
+    {
+      "id": "L1-03-1-x7",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "呢張係新枱。",
+      "tokens": [
+        "ini",
+        "meja",
+        "baru"
+      ],
+      "answer": "Ini meja baru."
+    },
+    {
+      "id": "L1-03-1-x8",
+      "type": "order",
+      "focus": "ini-itu",
+      "yue": "嗰個袋好大。",
+      "tokens": [
+        "tas",
+        "itu",
+        "besar"
+      ],
+      "answer": "Tas itu besar.",
+      "accept": [
+        "Besar tas itu"
+      ]
+    },
+    {
+      "id": "L1-03-1-x9",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "呢件衫好短。",
+      "answer": "Baju ini pendek.",
+      "accept": [
+        "Pendek baju ini",
+        "Baju ini sangat pendek",
+        "Baju ini pendek sekali"
+      ]
+    },
+    {
+      "id": "L1-03-1-x10",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "嗰個係我個袋。",
+      "answer": "Itu tas saya.",
+      "accept": [
+        "Itu adalah tas saya",
+        "Itu tasku",
+        "Itu tas aku",
+        "Itu adalah tasku",
+        "Itu adalah tas aku"
+      ]
+    },
+    {
+      "id": "L1-03-1-x11",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "嗰條路好長。",
+      "answer": "Jalan itu panjang.",
+      "accept": [
+        "Panjang jalan itu",
+        "Jalan itu sangat panjang",
+        "Jalan itu panjang sekali"
+      ]
+    },
+    {
+      "id": "L1-03-1-x12",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Tas ini bagus.",
+      "yue": "呢個袋好靚。"
+    }
+  ]
+}

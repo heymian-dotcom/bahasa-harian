@@ -71,7 +71,7 @@
     {
       "id": "cukup",
       "text": "cukup",
-      "pos": "副詞",
+      "pos": "形容詞",
       "yue": "夠",
       "en": "enough",
       "example": { "id": "Lima cukup.", "yue": "五個夠喇。" }
@@ -80,7 +80,7 @@
   "contrasts": [["h", ""], ["k", ""], ["p", "t"], ["t", "k"], ["p", "k"]],
   "grammar": {
     "point": "字尾 p t k 不爆破，h 要呼氣，重音輕放",
-    "explain": "字尾 p、t、k 對你來說很容易，就是入聲：「十」、「八」、「百」的收尾。做好口形就停，不要像英文那樣放一口氣。字尾 k 多數讀成喉塞音，即是在喉嚨把聲音截斷，例如 anak、tidak。\n\n字尾 h 粵語沒有，最容易漏。讀完母音後輕輕呼一口氣：rumah、sudah。漏了意思會變：mudah 是「容易」，muda 是「年輕」。\n\n重音在倒數第二個音節，只是稍為加強，不是聲調：PA-gi、SU-dah。讀錯重音不會變成另一個詞，所以不用緊張。如果倒數第二個音節是 ê，重心通常落到最後一個：be-SAR、em-PAT。",
+    "explain": "字尾 p、t、k 對你來說很容易，就是入聲：「十」、「八」、「百」的收尾。做好口形就停，不要像英文那樣放一口氣。字尾 k 多數讀成喉塞音，即是在喉嚨把聲音截斷，例如 anak、tidak。\n\n字尾 h 粵語沒有，最容易漏。讀完母音後輕輕呼一口氣：rumah、sudah。漏了意思會變：mudah 是「容易」，muda 是「年輕」。\n\n重音在倒數第二個音節，只是稍為加強，不是聲調：PA-gi、SU-dah。讀錯重音不會變成另一個詞，所以不用緊張。如果倒數第二個音節是 ê，重心通常落到最後一個：bê-SAR、êm-PAT。",
     "focus": "final-ptk",
     "examples": [
       { "id": "Sudah cukup.", "yue": "已經夠喇。", "gloss": "已經／足夠" },
@@ -127,7 +127,7 @@
       "id": "L0-01-5-x5",
       "type": "minimalPair",
       "focus": "final-ptk",
-      "options": [{ "text": "kakap", "yue": "盲鰽、鱲魚類" }, { "text": "kakak", "yue": "哥哥、家姐" }],
+      "options": [{ "text": "kakap", "yue": "盲鰽、紅鮋（海魚）" }, { "text": "kakak", "yue": "哥哥、家姐" }],
       "answer": "kakap"
     },
     {
@@ -145,7 +145,7 @@
     {
       "id": "L0-01-5-x9",
       "type": "order",
-      "focus": "final-ptk",
+      "focus": "tidak-bukan",
       "yue": "七個細路冇病。",
       "tokens": ["tujuh", "anak", "tidak", "sakit"],
       "answer": "Tujuh anak tidak sakit."
@@ -153,18 +153,18 @@
     {
       "id": "L0-01-5-x10",
       "type": "translate",
-      "focus": "final-ptk",
+      "focus": "tidak-bukan",
       "yue": "呢個唔好食。",
       "answer": "Ini tidak enak.",
-      "accept": ["Ini nggak enak", "Ini tak enak", "Ini gak enak"]
+      "accept": ["Ini nggak enak", "Ini enggak enak", "Ini gak enak", "Ini tak enak"]
     },
     {
       "id": "L0-01-5-x11",
       "type": "translate",
-      "focus": "final-ptk",
+      "focus": "numbers",
       "yue": "四個細路。",
       "answer": "Empat anak.",
-      "accept": ["Empat orang anak", "Empat anak-anak"]
+      "accept": ["Empat orang anak", "Empat anak kecil", "Empat orang anak kecil"]
     },
     { "id": "L0-01-5-x12", "type": "speak", "focus": "final-ptk", "text": "Empat sup cukup.", "yue": "四碗湯夠喇。" }
   ],

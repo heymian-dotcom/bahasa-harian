@@ -1,0 +1,417 @@
+{
+  "id": "L1-12-3",
+  "unit": "L1-12",
+  "title": "讀一段新聞",
+  "words": [
+    {
+      "id": "aktual",
+      "text": "aktual",
+      "pos": "形容詞",
+      "yue": "最新嘅、當下嘅",
+      "en": "current, topical (not \"actual\")",
+      "trap": "假朋友：新聞裏的 aktual 多指「最新的、當下的」，和英文 actual 常用的「實際的」不同。",
+      "example": {
+        "id": "Kami membaca berita aktual setiap pagi.",
+        "yue": "我哋（唔包括你）每朝睇最新時事。"
+      }
+    },
+    {
+      "id": "konferensi-pers",
+      "text": "konferensi pers",
+      "pron": "konfêrénsi pérs",
+      "pos": "名詞",
+      "yue": "記者會",
+      "en": "press conference",
+      "enBridge": "press conference 的次序倒過來：konferensi（conference）+ pers（press）。",
+      "example": {
+        "id": "Konferensi pers mulai pukul sepuluh.",
+        "yue": "記者會十點開始。"
+      }
+    },
+    {
+      "id": "mengatakan",
+      "text": "mengatakan",
+      "pron": "mêngatakan",
+      "pos": "動詞",
+      "yue": "講、表示",
+      "en": "to say, state",
+      "root": "kata",
+      "example": {
+        "id": "Polisi mengatakan bahwa jalan sudah dibuka.",
+        "yue": "警方表示條路已經開返。"
+      }
+    },
+    {
+      "id": "bahwa",
+      "text": "bahwa",
+      "pos": "連詞",
+      "yue": "話…（引出內容，即 that）",
+      "en": "that (introducing a clause)",
+      "example": {
+        "id": "Saya tahu bahwa dia sibuk.",
+        "yue": "我知道佢好忙。"
+      }
+    },
+    {
+      "id": "sumber",
+      "text": "sumber",
+      "pron": "sumbêr",
+      "pos": "名詞",
+      "yue": "來源",
+      "en": "source",
+      "example": {
+        "id": "Siapa sumber berita itu?",
+        "yue": "嗰單新聞嘅消息來源係邊個？"
+      }
+    },
+    {
+      "id": "fakta",
+      "text": "fakta",
+      "pos": "名詞",
+      "yue": "事實",
+      "en": "fact",
+      "enBridge": "fact → fakta。",
+      "example": {
+        "id": "Itu bukan fakta.",
+        "yue": "嗰個唔係事實。"
+      }
+    },
+    {
+      "id": "lokasi",
+      "text": "lokasi",
+      "pos": "名詞",
+      "yue": "地點",
+      "en": "location, scene",
+      "enBridge": "location → lokasi。",
+      "example": {
+        "id": "Polisi sudah ada di lokasi.",
+        "yue": "警察已經喺現場。"
+      }
+    },
+    {
+      "id": "kejadian",
+      "text": "kejadian",
+      "pron": "kêjadian",
+      "pos": "名詞",
+      "yue": "事件",
+      "en": "incident, event",
+      "root": "jadi",
+      "example": {
+        "id": "Dia melihat kejadian itu.",
+        "yue": "佢見到嗰件事發生。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "k",
+      "g"
+    ],
+    [
+      "h",
+      ""
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "… mengatakan bahwa …：某人說",
+    "explain": "引述別人的話，用「某人 + mengatakan bahwa + 內容」，相當於英文的 X said that …。bahwa 後面照常用陳述句的次序，時態不用改變。\n\n另一個常見寫法是把 menurut 放在句首：Menurut polisi, tidak ada korban（警方指冇傷亡）。\n\n這課是總複習。新聞句子常見你學過的成分：時間、di（地點）、被動的 di-、描述用的 yang，以及 sedang、akan、belum。",
+    "focus": "news",
+    "examples": [
+      {
+        "id": "Polisi mengatakan bahwa tidak ada korban.",
+        "yue": "警方表示冇傷亡。",
+        "gloss": "警察／表示／（內容）／沒／有／傷亡者"
+      },
+      {
+        "id": "Menteri mengatakan bahwa jembatan akan dibuka besok.",
+        "yue": "部長話條橋聽日會開通。",
+        "gloss": "部長／表示／（內容）／橋／將會／被開啟／明天"
+      },
+      {
+        "id": "Menurut warga, air masuk ke rumah mereka.",
+        "yue": "居民話啲水入咗佢哋屋。",
+        "gloss": "依照／居民／水／進入／到／房子／他們"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Maya, konferensi pers sudah selesai?",
+      "yue": "Maya，記者會完咗未？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Sudah. Polisi mengatakan bahwa tidak ada korban.",
+      "yue": "完咗喇。警方話冇傷亡。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Siapa sumber informasi itu?",
+      "yue": "呢個資料嘅來源係邊個？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Pak Agus, polisi yang ada di lokasi kejadian.",
+      "yue": "Agus 先生，喺事發現場嘅警察。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Artikel kamu belum selesai?",
+      "yue": "你篇文仲未寫完？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya sedang menulis. Artikel itu akan selesai pukul lima.",
+      "yue": "我寫緊。篇文五點會寫好。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-12-3-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [
+        {
+          "text": "kaji",
+          "yue": "研究"
+        },
+        {
+          "text": "gaji",
+          "yue": "人工、薪水"
+        }
+      ],
+      "answer": "gaji"
+    },
+    {
+      "id": "L1-12-3-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "peras",
+          "pron": "pêras",
+          "yue": "榨（汁）"
+        },
+        {
+          "text": "beras",
+          "pron": "bêras",
+          "yue": "米（未煮）"
+        }
+      ],
+      "answer": "beras"
+    },
+    {
+      "id": "L1-12-3-x3",
+      "type": "dictation",
+      "focus": "news",
+      "text": "Itu berita aktual.",
+      "yue": "嗰單係最新時事。"
+    },
+    {
+      "id": "L1-12-3-x4",
+      "type": "dictation",
+      "focus": "news",
+      "text": "Konferensi pers akan mulai pukul sepuluh.",
+      "yue": "記者會十點會開始。"
+    },
+    {
+      "id": "L1-12-3-x5",
+      "type": "fill",
+      "focus": "news",
+      "sentence": "Menteri mengatakan ___ jembatan itu sudah dibuka.",
+      "yue": "部長表示嗰條橋已經開通。",
+      "options": [
+        "bahwa",
+        "karena",
+        "tentang"
+      ],
+      "answer": "bahwa"
+    },
+    {
+      "id": "L1-12-3-x6",
+      "type": "fill",
+      "focus": "news",
+      "sentence": "Polisi sudah ada di ___ kejadian.",
+      "yue": "警察已經喺事發地點。",
+      "answer": "lokasi",
+      "accept": [
+        "tempat"
+      ]
+    },
+    {
+      "id": "L1-12-3-x7",
+      "type": "order",
+      "focus": "news",
+      "yue": "警方話嗰條路封咗。",
+      "tokens": [
+        "polisi",
+        "mengatakan",
+        "bahwa",
+        "jalan",
+        "itu",
+        "ditutup"
+      ],
+      "answer": "Polisi mengatakan bahwa jalan itu ditutup."
+    },
+    {
+      "id": "L1-12-3-x8",
+      "type": "order",
+      "focus": "sudah-belum",
+      "yue": "我哋（唔包括你）仲未知嗰單新聞嘅來源。",
+      "tokens": [
+        "kami",
+        "belum",
+        "tahu",
+        "sumber",
+        "berita",
+        "itu"
+      ],
+      "answer": "Kami belum tahu sumber berita itu."
+    },
+    {
+      "id": "L1-12-3-x9",
+      "type": "translate",
+      "focus": "news",
+      "yue": "警方表示冇傷亡。",
+      "answer": "Polisi mengatakan bahwa tidak ada korban.",
+      "accept": [
+        "Polisi mengatakan tidak ada korban.",
+        "Menurut polisi, tidak ada korban.",
+        "Polisi menyatakan bahwa tidak ada korban",
+        "Polisi menyatakan tidak ada korban",
+        "Kata polisi, tidak ada korban",
+        "Polisi bilang tidak ada korban"
+      ]
+    },
+    {
+      "id": "L1-12-3-x10",
+      "type": "translate",
+      "focus": "5w1h",
+      "yue": "記者會幾時開始？",
+      "answer": "Kapan konferensi pers mulai?",
+      "accept": [
+        "Konferensi pers mulai kapan?",
+        "Kapan konferensi pers dimulai?",
+        "Konferensi pers dimulai kapan?",
+        "Kapan konferensi pers akan mulai?",
+        "Kapan konferensi pers akan dimulai?",
+        "Kapan mulai konferensi pers?",
+        "Kapan konferensi persnya mulai?"
+      ]
+    },
+    {
+      "id": "L1-12-3-x11",
+      "type": "translate",
+      "focus": "kita-kami",
+      "yue": "我哋（包括你）仲未知道事實。",
+      "answer": "Kita belum tahu faktanya.",
+      "accept": [
+        "Kita belum mengetahui faktanya",
+        "Kita belum tahu fakta itu",
+        "Kita belum tahu fakta",
+        "Kita masih belum tahu faktanya",
+        "Kita belum mengetahui fakta itu",
+        "Kita belum mengetahui fakta",
+        "Kita masih belum tahu fakta itu"
+      ]
+    },
+    {
+      "id": "L1-12-3-x12",
+      "type": "speak",
+      "focus": "news",
+      "text": "Polisi mengatakan bahwa jalan itu sudah dibuka.",
+      "yue": "警方表示嗰條路已經開返。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "編輯要你看一則水浸短訊。讀完 5 句微新聞（內容虛構），再回答。",
+    "lines": [
+      {
+        "id": "Kemarin pukul enam pagi, banjir terjadi di Bogor.",
+        "yue": "尋日朝早六點，茂物發生水浸。"
+      },
+      {
+        "id": "Jalan dekat pasar ditutup oleh polisi.",
+        "yue": "街市附近條路被警方封閉。"
+      },
+      {
+        "id": "Pak Joko, warga yang tinggal dekat lokasi, mengatakan bahwa air masuk ke rumahnya.",
+        "yue": "住喺現場附近嘅居民 Joko 先生話，啲水入咗佢屋企。"
+      },
+      {
+        "id": "Polisi mengatakan bahwa tidak ada korban.",
+        "yue": "警方表示冇傷亡。"
+      },
+      {
+        "id": "Sekarang keluarga Pak Joko dibantu oleh warga.",
+        "yue": "而家 Joko 先生一家得到居民幫助。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L1-12-3-j1",
+        "type": "fill",
+        "focus": "news",
+        "sentence": "Banjir terjadi pukul ___ pagi.",
+        "yue": "水浸喺朝早幾點發生？照新聞填。",
+        "options": [
+          "lima",
+          "enam",
+          "tujuh"
+        ],
+        "answer": "enam"
+      },
+      {
+        "id": "L1-12-3-j2",
+        "type": "fill",
+        "focus": "di-passive",
+        "sentence": "Jalan dekat pasar ditutup oleh ___.",
+        "yue": "街市附近條路被邊個封閉？照新聞填。",
+        "options": [
+          "polisi",
+          "menteri",
+          "warga"
+        ],
+        "answer": "polisi"
+      },
+      {
+        "id": "L1-12-3-j3",
+        "type": "translate",
+        "focus": "yang",
+        "yue": "（照新聞）住喺現場附近嘅居民話，啲水入咗佢屋企。",
+        "answer": "Warga yang tinggal dekat lokasi mengatakan bahwa air masuk ke rumahnya.",
+        "accept": [
+          "Warga yang tinggal dekat lokasi mengatakan bahwa air masuk ke rumah mereka.",
+          "Warga yang tinggal dekat lokasi mengatakan bahwa air masuk ke rumah dia.",
+          "Warga yang tinggal dekat lokasi mengatakan air masuk ke rumahnya.",
+          "Warga yang tinggal dekat lokasi mengatakan air masuk ke rumah mereka.",
+          "Warga yang tinggal dekat lokasi mengatakan air masuk ke rumah dia.",
+          "Warga yang tinggal di dekat lokasi mengatakan bahwa air masuk ke rumahnya.",
+          "Warga yang tinggal di dekat lokasi mengatakan bahwa air masuk ke rumah mereka.",
+          "Warga yang tinggal di dekat lokasi mengatakan bahwa air masuk ke rumah dia.",
+          "Warga yang tinggal di dekat lokasi mengatakan air masuk ke rumahnya.",
+          "Warga yang tinggal di dekat lokasi mengatakan air masuk ke rumah mereka.",
+          "Warga yang tinggal di dekat lokasi mengatakan air masuk ke rumah dia.",
+          "Menurut warga yang tinggal dekat lokasi, air masuk ke rumahnya.",
+          "Menurut warga yang tinggal dekat lokasi, air masuk ke rumah mereka.",
+          "Menurut warga yang tinggal dekat lokasi, air masuk ke rumah dia.",
+          "Menurut warga yang tinggal di dekat lokasi, air masuk ke rumahnya.",
+          "Menurut warga yang tinggal di dekat lokasi, air masuk ke rumah mereka.",
+          "Menurut warga yang tinggal di dekat lokasi, air masuk ke rumah dia."
+        ]
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "words[1].pron",
+      "reason": "konferensi 第二個 e 標成 ê（konfêrénsi）；請按大印尼語詞典和日常讀法確認是 ê 還是 é。"
+    }
+  ]
+}

@@ -44,7 +44,7 @@
   "contrasts": [["k", "g"], ["h", ""], ["n", "ng"]],
   "grammar": {
     "point": "bukan：否定名詞；是非問句靠語調",
-    "explain": "否定名詞用 bukan，和「唔係」的意思、位置都一樣：Saya bukan guru。\n\n問「係咪」最簡單的方法是語調向上，字序不變：Anda guru?（你係老師？）回答用 Ya 或 Bukan。\n\n你在發音單元學過的 tidak 是「唔」，否定動詞和形容詞，例如 tidak sakit（唔病）。名詞前面不能用 tidak，情況和「唔係」不能換成「唔」一樣。",
+    "explain": "否定名詞用 bukan，和「唔係」的意思、位置都一樣：Saya bukan guru。\n\n問「係咪」最簡單的方法是語調向上，字序不變：Anda guru?（你係老師？）回答用 Ya 或 Bukan。\n\n你在發音單元學過的 tidak 是「唔」，否定動詞和形容詞，例如 tidak enak（唔好食）。名詞前面不能用 tidak，情況和「唔係」不能換成「唔」一樣。",
     "focus": "bukan",
     "examples": [
       { "id": "Saya bukan mahasiswa.", "yue": "我唔係大學生。", "gloss": "我／不是／大學生" },
@@ -93,16 +93,16 @@
     {
       "id": "L1-01-3-x9", "type": "translate", "focus": "bukan",
       "yue": "唔好意思，我唔係老師。", "answer": "Maaf, saya bukan guru.",
-      "accept": ["Maaf, saya bukan seorang guru", "Maaf, aku bukan guru"]
+      "accept": ["Maaf, saya bukan seorang guru", "Mohon maaf, saya bukan guru", "Maaf, aku bukan guru", "Maaf, aku bukan seorang guru"]
     },
     {
       "id": "L1-01-3-x10", "type": "translate", "focus": "noun-sentence",
       "yue": "係呀，我朋友係大學生。", "answer": "Ya, teman saya mahasiswa.",
-      "accept": ["Ya, teman saya seorang mahasiswa", "Ya, teman saya adalah mahasiswa", "Ya, teman saya mahasiswi", "Ya, teman saya seorang mahasiswi"]
+      "accept": ["Ya, teman saya seorang mahasiswa", "Ya, teman saya adalah mahasiswa", "Ya, teman saya adalah seorang mahasiswa", "Ya, teman saya mahasiswi", "Ya, teman saya seorang mahasiswi", "Iya, teman saya mahasiswa", "Iya, teman saya seorang mahasiswa", "Ya, temanku mahasiswa", "Ya, kawan saya mahasiswa"]
     },
     {
       "id": "L1-01-3-x11", "type": "speak", "focus": "n-ng",
-      "text": "Senang bertemu dengan Anda.", "yue": "好開心見到你。"
+      "text": "Selamat siang. Senang bertemu dengan Anda.", "yue": "午安，好開心見到你。"
     }
   ],
   "journalistTask": {
@@ -112,16 +112,17 @@
       {
         "id": "L1-01-3-j1", "type": "translate", "focus": "apa-siapa",
         "yue": "唔好意思，你叫咩名？", "answer": "Maaf, siapa nama Anda?",
-        "accept": ["Maaf, nama Anda siapa?", "Maaf, siapa nama Bapak?", "Maaf, siapa nama Ibu?", "Maaf, nama Bapak siapa?", "Maaf, nama Ibu siapa?"]
+        "accept": ["Maaf, nama Anda siapa?", "Maaf, siapa nama Bapak?", "Maaf, siapa nama Ibu?", "Maaf, nama Bapak siapa?", "Maaf, nama Ibu siapa?", "Permisi, siapa nama Anda?", "Permisi, nama Anda siapa?", "Maaf, siapa nama kamu?", "Maaf, nama kamu siapa?", "Maaf, siapa namamu?"]
       },
       {
         "id": "L1-01-3-j2", "type": "translate", "focus": "question",
         "yue": "你係大學生？", "answer": "Anda mahasiswa?",
-        "accept": ["Apakah Anda mahasiswa?", "Anda seorang mahasiswa?", "Apakah Anda seorang mahasiswa?", "Anda mahasiswi?", "Apakah Anda mahasiswi?"]
+        "accept": ["Apakah Anda mahasiswa?", "Anda seorang mahasiswa?", "Apakah Anda seorang mahasiswa?", "Apa Anda mahasiswa?", "Anda mahasiswi?", "Apakah Anda mahasiswi?", "Anda seorang mahasiswi?", "Apakah Anda seorang mahasiswi?", "Kamu mahasiswa?", "Apakah kamu mahasiswa?", "Kamu mahasiswi?", "Apakah kamu mahasiswi?"]
       },
       {
         "id": "L1-01-3-j3", "type": "translate", "focus": "apa-siapa",
-        "yue": "嗰位係邊個？", "answer": "Siapa itu?", "accept": ["Itu siapa?"]
+        "yue": "嗰位係邊個？", "answer": "Siapa itu?",
+        "accept": ["Itu siapa?", "Siapakah itu?", "Siapa orang itu?", "Orang itu siapa?"]
       }
     ]
   }

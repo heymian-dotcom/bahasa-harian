@@ -1,0 +1,441 @@
+{
+  "id": "L1-09-3",
+  "unit": "L1-09",
+  "title": "聽日會做乜",
+  "words": [
+    {
+      "id": "akan",
+      "text": "akan",
+      "pos": "副詞",
+      "yue": "會、將會",
+      "en": "will",
+      "example": {
+        "id": "Besok saya akan pergi ke Bandung.",
+        "yue": "聽日我會去萬隆。"
+      }
+    },
+    {
+      "id": "rencana",
+      "text": "rencana",
+      "pron": "rêncana",
+      "pos": "名詞",
+      "yue": "計劃",
+      "en": "plan",
+      "example": {
+        "id": "Apa rencana Anda besok?",
+        "yue": "你聽日有咩計劃？"
+      }
+    },
+    {
+      "id": "setiap",
+      "text": "setiap",
+      "pron": "sêtiap",
+      "pos": "數詞",
+      "yue": "每（個）",
+      "en": "every, each",
+      "informal": "tiap",
+      "example": {
+        "id": "Saya minum kopi setiap pagi.",
+        "yue": "我每朝飲咖啡。"
+      }
+    },
+    {
+      "id": "selalu",
+      "text": "selalu",
+      "pron": "sêlalu",
+      "pos": "副詞",
+      "yue": "成日、總係",
+      "en": "always",
+      "example": {
+        "id": "Pak Joko selalu datang pukul delapan.",
+        "yue": "Joko 先生總係八點到。"
+      }
+    },
+    {
+      "id": "sering",
+      "text": "sering",
+      "pron": "sêring",
+      "pos": "副詞",
+      "yue": "經常",
+      "en": "often",
+      "example": {
+        "id": "Kami sering makan di restoran itu.",
+        "yue": "我哋（唔包括你）經常喺嗰間餐廳食飯。"
+      }
+    },
+    {
+      "id": "biasanya",
+      "text": "biasanya",
+      "pos": "副詞",
+      "yue": "通常",
+      "en": "usually",
+      "example": {
+        "id": "Biasanya saya pulang pukul enam.",
+        "yue": "通常我六點返屋企。"
+      }
+    },
+    {
+      "id": "sebelum",
+      "text": "sebelum",
+      "pron": "sêbêlum",
+      "pos": "連詞",
+      "yue": "之前",
+      "en": "before",
+      "example": {
+        "id": "Saya mandi sebelum tidur.",
+        "yue": "我瞓覺之前沖涼。"
+      }
+    },
+    {
+      "id": "setelah",
+      "text": "setelah",
+      "pron": "sêtêlah",
+      "pos": "連詞",
+      "yue": "之後",
+      "en": "after",
+      "example": {
+        "id": "Setelah makan, saya beristirahat.",
+        "yue": "食完飯之後，我抖一陣。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "t"
+    ],
+    [
+      "h",
+      ""
+    ],
+    [
+      "r",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "akan：會；頻率和先後",
+    "explain": "將來的事在動詞前加 akan：Saya akan pergi。sudah、sedang、akan 大致對應「咗、緊、會」，三個都放在動詞前，動詞本身不變。\n\n講習慣可以用 selalu、sering、biasanya。前兩個通常放在動詞前；biasanya 常放在句首。「每天」是 setiap hari，「每朝」是 setiap pagi。\n\nsebelum（之前）和 setelah（之後）放在動詞前面：sebelum tidur 是「睡覺之前」，次序和中文「瞓覺之前」相反。",
+    "focus": "akan",
+    "examples": [
+      {
+        "id": "Dia akan datang besok.",
+        "yue": "佢聽日會嚟。",
+        "gloss": "他／將會／來／明天"
+      },
+      {
+        "id": "Saya selalu bangun pagi.",
+        "yue": "我總係好早起身。",
+        "gloss": "我／總是／起床／早上"
+      },
+      {
+        "id": "Setiap hari kami bekerja.",
+        "yue": "我哋（唔包括你）日日返工。",
+        "gloss": "每／天／我們／工作"
+      },
+      {
+        "id": "Sebelum berangkat, saya minum teh.",
+        "yue": "出發之前，我飲茶。",
+        "gloss": "之前／出發／我／喝／茶"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Andi",
+      "id": "Maya, apa rencana kamu besok?",
+      "yue": "Maya，你聽日有咩計劃？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Besok saya akan pergi ke Bogor.",
+      "yue": "聽日我會去茂物。"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Di Bogor sering hujan.",
+      "yue": "茂物經常落雨喎。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ya, saya akan naik kereta.",
+      "yue": "係呀，我會搭火車去。"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Kamu berangkat jam berapa?",
+      "yue": "你幾點出發？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Pukul tujuh, setelah minum kopi.",
+      "yue": "七點，飲完咖啡之後。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-09-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "sikap",
+          "yue": "態度"
+        },
+        {
+          "text": "sikat",
+          "yue": "刷"
+        }
+      ],
+      "answer": "sikat"
+    },
+    {
+      "id": "L1-09-3-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "muda",
+          "yue": "後生"
+        },
+        {
+          "text": "mudah",
+          "yue": "容易"
+        }
+      ],
+      "answer": "mudah"
+    },
+    {
+      "id": "L1-09-3-x3",
+      "type": "dictation",
+      "focus": "akan",
+      "text": "Besok dia akan datang.",
+      "yue": "聽日佢會嚟。"
+    },
+    {
+      "id": "L1-09-3-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Saya selalu bangun pagi.",
+      "yue": "我總係好早起身。"
+    },
+    {
+      "id": "L1-09-3-x5",
+      "type": "fill",
+      "focus": "akan",
+      "sentence": "Saya mandi ___ tidur.",
+      "yue": "我瞓覺之前沖涼。",
+      "options": [
+        "sebelum",
+        "setelah",
+        "setiap"
+      ],
+      "answer": "sebelum"
+    },
+    {
+      "id": "L1-09-3-x6",
+      "type": "fill",
+      "focus": "akan",
+      "sentence": "Besok kami ___ pergi ke Bali.",
+      "yue": "聽日我哋（唔包括你）會去峇里。",
+      "answer": "akan",
+      "accept": [
+        "mau"
+      ]
+    },
+    {
+      "id": "L1-09-3-x7",
+      "type": "order",
+      "focus": "di",
+      "yue": "佢經常喺嗰間餐廳食飯。",
+      "tokens": [
+        "dia",
+        "sering",
+        "makan",
+        "di",
+        "restoran",
+        "itu"
+      ],
+      "answer": "Dia sering makan di restoran itu.",
+      "accept": [
+        "Di restoran itu dia sering makan"
+      ]
+    },
+    {
+      "id": "L1-09-3-x8",
+      "type": "order",
+      "focus": "akan",
+      "yue": "返完工之後，我返屋企。",
+      "tokens": [
+        "setelah",
+        "bekerja",
+        "saya",
+        "pulang"
+      ],
+      "answer": "Setelah bekerja, saya pulang.",
+      "accept": [
+        "Saya pulang setelah bekerja"
+      ]
+    },
+    {
+      "id": "L1-09-3-x9",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "我通常六點起身。",
+      "answer": "Biasanya saya bangun pukul enam.",
+      "accept": [
+        "Biasanya aku bangun pukul enam.",
+        "Biasanya saya bangun jam enam.",
+        "Biasanya aku bangun jam enam.",
+        "Biasanya saya bangun pukul enam pagi.",
+        "Biasanya aku bangun pukul enam pagi.",
+        "Biasanya saya bangun jam enam pagi.",
+        "Biasanya aku bangun jam enam pagi.",
+        "Saya biasanya bangun pukul enam.",
+        "Aku biasanya bangun pukul enam.",
+        "Saya biasanya bangun jam enam.",
+        "Aku biasanya bangun jam enam.",
+        "Saya biasanya bangun pukul enam pagi.",
+        "Aku biasanya bangun pukul enam pagi.",
+        "Saya biasanya bangun jam enam pagi.",
+        "Aku biasanya bangun jam enam pagi."
+      ]
+    },
+    {
+      "id": "L1-09-3-x10",
+      "type": "translate",
+      "focus": "apa-siapa",
+      "yue": "你聽日有咩計劃？",
+      "answer": "Apa rencana Anda besok?",
+      "accept": [
+        "Apa rencana kamu besok?",
+        "Apa rencana Bapak besok?",
+        "Apa rencana Ibu besok?",
+        "Besok apa rencana Anda?",
+        "Besok apa rencana kamu?",
+        "Besok apa rencana Bapak?",
+        "Besok apa rencana Ibu?",
+        "Rencana Anda besok apa?",
+        "Rencana kamu besok apa?",
+        "Rencana Bapak besok apa?",
+        "Rencana Ibu besok apa?",
+        "Apa rencana Anda untuk besok?",
+        "Apa rencana kamu untuk besok?",
+        "Apa rencana Bapak untuk besok?",
+        "Apa rencana Ibu untuk besok?",
+        "Apa rencanamu besok?",
+        "Besok apa rencanamu?",
+        "Rencanamu besok apa?",
+        "Besok Anda ada rencana apa?",
+        "Besok kamu ada rencana apa?",
+        "Besok Bapak ada rencana apa?",
+        "Besok Ibu ada rencana apa?",
+        "Anda ada rencana apa besok?",
+        "Kamu ada rencana apa besok?",
+        "Anda punya rencana apa besok?",
+        "Kamu punya rencana apa besok?"
+      ]
+    },
+    {
+      "id": "L1-09-3-x11",
+      "type": "translate",
+      "focus": "akan",
+      "yue": "我每朝飲咖啡。",
+      "answer": "Setiap pagi saya minum kopi.",
+      "accept": [
+        "Tiap pagi saya minum kopi.",
+        "Setiap pagi aku minum kopi.",
+        "Tiap pagi aku minum kopi.",
+        "Saya minum kopi setiap pagi.",
+        "Saya minum kopi tiap pagi.",
+        "Aku minum kopi setiap pagi.",
+        "Aku minum kopi tiap pagi.",
+        "Saya setiap pagi minum kopi.",
+        "Saya tiap pagi minum kopi.",
+        "Aku setiap pagi minum kopi.",
+        "Aku tiap pagi minum kopi."
+      ]
+    },
+    {
+      "id": "L1-09-3-x12",
+      "type": "speak",
+      "focus": "akan",
+      "text": "Besok saya akan berbicara dengan Pak Hasan.",
+      "yue": "聽日我會同 Hasan 先生傾。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "你在寫一篇人物小稿，介紹茂物一位老師的日常。讀完微新聞，再回答。",
+    "lines": [
+      {
+        "id": "Ibu Sari guru di Bogor.",
+        "yue": "Sari 女士喺茂物做老師。"
+      },
+      {
+        "id": "Setiap pagi, dia bangun pukul lima.",
+        "yue": "每朝佢五點起身。"
+      },
+      {
+        "id": "Dia berangkat ke sekolah pukul enam.",
+        "yue": "佢六點出發返學校。"
+      },
+      {
+        "id": "Sekolah mulai pukul tujuh.",
+        "yue": "學校七點開始上堂。"
+      },
+      {
+        "id": "Besok hari Minggu, dan dia akan beristirahat di rumah.",
+        "yue": "聽日係星期日，佢會喺屋企休息。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L1-09-3-j1",
+        "type": "fill",
+        "focus": "jam",
+        "sentence": "Ibu Sari berangkat ke sekolah pukul ___.",
+        "yue": "Sari 老師幾點出發返學校？照新聞填。",
+        "options": [
+          "lima",
+          "enam",
+          "tujuh"
+        ],
+        "answer": "enam"
+      },
+      {
+        "id": "L1-09-3-j2",
+        "type": "fill",
+        "focus": "akan",
+        "sentence": "Besok Ibu Sari akan ___ di rumah.",
+        "yue": "聽日 Sari 老師會喺屋企做乜？照新聞填。",
+        "options": [
+          "beristirahat",
+          "bekerja",
+          "berangkat"
+        ],
+        "answer": "beristirahat"
+      },
+      {
+        "id": "L1-09-3-j3",
+        "type": "translate",
+        "focus": "jam",
+        "yue": "每朝佢五點起身。",
+        "answer": "Setiap pagi dia bangun pukul lima.",
+        "accept": [
+          "Tiap pagi dia bangun pukul lima.",
+          "Setiap pagi dia bangun jam lima.",
+          "Tiap pagi dia bangun jam lima.",
+          "Dia bangun pukul lima setiap pagi.",
+          "Dia bangun pukul lima tiap pagi.",
+          "Dia bangun jam lima setiap pagi.",
+          "Dia bangun jam lima tiap pagi.",
+          "Dia setiap pagi bangun pukul lima.",
+          "Dia tiap pagi bangun pukul lima.",
+          "Dia setiap pagi bangun jam lima.",
+          "Dia tiap pagi bangun jam lima."
+        ]
+      }
+    ]
+  }
+}

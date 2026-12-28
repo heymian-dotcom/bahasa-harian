@@ -1,0 +1,413 @@
+{
+  "id": "L1-11-2",
+  "unit": "L1-11",
+  "title": "寫、讀、睇、聽",
+  "words": [
+    {
+      "id": "menulis",
+      "text": "menulis",
+      "pron": "mênulis",
+      "pos": "動詞",
+      "yue": "寫",
+      "en": "to write",
+      "root": "tulis",
+      "trap": "詞根 tulis 開頭的 t 在 menulis 裏消失了。查字典要查 tulis。",
+      "example": {
+        "id": "Saya sedang menulis berita.",
+        "yue": "我寫緊新聞。"
+      }
+    },
+    {
+      "id": "membaca",
+      "text": "membaca",
+      "pron": "mêmbaca",
+      "pos": "動詞",
+      "yue": "讀、睇（書）",
+      "en": "to read",
+      "root": "baca",
+      "example": {
+        "id": "Ayah membaca berita setiap pagi.",
+        "yue": "爸爸每朝睇新聞。"
+      }
+    },
+    {
+      "id": "melihat",
+      "text": "melihat",
+      "pron": "mêlihat",
+      "pos": "動詞",
+      "yue": "睇、見到",
+      "en": "to see, look at",
+      "root": "lihat",
+      "example": {
+        "id": "Saya melihat anjing di jalan.",
+        "yue": "我喺街見到狗。"
+      }
+    },
+    {
+      "id": "mendengar",
+      "text": "mendengar",
+      "pron": "mêndêngar",
+      "pos": "動詞",
+      "yue": "聽",
+      "en": "to hear, listen",
+      "root": "dengar",
+      "example": {
+        "id": "Saya sudah mendengar berita itu.",
+        "yue": "我已經聽到嗰單新聞喇。"
+      },
+      "trap": "mendengar 是「聽到」（hear）；專心去聽（listen to）多用 mendengarkan。"
+    },
+    {
+      "id": "menjawab",
+      "text": "menjawab",
+      "pron": "mênjawab",
+      "pos": "動詞",
+      "yue": "答",
+      "en": "to answer",
+      "root": "jawab",
+      "example": {
+        "id": "Dia tidak mau menjawab.",
+        "yue": "佢唔肯答。"
+      }
+    },
+    {
+      "id": "membuat",
+      "text": "membuat",
+      "pron": "mêmbuat",
+      "pos": "動詞",
+      "yue": "整、做",
+      "en": "to make",
+      "root": "buat",
+      "example": {
+        "id": "Ibu membuat kue.",
+        "yue": "媽媽整餅。"
+      }
+    },
+    {
+      "id": "membantu",
+      "text": "membantu",
+      "pron": "mêmbantu",
+      "pos": "動詞",
+      "yue": "幫",
+      "en": "to help",
+      "root": "bantu",
+      "example": {
+        "id": "Dia sering membantu saya.",
+        "yue": "佢經常幫我。"
+      }
+    },
+    {
+      "id": "artikel",
+      "text": "artikel",
+      "pron": "artikêl",
+      "pos": "名詞",
+      "yue": "文章",
+      "en": "article",
+      "enBridge": "和 article 同源。",
+      "example": {
+        "id": "Artikel ini sangat panjang.",
+        "yue": "呢篇文章好長。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "tulis",
+      "yue": "寫（詞根）"
+    },
+    {
+      "text": "baca",
+      "yue": "讀（詞根）"
+    },
+    {
+      "text": "lihat",
+      "yue": "睇（詞根）"
+    },
+    {
+      "text": "dengar",
+      "pron": "dêngar",
+      "yue": "聽（詞根）"
+    },
+    {
+      "text": "jawab",
+      "yue": "答（詞根）"
+    },
+    {
+      "text": "buat",
+      "yue": "整、做（詞根）"
+    },
+    {
+      "text": "bantu",
+      "yue": "幫（詞根）"
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "認識 me-：主動動詞",
+    "explain": "很多動詞由 me- 加詞根組成：詞根是 tulis，句子裏常見 menulis。me- 表示主語是做動作的人。你學過的 menikah、merokok 也是這一類。\n\n現在只需要認得：看到 me- 開頭的詞，就找後面的詞根。me- 的寫法會跟着詞根變，例如 mem-、men-、meng-，有時詞根第一個字母會消失（tulis → menulis）。\n\n請人做事時，常直接用詞根：Tolong baca artikel ini（唔該睇下呢篇文）。",
+    "focus": "me-verb",
+    "examples": [
+      {
+        "id": "Saya membaca artikel itu.",
+        "yue": "我睇嗰篇文。",
+        "gloss": "我／閱讀／文章／那"
+      },
+      {
+        "id": "Kami mendengar berita itu dari Pak Hasan.",
+        "yue": "我哋（唔包括你）喺 Hasan 先生嗰度聽到嗰單新聞。",
+        "gloss": "我們／聽到／新聞／那／從／先生／Hasan"
+      },
+      {
+        "id": "Tolong tulis nama Anda.",
+        "yue": "唔該寫低你個名。",
+        "gloss": "請／寫／名字／您"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Kamu sedang menulis apa?",
+      "yue": "你寫緊乜？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya sedang menulis artikel untuk besok.",
+      "yue": "我寫緊聽日要用嘅文章。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Bisa saya bantu?",
+      "yue": "使唔使我幫手？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ya. Tolong baca artikel ini.",
+      "yue": "好呀。唔該睇下呢篇文。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik. Narasumber sudah menjawab pertanyaan kamu?",
+      "yue": "好。受訪者答咗你啲問題未？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Sudah.",
+      "yue": "答咗喇。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-11-2-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "tebu",
+          "pron": "têbu",
+          "yue": "蔗"
+        },
+        {
+          "text": "debu",
+          "pron": "dêbu",
+          "yue": "灰塵"
+        }
+      ],
+      "answer": "debu"
+    },
+    {
+      "id": "L1-11-2-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "karung",
+          "yue": "麻包袋"
+        },
+        {
+          "text": "kalung",
+          "yue": "頸鏈"
+        }
+      ],
+      "answer": "kalung"
+    },
+    {
+      "id": "L1-11-2-x3",
+      "type": "dictation",
+      "focus": "me-verb",
+      "text": "Saya sedang membaca buku.",
+      "yue": "我睇緊書。"
+    },
+    {
+      "id": "L1-11-2-x4",
+      "type": "dictation",
+      "focus": "me-verb",
+      "text": "Adik saya membantu ibu.",
+      "yue": "我細佬／細妹幫媽媽手。"
+    },
+    {
+      "id": "L1-11-2-x5",
+      "type": "fill",
+      "focus": "me-verb",
+      "sentence": "Saya sedang ___ artikel untuk besok.",
+      "yue": "我寫緊聽日嘅文章。",
+      "options": [
+        "menulis",
+        "mendengar",
+        "menjawab"
+      ],
+      "answer": "menulis"
+    },
+    {
+      "id": "L1-11-2-x6",
+      "type": "fill",
+      "focus": "me-verb",
+      "sentence": "Tolong ___ pertanyaan saya.",
+      "yue": "唔該答我條問題。",
+      "answer": "jawab"
+    },
+    {
+      "id": "L1-11-2-x7",
+      "type": "order",
+      "focus": "me-verb",
+      "yue": "我未睇嗰篇文。",
+      "tokens": [
+        "saya",
+        "belum",
+        "membaca",
+        "artikel",
+        "itu"
+      ],
+      "answer": "Saya belum membaca artikel itu."
+    },
+    {
+      "id": "L1-11-2-x8",
+      "type": "order",
+      "focus": "me-verb",
+      "yue": "佢哋整緊餅。",
+      "tokens": [
+        "mereka",
+        "sedang",
+        "membuat",
+        "kue"
+      ],
+      "answer": "Mereka sedang membuat kue."
+    },
+    {
+      "id": "L1-11-2-x9",
+      "type": "translate",
+      "focus": "me-verb",
+      "yue": "佢未聽過嗰單新聞。",
+      "answer": "Dia belum mendengar berita itu.",
+      "accept": [
+        "Dia belum pernah mendengar berita itu.",
+        "Dia belum dengar berita itu.",
+        "Dia belum pernah dengar berita itu.",
+        "Ia belum mendengar berita itu.",
+        "Ia belum pernah mendengar berita itu.",
+        "Dia belum mendengar kabar itu.",
+        "Dia belum pernah mendengar kabar itu."
+      ]
+    },
+    {
+      "id": "L1-11-2-x10",
+      "type": "translate",
+      "focus": "classifiers",
+      "yue": "我見到一隻貓。",
+      "answer": "Saya melihat seekor kucing.",
+      "accept": [
+        "Aku melihat seekor kucing.",
+        "Saya melihat kucing.",
+        "Aku melihat kucing.",
+        "Saya lihat seekor kucing.",
+        "Aku lihat seekor kucing.",
+        "Saya lihat kucing.",
+        "Aku lihat kucing.",
+        "Saya melihat satu ekor kucing",
+        "Saya melihat ada seekor kucing",
+        "Saya melihat satu kucing"
+      ]
+    },
+    {
+      "id": "L1-11-2-x11",
+      "type": "translate",
+      "focus": "me-verb",
+      "yue": "你可唔可以幫我？",
+      "answer": "Anda bisa membantu saya?",
+      "accept": [
+        "Kamu bisa membantu saya?",
+        "Bapak bisa membantu saya?",
+        "Ibu bisa membantu saya?",
+        "Anda bisa membantu aku?",
+        "Kamu bisa membantu aku?",
+        "Bapak bisa membantu aku?",
+        "Ibu bisa membantu aku?",
+        "Bisakah Anda membantu saya?",
+        "Bisakah kamu membantu saya?",
+        "Bisakah Bapak membantu saya?",
+        "Bisakah Ibu membantu saya?",
+        "Bisakah Anda membantu aku?",
+        "Bisakah kamu membantu aku?",
+        "Bisakah Bapak membantu aku?",
+        "Bisakah Ibu membantu aku?",
+        "Apakah Anda bisa membantu saya?",
+        "Apakah kamu bisa membantu saya?",
+        "Apakah Bapak bisa membantu saya?",
+        "Apakah Ibu bisa membantu saya?",
+        "Apakah Anda bisa membantu aku?",
+        "Apakah kamu bisa membantu aku?",
+        "Apakah Bapak bisa membantu aku?",
+        "Apakah Ibu bisa membantu aku?",
+        "Anda bisa bantu saya?",
+        "Kamu bisa bantu saya?",
+        "Bapak bisa bantu saya?",
+        "Ibu bisa bantu saya?",
+        "Anda bisa bantu aku?",
+        "Kamu bisa bantu aku?",
+        "Bapak bisa bantu aku?",
+        "Ibu bisa bantu aku?",
+        "Bisakah Anda bantu saya?",
+        "Bisakah kamu bantu saya?",
+        "Bisakah Bapak bantu saya?",
+        "Bisakah Ibu bantu saya?",
+        "Bisakah Anda bantu aku?",
+        "Bisakah kamu bantu aku?",
+        "Bisakah Bapak bantu aku?",
+        "Bisakah Ibu bantu aku?",
+        "Anda bisa tolong saya?",
+        "Kamu bisa tolong saya?",
+        "Bapak bisa tolong saya?",
+        "Ibu bisa tolong saya?",
+        "Anda bisa tolong aku?",
+        "Kamu bisa tolong aku?",
+        "Bapak bisa tolong aku?",
+        "Ibu bisa tolong aku?",
+        "Bisa bantu saya?",
+        "Bisa tolong saya?",
+        "Boleh bantu saya?",
+        "Bisa bantu saya, Pak?",
+        "Bisa bantu saya, Bu?"
+      ]
+    },
+    {
+      "id": "L1-11-2-x12",
+      "type": "speak",
+      "focus": "me-verb",
+      "text": "Saya menulis artikel dan teman saya membaca artikel itu.",
+      "yue": "我寫文章，我朋友睇嗰篇文。"
+    }
+  ]
+}

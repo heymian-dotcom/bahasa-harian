@@ -1,0 +1,318 @@
+{
+  "id": "L1-05-1",
+  "unit": "L1-05",
+  "title": "想食乜？",
+  "words": [
+    {
+      "id": "makan",
+      "text": "makan",
+      "pos": "動詞",
+      "yue": "食",
+      "en": "to eat",
+      "trap": "字尾 n 和 m 要分清：makam 是「墓」。",
+      "example": {
+        "id": "Saya makan nasi dan ikan.",
+        "yue": "我食飯同魚。"
+      }
+    },
+    {
+      "id": "minum",
+      "text": "minum",
+      "pos": "動詞",
+      "yue": "飲",
+      "en": "to drink",
+      "example": {
+        "id": "Bapak mau minum apa?",
+        "yue": "先生，你想飲乜嘢？"
+      }
+    },
+    {
+      "id": "mau",
+      "text": "mau",
+      "pos": "動詞",
+      "yue": "想、要",
+      "en": "to want",
+      "example": {
+        "id": "Saya mau nasi goreng.",
+        "yue": "我要炒飯。"
+      }
+    },
+    {
+      "id": "nasi",
+      "text": "nasi",
+      "pos": "名詞",
+      "yue": "飯",
+      "en": "cooked rice",
+      "trap": "nasi 是煮熟的飯；未煮的米是 beras。",
+      "example": {
+        "id": "Nasi ini enak.",
+        "yue": "呢啲飯好好食。"
+      }
+    },
+    {
+      "id": "ayam",
+      "text": "ayam",
+      "pos": "名詞",
+      "yue": "雞",
+      "en": "chicken",
+      "example": {
+        "id": "Sup ayam ini enak.",
+        "yue": "呢個雞湯好好飲。"
+      }
+    },
+    {
+      "id": "goreng",
+      "text": "goreng",
+      "pron": "goréng",
+      "pos": "形容詞",
+      "yue": "炸、炒",
+      "en": "fried",
+      "enBridge": "goreng 像英文 fried，炒和炸都用同一個詞：nasi goreng 是 fried rice，ayam goreng 是 fried chicken。",
+      "example": {
+        "id": "Dia suka ikan goreng.",
+        "yue": "佢鍾意食炸魚。"
+      }
+    },
+    {
+      "id": "suka",
+      "text": "suka",
+      "pos": "動詞",
+      "yue": "鍾意",
+      "en": "to like",
+      "example": {
+        "id": "Saya suka kopi.",
+        "yue": "我鍾意咖啡。"
+      }
+    },
+    {
+      "id": "atau",
+      "text": "atau",
+      "pos": "連詞",
+      "yue": "或者、定係",
+      "en": "or",
+      "yueBridge": "問句中的 atau 就是「定係」。",
+      "example": {
+        "id": "Ibu mau kopi atau air putih?",
+        "yue": "女士，你要咖啡定清水？"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "m",
+      "n"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "n",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "mau + 動詞／名詞",
+    "explain": "mau 後面可以直接接動詞：Saya mau makan（我想食嘢）。也可以直接接名詞：Saya mau nasi goreng（我要炒飯）。用法很像粵語的「想」和「要」。\n\n否定用 tidak：Saya tidak mau kopi（我唔要咖啡）。suka（鍾意）的用法一樣：tidak suka。\n\n問對方想要甚麼，把 apa 放在最後：Mau makan apa?（想食乜？）\n\nnasi goreng 是「飯＋炒」，修飾語照樣放在後面。",
+    "focus": "mau",
+    "examples": [
+      {
+        "id": "Saya mau makan.",
+        "yue": "我想食嘢。",
+        "gloss": "我／想／吃"
+      },
+      {
+        "id": "Saya mau nasi goreng.",
+        "yue": "我要炒飯。",
+        "gloss": "我／要／飯／炒"
+      },
+      {
+        "id": "Saya tidak mau kopi.",
+        "yue": "我唔要咖啡。",
+        "gloss": "我／不／要／咖啡"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, Anda mau makan apa?",
+      "yue": "Maya，你想食乜嘢？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya mau nasi goreng.",
+      "yue": "我要炒飯。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Mau nasi goreng ayam atau nasi goreng ikan?",
+      "yue": "要雞肉炒飯定係魚肉炒飯？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ayam. Saya suka ayam.",
+      "yue": "雞肉。我鍾意食雞。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Mau minum apa?",
+      "yue": "想飲乜嘢？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Kopi. Saya masih mengantuk.",
+      "yue": "咖啡。我仲好眼瞓。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-05-1-x1",
+      "type": "minimalPair",
+      "focus": "m-n-ng",
+      "options": [
+        {
+          "text": "makam",
+          "yue": "墓"
+        },
+        {
+          "text": "makan",
+          "yue": "食"
+        }
+      ],
+      "answer": "makan"
+    },
+    {
+      "id": "L1-05-1-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "beras",
+          "pron": "bêras",
+          "yue": "米（未煮）"
+        },
+        {
+          "text": "belas",
+          "pron": "bêlas",
+          "yue": "十幾"
+        }
+      ],
+      "answer": "beras"
+    },
+    {
+      "id": "L1-05-1-x3",
+      "type": "dictation",
+      "focus": "m-n-ng",
+      "text": "Anda mau minum apa?",
+      "yue": "你想飲乜嘢？"
+    },
+    {
+      "id": "L1-05-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Saya suka ayam goreng.",
+      "yue": "我鍾意食炸雞。"
+    },
+    {
+      "id": "L1-05-1-x5",
+      "type": "fill",
+      "focus": "mau",
+      "sentence": "Mau kopi ___ air putih?",
+      "yue": "要咖啡定清水？",
+      "options": [
+        "atau",
+        "dan",
+        "juga"
+      ],
+      "answer": "atau"
+    },
+    {
+      "id": "L1-05-1-x6",
+      "type": "fill",
+      "focus": "mau",
+      "sentence": "Saya ___ nasi goreng.",
+      "yue": "我要炒飯。",
+      "answer": "mau",
+      "accept": [
+        "ingin"
+      ]
+    },
+    {
+      "id": "L1-05-1-x7",
+      "type": "order",
+      "focus": "mau",
+      "yue": "我唔想飲咖啡。",
+      "tokens": [
+        "saya",
+        "tidak",
+        "mau",
+        "minum",
+        "kopi"
+      ],
+      "answer": "Saya tidak mau minum kopi."
+    },
+    {
+      "id": "L1-05-1-x8",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "佢鍾意食炸雞。",
+      "tokens": [
+        "dia",
+        "suka",
+        "makan",
+        "ayam",
+        "goreng"
+      ],
+      "answer": "Dia suka makan ayam goreng."
+    },
+    {
+      "id": "L1-05-1-x9",
+      "type": "translate",
+      "focus": "mau",
+      "yue": "（問一位男士，用 Bapak）你想食乜嘢？",
+      "answer": "Bapak mau makan apa?",
+      "accept": [
+        "Bapak ingin makan apa?",
+        "Mau makan apa, Pak?",
+        "Anda mau makan apa?",
+        "Anda ingin makan apa?",
+        "Pak, mau makan apa?",
+        "Pak, Bapak mau makan apa?",
+        "Apa yang mau Bapak makan?",
+        "Apa yang ingin Bapak makan?"
+      ]
+    },
+    {
+      "id": "L1-05-1-x10",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "我鍾意雞湯。",
+      "answer": "Saya suka sup ayam.",
+      "accept": [
+        "Aku suka sup ayam",
+        "Saya suka sop ayam",
+        "Aku suka sop ayam"
+      ]
+    },
+    {
+      "id": "L1-05-1-x11",
+      "type": "translate",
+      "focus": "mau",
+      "yue": "我想食炒飯。",
+      "answer": "Saya mau makan nasi goreng.",
+      "accept": [
+        "Saya ingin makan nasi goreng",
+        "Aku mau makan nasi goreng",
+        "Aku ingin makan nasi goreng"
+      ]
+    },
+    {
+      "id": "L1-05-1-x12",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Saya mau nasi goreng.",
+      "yue": "我要炒飯。"
+    }
+  ]
+}

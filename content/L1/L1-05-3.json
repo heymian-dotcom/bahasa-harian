@@ -1,0 +1,384 @@
+{
+  "id": "L1-05-3",
+  "unit": "L1-05",
+  "title": "要辣，唔要糖",
+  "words": [
+    {
+      "id": "pakai",
+      "text": "pakai",
+      "pos": "動詞",
+      "yue": "用、加、着",
+      "en": "to use; with; to wear",
+      "informal": "pake",
+      "example": {
+        "id": "Dia pakai baju merah.",
+        "yue": "佢着住紅色衫。"
+      }
+    },
+    {
+      "id": "tanpa",
+      "text": "tanpa",
+      "pos": "介詞",
+      "yue": "冇、唔加",
+      "en": "without",
+      "example": {
+        "id": "Minta kopi tanpa gula.",
+        "yue": "唔該，咖啡走糖。"
+      }
+    },
+    {
+      "id": "gula",
+      "text": "gula",
+      "pos": "名詞",
+      "yue": "糖",
+      "en": "sugar",
+      "trap": "gula 是調味用的糖；糖果是另一個詞。",
+      "example": {
+        "id": "Kopinya pakai gula?",
+        "yue": "杯咖啡加唔加糖？"
+      }
+    },
+    {
+      "id": "pedas",
+      "text": "pedas",
+      "pron": "pêdas",
+      "pos": "形容詞",
+      "yue": "辣",
+      "en": "spicy",
+      "example": {
+        "id": "Sambal ini sangat pedas.",
+        "yue": "呢啲辣椒醬好辣。"
+      }
+    },
+    {
+      "id": "sambal",
+      "text": "sambal",
+      "pos": "名詞",
+      "yue": "辣椒醬",
+      "en": "chilli sauce",
+      "example": {
+        "id": "Nasi goreng saya pakai sambal.",
+        "yue": "我碟炒飯加咗辣椒醬。"
+      }
+    },
+    {
+      "id": "manis",
+      "text": "manis",
+      "pos": "形容詞",
+      "yue": "甜",
+      "en": "sweet",
+      "example": {
+        "id": "Teh ini sangat manis.",
+        "yue": "呢杯茶好甜。"
+      }
+    },
+    {
+      "id": "restoran",
+      "text": "restoran",
+      "pron": "réstoran",
+      "pos": "名詞",
+      "yue": "餐廳",
+      "en": "restaurant",
+      "example": {
+        "id": "Restoran itu baru dan bersih.",
+        "yue": "嗰間餐廳又新又乾淨。"
+      }
+    },
+    {
+      "id": "pesan",
+      "text": "pesan",
+      "pron": "pêsan",
+      "pos": "動詞",
+      "yue": "叫（嘢食）、訂",
+      "en": "to order",
+      "trap": "pesan 也可以解「口訊」；點菜時是「下單」。",
+      "example": {
+        "id": "Anda mau pesan apa?",
+        "yue": "你想叫啲乜嘢？"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ],
+    [
+      "n",
+      "ng"
+    ]
+  ],
+  "grammar": {
+    "point": "pakai（加、用）和 tanpa（不加）",
+    "explain": "點餐時，pakai 表示「要加」，tanpa 表示「不要」：Nasi goreng pakai sambal、kopi tanpa gula（咖啡走糖）。\n\n口語也常說 tidak pakai（唔加）：Es teh tidak pakai gula。\n\npakai 原本是「用」，也解「穿、戴」：Dia pakai baju merah。\n\n在食店叫東西可以直接用 pesan：Saya mau pesan sup ayam。",
+    "focus": "pakai-tanpa",
+    "examples": [
+      {
+        "id": "Minta teh tanpa gula.",
+        "yue": "唔該，茶走糖。",
+        "gloss": "請給／茶／不加／糖"
+      },
+      {
+        "id": "Nasi goreng pakai sambal, Bu.",
+        "yue": "女士，炒飯要加辣椒醬。",
+        "gloss": "飯／炒／加／辣椒醬／女士"
+      },
+      {
+        "id": "Es teh tidak pakai gula.",
+        "yue": "凍茶唔加糖。",
+        "gloss": "冰／茶／不／加／糖"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Selamat malam, Pak. Mau pesan apa?",
+      "yue": "先生，晚上好。想叫啲乜嘢？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Nasi goreng ayam satu, pakai sambal.",
+      "yue": "一碟雞肉炒飯，要加辣椒醬。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Minumnya apa, Pak?",
+      "yue": "先生，飲啲乜嘢？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Es teh tanpa gula.",
+      "yue": "凍茶走糖。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Baik, Pak.",
+      "yue": "好嘅，先生。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-05-3-x1",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "guna",
+          "yue": "用處"
+        },
+        {
+          "text": "gula",
+          "yue": "糖"
+        }
+      ],
+      "answer": "gula"
+    },
+    {
+      "id": "L1-05-3-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "peras",
+          "pron": "pêras",
+          "yue": "榨（汁）"
+        },
+        {
+          "text": "beras",
+          "pron": "bêras",
+          "yue": "米（未煮）"
+        }
+      ],
+      "answer": "beras"
+    },
+    {
+      "id": "L1-05-3-x3",
+      "type": "dictation",
+      "focus": "pakai-tanpa",
+      "text": "Minta kopi tanpa gula.",
+      "yue": "唔該，咖啡走糖。"
+    },
+    {
+      "id": "L1-05-3-x4",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Sambal ini sangat pedas.",
+      "yue": "呢啲辣椒醬好辣。"
+    },
+    {
+      "id": "L1-05-3-x5",
+      "type": "fill",
+      "focus": "pakai-tanpa",
+      "sentence": "Teh ___ gula.",
+      "yue": "茶走糖。",
+      "options": [
+        "tanpa",
+        "pakai",
+        "untuk"
+      ],
+      "answer": "tanpa"
+    },
+    {
+      "id": "L1-05-3-x6",
+      "type": "fill",
+      "focus": "pakai-tanpa",
+      "sentence": "Nasi goreng ___ sambal, Mbak.",
+      "yue": "姐，炒飯要加辣椒醬。",
+      "answer": "pakai",
+      "accept": [
+        "dengan"
+      ]
+    },
+    {
+      "id": "L1-05-3-x7",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰間新餐廳好乾淨。",
+      "tokens": [
+        "restoran",
+        "baru",
+        "itu",
+        "sangat",
+        "bersih"
+      ],
+      "answer": "Restoran baru itu sangat bersih.",
+      "accept": [
+        "Sangat bersih restoran baru itu"
+      ]
+    },
+    {
+      "id": "L1-05-3-x8",
+      "type": "order",
+      "focus": "mau",
+      "yue": "我想叫雞湯。",
+      "tokens": [
+        "saya",
+        "mau",
+        "pesan",
+        "sup",
+        "ayam"
+      ],
+      "answer": "Saya mau pesan sup ayam."
+    },
+    {
+      "id": "L1-05-3-x9",
+      "type": "translate",
+      "focus": "pakai-tanpa",
+      "yue": "唔該，咖啡走糖。",
+      "answer": "Minta kopi tanpa gula.",
+      "accept": [
+        "Kopi tanpa gula",
+        "Minta kopi tidak pakai gula",
+        "Saya minta kopi tanpa gula",
+        "Minta kopi tanpa pakai gula",
+        "Kopi tidak pakai gula",
+        "Minta kopi pahit",
+        "Saya mau kopi tanpa gula",
+        "Mau kopi tanpa gula"
+      ]
+    },
+    {
+      "id": "L1-05-3-x10",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "呢啲炒飯好辣。",
+      "answer": "Nasi goreng ini sangat pedas.",
+      "accept": [
+        "Nasi goreng ini pedas",
+        "Nasi goreng ini pedas sekali"
+      ]
+    },
+    {
+      "id": "L1-05-3-x11",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "嗰杯茶好甜。",
+      "answer": "Teh itu sangat manis.",
+      "accept": [
+        "Teh itu manis",
+        "Teh itu manis sekali"
+      ]
+    },
+    {
+      "id": "L1-05-3-x12",
+      "type": "speak",
+      "focus": "n-l",
+      "text": "Es teh manis satu, Mas.",
+      "yue": "哥，唔該一杯凍甜茶。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則關於雅加達一間新餐廳的短訊，然後回答問題。",
+    "lines": [
+      {
+        "id": "Ada restoran baru di Jakarta.",
+        "yue": "雅加達有間新餐廳。"
+      },
+      {
+        "id": "Nama restorannya Rumah Nenek.",
+        "yue": "間餐廳叫 Rumah Nenek（嫲嫲屋企）。"
+      },
+      {
+        "id": "Ayam gorengnya sangat enak.",
+        "yue": "嗰度嘅炸雞好好食。"
+      },
+      {
+        "id": "Sambalnya sangat pedas.",
+        "yue": "嗰度嘅辣椒醬好辣。"
+      },
+      {
+        "id": "Banyak orang suka makan di restoran itu.",
+        "yue": "好多人鍾意喺嗰間餐廳食嘢。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L1-05-3-j1",
+        "type": "fill",
+        "focus": "di",
+        "sentence": "Ada restoran baru di ___.",
+        "yue": "（按新聞）新餐廳喺邊度？",
+        "options": [
+          "Jakarta",
+          "Bandung",
+          "Bali"
+        ],
+        "answer": "Jakarta"
+      },
+      {
+        "id": "L1-05-3-j2",
+        "type": "fill",
+        "focus": "adj-after",
+        "sentence": "Sambalnya sangat ___.",
+        "yue": "（按新聞）嗰度嘅辣椒醬味道點？",
+        "options": [
+          "pedas",
+          "manis",
+          "panas"
+        ],
+        "answer": "pedas"
+      },
+      {
+        "id": "L1-05-3-j3",
+        "type": "translate",
+        "focus": "adj-after",
+        "yue": "嗰間餐廳嘅炸雞好好食。",
+        "answer": "Ayam goreng restoran itu sangat enak.",
+        "accept": [
+          "Ayam goreng di restoran itu sangat enak",
+          "Ayam gorengnya sangat enak",
+          "Ayam goreng restoran itu enak sekali",
+          "Ayam goreng di restoran itu enak sekali",
+          "Ayam goreng restoran itu enak",
+          "Ayam goreng di restoran itu enak"
+        ]
+      }
+    ]
+  }
+}

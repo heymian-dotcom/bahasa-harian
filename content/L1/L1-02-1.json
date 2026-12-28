@@ -1,0 +1,111 @@
+{
+  "id": "L1-02-1",
+  "unit": "L1-02",
+  "title": "零到十",
+  "words": [
+    {
+      "id": "nol", "text": "nol", "pos": "數詞", "yue": "零", "en": "zero",
+      "trap": "講電話號碼時，口語常把 0 讀成 kosong（字面是「空」）。聽到要認得，本課先用 nol。",
+      "example": { "id": "Nol, delapan, satu, dua.", "yue": "零、八、一、二。" }
+    },
+    {
+      "id": "satu", "text": "satu", "pos": "數詞", "yue": "一", "en": "one",
+      "example": { "id": "Satu, dua, tiga.", "yue": "一、二、三。" }
+    },
+    {
+      "id": "delapan", "text": "delapan", "pron": "dêlapan", "pos": "數詞", "yue": "八", "en": "eight",
+      "trap": "開頭是濁音 d，第一個音節的 ê 讀得很輕：dê-la-pan。",
+      "example": { "id": "Enam, tujuh, delapan.", "yue": "六、七、八。" }
+    },
+    {
+      "id": "sembilan", "text": "sembilan", "pron": "sêmbilan", "pos": "數詞", "yue": "九", "en": "nine",
+      "example": { "id": "Itu sembilan, bukan enam.", "yue": "嗰個係九，唔係六。" }
+    },
+    {
+      "id": "sepuluh", "text": "sepuluh", "pron": "sêpuluh", "pos": "數詞", "yue": "十", "en": "ten",
+      "trap": "字尾 h 要呼出氣：sê-pu-luh。",
+      "example": { "id": "Delapan, sembilan, sepuluh.", "yue": "八、九、十。" }
+    },
+    {
+      "id": "nomor", "text": "nomor", "pos": "名詞", "yue": "號碼", "en": "number",
+      "trap": "nomor 指作為編號的號碼，例如電話號碼、門牌號碼，不是用來說數量。",
+      "example": { "id": "Ini nomor saya.", "yue": "呢個係我嘅號碼。" }
+    },
+    {
+      "id": "telepon", "text": "telepon", "pron": "télépon", "pos": "名詞", "yue": "電話", "en": "telephone, phone call",
+      "enBridge": "即 telephone，但 ph 寫成 p，兩個 e 都讀 é。",
+      "example": { "id": "Ini nomor telepon saya.", "yue": "呢個係我嘅電話號碼。" }
+    },
+    {
+      "id": "berapa", "text": "berapa", "pron": "bêrapa", "pos": "疑問詞", "yue": "幾多、幾", "en": "how many, how much, what (number)",
+      "yueBridge": "可以像「幾多」一樣放在句尾：號碼係幾多？",
+      "trap": "問號碼用 berapa，不用 apa。英文 what is your number 會誤導你。",
+      "example": { "id": "Ini nomor berapa?", "yue": "呢個係幾多號？" }
+    }
+  ],
+  "contrasts": [["p", "b"], ["t", "d"], ["n", "l"]],
+  "grammar": {
+    "point": "berapa 問數目；電話號碼逐個數字讀",
+    "explain": "凡是答案是數字的問題，通常用 berapa。問電話號碼也一樣：Nomor telepon Anda berapa?\n\nberapa 可以放句尾，也可以放句首：Berapa nomor telepon Anda? 兩種都常用。\n\n電話號碼逐個數字讀，例如 081 讀作 nol, delapan, satu。二至七你在發音單元學過：dua, tiga, empat, lima, enam, tujuh，加上本課的詞就可以由零數到十。\n\n注意詞序：「你的電話號碼」是 nomor telepon Anda，字面是「號碼／電話／您」，修飾語逐層放在後面。",
+    "focus": "numbers",
+    "examples": [
+      { "id": "Nomor telepon Anda berapa?", "yue": "你嘅電話號碼係幾多？", "gloss": "號碼／電話／您／多少" },
+      { "id": "Berapa nomor telepon Budi?", "yue": "Budi 嘅電話號碼係幾多？", "gloss": "多少／號碼／電話／Budi" },
+      { "id": "Nomor saya nol, delapan, satu.", "yue": "我嘅號碼係零、八、一。", "gloss": "號碼／我／零／八／一" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Selamat pagi, Ibu Dewi. Saya Maya, jurnalis dari Australia.", "yue": "早晨，Dewi 女士。我係 Maya，由澳洲嚟嘅記者。" },
+    { "speaker": "Dewi", "id": "Selamat pagi. Senang bertemu dengan Anda.", "yue": "早晨。好開心見到你。" },
+    { "speaker": "Maya", "id": "Maaf, nomor telepon Ibu berapa?", "yue": "唔好意思，你嘅電話號碼係幾多？" },
+    { "speaker": "Dewi", "id": "Nomor saya nol, delapan, satu, dua, tiga, sembilan.", "yue": "我嘅號碼係零、八、一、二、三、九。" },
+    { "speaker": "Maya", "id": "Nol, delapan, satu, dua, tiga, sembilan. Terima kasih, Ibu.", "yue": "零、八、一、二、三、九。多謝，女士。" }
+  ],
+  "exercises": [
+    {
+      "id": "L1-02-1-x1", "type": "minimalPair", "focus": "t-d",
+      "options": [{ "text": "tua", "yue": "老、舊" }, { "text": "dua", "yue": "二" }],
+      "answer": "dua"
+    },
+    {
+      "id": "L1-02-1-x2", "type": "minimalPair", "focus": "n-l",
+      "options": [{ "text": "guna", "yue": "用處" }, { "text": "gula", "yue": "糖" }],
+      "answer": "gula"
+    },
+    { "id": "L1-02-1-x3", "type": "dictation", "focus": "numbers", "text": "Delapan, sembilan, sepuluh.", "yue": "八、九、十。" },
+    { "id": "L1-02-1-x4", "type": "dictation", "focus": "n-l", "text": "Nomor telepon Anda berapa?", "yue": "你嘅電話號碼係幾多？" },
+    {
+      "id": "L1-02-1-x5", "type": "fill", "focus": "numbers",
+      "sentence": "Nomor telepon Anda ___?", "yue": "你嘅電話號碼係幾多？",
+      "options": ["berapa", "siapa", "apa"], "answer": "berapa"
+    },
+    {
+      "id": "L1-02-1-x6", "type": "fill", "focus": "numbers",
+      "sentence": "Satu, dua, tiga, ___, lima.", "yue": "一、二、三、四、五。", "answer": "empat"
+    },
+    {
+      "id": "L1-02-1-x7", "type": "order", "focus": "noun-sentence",
+      "yue": "呢個係我嘅電話號碼。", "tokens": ["ini", "nomor", "telepon", "saya"],
+      "answer": "Ini nomor telepon saya."
+    },
+    {
+      "id": "L1-02-1-x8", "type": "order", "focus": "numbers",
+      "yue": "你老師嘅電話號碼係幾多？", "tokens": ["nomor", "telepon", "guru", "Anda", "berapa"],
+      "answer": "Nomor telepon guru Anda berapa?", "accept": ["Berapa nomor telepon guru Anda?"]
+    },
+    {
+      "id": "L1-02-1-x9", "type": "translate", "focus": "numbers",
+      "yue": "你朋友嘅號碼係幾多？", "answer": "Nomor teman Anda berapa?",
+      "accept": ["Berapa nomor teman Anda?", "Nomor telepon teman Anda berapa?", "Berapa nomor telepon teman Anda?", "Nomor teman kamu berapa?", "Berapa nomor teman kamu?", "Nomor telepon teman kamu berapa?", "Berapa nomor telepon teman kamu?", "Nomor temanmu berapa?", "Berapa nomor temanmu?", "Nomor HP teman Anda berapa?", "Berapa nomor HP teman Anda?"]
+    },
+    {
+      "id": "L1-02-1-x10", "type": "translate", "focus": "numbers",
+      "yue": "我嘅號碼係零、八、九。", "answer": "Nomor saya nol, delapan, sembilan.",
+      "accept": ["Nomor saya adalah nol, delapan, sembilan", "Nomor telepon saya nol, delapan, sembilan", "Nomor telepon saya adalah nol, delapan, sembilan", "Nomor saya kosong, delapan, sembilan", "Nomor telepon saya kosong, delapan, sembilan", "Nomor telepon saya adalah kosong, delapan, sembilan", "Nomor saya adalah kosong, delapan, sembilan", "Nomor aku nol, delapan, sembilan", "Nomorku nol, delapan, sembilan", "Nomor HP saya nol, delapan, sembilan"]
+    },
+    {
+      "id": "L1-02-1-x11", "type": "speak", "focus": "n-l",
+      "text": "Nomor telepon saya nol, delapan, satu, sembilan.", "yue": "我嘅電話號碼係零、八、一、九。"
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "id": "L1-11-3",
+  "unit": "L1-11",
+  "title": "請問你點睇？",
+  "words": [
+    {
+      "id": "tentang",
+      "text": "tentang",
+      "pron": "têntang",
+      "pos": "介詞",
+      "yue": "關於",
+      "en": "about",
+      "example": {
+        "id": "Saya menulis artikel tentang Bali.",
+        "yue": "我寫關於峇里嘅文章。"
+      }
+    },
+    {
+      "id": "pendapat",
+      "text": "pendapat",
+      "pron": "pêndapat",
+      "pos": "名詞",
+      "yue": "意見、睇法",
+      "en": "opinion",
+      "example": {
+        "id": "Apa pendapat Anda?",
+        "yue": "你有咩睇法？"
+      }
+    },
+    {
+      "id": "menurut",
+      "text": "menurut",
+      "pron": "mênurut",
+      "pos": "介詞",
+      "yue": "根據、照…睇",
+      "en": "according to, in … view",
+      "example": {
+        "id": "Menurut saya, itu tidak benar.",
+        "yue": "照我睇，嗰樣唔啱。"
+      }
+    },
+    {
+      "id": "masalah",
+      "text": "masalah",
+      "pos": "名詞",
+      "yue": "問題（麻煩）",
+      "en": "problem",
+      "trap": "masalah 是 problem；問問題的「問題」是 pertanyaan。",
+      "example": {
+        "id": "Kami punya masalah besar.",
+        "yue": "我哋（唔包括你）有個大麻煩。"
+      }
+    },
+    {
+      "id": "penting",
+      "text": "penting",
+      "pron": "pênting",
+      "pos": "形容詞",
+      "yue": "重要",
+      "en": "important",
+      "example": {
+        "id": "Wawancara ini sangat penting.",
+        "yue": "呢個訪問好重要。"
+      }
+    },
+    {
+      "id": "masyarakat",
+      "text": "masyarakat",
+      "pos": "名詞",
+      "yue": "民眾、社會",
+      "en": "the public, society",
+      "example": {
+        "id": "Berita itu penting untuk masyarakat.",
+        "yue": "嗰單新聞對民眾好重要。"
+      }
+    },
+    {
+      "id": "pemerintah",
+      "text": "pemerintah",
+      "pron": "pêmêrintah",
+      "pos": "名詞",
+      "yue": "政府",
+      "en": "government",
+      "example": {
+        "id": "Pemerintah akan membantu masyarakat.",
+        "yue": "政府會幫民眾。"
+      }
+    },
+    {
+      "id": "merekam",
+      "text": "merekam",
+      "pron": "mêrêkam",
+      "pos": "動詞",
+      "yue": "錄音、錄影",
+      "en": "to record",
+      "root": "rekam",
+      "example": {
+        "id": "Boleh saya merekam wawancara ini?",
+        "yue": "我可唔可以錄低呢個訪問？"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "h",
+      ""
+    ],
+    [
+      "p",
+      "t"
+    ]
+  ],
+  "grammar": {
+    "point": "採訪句式：Menurut Anda … / Bagaimana pendapat Anda tentang …?",
+    "explain": "問意見最常用兩個句式。第一是 Bagaimana pendapat Anda tentang …?（你點睇……？），tentang 後面放話題。\n\n第二是把 Menurut Anda 放在句首（照你睇……）。回答時用 Menurut saya 開頭。\n\n錄音之前先徵得同意：Boleh saya merekam wawancara ini? 稱呼受訪者用 Bapak 或 Ibu 比 Anda 更客氣。",
+    "focus": "interview",
+    "examples": [
+      {
+        "id": "Bagaimana pendapat Anda tentang masalah ini?",
+        "yue": "你點睇呢個問題？",
+        "gloss": "怎麼樣／意見／您／關於／問題／這"
+      },
+      {
+        "id": "Menurut Anda, apa masalah di desa ini?",
+        "yue": "照你睇，呢條村有咩問題？",
+        "gloss": "依照／您／甚麼／問題／在／村／這"
+      },
+      {
+        "id": "Menurut saya, ini sangat penting.",
+        "yue": "我覺得呢樣好重要。",
+        "gloss": "依照／我／這／很／重要"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Made, boleh saya merekam wawancara ini?",
+      "yue": "Made 先生，我可唔可以錄低呢個訪問？"
+    },
+    {
+      "speaker": "Made",
+      "id": "Boleh.",
+      "yue": "可以。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bagaimana pendapat Bapak tentang harga beras?",
+      "yue": "你點睇米價？"
+    },
+    {
+      "speaker": "Made",
+      "id": "Menurut saya, beras sekarang terlalu mahal. Itu masalah besar.",
+      "yue": "我覺得而家啲米太貴。係個大問題。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apakah pemerintah sudah membantu?",
+      "yue": "政府幫咗手未？"
+    },
+    {
+      "speaker": "Made",
+      "id": "Belum.",
+      "yue": "未。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-11-3-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "tukan",
+          "yue": "巨嘴鳥"
+        },
+        {
+          "text": "tukang",
+          "yue": "師傅、工匠"
+        }
+      ],
+      "answer": "tukang"
+    },
+    {
+      "id": "L1-11-3-x2",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kilap",
+          "yue": "光澤"
+        },
+        {
+          "text": "kilat",
+          "yue": "閃電"
+        }
+      ],
+      "answer": "kilat"
+    },
+    {
+      "id": "L1-11-3-x3",
+      "type": "dictation",
+      "focus": "interview",
+      "text": "Apa pendapat Anda?",
+      "yue": "你有咩睇法？"
+    },
+    {
+      "id": "L1-11-3-x4",
+      "type": "dictation",
+      "focus": "n-ng",
+      "text": "Itu masalah penting.",
+      "yue": "嗰個係重要嘅問題。"
+    },
+    {
+      "id": "L1-11-3-x5",
+      "type": "fill",
+      "focus": "interview",
+      "sentence": "Bagaimana pendapat Anda ___ masalah ini?",
+      "yue": "你點睇呢個問題？",
+      "options": [
+        "tentang",
+        "dari",
+        "menurut"
+      ],
+      "answer": "tentang"
+    },
+    {
+      "id": "L1-11-3-x6",
+      "type": "fill",
+      "focus": "interview",
+      "sentence": "___ saya, artikel itu sangat bagus.",
+      "yue": "我覺得嗰篇文好好。",
+      "answer": "Menurut",
+      "accept": [
+        "Bagi"
+      ]
+    },
+    {
+      "id": "L1-11-3-x7",
+      "type": "order",
+      "focus": "interview",
+      "yue": "我可唔可以錄低呢個訪問？",
+      "tokens": [
+        "boleh",
+        "saya",
+        "merekam",
+        "wawancara",
+        "ini"
+      ],
+      "answer": "Boleh saya merekam wawancara ini?",
+      "accept": [
+        "Saya boleh merekam wawancara ini?"
+      ]
+    },
+    {
+      "id": "L1-11-3-x8",
+      "type": "order",
+      "focus": "akan",
+      "yue": "政府會幫民眾。",
+      "tokens": [
+        "pemerintah",
+        "akan",
+        "membantu",
+        "masyarakat"
+      ],
+      "answer": "Pemerintah akan membantu masyarakat."
+    },
+    {
+      "id": "L1-11-3-x9",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "照你睇，呢個問題重唔重要？",
+      "answer": "Menurut Anda, apakah masalah ini penting?",
+      "accept": [
+        "Menurut kamu, apakah masalah ini penting?",
+        "Menurut Bapak, apakah masalah ini penting?",
+        "Menurut Ibu, apakah masalah ini penting?",
+        "Menurut Anda, masalah ini penting?",
+        "Menurut kamu, masalah ini penting?",
+        "Menurut Bapak, masalah ini penting?",
+        "Menurut Ibu, masalah ini penting?",
+        "Apakah menurut Anda masalah ini penting?",
+        "Apakah menurut kamu masalah ini penting?",
+        "Apakah menurut Bapak masalah ini penting?",
+        "Apakah menurut Ibu masalah ini penting?",
+        "Apakah masalah ini penting menurut Anda?",
+        "Apakah masalah ini penting menurut kamu?",
+        "Apakah masalah ini penting menurut Bapak?",
+        "Apakah masalah ini penting menurut Ibu?"
+      ]
+    },
+    {
+      "id": "L1-11-3-x10",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "我有一條關於政府嘅問題。",
+      "answer": "Saya punya satu pertanyaan tentang pemerintah.",
+      "accept": [
+        "Aku punya satu pertanyaan tentang pemerintah.",
+        "Saya punya pertanyaan tentang pemerintah.",
+        "Aku punya pertanyaan tentang pemerintah.",
+        "Saya ada satu pertanyaan tentang pemerintah.",
+        "Aku ada satu pertanyaan tentang pemerintah.",
+        "Saya ada pertanyaan tentang pemerintah.",
+        "Aku ada pertanyaan tentang pemerintah.",
+        "Saya punya sebuah pertanyaan tentang pemerintah.",
+        "Aku punya sebuah pertanyaan tentang pemerintah."
+      ]
+    },
+    {
+      "id": "L1-11-3-x11",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "政府仲未幫佢哋。",
+      "answer": "Pemerintah belum membantu mereka.",
+      "accept": [
+        "Pemerintah masih belum membantu mereka",
+        "Pemerintah belum bantu mereka",
+        "Mereka belum dibantu pemerintah",
+        "Mereka belum dibantu oleh pemerintah"
+      ]
+    },
+    {
+      "id": "L1-11-3-x12",
+      "type": "speak",
+      "focus": "interview",
+      "text": "Menurut saya, wawancara ini sangat penting.",
+      "yue": "我覺得呢個訪問好重要。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你要訪問一位居民。先徵得錄音同意，再問對方的看法和原因。",
+    "exercises": [
+      {
+        "id": "L1-11-3-j1",
+        "type": "translate",
+        "focus": "interview",
+        "yue": "唔好意思，我可唔可以錄低呢個訪問？",
+        "answer": "Maaf, boleh saya merekam wawancara ini?",
+        "accept": [
+          "Maaf, saya boleh merekam wawancara ini?",
+          "Maaf, boleh saya rekam wawancara ini?",
+          "Maaf, bolehkah saya merekam wawancara ini?",
+          "Permisi, boleh saya merekam wawancara ini?",
+          "Maaf, apakah saya boleh merekam wawancara ini?",
+          "Maaf, Pak, boleh saya merekam wawancara ini?",
+          "Maaf, Bu, boleh saya merekam wawancara ini?",
+          "Permisi, Pak, boleh saya merekam wawancara ini?",
+          "Permisi, Bu, boleh saya merekam wawancara ini?"
+        ]
+      },
+      {
+        "id": "L1-11-3-j2",
+        "type": "translate",
+        "focus": "interview",
+        "yue": "你點睇呢個問題？",
+        "answer": "Bagaimana pendapat Anda tentang masalah ini?",
+        "accept": [
+          "Bagaimana pendapat kamu tentang masalah ini?",
+          "Bagaimana pendapat Bapak tentang masalah ini?",
+          "Bagaimana pendapat Ibu tentang masalah ini?",
+          "Apa pendapat Anda tentang masalah ini?",
+          "Apa pendapat kamu tentang masalah ini?",
+          "Apa pendapat Bapak tentang masalah ini?",
+          "Apa pendapat Ibu tentang masalah ini?",
+          "Apa pendapat Anda mengenai masalah ini?",
+          "Apa pendapat kamu mengenai masalah ini?",
+          "Apa pendapat Bapak mengenai masalah ini?",
+          "Apa pendapat Ibu mengenai masalah ini?",
+          "Bagaimana pendapat Anda mengenai masalah ini?",
+          "Bagaimana pendapat kamu mengenai masalah ini?",
+          "Bagaimana pendapat Bapak mengenai masalah ini?",
+          "Bagaimana pendapat Ibu mengenai masalah ini?",
+          "Bagaimana pendapatmu tentang masalah ini?",
+          "Apa pendapatmu tentang masalah ini?",
+          "Bagaimana menurut Anda masalah ini?",
+          "Bagaimana menurut Bapak masalah ini?",
+          "Bagaimana menurut Ibu masalah ini?",
+          "Bagaimana pandangan Anda tentang masalah ini?"
+        ]
+      },
+      {
+        "id": "L1-11-3-j3",
+        "type": "translate",
+        "focus": "5w1h",
+        "yue": "點解呢個問題對民眾咁重要？",
+        "answer": "Mengapa masalah ini penting untuk masyarakat?",
+        "accept": [
+          "Kenapa masalah ini penting untuk masyarakat?",
+          "Mengapa masalah ini penting bagi masyarakat?",
+          "Kenapa masalah ini penting bagi masyarakat?",
+          "Mengapa masalah ini sangat penting untuk masyarakat?",
+          "Kenapa masalah ini sangat penting untuk masyarakat?",
+          "Mengapa masalah ini sangat penting bagi masyarakat?",
+          "Kenapa masalah ini sangat penting bagi masyarakat?",
+          "Mengapa masalah ini begitu penting untuk masyarakat?",
+          "Kenapa masalah ini begitu penting untuk masyarakat?",
+          "Mengapa masalah ini begitu penting bagi masyarakat?",
+          "Kenapa masalah ini begitu penting bagi masyarakat?"
+        ]
+      }
+    ]
+  }
+}

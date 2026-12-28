@@ -1,0 +1,319 @@
+{
+  "id": "L1-03-2",
+  "unit": "L1-03",
+  "title": "紅色嗰對鞋",
+  "words": [
+    {
+      "id": "warna",
+      "text": "warna",
+      "pos": "名詞",
+      "yue": "顏色",
+      "en": "colour",
+      "example": {
+        "id": "Apa warna mobil Anda?",
+        "yue": "你架車咩顏色？"
+      }
+    },
+    {
+      "id": "merah",
+      "text": "merah",
+      "pron": "mérah",
+      "pos": "形容詞",
+      "yue": "紅色",
+      "en": "red",
+      "example": {
+        "id": "Buku merah itu buku saya.",
+        "yue": "嗰本紅色嘅書係我嘅書。"
+      }
+    },
+    {
+      "id": "putih",
+      "text": "putih",
+      "pos": "形容詞",
+      "yue": "白色",
+      "en": "white",
+      "trap": "air putih（字面「白水」）是可以直接飲用的清水，不是白色的水。",
+      "example": {
+        "id": "Baju putih ini bersih.",
+        "yue": "呢件白色嘅衫好乾淨。"
+      }
+    },
+    {
+      "id": "hitam",
+      "text": "hitam",
+      "pos": "形容詞",
+      "yue": "黑色",
+      "en": "black",
+      "example": {
+        "id": "Kucing hitam itu kecil.",
+        "yue": "嗰隻黑貓好細。"
+      }
+    },
+    {
+      "id": "biru",
+      "text": "biru",
+      "pos": "形容詞",
+      "yue": "藍色",
+      "en": "blue",
+      "example": {
+        "id": "Tas biru ini baru.",
+        "yue": "呢個藍色嘅袋係新嘅。"
+      }
+    },
+    {
+      "id": "sepatu",
+      "text": "sepatu",
+      "pron": "sêpatu",
+      "pos": "名詞",
+      "yue": "鞋",
+      "en": "shoes",
+      "example": {
+        "id": "Ini sepatu saya.",
+        "yue": "呢對係我嘅鞋。"
+      },
+      "trap": "sepatu 不分單複數：一隻和一對都可以叫 sepatu，不像英文 shoe / shoes 要分。"
+    },
+    {
+      "id": "sangat",
+      "text": "sangat",
+      "pos": "副詞",
+      "yue": "好、非常",
+      "en": "very",
+      "trap": "sangat 放在形容詞前面：sangat bagus。",
+      "example": {
+        "id": "Kamar ini sangat kecil.",
+        "yue": "呢間房好細。"
+      }
+    },
+    {
+      "id": "bersih",
+      "text": "bersih",
+      "pron": "bêrsih",
+      "pos": "形容詞",
+      "yue": "乾淨",
+      "en": "clean",
+      "example": {
+        "id": "Rumah Ibu Sari sangat bersih.",
+        "yue": "Sari 女士屋企好乾淨。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "h",
+      ""
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "名詞 + 形容詞 + ini / itu",
+    "explain": "形容詞跟在名詞後面：sepatu merah 是「紅色嘅鞋」。ini / itu 放在最後，包住整組詞：sepatu merah itu 即「嗰對紅色嘅鞋」，次序是鞋、紅、那。\n\n留意 itu 的位置。Sepatu merah itu 只是一組名詞，未成句；Sepatu itu merah 才是完整句子「嗰對鞋係紅色」。itu 後面的部分就是你要講的內容。\n\nsangat（非常）放在形容詞前面：Sepatu merah itu sangat bagus。",
+    "focus": "adj-after",
+    "examples": [
+      {
+        "id": "Sepatu merah itu baru.",
+        "yue": "嗰對紅色嘅鞋係新嘅。",
+        "gloss": "鞋／紅／那／新"
+      },
+      {
+        "id": "Sepatu itu merah.",
+        "yue": "嗰對鞋係紅色嘅。",
+        "gloss": "鞋／那／紅"
+      },
+      {
+        "id": "Baju putih ini sangat bersih.",
+        "yue": "呢件白色嘅衫好乾淨。",
+        "gloss": "衣服／白／這／非常／乾淨"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Maya, sepatu hitam ini sepatu Anda?",
+      "yue": "Maya，呢對黑色嘅鞋係咪你嘅鞋？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bukan. Sepatu saya putih.",
+      "yue": "唔係。我對鞋係白色嘅。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Sepatu putih itu?",
+      "yue": "嗰對白色嘅鞋？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ya, itu sepatu saya.",
+      "yue": "係呀，嗰對係我嘅鞋。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Sepatu itu sangat bersih.",
+      "yue": "嗰對鞋好乾淨。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Terima kasih. Sepatu itu masih baru.",
+      "yue": "多謝。嗰對鞋仲好新。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-03-2-x1",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "muda",
+          "yue": "後生"
+        },
+        {
+          "text": "mudah",
+          "yue": "容易"
+        }
+      ],
+      "answer": "mudah"
+    },
+    {
+      "id": "L1-03-2-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "marah",
+          "yue": "嬲"
+        },
+        {
+          "text": "malah",
+          "yue": "反而"
+        }
+      ],
+      "answer": "marah"
+    },
+    {
+      "id": "L1-03-2-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Sepatu saya putih.",
+      "yue": "我對鞋係白色嘅。"
+    },
+    {
+      "id": "L1-03-2-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Baju merah itu baru.",
+      "yue": "嗰件紅色嘅衫係新嘅。"
+    },
+    {
+      "id": "L1-03-2-x5",
+      "type": "fill",
+      "focus": "adj-after",
+      "sentence": "Kamar ini ___ bersih.",
+      "yue": "呢間房好乾淨。",
+      "options": [
+        "sangat",
+        "masih",
+        "juga"
+      ],
+      "answer": "sangat"
+    },
+    {
+      "id": "L1-03-2-x6",
+      "type": "fill",
+      "focus": "apa-siapa",
+      "sentence": "Apa ___ mobil Anda?",
+      "yue": "你架車咩顏色？",
+      "answer": "warna"
+    },
+    {
+      "id": "L1-03-2-x7",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰對紅色嘅鞋好靚。",
+      "tokens": [
+        "sepatu",
+        "merah",
+        "itu",
+        "bagus"
+      ],
+      "answer": "Sepatu merah itu bagus.",
+      "accept": [
+        "Bagus sepatu merah itu"
+      ]
+    },
+    {
+      "id": "L1-03-2-x8",
+      "type": "order",
+      "focus": "ini-itu",
+      "yue": "嗰對鞋係黑色嘅。",
+      "tokens": [
+        "sepatu",
+        "itu",
+        "hitam"
+      ],
+      "answer": "Sepatu itu hitam.",
+      "accept": [
+        "Hitam sepatu itu"
+      ]
+    },
+    {
+      "id": "L1-03-2-x9",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "呢件白色嘅衫好乾淨。",
+      "answer": "Baju putih ini sangat bersih.",
+      "accept": [
+        "Baju putih ini bersih",
+        "Baju putih ini bersih sekali"
+      ]
+    },
+    {
+      "id": "L1-03-2-x10",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "嗰個藍色嘅袋係我嘅袋。",
+      "answer": "Tas biru itu tas saya.",
+      "accept": [
+        "Tas biru itu adalah tas saya",
+        "Tas biru itu punya saya",
+        "Tas biru itu tasku",
+        "Tas biru itu tas aku",
+        "Tas biru itu adalah tasku",
+        "Tas warna biru itu tas saya"
+      ]
+    },
+    {
+      "id": "L1-03-2-x11",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "我對鞋係藍色嘅。",
+      "answer": "Sepatu saya biru.",
+      "accept": [
+        "Sepatu saya warna biru",
+        "Sepatu saya berwarna biru",
+        "Warna sepatu saya biru",
+        "Sepatuku biru",
+        "Sepatu aku biru",
+        "Sepatuku warna biru",
+        "Warna sepatuku biru",
+        "Sepatuku berwarna biru"
+      ]
+    },
+    {
+      "id": "L1-03-2-x12",
+      "type": "speak",
+      "focus": "final-h",
+      "text": "Rumah Ibu sangat bersih.",
+      "yue": "女士，你屋企好乾淨。"
+    }
+  ]
+}

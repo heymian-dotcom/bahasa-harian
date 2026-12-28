@@ -1,0 +1,355 @@
+{
+  "id": "L1-09-1",
+  "unit": "L1-09",
+  "title": "每日做啲乜",
+  "words": [
+    {
+      "id": "bangun",
+      "text": "bangun",
+      "pos": "動詞",
+      "yue": "起身",
+      "en": "to wake up, get up",
+      "trap": "bangun 另有「興建」的意思，以後讀新聞會遇到；講作息時就是起床。",
+      "example": {
+        "id": "Saya bangun pukul enam.",
+        "yue": "我六點起身。"
+      }
+    },
+    {
+      "id": "mandi",
+      "text": "mandi",
+      "pos": "動詞",
+      "yue": "沖涼",
+      "en": "to bathe, take a shower",
+      "example": {
+        "id": "Budi sudah mandi.",
+        "yue": "Budi 沖咗涼喇。"
+      }
+    },
+    {
+      "id": "tidur",
+      "text": "tidur",
+      "pos": "動詞",
+      "yue": "瞓覺",
+      "en": "to sleep",
+      "yueBridge": "睡前說 Selamat tidur，用法像「早唞」。",
+      "example": {
+        "id": "Anak saya masih tidur.",
+        "yue": "我個細路仲瞓緊。"
+      }
+    },
+    {
+      "id": "bekerja",
+      "text": "bekerja",
+      "pron": "bêkêrja",
+      "pos": "動詞",
+      "yue": "返工、做嘢",
+      "en": "to work",
+      "root": "kerja",
+      "informal": "kerja",
+      "trap": "拼寫是 bekerja，不是 berkerja：ber- 的 r 在這裏消失了。",
+      "example": {
+        "id": "Ibu Sari bekerja di bandara.",
+        "yue": "Sari 女士喺機場返工。"
+      }
+    },
+    {
+      "id": "belajar",
+      "text": "belajar",
+      "pron": "bêlajar",
+      "pos": "動詞",
+      "yue": "學、讀書",
+      "en": "to study, learn",
+      "root": "ajar",
+      "trap": "拼寫是 belajar：ber- 在這裏特別變成 bel-。",
+      "example": {
+        "id": "Adik saya belajar bahasa Indonesia.",
+        "yue": "我細佬／細妹學印尼語。"
+      }
+    },
+    {
+      "id": "berbicara",
+      "text": "berbicara",
+      "pron": "bêrbicara",
+      "pos": "動詞",
+      "yue": "講嘢",
+      "en": "to speak, talk",
+      "root": "bicara",
+      "informal": "bicara",
+      "example": {
+        "id": "Saya mau berbicara dengan Pak Hasan.",
+        "yue": "我想同 Hasan 先生傾兩句。"
+      }
+    },
+    {
+      "id": "berangkat",
+      "text": "berangkat",
+      "pron": "bêrangkat",
+      "pos": "動詞",
+      "yue": "出發",
+      "en": "to set off, depart",
+      "example": {
+        "id": "Kami berangkat pukul tujuh.",
+        "yue": "我哋（唔包括你）七點出發。"
+      }
+    },
+    {
+      "id": "pulang",
+      "text": "pulang",
+      "pos": "動詞",
+      "yue": "返屋企",
+      "en": "to go home",
+      "trap": "pulang 本身已經包含「回家」，不用加 ke rumah。",
+      "example": {
+        "id": "Pak Budi pulang pukul lima.",
+        "yue": "Budi 先生五點返屋企。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "ber- 動詞",
+    "explain": "很多印尼語動詞由 ber- 加詞根組成，例如 bicara 變 berbicara。你學過的 bertemu 也是這一類。現在只需要認得：看到動詞以 ber- 開頭，後面多數就是詞根。\n\n少數詞的拼寫會變：kerja 變 bekerja，ajar 變 belajar。直接把整個詞記住就可以。\n\n不是所有動詞都有 ber-。bangun、mandi、tidur、pulang 就直接使用。無論有沒有 ber-，動詞都不會因為時間或人稱而改變。",
+    "focus": "ber-verb",
+    "examples": [
+      {
+        "id": "Saya bekerja di Jakarta.",
+        "yue": "我喺雅加達返工。",
+        "gloss": "我／工作／在／雅加達"
+      },
+      {
+        "id": "Kami belajar bahasa Indonesia.",
+        "yue": "我哋（唔包括你）學印尼語。",
+        "gloss": "我們／學習／語言／印尼"
+      },
+      {
+        "id": "Dia berbicara dengan guru.",
+        "yue": "佢同老師傾偈。",
+        "gloss": "他／說話／和／老師"
+      },
+      {
+        "id": "Budi pulang pukul enam.",
+        "yue": "Budi 六點返屋企。",
+        "gloss": "Budi／回家／點鐘／六"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Ibu Dewi bangun jam berapa?",
+      "yue": "Dewi 女士，你幾點起身？"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Saya bangun pukul lima dan berangkat pukul enam.",
+      "yue": "我五點起身，六點出發。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ibu bekerja di mana?",
+      "yue": "你喺邊度返工？"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Saya bekerja di Bogor.",
+      "yue": "我喺茂物返工。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ibu pulang jam berapa?",
+      "yue": "你幾點返屋企？"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Pukul empat sore. Malam hari saya belajar dengan anak saya.",
+      "yue": "下晝四點。夜晚我同我個細路一齊溫書。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-09-1-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "tari",
+          "yue": "舞"
+        },
+        {
+          "text": "tali",
+          "yue": "繩"
+        }
+      ],
+      "answer": "tali"
+    },
+    {
+      "id": "L1-09-1-x2",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "dukun",
+          "yue": "巫醫"
+        },
+        {
+          "text": "dukung",
+          "yue": "支持"
+        }
+      ],
+      "answer": "dukung"
+    },
+    {
+      "id": "L1-09-1-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Adik saya sudah tidur.",
+      "yue": "我細佬／細妹瞓咗喇。"
+    },
+    {
+      "id": "L1-09-1-x4",
+      "type": "dictation",
+      "focus": "ber-verb",
+      "text": "Pak Budi berangkat pukul tujuh.",
+      "yue": "Budi 先生七點出發。"
+    },
+    {
+      "id": "L1-09-1-x5",
+      "type": "fill",
+      "focus": "ber-verb",
+      "sentence": "Adik saya ___ bahasa Indonesia.",
+      "yue": "我細佬／細妹學印尼語。",
+      "options": [
+        "belajar",
+        "berangkat",
+        "bangun"
+      ],
+      "answer": "belajar"
+    },
+    {
+      "id": "L1-09-1-x6",
+      "type": "fill",
+      "focus": "ber-verb",
+      "sentence": "Kami ___ dari rumah pukul tujuh.",
+      "yue": "我哋（唔包括你）七點由屋企出發。",
+      "answer": "berangkat",
+      "accept": [
+        "pergi"
+      ]
+    },
+    {
+      "id": "L1-09-1-x7",
+      "type": "order",
+      "focus": "ber-verb",
+      "yue": "我想同 Dewi 女士傾兩句。",
+      "tokens": [
+        "saya",
+        "mau",
+        "berbicara",
+        "dengan",
+        "Ibu",
+        "Dewi"
+      ],
+      "answer": "Saya mau berbicara dengan Ibu Dewi."
+    },
+    {
+      "id": "L1-09-1-x8",
+      "type": "order",
+      "focus": "jam",
+      "yue": "我個細路九點瞓覺。",
+      "tokens": [
+        "anak",
+        "saya",
+        "tidur",
+        "pukul",
+        "sembilan"
+      ],
+      "answer": "Anak saya tidur pukul sembilan.",
+      "accept": [
+        "Pukul sembilan anak saya tidur"
+      ]
+    },
+    {
+      "id": "L1-09-1-x9",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "我爸爸朝早五點起身。",
+      "answer": "Ayah saya bangun pukul lima pagi.",
+      "accept": [
+        "Bapak saya bangun pukul lima pagi.",
+        "Ayahku bangun pukul lima pagi.",
+        "Ayah bangun pukul lima pagi.",
+        "Ayah saya bangun jam lima pagi.",
+        "Bapak saya bangun jam lima pagi.",
+        "Ayahku bangun jam lima pagi.",
+        "Ayah bangun jam lima pagi.",
+        "Pukul lima pagi ayah saya bangun.",
+        "Pukul lima pagi bapak saya bangun.",
+        "Pukul lima pagi ayahku bangun.",
+        "Pukul lima pagi ayah bangun.",
+        "Jam lima pagi ayah saya bangun.",
+        "Jam lima pagi bapak saya bangun.",
+        "Jam lima pagi ayahku bangun.",
+        "Jam lima pagi ayah bangun.",
+        "Ayah saya bangun pukul lima pagi hari"
+      ]
+    },
+    {
+      "id": "L1-09-1-x10",
+      "type": "translate",
+      "focus": "di",
+      "yue": "你喺邊度返工？",
+      "answer": "Anda bekerja di mana?",
+      "accept": [
+        "Kamu bekerja di mana?",
+        "Bapak bekerja di mana?",
+        "Ibu bekerja di mana?",
+        "Di mana Anda bekerja?",
+        "Di mana kamu bekerja?",
+        "Di mana Bapak bekerja?",
+        "Di mana Ibu bekerja?",
+        "Anda kerja di mana?",
+        "Kamu kerja di mana?",
+        "Bapak kerja di mana?",
+        "Ibu kerja di mana?",
+        "Di mana Anda kerja?",
+        "Di mana kamu kerja?",
+        "Di mana Bapak kerja?",
+        "Di mana Ibu kerja?"
+      ]
+    },
+    {
+      "id": "L1-09-1-x11",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "我沖咗涼喇。",
+      "answer": "Saya sudah mandi.",
+      "accept": [
+        "Aku sudah mandi",
+        "Sudah mandi",
+        "Saya udah mandi",
+        "Aku udah mandi"
+      ]
+    },
+    {
+      "id": "L1-09-1-x12",
+      "type": "speak",
+      "focus": "ber-verb",
+      "text": "Saya bekerja di Jakarta dan pulang pukul enam.",
+      "yue": "我喺雅加達返工，六點返屋企。"
+    }
+  ]
+}

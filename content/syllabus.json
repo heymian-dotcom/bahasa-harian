@@ -72,7 +72,7 @@
             {"text": "nyamuk", "yue": "蚊"},
             {"text": "jalan", "yue": "路、街"},
             {"text": "kucing", "yue": "貓"},
-            {"text": "dengan", "pron": "dêngan", "yue": "同埋、同"},
+            {"text": "dengan", "pron": "dêngan", "yue": "同、用（介詞）"},
             {"text": "mengantuk", "pron": "mêngantuk", "yue": "眼瞓"}
           ],
           "contrasts": [["n", "ng"], ["ny", "n"], ["c", "j"]]
@@ -510,7 +510,7 @@
           "words": [
             {"text": "ke", "pron": "kê", "yue": "去、到（方向）"},
             {"text": "pergi", "pron": "pêrgi", "yue": "去"},
-            {"text": "naik", "yue": "搭、上"},
+            {"text": "naik", "yue": "搭（車）、上、升"},
             {"text": "turun", "yue": "落（車）、下跌"},
             {"text": "kereta", "pron": "kêréta", "yue": "火車"},
             {"text": "bus", "yue": "巴士"},
@@ -842,9 +842,9 @@
           "focus": "news",
           "words": [
             {"text": "aktual", "yue": "最新嘅、當下嘅"},
-            {"text": "konferensi pers", "pron": "konférénsi pérs", "yue": "記者會"},
+            {"text": "konferensi pers", "pron": "konfêrénsi pérs", "yue": "記者會"},
             {"text": "mengatakan", "pron": "mêngatakan", "yue": "講、表示"},
-            {"text": "bahwa", "yue": "（話）…"},
+            {"text": "bahwa", "yue": "話…（引出內容，即 that）"},
             {"text": "sumber", "pron": "sumbêr", "yue": "來源"},
             {"text": "fakta", "yue": "事實"},
             {"text": "lokasi", "yue": "地點"},

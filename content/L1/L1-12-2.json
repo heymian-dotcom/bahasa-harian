@@ -1,0 +1,347 @@
+{
+  "id": "L1-12-2",
+  "unit": "L1-12",
+  "title": "橋開咗",
+  "words": [
+    {
+      "id": "dibuka",
+      "text": "dibuka",
+      "pos": "動詞",
+      "yue": "（被）打開、開幕",
+      "en": "to be opened",
+      "root": "buka",
+      "example": {
+        "id": "Jembatan baru itu dibuka kemarin.",
+        "yue": "嗰條新橋尋日開通。"
+      }
+    },
+    {
+      "id": "ditutup",
+      "text": "ditutup",
+      "pos": "動詞",
+      "yue": "（被）關閉、封閉",
+      "en": "to be closed",
+      "root": "tutup",
+      "example": {
+        "id": "Jalan itu ditutup karena banjir.",
+        "yue": "嗰條路因為水浸封咗。"
+      }
+    },
+    {
+      "id": "dibangun",
+      "text": "dibangun",
+      "pos": "動詞",
+      "yue": "（被）興建",
+      "en": "to be built",
+      "root": "bangun",
+      "trap": "詞根 bangun 單獨用是「起床」；dibangun 是「被興建」。",
+      "example": {
+        "id": "Sekolah baru sedang dibangun di desa kami.",
+        "yue": "我哋（唔包括你）條村起緊新學校。"
+      }
+    },
+    {
+      "id": "dibantu",
+      "text": "dibantu",
+      "pos": "動詞",
+      "yue": "得到幫助",
+      "en": "to be helped",
+      "root": "bantu",
+      "example": {
+        "id": "Korban banjir dibantu oleh warga.",
+        "yue": "水浸災民得到居民幫助。"
+      }
+    },
+    {
+      "id": "oleh",
+      "text": "oleh",
+      "pron": "oléh",
+      "pos": "介詞",
+      "yue": "由、被",
+      "en": "by",
+      "example": {
+        "id": "Artikel ini ditulis oleh Maya.",
+        "yue": "呢篇文章係 Maya 寫嘅。"
+      }
+    },
+    {
+      "id": "jembatan",
+      "text": "jembatan",
+      "pron": "jêmbatan",
+      "pos": "名詞",
+      "yue": "橋",
+      "en": "bridge",
+      "example": {
+        "id": "Jembatan itu sangat panjang.",
+        "yue": "嗰條橋好長。"
+      }
+    },
+    {
+      "id": "menteri",
+      "text": "menteri",
+      "pron": "mêntêri",
+      "pos": "名詞",
+      "yue": "部長",
+      "en": "(government) minister",
+      "example": {
+        "id": "Menteri akan datang besok.",
+        "yue": "部長聽日會嚟。"
+      }
+    },
+    {
+      "id": "gedung",
+      "text": "gedung",
+      "pron": "gêdung",
+      "pos": "名詞",
+      "yue": "大廈",
+      "en": "(large) building",
+      "example": {
+        "id": "Kantor kami ada di gedung itu.",
+        "yue": "我哋（唔包括你）公司喺嗰座大廈。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "ditulis",
+      "yue": "（被）寫"
+    },
+    {
+      "text": "dibuat",
+      "yue": "（被）做、製造"
+    },
+    {
+      "text": "tutup",
+      "yue": "閂、關（詞根）"
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "p",
+      "t"
+    ],
+    [
+      "n",
+      "ng"
+    ]
+  ],
+  "grammar": {
+    "point": "認識 di- 被動",
+    "explain": "新聞常用被動：di- 加詞根，例如 buka → dibuka（被打開、開通）。重點是事情發生在誰身上，做的人用 oleh 引出，也可以不提。\n\n要分清兩個 di。di- 和動詞寫在一起是被動：dibuka。di 分開寫是「在」：di Jakarta。\n\n現在只需要認得：看到黏在前面的 di-，找出後面的詞根，再想「誰或甚麼被這樣做」。",
+    "focus": "di-passive",
+    "examples": [
+      {
+        "id": "Jembatan itu dibuka oleh menteri.",
+        "yue": "嗰條橋由部長主持開通。",
+        "gloss": "橋／那／被開啟／由／部長"
+      },
+      {
+        "id": "Jalan itu ditutup.",
+        "yue": "嗰條路封咗。",
+        "gloss": "路／那／被關閉"
+      },
+      {
+        "id": "Kue ini dibuat oleh ibu saya.",
+        "yue": "呢啲餅係我媽媽整嘅。",
+        "gloss": "糕點／這／被製作／由／媽媽／我"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Jembatan dekat pasar sudah dibuka?",
+      "yue": "街市附近條橋開咗未？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Sudah. Jembatan itu dibuka oleh menteri kemarin.",
+      "yue": "開咗喇。尋日部長主持開通。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Jalan yang lama bagaimana?",
+      "yue": "舊嗰條路呢？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Jalan itu ditutup. Di sebelah jalan itu akan dibangun gedung baru.",
+      "yue": "封咗。條路隔籬會起一座新大廈。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Gedung apa?",
+      "yue": "咩大廈？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Gedung sekolah.",
+      "yue": "校舍。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-12-2-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "lantai",
+          "yue": "地板、樓層"
+        },
+        {
+          "text": "landai",
+          "yue": "斜度細"
+        }
+      ],
+      "answer": "lantai"
+    },
+    {
+      "id": "L1-12-2-x2",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "dukun",
+          "yue": "巫醫"
+        },
+        {
+          "text": "dukung",
+          "yue": "支持"
+        }
+      ],
+      "answer": "dukung"
+    },
+    {
+      "id": "L1-12-2-x3",
+      "type": "dictation",
+      "focus": "di-passive",
+      "text": "Jalan itu sudah ditutup.",
+      "yue": "嗰條路已經封咗。"
+    },
+    {
+      "id": "L1-12-2-x4",
+      "type": "dictation",
+      "focus": "di-passive",
+      "text": "Gedung itu dibangun oleh pemerintah.",
+      "yue": "嗰座大廈由政府興建。"
+    },
+    {
+      "id": "L1-12-2-x5",
+      "type": "fill",
+      "focus": "di-passive",
+      "sentence": "Jembatan itu dibangun ___ pemerintah.",
+      "yue": "嗰條橋係由政府起嘅。",
+      "options": [
+        "oleh",
+        "untuk",
+        "tentang"
+      ],
+      "answer": "oleh"
+    },
+    {
+      "id": "L1-12-2-x6",
+      "type": "fill",
+      "focus": "directions",
+      "sentence": "Tolong ___ pintu itu.",
+      "yue": "唔該閂嗰度門。",
+      "answer": "tutup",
+      "accept": [
+        "tutupkan"
+      ]
+    },
+    {
+      "id": "L1-12-2-x7",
+      "type": "order",
+      "focus": "di-passive",
+      "yue": "嗰篇文章係我朋友寫嘅。",
+      "tokens": [
+        "artikel",
+        "itu",
+        "ditulis",
+        "oleh",
+        "teman",
+        "saya"
+      ],
+      "answer": "Artikel itu ditulis oleh teman saya."
+    },
+    {
+      "id": "L1-12-2-x8",
+      "type": "order",
+      "focus": "di-passive",
+      "yue": "水浸災民得到居民幫助。",
+      "tokens": [
+        "korban",
+        "banjir",
+        "dibantu",
+        "oleh",
+        "warga"
+      ],
+      "answer": "Korban banjir dibantu oleh warga."
+    },
+    {
+      "id": "L1-12-2-x9",
+      "type": "translate",
+      "focus": "di-passive",
+      "yue": "嗰條橋尋日開通咗。",
+      "answer": "Jembatan itu dibuka kemarin.",
+      "accept": [
+        "Jembatan tersebut dibuka kemarin.",
+        "Jembatan itu sudah dibuka kemarin.",
+        "Jembatan tersebut sudah dibuka kemarin.",
+        "Kemarin jembatan itu dibuka.",
+        "Kemarin jembatan tersebut dibuka.",
+        "Kemarin jembatan itu sudah dibuka.",
+        "Kemarin jembatan tersebut sudah dibuka.",
+        "Jembatannya dibuka kemarin",
+        "Jembatan itu telah dibuka kemarin"
+      ]
+    },
+    {
+      "id": "L1-12-2-x10",
+      "type": "translate",
+      "focus": "di-passive",
+      "yue": "呢啲餅係我媽媽整嘅。",
+      "answer": "Kue ini dibuat oleh ibu saya.",
+      "accept": [
+        "Kue ini dibuat oleh ibuku.",
+        "Kue ini dibuat oleh mama saya.",
+        "Kue ini dibuat ibu saya.",
+        "Kue ini dibuat ibuku.",
+        "Kue ini dibuat mama saya.",
+        "Ibu saya yang membuat kue ini.",
+        "Kue ini buatan ibu saya.",
+        "Kue ini buatan ibuku.",
+        "Kue ini buatan mama saya."
+      ]
+    },
+    {
+      "id": "L1-12-2-x11",
+      "type": "translate",
+      "focus": "akan",
+      "yue": "部長聽日會嚟。",
+      "answer": "Menteri akan datang besok.",
+      "accept": [
+        "Pak Menteri akan datang besok.",
+        "Bu Menteri akan datang besok.",
+        "Besok menteri akan datang.",
+        "Besok Pak Menteri akan datang.",
+        "Besok Bu Menteri akan datang.",
+        "Menteri besok akan datang.",
+        "Pak Menteri besok akan datang.",
+        "Bu Menteri besok akan datang."
+      ]
+    },
+    {
+      "id": "L1-12-2-x12",
+      "type": "speak",
+      "focus": "di-passive",
+      "text": "Jembatan baru itu dibuka oleh menteri.",
+      "yue": "嗰條新橋由部長主持開通。"
+    }
+  ]
+}

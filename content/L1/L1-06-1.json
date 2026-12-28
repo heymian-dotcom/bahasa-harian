@@ -1,0 +1,346 @@
+{
+  "id": "L1-06-1",
+  "unit": "L1-06",
+  "title": "幾點？",
+  "words": [
+    {
+      "id": "jam",
+      "text": "jam",
+      "pos": "名詞",
+      "yue": "…點、鐘頭",
+      "en": "hour; o'clock",
+      "trap": "位置決定意思：jam dua 是「兩點」，dua jam 是「兩個鐘頭」。",
+      "example": {
+        "id": "Jam berapa, Pak?",
+        "yue": "先生，幾點呀？"
+      }
+    },
+    {
+      "id": "setengah",
+      "text": "setengah",
+      "pron": "sêtêngah",
+      "pos": "數詞",
+      "yue": "半",
+      "en": "half",
+      "trap": "jam setengah tujuh 是六點半，不是七點半：向下一個鐘頭數，還差半個鐘。",
+      "example": {
+        "id": "Jam setengah tujuh pagi.",
+        "yue": "朝早六點半。"
+      }
+    },
+    {
+      "id": "lewat",
+      "text": "lewat",
+      "pron": "léwat",
+      "pos": "介詞",
+      "yue": "過（鐘數）",
+      "en": "past",
+      "example": {
+        "id": "Jam satu lewat sepuluh.",
+        "yue": "一點十分。"
+      }
+    },
+    {
+      "id": "kurang",
+      "text": "kurang",
+      "pos": "副詞",
+      "yue": "差、少",
+      "en": "to (before the hour); less",
+      "yueBridge": "kurang 等於報時的「爭」，位置也一樣：jam lima／kurang／sepuluh menit，即「五點／爭／十分」。",
+      "example": {
+        "id": "Jam lima kurang sepuluh menit.",
+        "yue": "五點爭十分。"
+      }
+    },
+    {
+      "id": "menit",
+      "text": "menit",
+      "pron": "mênit",
+      "pos": "名詞",
+      "yue": "分鐘",
+      "en": "minute",
+      "enBridge": "和英文 minute 是同一個詞源。",
+      "example": {
+        "id": "Sepuluh menit lagi, Pak.",
+        "yue": "先生，仲有十分鐘。"
+      }
+    },
+    {
+      "id": "mulai",
+      "text": "mulai",
+      "pos": "動詞",
+      "yue": "開始",
+      "en": "to start",
+      "example": {
+        "id": "Rapat mulai jam sembilan.",
+        "yue": "會議九點開始。"
+      }
+    },
+    {
+      "id": "selesai",
+      "text": "selesai",
+      "pron": "sêlêsai",
+      "pos": "動詞",
+      "yue": "完、搞掂",
+      "en": "to finish; finished",
+      "example": {
+        "id": "Kami selesai jam lima sore.",
+        "yue": "我哋下晝五點完。"
+      }
+    },
+    {
+      "id": "pukul",
+      "text": "pukul",
+      "pos": "名詞",
+      "yue": "…點（正式）",
+      "en": "o'clock (formal)",
+      "trap": "報時的 pukul 多用於新聞、通告和正式場合，只用來講鐘點，不能表示「幾多個鐘頭」。",
+      "example": {
+        "id": "Rapat mulai pukul sepuluh.",
+        "yue": "會議十點開始。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "c",
+      "j"
+    ],
+    [
+      "k",
+      "g"
+    ],
+    [
+      "n",
+      "ng"
+    ]
+  ],
+  "grammar": {
+    "point": "jam + 數字；setengah 是下一個鐘頭減半",
+    "explain": "報時是 jam 加數字：jam dua 是兩點。反過來 dua jam 是兩個鐘頭。問幾點用 Jam berapa?\n\n過了幾分用 lewat：jam dua lewat sepuluh menit（兩點十分）。差幾分用 kurang：jam tiga kurang lima menit（三點爭五分）。口語常省略 menit。\n\n最容易錯的是 setengah：jam setengah tiga 是兩點半，意思是「往三點走了一半」。不要按「三點半」理解。\n\n分早晚可在後面加 pagi、siang、sore、malam。新聞和通告多用 pukul 代替 jam。",
+    "focus": "jam",
+    "examples": [
+      {
+        "id": "Jam dua lewat sepuluh menit.",
+        "yue": "兩點十分。",
+        "gloss": "點／二／過／十／分鐘"
+      },
+      {
+        "id": "Jam tiga kurang lima menit.",
+        "yue": "三點爭五分。",
+        "gloss": "點／三／差／五／分鐘"
+      },
+      {
+        "id": "Jam setengah tiga.",
+        "yue": "兩點半。",
+        "gloss": "點／半／三"
+      },
+      {
+        "id": "Rapat itu dua jam.",
+        "yue": "嗰個會開兩個鐘。",
+        "gloss": "會議／那／二／小時"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat pagi, Pak. Rapat mulai jam berapa?",
+      "yue": "早晨，先生。會議幾點開始？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Rapat mulai jam sembilan, Mbak.",
+      "yue": "小姐，會議九點開始。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Selesai jam berapa, Pak?",
+      "yue": "先生，幾點完呀？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Selesai jam setengah dua belas.",
+      "yue": "十一點半完。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Rapatnya dua setengah jam?",
+      "yue": "即係個會開兩個半鐘？"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Ya, Mbak.",
+      "yue": "係呀，小姐。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-06-1-x1",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [
+        {
+          "text": "cari",
+          "yue": "搵"
+        },
+        {
+          "text": "jari",
+          "yue": "手指"
+        }
+      ],
+      "answer": "jari"
+    },
+    {
+      "id": "L1-06-1-x2",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [
+        {
+          "text": "kali",
+          "yue": "次、河"
+        },
+        {
+          "text": "gali",
+          "yue": "掘"
+        }
+      ],
+      "answer": "kali"
+    },
+    {
+      "id": "L1-06-1-x3",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Jam dua kurang lima menit.",
+      "yue": "兩點爭五分。"
+    },
+    {
+      "id": "L1-06-1-x4",
+      "type": "dictation",
+      "focus": "e-schwa",
+      "text": "Rapat selesai pukul sebelas.",
+      "yue": "會議十一點完。"
+    },
+    {
+      "id": "L1-06-1-x5",
+      "type": "fill",
+      "focus": "jam",
+      "sentence": "Rapat mulai jam ___ tiga.",
+      "yue": "會議兩點半開始。",
+      "options": [
+        "setengah",
+        "lewat",
+        "kurang"
+      ],
+      "answer": "setengah"
+    },
+    {
+      "id": "L1-06-1-x6",
+      "type": "fill",
+      "focus": "jam",
+      "sentence": "Jam dua ___ sepuluh menit.",
+      "yue": "兩點十分。",
+      "answer": "lewat",
+      "accept": [
+        "lebih"
+      ]
+    },
+    {
+      "id": "L1-06-1-x7",
+      "type": "order",
+      "focus": "jam",
+      "yue": "會議九點開始。",
+      "tokens": [
+        "rapat",
+        "mulai",
+        "jam",
+        "sembilan"
+      ],
+      "answer": "Rapat mulai jam sembilan.",
+      "accept": [
+        "Jam sembilan rapat mulai"
+      ]
+    },
+    {
+      "id": "L1-06-1-x8",
+      "type": "order",
+      "focus": "jam",
+      "yue": "三點爭五分。",
+      "tokens": [
+        "jam",
+        "tiga",
+        "kurang",
+        "lima",
+        "menit"
+      ],
+      "answer": "Jam tiga kurang lima menit."
+    },
+    {
+      "id": "L1-06-1-x9",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "兩點半。",
+      "answer": "Jam setengah tiga.",
+      "accept": [
+        "Pukul setengah tiga",
+        "Jam dua tiga puluh",
+        "Pukul dua tiga puluh",
+        "Jam dua lewat tiga puluh",
+        "Jam dua lewat tiga puluh menit",
+        "Pukul dua lewat tiga puluh menit",
+        "Setengah tiga"
+      ]
+    },
+    {
+      "id": "L1-06-1-x10",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "唔好意思，會議幾點開始？",
+      "answer": "Maaf, rapat mulai jam berapa?",
+      "accept": [
+        "Maaf, rapatnya mulai jam berapa?",
+        "Maaf, rapat itu mulai jam berapa?",
+        "Maaf, jam berapa rapat mulai?",
+        "Maaf, jam berapa rapatnya mulai?",
+        "Maaf, jam berapa rapat itu mulai?",
+        "Maaf, rapat mulai pukul berapa?",
+        "Maaf, rapatnya mulai pukul berapa?",
+        "Maaf, rapat itu mulai pukul berapa?",
+        "Maaf, pukul berapa rapat mulai?",
+        "Maaf, pukul berapa rapatnya mulai?",
+        "Permisi, rapat mulai jam berapa?",
+        "Permisi, jam berapa rapat mulai?",
+        "Maaf, rapat dimulai jam berapa?",
+        "Maaf, rapat dimulai pukul berapa?",
+        "Maaf, jam berapa rapat dimulai?",
+        "Permisi, rapatnya mulai jam berapa?",
+        "Permisi, rapat mulai pukul berapa?"
+      ]
+    },
+    {
+      "id": "L1-06-1-x11",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "會議十一點完。",
+      "answer": "Rapat selesai jam sebelas.",
+      "accept": [
+        "Rapat selesai pukul sebelas",
+        "Rapatnya selesai jam sebelas",
+        "Rapatnya selesai pukul sebelas",
+        "Rapat itu selesai jam sebelas",
+        "Rapat itu selesai pukul sebelas",
+        "Jam sebelas rapat selesai",
+        "Pukul sebelas rapat selesai",
+        "Rapat berakhir jam sebelas",
+        "Rapat berakhir pukul sebelas"
+      ]
+    },
+    {
+      "id": "L1-06-1-x12",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Rapat mulai jam setengah sembilan.",
+      "yue": "會議八點半開始。"
+    }
+  ]
+}

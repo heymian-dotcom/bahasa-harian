@@ -1,0 +1,341 @@
+{
+  "id": "L1-10-2",
+  "unit": "L1-10",
+  "title": "去過未？",
+  "words": [
+    {
+      "id": "pernah",
+      "text": "pernah",
+      "pron": "pêrnah",
+      "pos": "副詞",
+      "yue": "試過、…過",
+      "en": "ever, to have (done)",
+      "yueBridge": "pernah 對應「過」，但要放在動詞前面。",
+      "example": {
+        "id": "Saya pernah ke Bali.",
+        "yue": "我去過峇里。"
+      }
+    },
+    {
+      "id": "siap",
+      "text": "siap",
+      "pos": "形容詞",
+      "yue": "準備好",
+      "en": "ready",
+      "example": {
+        "id": "Saya sudah siap.",
+        "yue": "我準備好喇。"
+      }
+    },
+    {
+      "id": "kota",
+      "text": "kota",
+      "pos": "名詞",
+      "yue": "城市",
+      "en": "city, town",
+      "trap": "字尾多一個 k 就是 kotak（盒）。",
+      "example": {
+        "id": "Bandung kota besar.",
+        "yue": "萬隆係大城市。"
+      }
+    },
+    {
+      "id": "desa",
+      "text": "desa",
+      "pron": "désa",
+      "pos": "名詞",
+      "yue": "鄉村",
+      "en": "village",
+      "example": {
+        "id": "Nenek saya tinggal di desa.",
+        "yue": "我嫲嫲喺鄉下住。"
+      }
+    },
+    {
+      "id": "luar-negeri",
+      "text": "luar negeri",
+      "pron": "luar nêgêri",
+      "pos": "短語",
+      "yue": "外國、海外",
+      "en": "overseas, abroad",
+      "example": {
+        "id": "Kakak saya bekerja di luar negeri.",
+        "yue": "我阿哥／家姐喺外國返工。"
+      }
+    },
+    {
+      "id": "gunung",
+      "text": "gunung",
+      "pos": "名詞",
+      "yue": "山",
+      "en": "mountain",
+      "trap": "naik gunung 是「登山、行山」，不是搭車上山。",
+      "example": {
+        "id": "Besok kami mau naik gunung.",
+        "yue": "聽日我哋（唔包括你）想去行山。"
+      }
+    },
+    {
+      "id": "pantai",
+      "text": "pantai",
+      "pos": "名詞",
+      "yue": "海灘",
+      "en": "beach",
+      "example": {
+        "id": "Pantai di Bali sangat bagus.",
+        "yue": "峇里啲海灘好靚。"
+      }
+    },
+    {
+      "id": "laut",
+      "text": "laut",
+      "pos": "名詞",
+      "yue": "海",
+      "en": "sea",
+      "example": {
+        "id": "Rumah mereka dekat laut.",
+        "yue": "佢哋屋企近海。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "h",
+      ""
+    ],
+    [
+      "t",
+      "d"
+    ],
+    [
+      "k",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "belum pernah（未試過）和 tidak pernah（從來不）",
+    "explain": "pernah 表示「有過這個經驗」，放在動詞或 ke 前面：Saya pernah ke Bali（我去過峇里）。\n\n沒試過有兩種說法。belum pernah 是「未試過」，暗示以後可能會。tidak pernah 是「從來不」，說的是習慣或立場。\n\n問人有沒有經驗：Anda sudah pernah ke Bali? 回答可以是 Sudah，或 Belum pernah。",
+    "focus": "belum-pernah",
+    "examples": [
+      {
+        "id": "Anda sudah pernah ke Bali?",
+        "yue": "你去過峇里未？",
+        "gloss": "您／已經／曾／去／峇里"
+      },
+      {
+        "id": "Belum pernah.",
+        "yue": "未去過。",
+        "gloss": "還沒／曾"
+      },
+      {
+        "id": "Saya tidak pernah minum kopi.",
+        "yue": "我從來唔飲咖啡。",
+        "gloss": "我／不／曾／喝／咖啡"
+      },
+      {
+        "id": "Kami belum pernah naik gunung.",
+        "yue": "我哋（唔包括你）未行過山。",
+        "gloss": "我們／還沒／曾／登／山"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Bapak sudah pernah ke luar negeri?",
+      "yue": "先生，你去過外國未？"
+    },
+    {
+      "speaker": "Wayan",
+      "id": "Belum pernah. Saya tinggal di desa, bukan di kota.",
+      "yue": "未去過。我喺鄉下住，唔係喺城市。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Desa Bapak dekat laut?",
+      "yue": "你條村近唔近海？"
+    },
+    {
+      "speaker": "Wayan",
+      "id": "Ya, dekat pantai.",
+      "yue": "係呀，近海灘。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya belum pernah ke desa itu. Boleh saya datang besok?",
+      "yue": "我未去過嗰條村。我聽日可唔可以嚟？"
+    },
+    {
+      "speaker": "Wayan",
+      "id": "Boleh. Besok saya siap.",
+      "yue": "可以。聽日我會準備好。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-10-2-x1",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "tuju",
+          "yue": "去向"
+        },
+        {
+          "text": "tujuh",
+          "yue": "七"
+        }
+      ],
+      "answer": "tujuh"
+    },
+    {
+      "id": "L1-10-2-x2",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kota",
+          "yue": "城市"
+        },
+        {
+          "text": "kotak",
+          "yue": "盒"
+        }
+      ],
+      "answer": "kota"
+    },
+    {
+      "id": "L1-10-2-x3",
+      "type": "dictation",
+      "focus": "belum-pernah",
+      "text": "Saya belum pernah naik gunung.",
+      "yue": "我未行過山。"
+    },
+    {
+      "id": "L1-10-2-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Dia pernah tinggal di desa.",
+      "yue": "佢喺鄉下住過。"
+    },
+    {
+      "id": "L1-10-2-x5",
+      "type": "fill",
+      "focus": "belum-pernah",
+      "sentence": "Saya ___ pernah ke Bali. Bulan Mei saya akan pergi.",
+      "yue": "我未去過峇里，五月會去。",
+      "options": [
+        "belum",
+        "tidak",
+        "bukan"
+      ],
+      "answer": "belum"
+    },
+    {
+      "id": "L1-10-2-x6",
+      "type": "fill",
+      "focus": "belum-pernah",
+      "sentence": "Anda sudah ___ ke luar negeri?",
+      "yue": "你去過外國未？",
+      "answer": "pernah"
+    },
+    {
+      "id": "L1-10-2-x7",
+      "type": "order",
+      "focus": "belum-pernah",
+      "yue": "我哋（唔包括你）未行過山。",
+      "tokens": [
+        "kami",
+        "belum",
+        "pernah",
+        "naik",
+        "gunung"
+      ],
+      "answer": "Kami belum pernah naik gunung."
+    },
+    {
+      "id": "L1-10-2-x8",
+      "type": "order",
+      "focus": "belum-pernah",
+      "yue": "佢從來唔飲咖啡。",
+      "tokens": [
+        "dia",
+        "tidak",
+        "pernah",
+        "minum",
+        "kopi"
+      ],
+      "answer": "Dia tidak pernah minum kopi."
+    },
+    {
+      "id": "L1-10-2-x9",
+      "type": "translate",
+      "focus": "belum-pernah",
+      "yue": "我從來都唔飲咖啡。",
+      "answer": "Saya tidak pernah minum kopi.",
+      "accept": [
+        "Aku tidak pernah minum kopi.",
+        "Saya nggak pernah minum kopi.",
+        "Saya tak pernah minum kopi.",
+        "Saya gak pernah minum kopi.",
+        "Aku nggak pernah minum kopi.",
+        "Aku tak pernah minum kopi.",
+        "Aku gak pernah minum kopi."
+      ]
+    },
+    {
+      "id": "L1-10-2-x10",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "你準備好未？",
+      "answer": "Anda sudah siap?",
+      "accept": [
+        "Kamu sudah siap?",
+        "Bapak sudah siap?",
+        "Ibu sudah siap?",
+        "Apakah Anda sudah siap?",
+        "Apakah kamu sudah siap?",
+        "Apakah Bapak sudah siap?",
+        "Apakah Ibu sudah siap?",
+        "Anda sudah siap belum?",
+        "Kamu sudah siap belum?",
+        "Bapak sudah siap belum?",
+        "Ibu sudah siap belum?",
+        "Sudah siapkah Anda?",
+        "Sudah siapkah kamu?",
+        "Sudah siapkah Bapak?",
+        "Sudah siapkah Ibu?",
+        "Sudah siap?",
+        "Sudah siap belum?"
+      ]
+    },
+    {
+      "id": "L1-10-2-x11",
+      "type": "translate",
+      "focus": "di",
+      "yue": "我阿哥喺外國返工。",
+      "answer": "Kakak saya bekerja di luar negeri.",
+      "accept": [
+        "Kakak aku bekerja di luar negeri.",
+        "Kakak saya kerja di luar negeri.",
+        "Kakak aku kerja di luar negeri.",
+        "Kakak laki-laki saya bekerja di luar negeri.",
+        "Kakak laki-laki aku bekerja di luar negeri.",
+        "Kakak laki-laki saya kerja di luar negeri.",
+        "Kakak laki-laki aku kerja di luar negeri.",
+        "Abang saya bekerja di luar negeri.",
+        "Abang aku bekerja di luar negeri.",
+        "Abang saya kerja di luar negeri.",
+        "Abang aku kerja di luar negeri.",
+        "Kakakku bekerja di luar negeri"
+      ]
+    },
+    {
+      "id": "L1-10-2-x12",
+      "type": "speak",
+      "focus": "belum-pernah",
+      "text": "Saya belum pernah ke pantai itu.",
+      "yue": "我未去過嗰個海灘。"
+    }
+  ]
+}

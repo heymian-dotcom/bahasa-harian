@@ -1,0 +1,377 @@
+{
+  "id": "L1-07-3",
+  "unit": "L1-07",
+  "title": "直行，轉左",
+  "words": [
+    {
+      "id": "permisi",
+      "text": "permisi",
+      "pron": "pêrmisi",
+      "pos": "感歎詞",
+      "yue": "唔該借借、請問",
+      "en": "excuse me",
+      "trap": "permisi 用來打擾、借過、問路；maaf 主要是道歉。",
+      "example": {
+        "id": "Permisi, Pak. Pasar di mana?",
+        "yue": "請問，先生，街市喺邊？"
+      }
+    },
+    {
+      "id": "belok",
+      "text": "belok",
+      "pron": "bélok",
+      "pos": "動詞",
+      "yue": "轉彎",
+      "en": "to turn",
+      "example": {
+        "id": "Belok kiri di lampu merah.",
+        "yue": "喺紅綠燈轉左。"
+      }
+    },
+    {
+      "id": "lurus",
+      "text": "lurus",
+      "pos": "形容詞",
+      "yue": "直",
+      "en": "straight",
+      "example": {
+        "id": "Jalan lurus, Mbak.",
+        "yue": "小姐，直行。"
+      }
+    },
+    {
+      "id": "terus",
+      "text": "terus",
+      "pron": "têrus",
+      "pos": "副詞",
+      "yue": "一直、繼續",
+      "en": "straight on; to keep going",
+      "example": {
+        "id": "Jalan terus, Pak.",
+        "yue": "先生，一直行。"
+      }
+    },
+    {
+      "id": "tolong",
+      "text": "tolong",
+      "pos": "動詞",
+      "yue": "唔該（請人幫手）",
+      "en": "please (asking for help)",
+      "trap": "請人做事用 tolong；要一樣東西用 minta。",
+      "example": {
+        "id": "Tolong ke hotel ini, Pak.",
+        "yue": "司機，唔該去呢間酒店。"
+      }
+    },
+    {
+      "id": "bisa",
+      "text": "bisa",
+      "pos": "動詞",
+      "yue": "可以、識得",
+      "en": "can, be able to",
+      "example": {
+        "id": "Anda bisa bahasa Indonesia?",
+        "yue": "你識唔識講印尼語？"
+      }
+    },
+    {
+      "id": "lampu",
+      "text": "lampu",
+      "pos": "名詞",
+      "yue": "燈",
+      "en": "lamp, light",
+      "enBridge": "和英文 lamp 同源。",
+      "trap": "lampu merah 字面是「紅燈」，日常也用來指有紅綠燈的路口。",
+      "example": {
+        "id": "Lampu merah di depan pasar.",
+        "yue": "紅綠燈喺街市前面。"
+      }
+    },
+    {
+      "id": "pasar",
+      "text": "pasar",
+      "pos": "名詞",
+      "yue": "街市",
+      "en": "traditional market",
+      "example": {
+        "id": "Pasar itu dekat hotel.",
+        "yue": "嗰個街市喺酒店附近。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ],
+    [
+      "n",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "指示方向：動詞原形；tolong 請人幫忙",
+    "explain": "指路時直接用動詞原形，不用主語：Jalan lurus（直行）、Belok kiri（轉左）、Belok kanan（轉右）。jalan 在這裏是「行、走」。\n\nJalan terus 是「繼續向前行」，lurus 強調「直」。兩個詞指路時都常聽到。\n\n想禮貌地請人幫忙，在句首加 tolong，例如坐的士時說 Tolong ke bandara, Pak。打擾陌生人問路，先說 permisi。\n\nbisa 放在動詞前，表示「可以」或「懂得」：Bisa naik bus? 後面也可以直接接語言：Saya bisa bahasa Indonesia。",
+    "focus": "directions",
+    "examples": [
+      {
+        "id": "Jalan lurus, Mbak.",
+        "yue": "小姐，直行。",
+        "gloss": "走／直／小姐"
+      },
+      {
+        "id": "Belok kanan di depan pasar.",
+        "yue": "喺街市前面轉右。",
+        "gloss": "轉／右／在／前面／街市"
+      },
+      {
+        "id": "Tolong ke stasiun, Pak.",
+        "yue": "司機，唔該去火車站。",
+        "gloss": "請／去／火車站／先生"
+      },
+      {
+        "id": "Bisa naik bus ke pasar?",
+        "yue": "可唔可以搭巴士去街市？",
+        "gloss": "可以／乘／巴士／到／街市"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Permisi, Bu. Pasar di mana?",
+      "yue": "請問，女士，街市喺邊？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Jalan lurus terus, Mbak.",
+      "yue": "小姐，一直直行。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Di lampu merah belok kiri atau kanan?",
+      "yue": "喺紅綠燈轉左定轉右？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Belok kiri. Pasar di sebelah kanan.",
+      "yue": "轉左。街市喺右邊。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bisa naik bus?",
+      "yue": "可唔可以搭巴士？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Bisa, Mbak. Naik bus di depan hotel itu.",
+      "yue": "可以呀，小姐。喺嗰間酒店前面搭。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-07-3-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "tari",
+          "yue": "舞"
+        },
+        {
+          "text": "tali",
+          "yue": "繩"
+        }
+      ],
+      "answer": "tali"
+    },
+    {
+      "id": "L1-07-3-x2",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "nada",
+          "yue": "音調、語氣"
+        },
+        {
+          "text": "lada",
+          "yue": "胡椒"
+        }
+      ],
+      "answer": "lada"
+    },
+    {
+      "id": "L1-07-3-x3",
+      "type": "dictation",
+      "focus": "directions",
+      "text": "Belok kiri di depan hotel.",
+      "yue": "喺酒店前面轉左。"
+    },
+    {
+      "id": "L1-07-3-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Jalan lurus terus.",
+      "yue": "一直直行。"
+    },
+    {
+      "id": "L1-07-3-x5",
+      "type": "fill",
+      "focus": "directions",
+      "sentence": "___ ke bandara, Pak.",
+      "yue": "司機，唔該去機場。",
+      "options": [
+        "Tolong",
+        "Permisi",
+        "Maaf"
+      ],
+      "answer": "Tolong"
+    },
+    {
+      "id": "L1-07-3-x6",
+      "type": "fill",
+      "focus": "directions",
+      "sentence": "___, Bu. Stasiun di mana?",
+      "yue": "請問，女士，火車站喺邊？",
+      "answer": "Permisi",
+      "accept": [
+        "Maaf"
+      ]
+    },
+    {
+      "id": "L1-07-3-x7",
+      "type": "order",
+      "focus": "directions",
+      "yue": "喺紅綠燈轉右。",
+      "tokens": [
+        "belok",
+        "kanan",
+        "di",
+        "lampu",
+        "merah"
+      ],
+      "answer": "Belok kanan di lampu merah.",
+      "accept": [
+        "Di lampu merah belok kanan"
+      ]
+    },
+    {
+      "id": "L1-07-3-x8",
+      "type": "order",
+      "focus": "directions",
+      "yue": "你可唔可以幫我？",
+      "tokens": [
+        "Anda",
+        "bisa",
+        "tolong",
+        "saya"
+      ],
+      "answer": "Anda bisa tolong saya?",
+      "accept": [
+        "Bisa Anda tolong saya"
+      ]
+    },
+    {
+      "id": "L1-07-3-x9",
+      "type": "translate",
+      "focus": "directions",
+      "yue": "轉左。",
+      "answer": "Belok kiri.",
+      "accept": [
+        "Belok ke kiri",
+        "Belok ke sebelah kiri",
+        "Belok sebelah kiri"
+      ]
+    },
+    {
+      "id": "L1-07-3-x10",
+      "type": "translate",
+      "focus": "directions",
+      "yue": "我識講印尼語。",
+      "answer": "Saya bisa bahasa Indonesia.",
+      "accept": [
+        "Aku bisa bahasa Indonesia",
+        "Saya bisa berbahasa Indonesia",
+        "Aku bisa berbahasa Indonesia",
+        "Saya bisa berbicara bahasa Indonesia",
+        "Aku bisa berbicara bahasa Indonesia",
+        "Saya bisa bicara bahasa Indonesia",
+        "Saya dapat berbahasa Indonesia"
+      ]
+    },
+    {
+      "id": "L1-07-3-x11",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Permisi, pasar di mana? Lurus atau belok kiri?",
+      "yue": "請問，街市喺邊？直行定轉左？"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你要趕去採訪地點。先叫住路人問火車站在哪裏、遠不遠，再上的士請司機載你去一間酒店。",
+    "exercises": [
+      {
+        "id": "L1-07-3-j1",
+        "type": "translate",
+        "focus": "directions",
+        "yue": "請問（叫住路人），火車站喺邊？",
+        "answer": "Permisi, stasiun di mana?",
+        "accept": [
+          "Permisi, di mana stasiun?",
+          "Permisi, stasiunnya di mana?",
+          "Permisi, di mana stasiunnya?",
+          "Permisi, Pak, stasiun di mana?",
+          "Permisi, Bu, stasiun di mana?",
+          "Permisi, stasiun di mana, Pak?",
+          "Permisi, stasiun di mana, Bu?",
+          "Permisi, stasiun kereta di mana?",
+          "Permisi, di mana stasiun kereta?",
+          "Permisi, stasiun kereta api di mana?",
+          "Maaf, stasiun di mana?",
+          "Maaf, di mana stasiun?"
+        ]
+      },
+      {
+        "id": "L1-07-3-j2",
+        "type": "translate",
+        "focus": "di",
+        "yue": "火車站遠唔遠？",
+        "answer": "Stasiun jauh?",
+        "accept": [
+          "Apakah stasiun jauh?",
+          "Stasiunnya jauh?",
+          "Apakah stasiunnya jauh?",
+          "Apa stasiunnya jauh?",
+          "Apa stasiun jauh?",
+          "Stasiun itu jauh?",
+          "Apakah stasiun itu jauh?",
+          "Jauh stasiunnya?",
+          "Stasiun jauh tidak?",
+          "Stasiunnya jauh tidak?",
+          "Jauh tidak stasiunnya?"
+        ]
+      },
+      {
+        "id": "L1-07-3-j3",
+        "type": "translate",
+        "focus": "directions",
+        "yue": "（上咗的士）唔該去呢間酒店。",
+        "answer": "Tolong ke hotel ini.",
+        "accept": [
+          "Tolong ke hotel ini, Pak",
+          "Pak, tolong ke hotel ini",
+          "Tolong antar saya ke hotel ini",
+          "Ke hotel ini, Pak",
+          "Saya mau ke hotel ini",
+          "Tolong ke hotel ini ya"
+        ]
+      }
+    ]
+  }
+}

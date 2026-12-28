@@ -1,0 +1,381 @@
+{
+  "id": "L1-10-3",
+  "unit": "L1-10",
+  "title": "咪入去",
+  "words": [
+    {
+      "id": "jangan",
+      "text": "jangan",
+      "pos": "否定詞",
+      "yue": "咪、唔好",
+      "en": "don't",
+      "yueBridge": "jangan ＝ 咪、唔好，位置也一樣，放在動詞前。",
+      "example": {
+        "id": "Jangan pergi ke pantai hari ini.",
+        "yue": "今日咪去海灘。"
+      }
+    },
+    {
+      "id": "masuk",
+      "text": "masuk",
+      "pos": "動詞",
+      "yue": "入",
+      "en": "to enter",
+      "example": {
+        "id": "Boleh saya masuk?",
+        "yue": "我可唔可以入嚟？"
+      }
+    },
+    {
+      "id": "keluar",
+      "text": "keluar",
+      "pron": "kêluar",
+      "pos": "動詞",
+      "yue": "出",
+      "en": "to go out, exit",
+      "example": {
+        "id": "Pak Hasan sudah keluar.",
+        "yue": "Hasan 先生出咗去喇。"
+      }
+    },
+    {
+      "id": "lupa",
+      "text": "lupa",
+      "pos": "動詞",
+      "yue": "唔記得",
+      "en": "to forget",
+      "example": {
+        "id": "Saya lupa nomor teleponnya.",
+        "yue": "我唔記得佢嘅電話號碼。"
+      }
+    },
+    {
+      "id": "takut",
+      "text": "takut",
+      "pos": "形容詞",
+      "yue": "驚",
+      "en": "afraid",
+      "example": {
+        "id": "Adik saya takut anjing.",
+        "yue": "我細佬／細妹驚狗。"
+      }
+    },
+    {
+      "id": "merokok",
+      "text": "merokok",
+      "pron": "mêrokok",
+      "pos": "動詞",
+      "yue": "食煙",
+      "en": "to smoke",
+      "root": "rokok",
+      "example": {
+        "id": "Jangan merokok di kamar.",
+        "yue": "咪喺房食煙。"
+      }
+    },
+    {
+      "id": "pintu",
+      "text": "pintu",
+      "pos": "名詞",
+      "yue": "門",
+      "en": "door",
+      "example": {
+        "id": "Pintu itu rusak.",
+        "yue": "嗰度門壞咗。"
+      }
+    },
+    {
+      "id": "buka",
+      "text": "buka",
+      "pos": "動詞",
+      "yue": "開",
+      "en": "to open",
+      "trap": "店舖招牌上的 buka 是「營業中」。",
+      "example": {
+        "id": "Tolong buka pintu itu.",
+        "yue": "唔該開嗰度門。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "k",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "jangan：咪",
+    "explain": "叫人不要做某事，用 jangan 加動詞：Jangan lupa（咪唔記得）。形容詞也可以：Jangan takut（唔使驚）。\n\n要客氣一點，前面加 maaf 或稱呼：Maaf, Pak, jangan merokok di restoran ini 這類說法很常見。\n\n四個否定詞整理如下：\ntidak ＝ 唔（動詞、形容詞）\nbukan ＝ 唔係（名詞）\nbelum ＝ 未\njangan ＝ 咪",
+    "focus": "jangan",
+    "examples": [
+      {
+        "id": "Jangan lupa kunci Anda.",
+        "yue": "咪唔記得攞鎖匙呀。",
+        "gloss": "不要／忘記／鑰匙／您"
+      },
+      {
+        "id": "Jangan buka pintu itu.",
+        "yue": "咪開嗰度門。",
+        "gloss": "不要／打開／門／那"
+      },
+      {
+        "id": "Jangan takut.",
+        "yue": "唔使驚。",
+        "gloss": "不要／害怕"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Maaf, Pak Joko. Boleh saya masuk?",
+      "yue": "唔好意思，Joko 先生。我可唔可以入嚟？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Boleh, tetapi jangan buka pintu merah itu.",
+      "yue": "可以。不過咪開嗰度紅色門。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ada apa di belakang pintu itu?",
+      "yue": "道門後面有咩？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Ada anjing saya.",
+      "yue": "有我隻狗。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Maaf, saya takut anjing.",
+      "yue": "唔好意思，我驚狗。"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Jangan takut. Dia sedang tidur.",
+      "yue": "唔使驚，佢瞓緊覺。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-10-3-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "padan",
+          "yue": "夾、相稱"
+        },
+        {
+          "text": "padang",
+          "yue": "曠野"
+        }
+      ],
+      "answer": "padang"
+    },
+    {
+      "id": "L1-10-3-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "harus",
+          "yue": "必須"
+        },
+        {
+          "text": "halus",
+          "yue": "幼滑"
+        }
+      ],
+      "answer": "halus"
+    },
+    {
+      "id": "L1-10-3-x3",
+      "type": "dictation",
+      "focus": "jangan",
+      "text": "Jangan lupa kunci Anda.",
+      "yue": "咪唔記得攞鎖匙呀。"
+    },
+    {
+      "id": "L1-10-3-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Pak Budi sudah keluar.",
+      "yue": "Budi 先生出咗去喇。"
+    },
+    {
+      "id": "L1-10-3-x5",
+      "type": "fill",
+      "focus": "jangan",
+      "sentence": "___ merokok di kamar ini.",
+      "yue": "咪喺呢間房食煙。",
+      "options": [
+        "Jangan",
+        "Tidak",
+        "Belum"
+      ],
+      "answer": "Jangan"
+    },
+    {
+      "id": "L1-10-3-x6",
+      "type": "fill",
+      "focus": "jangan",
+      "sentence": "Tolong ___ pintu itu.",
+      "yue": "唔該開嗰度門。",
+      "answer": "buka",
+      "accept": [
+        "bukakan"
+      ]
+    },
+    {
+      "id": "L1-10-3-x7",
+      "type": "order",
+      "focus": "jangan",
+      "yue": "咪唔記得我個電話號碼。",
+      "tokens": [
+        "jangan",
+        "lupa",
+        "nomor",
+        "telepon",
+        "saya"
+      ],
+      "answer": "Jangan lupa nomor telepon saya."
+    },
+    {
+      "id": "L1-10-3-x8",
+      "type": "order",
+      "focus": "ini-itu",
+      "yue": "嗰個細路驚狗。",
+      "tokens": [
+        "anak",
+        "itu",
+        "takut",
+        "anjing"
+      ],
+      "answer": "Anak itu takut anjing."
+    },
+    {
+      "id": "L1-10-3-x9",
+      "type": "translate",
+      "focus": "jangan",
+      "yue": "咪入去。",
+      "answer": "Jangan masuk.",
+      "accept": [
+        "Jangan masuk ke dalam",
+        "Jangan masuk ke situ"
+      ]
+    },
+    {
+      "id": "L1-10-3-x10",
+      "type": "translate",
+      "focus": "jangan",
+      "yue": "唔使驚。",
+      "answer": "Jangan takut.",
+      "accept": [
+        "Tidak usah takut",
+        "Jangan khawatir",
+        "Tidak perlu takut",
+        "Jangan takut, ya"
+      ]
+    },
+    {
+      "id": "L1-10-3-x11",
+      "type": "translate",
+      "focus": "tidak-bukan",
+      "yue": "我唔食煙。",
+      "answer": "Saya tidak merokok.",
+      "accept": [
+        "Aku tidak merokok.",
+        "Saya nggak merokok.",
+        "Saya tak merokok.",
+        "Saya gak merokok.",
+        "Aku nggak merokok.",
+        "Aku tak merokok.",
+        "Aku gak merokok.",
+        "Saya bukan perokok"
+      ]
+    },
+    {
+      "id": "L1-10-3-x12",
+      "type": "speak",
+      "focus": "jangan",
+      "text": "Maaf, jangan merokok di restoran ini.",
+      "yue": "唔好意思，咪喺呢間餐廳食煙。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "落大雨，你要寫一則給讀者的道路提示。讀完微新聞，再回答。",
+    "lines": [
+      {
+        "id": "Di Bogor sedang hujan.",
+        "yue": "茂物落緊雨。"
+      },
+      {
+        "id": "Di jalan dekat pasar ada banyak air.",
+        "yue": "街市附近條路有好多水。"
+      },
+      {
+        "id": "Mobil dan bus belum bisa lewat.",
+        "yue": "私家車同巴士仲未過到。"
+      },
+      {
+        "id": "Pak Agus tidak pergi ke kantor hari ini.",
+        "yue": "Agus 先生今日冇返公司。"
+      },
+      {
+        "id": "Jangan pergi ke pasar hari ini.",
+        "yue": "今日咪去街市。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L1-10-3-j1",
+        "type": "fill",
+        "focus": "sudah-belum",
+        "sentence": "Mobil dan bus ___ bisa lewat.",
+        "yue": "私家車同巴士仲未過到。",
+        "options": [
+          "belum",
+          "bukan",
+          "jangan"
+        ],
+        "answer": "belum"
+      },
+      {
+        "id": "L1-10-3-j2",
+        "type": "fill",
+        "focus": "tidak-bukan",
+        "sentence": "Pak Agus ___ pergi ke kantor hari ini.",
+        "yue": "Agus 先生今日冇返公司。",
+        "options": [
+          "tidak",
+          "bukan",
+          "jangan"
+        ],
+        "answer": "tidak"
+      },
+      {
+        "id": "L1-10-3-j3",
+        "type": "translate",
+        "focus": "jangan",
+        "yue": "（提醒讀者）今日咪去街市。",
+        "answer": "Jangan pergi ke pasar hari ini.",
+        "accept": [
+          "Hari ini jangan pergi ke pasar.",
+          "Jangan ke pasar hari ini.",
+          "Hari ini jangan ke pasar."
+        ]
+      }
+    ]
+  }
+}

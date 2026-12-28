@@ -1,0 +1,330 @@
+{
+  "id": "L1-06-2",
+  "unit": "L1-06",
+  "title": "食咗飯未？",
+  "words": [
+    {
+      "id": "belum",
+      "text": "belum",
+      "pron": "bêlum",
+      "pos": "副詞",
+      "yue": "未",
+      "en": "not yet",
+      "yueBridge": "belum ＝ 未，放在動詞前，位置也一樣。",
+      "trap": "「仲未」不要用 tidak。tidak 是「唔」，belum 表示之後仍然可能發生。",
+      "example": {
+        "id": "Saya belum makan.",
+        "yue": "我未食飯。"
+      }
+    },
+    {
+      "id": "kemarin",
+      "text": "kemarin",
+      "pron": "kêmarin",
+      "pos": "名詞",
+      "yue": "尋日",
+      "en": "yesterday",
+      "example": {
+        "id": "Kemarin saya di Bogor.",
+        "yue": "尋日我喺茂物。"
+      }
+    },
+    {
+      "id": "besok",
+      "text": "besok",
+      "pron": "bésok",
+      "pos": "名詞",
+      "yue": "聽日",
+      "en": "tomorrow",
+      "example": {
+        "id": "Besok saya di Jakarta.",
+        "yue": "聽日我喺雅加達。"
+      }
+    },
+    {
+      "id": "hari",
+      "text": "hari",
+      "pos": "名詞",
+      "yue": "日",
+      "en": "day",
+      "trap": "hari ini（日／這）＝今日，次序和中文相反。",
+      "example": {
+        "id": "Hari ini saya di kantor.",
+        "yue": "今日我喺辦公室。"
+      }
+    },
+    {
+      "id": "bulan",
+      "text": "bulan",
+      "pos": "名詞",
+      "yue": "月、月亮",
+      "en": "month; moon",
+      "example": {
+        "id": "Bulan ini ada dua rapat.",
+        "yue": "今個月有兩個會。"
+      }
+    },
+    {
+      "id": "sekarang",
+      "text": "sekarang",
+      "pron": "sêkarang",
+      "pos": "副詞",
+      "yue": "而家",
+      "en": "now",
+      "example": {
+        "id": "Sekarang jam berapa?",
+        "yue": "而家幾點？"
+      }
+    },
+    {
+      "id": "nanti",
+      "text": "nanti",
+      "pos": "副詞",
+      "yue": "等陣、遲啲",
+      "en": "later",
+      "example": {
+        "id": "Nanti saya makan.",
+        "yue": "我等陣食。"
+      }
+    },
+    {
+      "id": "datang",
+      "text": "datang",
+      "pos": "動詞",
+      "yue": "嚟、到",
+      "en": "to come; to arrive",
+      "yueBridge": "和粵語一樣，動詞本身不變：datang 可以是「嚟」「嚟咗」或「會嚟」，靠 sudah、nanti 這些詞看時間。",
+      "example": {
+        "id": "Dia sudah datang.",
+        "yue": "佢到咗喇。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "b"
+    ],
+    [
+      "t",
+      "d"
+    ],
+    [
+      "k",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "sudah / belum：咗／未",
+    "explain": "印尼語動詞不隨時態變化。要說事情已經發生，在動詞前加 sudah（咗）；仲未發生就加 belum（未）。\n\nSudah makan belum? 和「食咗飯未？」結構幾乎一樣：sudah／makan／belum。回答只需要說 Sudah（食咗）或 Belum（未）。熟人之間常用這句打招呼。\n\nbelum 和 tidak 不同：Saya tidak makan 是「我唔食」，Saya belum makan 是「我未食」。\n\n表示時間的詞（kemarin、sekarang、besok）放句首或句尾都可以。",
+    "focus": "sudah-belum",
+    "examples": [
+      {
+        "id": "Sudah makan belum?",
+        "yue": "食咗飯未？",
+        "gloss": "已經／吃／未"
+      },
+      {
+        "id": "Belum, saya belum makan.",
+        "yue": "未，我未食。",
+        "gloss": "未／我／未／吃"
+      },
+      {
+        "id": "Pak Budi sudah datang.",
+        "yue": "Budi 先生到咗喇。",
+        "gloss": "先生／Budi／已經／來"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Andi",
+      "id": "Selamat siang, Maya. Sudah makan belum?",
+      "yue": "午安，Maya。食咗飯未？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Belum. Kamu sudah makan?",
+      "yue": "未呀。你食咗未？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Saya juga belum. Mau makan sekarang?",
+      "yue": "我都未食。想唔想而家食？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Nanti, ya. Pak Hasan mau datang jam satu.",
+      "yue": "遲啲啦。Hasan 先生一點要嚟。"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Kemarin dia juga datang?",
+      "yue": "尋日佢都有嚟？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Tidak. Kemarin dia ada rapat di Bandung.",
+      "yue": "冇呀。尋日佢喺萬隆有個會。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-06-2-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "pagi",
+          "yue": "朝早"
+        },
+        {
+          "text": "bagi",
+          "yue": "分（嘢）；對…嚟講"
+        }
+      ],
+      "answer": "pagi"
+    },
+    {
+      "id": "L1-06-2-x2",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kota",
+          "yue": "城市"
+        },
+        {
+          "text": "kotak",
+          "yue": "盒"
+        }
+      ],
+      "answer": "kotak"
+    },
+    {
+      "id": "L1-06-2-x3",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Saya belum makan pagi.",
+      "yue": "我仲未食早餐。"
+    },
+    {
+      "id": "L1-06-2-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Besok dia datang jam dua.",
+      "yue": "聽日佢兩點嚟。"
+    },
+    {
+      "id": "L1-06-2-x5",
+      "type": "fill",
+      "focus": "sudah-belum",
+      "sentence": "Dia ___ datang. Nanti dia datang.",
+      "yue": "佢仲未到，遲啲先嚟。",
+      "options": [
+        "belum",
+        "sudah",
+        "tidak"
+      ],
+      "answer": "belum"
+    },
+    {
+      "id": "L1-06-2-x6",
+      "type": "fill",
+      "focus": "date",
+      "sentence": "___ saya ada rapat di Bogor.",
+      "yue": "尋日我喺茂物有個會。",
+      "answer": "Kemarin",
+      "accept": [
+        "Kemaren"
+      ]
+    },
+    {
+      "id": "L1-06-2-x7",
+      "type": "order",
+      "focus": "sudah-belum",
+      "yue": "Budi 先生今日仲未嚟。",
+      "tokens": [
+        "Pak",
+        "Budi",
+        "belum",
+        "datang",
+        "hari",
+        "ini"
+      ],
+      "answer": "Pak Budi belum datang hari ini.",
+      "accept": [
+        "Hari ini Pak Budi belum datang",
+        "Pak Budi hari ini belum datang"
+      ]
+    },
+    {
+      "id": "L1-06-2-x8",
+      "type": "order",
+      "focus": "date",
+      "yue": "今個月有三個會。",
+      "tokens": [
+        "bulan",
+        "ini",
+        "ada",
+        "tiga",
+        "rapat"
+      ],
+      "answer": "Bulan ini ada tiga rapat.",
+      "accept": [
+        "Ada tiga rapat bulan ini"
+      ]
+    },
+    {
+      "id": "L1-06-2-x9",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "食咗飯未？",
+      "answer": "Sudah makan belum?",
+      "accept": [
+        "Sudah makan?",
+        "Sudah makan atau belum?",
+        "Kamu sudah makan?",
+        "Kamu sudah makan belum?",
+        "Anda sudah makan?",
+        "Anda sudah makan belum?",
+        "Apakah Anda sudah makan?",
+        "Apakah kamu sudah makan?",
+        "Apa kamu sudah makan?",
+        "Apa Anda sudah makan?",
+        "Bapak sudah makan?",
+        "Ibu sudah makan?",
+        "Bapak sudah makan belum?",
+        "Ibu sudah makan belum?",
+        "Udah makan belum?",
+        "Kamu udah makan belum?"
+      ]
+    },
+    {
+      "id": "L1-06-2-x10",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "佢而家仲未到。",
+      "answer": "Sekarang dia belum datang.",
+      "accept": [
+        "Dia belum datang sekarang",
+        "Dia sekarang belum datang",
+        "Sampai sekarang dia belum datang",
+        "Ia belum datang sekarang",
+        "Sekarang ia belum datang",
+        "Sekarang dia masih belum datang",
+        "Dia masih belum datang sekarang",
+        "Sekarang dia belum sampai",
+        "Dia belum sampai sekarang",
+        "Sekarang dia belum tiba"
+      ]
+    },
+    {
+      "id": "L1-06-2-x11",
+      "type": "speak",
+      "focus": "sudah-belum",
+      "text": "Sudah makan belum? Saya belum.",
+      "yue": "食咗飯未？我未呀。"
+    }
+  ]
+}

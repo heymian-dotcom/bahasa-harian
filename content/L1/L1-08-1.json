@@ -1,0 +1,323 @@
+{
+  "id": "L1-08-1",
+  "unit": "L1-08",
+  "title": "幾多錢？",
+  "words": [
+    {
+      "id": "harga",
+      "text": "harga",
+      "pos": "名詞",
+      "yue": "價錢",
+      "en": "price",
+      "example": {
+        "id": "Berapa harga kaus ini?",
+        "yue": "呢件 T 恤幾多錢？"
+      }
+    },
+    {
+      "id": "ribu",
+      "text": "ribu",
+      "pos": "數詞",
+      "yue": "千",
+      "en": "thousand",
+      "trap": "印尼語沒有「萬」這個單位。25.000 是 dua puluh lima ribu（二十五個千），五萬是 lima puluh ribu。",
+      "example": {
+        "id": "Dua puluh lima ribu.",
+        "yue": "兩萬五千。"
+      }
+    },
+    {
+      "id": "rupiah",
+      "text": "rupiah",
+      "pos": "名詞",
+      "yue": "印尼盾",
+      "en": "rupiah",
+      "example": {
+        "id": "Harganya lima ribu rupiah.",
+        "yue": "個價係五千印尼盾。"
+      }
+    },
+    {
+      "id": "juta",
+      "text": "juta",
+      "pos": "數詞",
+      "yue": "百萬",
+      "en": "million",
+      "trap": "juta 是百萬，一億是 seratus juta。和英文 million 一一對應，用英文換算最不易錯。",
+      "example": {
+        "id": "Harga mobil itu dua ratus juta rupiah.",
+        "yue": "嗰架車值兩億印尼盾。"
+      }
+    },
+    {
+      "id": "beli",
+      "text": "beli",
+      "pron": "bêli",
+      "pos": "動詞",
+      "yue": "買",
+      "en": "to buy",
+      "trap": "書面語是 membeli；口語和指令多用 beli。",
+      "example": {
+        "id": "Saya mau beli tiket.",
+        "yue": "我想買飛。"
+      }
+    },
+    {
+      "id": "jual",
+      "text": "jual",
+      "pos": "動詞",
+      "yue": "賣",
+      "en": "to sell",
+      "trap": "書面語是 menjual。",
+      "example": {
+        "id": "Toko itu jual buku.",
+        "yue": "嗰間舖賣書。"
+      }
+    },
+    {
+      "id": "toko",
+      "text": "toko",
+      "pos": "名詞",
+      "yue": "舖頭",
+      "en": "shop",
+      "example": {
+        "id": "Toko itu di depan hotel.",
+        "yue": "嗰間舖喺酒店前面。"
+      }
+    },
+    {
+      "id": "kaus",
+      "text": "kaus",
+      "pos": "名詞",
+      "yue": "T 恤",
+      "en": "T-shirt",
+      "example": {
+        "id": "Kaus ini bagus.",
+        "yue": "呢件 T 恤好靚。"
+      },
+      "informal": "kaos"
+    }
+  ],
+  "forms": [
+    {
+      "text": "seribu",
+      "pron": "sêribu",
+      "yue": "一千"
+    },
+    {
+      "text": "sejuta",
+      "pron": "sêjuta",
+      "yue": "一百萬"
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "c",
+      "j"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "價錢：數字 + ribu / juta + rupiah",
+    "explain": "價錢的次序是：數字 + ribu（千）或 juta（百萬）+ rupiah。例如 lima puluh ribu rupiah。一千是 seribu，一百萬是 sejuta，se- 就是「一」。\n\n中文以「萬」分組，印尼語和英文一樣以「千」分組：十萬是 seratus ribu（一百個千）。印尼寫數字用點分隔千位：25.000 是兩萬五千，不是二十五。\n\n問價可以說 Berapa harganya? 或 Harganya berapa?。字尾 -nya 指正在講的那件東西。",
+    "focus": "price",
+    "examples": [
+      {
+        "id": "Berapa harganya?",
+        "yue": "幾多錢呀？",
+        "gloss": "多少／價錢-它的"
+      },
+      {
+        "id": "Lima puluh ribu rupiah.",
+        "yue": "五萬印尼盾。",
+        "gloss": "五／十／千／印尼盾"
+      },
+      {
+        "id": "Harga kaus itu seratus ribu rupiah.",
+        "yue": "嗰件 T 恤十萬印尼盾。",
+        "gloss": "價錢／T 恤／那／一百／千／印尼盾"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Permisi, Mbak. Toko ini jual kaus?",
+      "yue": "請問，小姐，呢間舖有冇賣 T 恤？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Ya, Bu. Mau warna apa?",
+      "yue": "有呀，女士。想要咩色？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Merah. Berapa harganya?",
+      "yue": "紅色。幾多錢？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Lima puluh ribu rupiah.",
+      "yue": "五萬印尼盾。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya mau beli dua.",
+      "yue": "我想買兩件。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Baik. Seratus ribu rupiah, Bu.",
+      "yue": "好。十萬印尼盾，女士。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-08-1-x1",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "beras",
+          "pron": "bêras",
+          "yue": "米（未煮）"
+        },
+        {
+          "text": "belas",
+          "pron": "bêlas",
+          "yue": "十幾"
+        }
+      ],
+      "answer": "beras"
+    },
+    {
+      "id": "L1-08-1-x2",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [
+        {
+          "text": "baca",
+          "yue": "讀"
+        },
+        {
+          "text": "baja",
+          "yue": "鋼"
+        }
+      ],
+      "answer": "baca"
+    },
+    {
+      "id": "L1-08-1-x3",
+      "type": "dictation",
+      "focus": "price",
+      "text": "Harganya seribu rupiah.",
+      "yue": "個價係一千印尼盾。"
+    },
+    {
+      "id": "L1-08-1-x4",
+      "type": "dictation",
+      "focus": "p-b",
+      "text": "Saya mau beli buku.",
+      "yue": "我想買書。"
+    },
+    {
+      "id": "L1-08-1-x5",
+      "type": "fill",
+      "focus": "price",
+      "sentence": "Harganya dua puluh lima ___ rupiah.",
+      "yue": "個價係兩萬五千印尼盾。",
+      "options": [
+        "ribu",
+        "juta",
+        "ratus"
+      ],
+      "answer": "ribu"
+    },
+    {
+      "id": "L1-08-1-x6",
+      "type": "fill",
+      "focus": "market",
+      "sentence": "Toko itu ___ kaus.",
+      "yue": "嗰間舖賣 T 恤。",
+      "answer": "jual",
+      "accept": [
+        "menjual"
+      ]
+    },
+    {
+      "id": "L1-08-1-x7",
+      "type": "order",
+      "focus": "market",
+      "yue": "我想喺呢間舖買 T 恤。",
+      "tokens": [
+        "saya",
+        "mau",
+        "beli",
+        "kaus",
+        "di",
+        "toko",
+        "ini"
+      ],
+      "answer": "Saya mau beli kaus di toko ini.",
+      "accept": [
+        "Di toko ini saya mau beli kaus"
+      ]
+    },
+    {
+      "id": "L1-08-1-x8",
+      "type": "order",
+      "focus": "price",
+      "yue": "嗰部手機嘅價錢係一百萬印尼盾。",
+      "tokens": [
+        "harga",
+        "ponsel",
+        "itu",
+        "sejuta",
+        "rupiah"
+      ],
+      "answer": "Harga ponsel itu sejuta rupiah.",
+      "accept": [
+        "Sejuta rupiah harga ponsel itu"
+      ]
+    },
+    {
+      "id": "L1-08-1-x9",
+      "type": "translate",
+      "focus": "price",
+      "yue": "呢件 T 恤幾多錢？",
+      "answer": "Berapa harga kaus ini?",
+      "accept": [
+        "Harga kaus ini berapa?",
+        "Kaus ini berapa harganya?",
+        "Berapa harganya kaus ini?",
+        "Kaus ini harganya berapa?",
+        "Kaus ini berapa?",
+        "Berapa harga baju kaus ini?"
+      ]
+    },
+    {
+      "id": "L1-08-1-x10",
+      "type": "translate",
+      "focus": "price",
+      "yue": "七萬五千印尼盾。",
+      "answer": "Tujuh puluh lima ribu rupiah.",
+      "accept": [
+        "Tujuh puluh lima ribu"
+      ]
+    },
+    {
+      "id": "L1-08-1-x11",
+      "type": "speak",
+      "focus": "price",
+      "text": "Kaus ini lima puluh ribu rupiah.",
+      "yue": "呢件 T 恤五萬印尼盾。"
+    }
+  ]
+}

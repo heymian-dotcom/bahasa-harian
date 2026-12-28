@@ -70,7 +70,7 @@
       "pron": "mêngantuk",
       "pos": "動詞",
       "yue": "眼瞓",
-      "en": "sleepy",
+      "en": "to be sleepy",
       "root": "kantuk",
       "informal": "ngantuk",
       "example": { "id": "Banyak orang mengantuk.", "yue": "好多人眼瞓。" }
@@ -83,7 +83,7 @@
     "focus": "n-ng",
     "examples": [
       { "id": "Banyak orang.", "yue": "好多人。", "gloss": "很多／人" },
-      { "id": "Orang dengan banyak uang.", "yue": "有好多錢嘅人。", "gloss": "人／有、帶着／很多／錢" },
+      { "id": "Orang dengan banyak uang.", "yue": "有好多錢嘅人。", "gloss": "人／帶着／很多／錢" },
       { "id": "Itu kucing guru.", "yue": "嗰隻係老師隻貓。", "gloss": "那／貓／老師" }
     ]
   },
@@ -144,21 +144,20 @@
     {
       "id": "L0-01-4-x9",
       "type": "order",
-      "focus": "n-ng",
+      "focus": "numbers",
       "yue": "五個人帶住六隻貓。",
       "tokens": ["lima", "orang", "dengan", "enam", "kucing"],
       "answer": "Lima orang dengan enam kucing."
     },
-    { "id": "L0-01-4-x10", "type": "translate", "focus": "n-ng", "yue": "好多人。", "answer": "Banyak orang." },
+    { "id": "L0-01-4-x10", "type": "translate", "focus": "n-ng", "yue": "好多人。", "answer": "Banyak orang.", "accept": ["Ada banyak orang"] },
     {
       "id": "L0-01-4-x11",
       "type": "translate",
-      "focus": "n-ng",
+      "focus": "adj-after",
       "yue": "呢啲係新錢。",
       "answer": "Ini uang baru.",
-      "accept": ["Ini adalah uang baru"]
+      "accept": ["Ini adalah uang baru", "Ini duit baru"]
     },
     { "id": "L0-01-4-x12", "type": "speak", "focus": "ny", "text": "Banyak orang, banyak nyamuk.", "yue": "好多人，好多蚊。" }
-  ],
-  "needsReview": [{ "path": "words[7].root", "reason": "mengantuk 的詞根按字典是 kantuk，請確認這樣標示是否合適。" }]
+  ]
 }

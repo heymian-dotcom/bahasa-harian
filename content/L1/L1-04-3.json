@@ -1,0 +1,364 @@
+{
+  "id": "L1-04-3",
+  "unit": "L1-04",
+  "title": "我哋",
+  "words": [
+    {
+      "id": "kita",
+      "text": "kita",
+      "pos": "代詞",
+      "yue": "我哋（包括你）",
+      "en": "we, us (including you)",
+      "trap": "講嘢時包括聽的人才用 kita。",
+      "example": {
+        "id": "Kita teman.",
+        "yue": "我哋（包括你）係朋友。"
+      }
+    },
+    {
+      "id": "kami",
+      "text": "kami",
+      "pos": "代詞",
+      "yue": "我哋（唔包括你）",
+      "en": "we, us (excluding you)",
+      "trap": "向受訪者介紹自己的團隊要用 kami；用 kita 等於把對方也算作記者。",
+      "example": {
+        "id": "Kami jurnalis dari Australia.",
+        "yue": "我哋（唔包括你）係由澳洲嚟嘅記者。"
+      }
+    },
+    {
+      "id": "mereka",
+      "text": "mereka",
+      "pron": "mêréka",
+      "pos": "代詞",
+      "yue": "佢哋",
+      "en": "they, them",
+      "example": {
+        "id": "Mereka tinggal di Surabaya.",
+        "yue": "佢哋住喺泗水。"
+      }
+    },
+    {
+      "id": "nenek",
+      "text": "nenek",
+      "pron": "nénék",
+      "pos": "名詞",
+      "yue": "婆婆、嫲嫲",
+      "en": "grandmother",
+      "example": {
+        "id": "Nenek saya sudah tua.",
+        "yue": "我嫲嫲年紀大喇。"
+      }
+    },
+    {
+      "id": "kakek",
+      "text": "kakek",
+      "pron": "kakék",
+      "pos": "名詞",
+      "yue": "公公、爺爺",
+      "en": "grandfather",
+      "example": {
+        "id": "Umur kakek saya delapan puluh tahun.",
+        "yue": "我爺爺八十歲。"
+      }
+    },
+    {
+      "id": "kantor",
+      "text": "kantor",
+      "pos": "名詞",
+      "yue": "辦公室、公司",
+      "en": "office",
+      "example": {
+        "id": "Ini kantor kami.",
+        "yue": "呢度係我哋（唔包括你）嘅辦公室。"
+      }
+    },
+    {
+      "id": "rapat",
+      "text": "rapat",
+      "pos": "名詞",
+      "yue": "開會、會議",
+      "en": "meeting; to hold a meeting",
+      "example": {
+        "id": "Siang ini kami rapat.",
+        "yue": "今日晏晝我哋（唔包括你）開會。"
+      },
+      "trap": "rapat 本來是名詞「會議」，日常也直接當動詞「開會」用；正式文章寫 mengadakan rapat。"
+    },
+    {
+      "id": "bersama",
+      "text": "bersama",
+      "pron": "bêrsama",
+      "pos": "副詞",
+      "yue": "一齊",
+      "en": "together (with)",
+      "example": {
+        "id": "Nenek tinggal bersama kami.",
+        "yue": "嫲嫲同我哋（唔包括你）一齊住。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ],
+    [
+      "n",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "kita（包括對方）和 kami（不包括對方）",
+    "explain": "粵語的「我哋」在印尼語要分成兩個詞。kita 包括聽的人：Kita teman，意思是你和我是朋友。\n\nkami 不包括聽的人：Kami jurnalis，意思是「我們是記者，你不是其中一員」。\n\n採訪時，向對方介紹自己的媒體或團隊用 kami；邀請對方一起做事用 kita。兩個詞都可以放在名詞後表示「我們的」：kantor kami、kantor kita。",
+    "focus": "kita-kami",
+    "examples": [
+      {
+        "id": "Kami dari Australia.",
+        "yue": "我哋（唔包括你）由澳洲嚟。",
+        "gloss": "我們／從／澳洲"
+      },
+      {
+        "id": "Kita rapat bersama.",
+        "yue": "我哋（包括你）一齊開會。",
+        "gloss": "咱們／開會／一起"
+      },
+      {
+        "id": "Ini kantor kita.",
+        "yue": "呢度係我哋（包括你）嘅辦公室。",
+        "gloss": "這／辦公室／咱們"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat pagi, Pak Agus. Kami jurnalis dari Australia.",
+      "yue": "Agus 先生，早晨。我哋（唔包括你）係由澳洲嚟嘅記者。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Selamat pagi. Ini kantor kami.",
+      "yue": "早晨。呢度係我哋（唔包括你）嘅辦公室。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Siang ini Bapak ada rapat?",
+      "yue": "今日晏晝你有冇會開？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Ya, ada. Siang ini kita rapat bersama, Mbak Maya.",
+      "yue": "有呀。今日晏晝我哋（包括你）一齊開會，Maya 姐。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Baik, terima kasih, Pak.",
+      "yue": "好呀，多謝你，先生。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-04-3-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "rapat",
+          "yue": "開會"
+        },
+        {
+          "text": "rabat",
+          "yue": "折扣"
+        }
+      ],
+      "answer": "rapat"
+    },
+    {
+      "id": "L1-04-3-x2",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "tanam",
+          "yue": "種（植物）"
+        },
+        {
+          "text": "talam",
+          "yue": "托盤"
+        }
+      ],
+      "answer": "talam"
+    },
+    {
+      "id": "L1-04-3-x3",
+      "type": "dictation",
+      "focus": "kita-kami",
+      "text": "Kami tinggal di Medan.",
+      "yue": "我哋（唔包括你）住喺棉蘭。"
+    },
+    {
+      "id": "L1-04-3-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Mereka rapat di kantor.",
+      "yue": "佢哋喺辦公室開會。"
+    },
+    {
+      "id": "L1-04-3-x5",
+      "type": "fill",
+      "focus": "kita-kami",
+      "sentence": "___ jurnalis dari Australia.",
+      "yue": "（記者向受訪者介紹自己團隊）我哋（唔包括你）係由澳洲嚟嘅記者。",
+      "options": [
+        "Kami",
+        "Kita",
+        "Mereka"
+      ],
+      "answer": "Kami"
+    },
+    {
+      "id": "L1-04-3-x6",
+      "type": "fill",
+      "focus": "kita-kami",
+      "sentence": "___ teman.",
+      "yue": "（對朋友講）我哋（包括你）係朋友。",
+      "answer": "Kita"
+    },
+    {
+      "id": "L1-04-3-x7",
+      "type": "order",
+      "focus": "kita-kami",
+      "yue": "佢哋同我哋（唔包括你）一齊住。",
+      "tokens": [
+        "mereka",
+        "tinggal",
+        "bersama",
+        "kami"
+      ],
+      "answer": "Mereka tinggal bersama kami."
+    },
+    {
+      "id": "L1-04-3-x8",
+      "type": "order",
+      "focus": "kita-kami",
+      "yue": "呢度係我哋（包括你）嘅辦公室。",
+      "tokens": [
+        "ini",
+        "kantor",
+        "kita"
+      ],
+      "answer": "Ini kantor kita."
+    },
+    {
+      "id": "L1-04-3-x9",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "佢哋係我公公婆婆。",
+      "answer": "Mereka kakek dan nenek saya.",
+      "accept": [
+        "Mereka adalah kakek dan nenek saya",
+        "Mereka kakek nenek saya",
+        "Mereka adalah kakek nenek saya",
+        "Mereka nenek dan kakek saya",
+        "Mereka adalah nenek dan kakek saya",
+        "Mereka kakek dan nenek aku",
+        "Mereka kakek dan nenekku",
+        "Mereka kakek nenekku",
+        "Mereka adalah kakek dan nenekku"
+      ]
+    },
+    {
+      "id": "L1-04-3-x10",
+      "type": "translate",
+      "focus": "kita-kami",
+      "yue": "今朝我哋（唔包括你）開會。",
+      "answer": "Pagi ini kami rapat.",
+      "accept": [
+        "Kami rapat pagi ini",
+        "Pagi ini kami ada rapat",
+        "Kami ada rapat pagi ini",
+        "Tadi pagi kami rapat",
+        "Kami rapat tadi pagi",
+        "Pagi ini kami mengadakan rapat"
+      ]
+    },
+    {
+      "id": "L1-04-3-x11",
+      "type": "speak",
+      "focus": "n-l",
+      "text": "Nenek saya tinggal bersama kami.",
+      "yue": "我嫲嫲同我哋（唔包括你）一齊住。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你要訪問一個家庭。受訪者是 Budi 先生。問他一家住在哪裏、祖母是否同住，以及有幾個子女。",
+    "exercises": [
+      {
+        "id": "L1-04-3-j1",
+        "type": "translate",
+        "focus": "address",
+        "yue": "（問 Budi 先生）你屋企人住喺邊度？",
+        "answer": "Keluarga Bapak tinggal di mana?",
+        "accept": [
+          "Di mana keluarga Bapak tinggal?",
+          "Keluarga Anda tinggal di mana?",
+          "Di mana keluarga Anda tinggal?",
+          "Pak Budi, keluarga Bapak tinggal di mana?",
+          "Keluarga Pak Budi tinggal di mana?",
+          "Pak, keluarga Bapak tinggal di mana?",
+          "Keluarga Bapak tinggal di mana, Pak?"
+        ]
+      },
+      {
+        "id": "L1-04-3-j2",
+        "type": "translate",
+        "focus": "question",
+        "yue": "（正式問 Budi 先生）你嫲嫲係咪同你一齊住？",
+        "answer": "Apakah nenek Bapak tinggal bersama Bapak?",
+        "accept": [
+          "Nenek Bapak tinggal bersama Bapak?",
+          "Apakah nenek Anda tinggal bersama Anda?",
+          "Nenek Anda tinggal bersama Anda?",
+          "Apakah nenek Bapak tinggal dengan Bapak?",
+          "Apakah nenek Anda tinggal dengan Anda?",
+          "Apakah Bapak tinggal bersama nenek Bapak?",
+          "Apakah nenek tinggal bersama Bapak?",
+          "Apakah nenek Pak Budi tinggal bersama Bapak?",
+          "Apakah Bapak tinggal bersama nenek?",
+          "Apakah Bapak tinggal dengan nenek Bapak?",
+          "Pak, apakah nenek Bapak tinggal bersama Bapak?"
+        ]
+      },
+      {
+        "id": "L1-04-3-j3",
+        "type": "translate",
+        "focus": "numbers",
+        "yue": "（問 Budi 先生）你有幾多個細路？",
+        "answer": "Bapak punya berapa anak?",
+        "accept": [
+          "Berapa anak Bapak?",
+          "Anak Bapak berapa?",
+          "Anak Bapak ada berapa?",
+          "Bapak punya anak berapa?",
+          "Anda punya berapa anak?",
+          "Berapa anak Anda?",
+          "Anak Anda berapa?",
+          "Bapak punya berapa orang anak?",
+          "Berapa orang anak Bapak?",
+          "Anak Anda ada berapa?",
+          "Anak Bapak berapa orang?",
+          "Anak Bapak ada berapa orang?",
+          "Anda punya anak berapa?",
+          "Berapa jumlah anak Bapak?"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "id": "L1-09-2",
+  "unit": "L1-09",
+  "title": "做緊乜？",
+  "words": [
+    {
+      "id": "sedang",
+      "text": "sedang",
+      "pron": "sêdang",
+      "pos": "副詞",
+      "yue": "緊（進行中）",
+      "en": "(marks an action in progress)",
+      "informal": "lagi",
+      "yueBridge": "「緊」放在動詞後，sedang 放在動詞前：我／食緊＝saya／sedang makan。",
+      "example": {
+        "id": "Saya sedang makan.",
+        "yue": "我食緊嘢。"
+      }
+    },
+    {
+      "id": "sibuk",
+      "text": "sibuk",
+      "pos": "形容詞",
+      "yue": "忙",
+      "en": "busy",
+      "example": {
+        "id": "Pak Agus sangat sibuk hari ini.",
+        "yue": "Agus 先生今日好忙。"
+      }
+    },
+    {
+      "id": "hujan",
+      "text": "hujan",
+      "pos": "名詞",
+      "yue": "落雨",
+      "en": "rain; to rain",
+      "trap": "不用主語，直接說 hujan；不像英文要說 it is raining。",
+      "example": {
+        "id": "Di Bogor sedang hujan.",
+        "yue": "茂物落緊雨。"
+      }
+    },
+    {
+      "id": "bermain",
+      "text": "bermain",
+      "pron": "bêrmain",
+      "pos": "動詞",
+      "yue": "玩",
+      "en": "to play",
+      "root": "main",
+      "informal": "main",
+      "example": {
+        "id": "Anak saya sedang bermain.",
+        "yue": "我個細路玩緊。"
+      }
+    },
+    {
+      "id": "beristirahat",
+      "text": "beristirahat",
+      "pron": "bêristirahat",
+      "pos": "動詞",
+      "yue": "抖、休息",
+      "en": "to rest",
+      "root": "istirahat",
+      "informal": "istirahat",
+      "example": {
+        "id": "Nenek saya sedang beristirahat.",
+        "yue": "我嫲嫲抖緊。"
+      }
+    },
+    {
+      "id": "sekolah",
+      "text": "sekolah",
+      "pron": "sêkolah",
+      "pos": "名詞",
+      "yue": "學校",
+      "en": "school",
+      "example": {
+        "id": "Budi pergi ke sekolah.",
+        "yue": "Budi 返學。"
+      }
+    },
+    {
+      "id": "kampus",
+      "text": "kampus",
+      "pos": "名詞",
+      "yue": "大學校園",
+      "en": "campus",
+      "enBridge": "和 campus 同源，c 改寫成 k。",
+      "example": {
+        "id": "Mereka sedang belajar di kampus.",
+        "yue": "佢哋喺大學校園讀緊書。"
+      }
+    },
+    {
+      "id": "sendiri",
+      "text": "sendiri",
+      "pron": "sêndiri",
+      "pos": "副詞",
+      "yue": "自己、一個人",
+      "en": "oneself; alone",
+      "example": {
+        "id": "Saya makan sendiri.",
+        "yue": "我自己一個人食。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "p",
+      "k"
+    ]
+  ],
+  "grammar": {
+    "point": "sedang：緊",
+    "explain": "動作正在進行時，在動詞前面加 sedang：Saya sedang makan。次序和「我食緊嘢」相反，但意思一樣。\n\n動詞本身不變。過去、現在都可以用 sedang，時間由上下文或 kemarin、sekarang 之類的詞決定。\n\n口語常用 lagi 代替 sedang。你學過的 lagi 有「再」的意思，聽到它放在動詞前時，可能是解「緊」。寫作時用 sedang。",
+    "focus": "sedang",
+    "examples": [
+      {
+        "id": "Ayah sedang bekerja.",
+        "yue": "爸爸做緊嘢。",
+        "gloss": "爸爸／正在／工作"
+      },
+      {
+        "id": "Kamu sedang apa?",
+        "yue": "你做緊乜？",
+        "gloss": "你／正在／甚麼"
+      },
+      {
+        "id": "Dia sedang tidur di kamar.",
+        "yue": "佢喺房瞓緊覺。",
+        "gloss": "他／正在／睡覺／在／房間"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Budi, kamu sedang apa?",
+      "yue": "Budi，你做緊乜？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Saya sedang belajar di kampus.",
+      "yue": "我喺大學讀緊書。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Kamu belajar sendiri?",
+      "yue": "你自己一個溫書？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Tidak, dengan Andi. Kamu di mana?",
+      "yue": "唔係，同 Andi 一齊。你喺邊？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Saya sedang beristirahat di rumah. Di Jakarta sedang hujan.",
+      "yue": "我喺屋企抖緊。雅加達落緊雨。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-09-2-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "petang",
+          "pron": "pêtang",
+          "yue": "黃昏"
+        },
+        {
+          "text": "pedang",
+          "pron": "pêdang",
+          "yue": "劍、刀"
+        }
+      ],
+      "answer": "petang"
+    },
+    {
+      "id": "L1-09-2-x2",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kakap",
+          "yue": "盲鰽、紅鮋（海魚）"
+        },
+        {
+          "text": "kakak",
+          "yue": "哥哥、家姐"
+        }
+      ],
+      "answer": "kakak"
+    },
+    {
+      "id": "L1-09-2-x3",
+      "type": "dictation",
+      "focus": "sedang",
+      "text": "Saya sedang sibuk.",
+      "yue": "我而家忙緊。"
+    },
+    {
+      "id": "L1-09-2-x4",
+      "type": "dictation",
+      "focus": "ber-verb",
+      "text": "Adik saya bermain di sekolah.",
+      "yue": "我細佬／細妹喺學校玩。"
+    },
+    {
+      "id": "L1-09-2-x5",
+      "type": "fill",
+      "focus": "sedang",
+      "sentence": "Di Jakarta ___ hujan.",
+      "yue": "雅加達落緊雨。",
+      "options": [
+        "sedang",
+        "sudah",
+        "belum"
+      ],
+      "answer": "sedang"
+    },
+    {
+      "id": "L1-09-2-x6",
+      "type": "fill",
+      "focus": "sedang",
+      "sentence": "Saya ___ makan. Nanti saya datang.",
+      "yue": "我食緊嘢，陣間嚟。",
+      "answer": "sedang",
+      "accept": [
+        "lagi"
+      ]
+    },
+    {
+      "id": "L1-09-2-x7",
+      "type": "order",
+      "focus": "sedang",
+      "yue": "佢哋喺大學校園讀緊書。",
+      "tokens": [
+        "mereka",
+        "sedang",
+        "belajar",
+        "di",
+        "kampus"
+      ],
+      "answer": "Mereka sedang belajar di kampus.",
+      "accept": [
+        "Di kampus mereka sedang belajar"
+      ]
+    },
+    {
+      "id": "L1-09-2-x8",
+      "type": "order",
+      "focus": "sedang",
+      "yue": "Agus 先生喺公司抖緊。",
+      "tokens": [
+        "Pak",
+        "Agus",
+        "sedang",
+        "beristirahat",
+        "di",
+        "kantor"
+      ],
+      "answer": "Pak Agus sedang beristirahat di kantor.",
+      "accept": [
+        "Di kantor Pak Agus sedang beristirahat"
+      ]
+    },
+    {
+      "id": "L1-09-2-x9",
+      "type": "translate",
+      "focus": "sedang",
+      "yue": "你做緊乜？",
+      "answer": "Anda sedang apa?",
+      "accept": [
+        "Kamu sedang apa?",
+        "Bapak sedang apa?",
+        "Ibu sedang apa?",
+        "Anda lagi apa?",
+        "Kamu lagi apa?",
+        "Bapak lagi apa?",
+        "Ibu lagi apa?",
+        "Anda sedang melakukan apa?",
+        "Kamu sedang melakukan apa?",
+        "Bapak sedang melakukan apa?",
+        "Ibu sedang melakukan apa?",
+        "Sedang apa?",
+        "Lagi apa?",
+        "Apa yang sedang Anda lakukan?",
+        "Apa yang sedang kamu lakukan?",
+        "Kamu lagi ngapain?",
+        "Lagi ngapain?"
+      ]
+    },
+    {
+      "id": "L1-09-2-x10",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "佢好忙。",
+      "answer": "Dia sangat sibuk.",
+      "accept": [
+        "Dia sibuk sekali",
+        "Beliau sangat sibuk",
+        "Beliau sibuk sekali",
+        "Ia sangat sibuk",
+        "Ia sibuk sekali",
+        "Dia sibuk"
+      ]
+    },
+    {
+      "id": "L1-09-2-x11",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "我嫲嫲一個人住。",
+      "answer": "Nenek saya tinggal sendiri.",
+      "accept": [
+        "Nenekku tinggal sendiri",
+        "Nenek saya tinggal sendirian",
+        "Nenekku tinggal sendirian",
+        "Nenek saya tinggal seorang diri"
+      ]
+    },
+    {
+      "id": "L1-09-2-x12",
+      "type": "speak",
+      "focus": "sedang",
+      "text": "Saya sedang bekerja di kantor.",
+      "yue": "我喺公司做緊嘢。"
+    }
+  ]
+}

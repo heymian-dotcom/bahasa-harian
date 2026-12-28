@@ -54,7 +54,11 @@ for (const lesson of lessons) {
 export const wordById = (id: string) => words.get(id)
 export const exerciseById = (id: string) => exercises.get(id)
 
-/** 某個焦點最先在哪一課教，用來由「最弱」連回課文。 */
-export const lessonForFocus = (focus: string): Lesson | undefined =>
-  lessons.find((l) => l.grammar.focus === focus) ??
-  lessons.find((l) => l.exercises.some((x) => x.focus === focus))
+/** 由「最弱」連回課文：在已學的課裏，先找專門教這一點的，再找有練到的。 */
+export const lessonForFocus = (focus: string, learned: ReadonlySet<string>): Lesson | undefined => {
+  const pool = lessons.filter((l) => learned.has(l.id))
+  return (
+    pool.find((l) => l.grammar.focus === focus) ??
+    pool.find((l) => l.exercises.some((x) => x.focus === focus))
+  )
+}

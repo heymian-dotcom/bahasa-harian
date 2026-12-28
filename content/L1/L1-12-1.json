@@ -1,0 +1,327 @@
+{
+  "id": "L1-12-1",
+  "unit": "L1-12",
+  "title": "住喺度嘅人",
+  "words": [
+    {
+      "id": "yang",
+      "text": "yang",
+      "pos": "助詞",
+      "yue": "嘅（連接描述）",
+      "en": "who, which, that",
+      "yueBridge": "yang 有「嘅」的作用，但次序相反：描述放在 yang 後面。",
+      "example": {
+        "id": "Orang yang sedang berbicara itu guru saya.",
+        "yue": "講緊嘢嗰個人係我老師。"
+      }
+    },
+    {
+      "id": "warga",
+      "text": "warga",
+      "pos": "名詞",
+      "yue": "居民、市民",
+      "en": "resident, citizen",
+      "example": {
+        "id": "Warga desa itu takut.",
+        "yue": "嗰條村啲居民好驚。"
+      }
+    },
+    {
+      "id": "banjir",
+      "text": "banjir",
+      "pos": "名詞",
+      "yue": "水浸",
+      "en": "flood",
+      "example": {
+        "id": "Di Jakarta ada banjir.",
+        "yue": "雅加達水浸。"
+      }
+    },
+    {
+      "id": "korban",
+      "text": "korban",
+      "pos": "名詞",
+      "yue": "傷亡者、受害人",
+      "en": "victim, casualty",
+      "trap": "korban 包括傷者和受影響的人，不只指死者。",
+      "example": {
+        "id": "Tidak ada korban.",
+        "yue": "冇傷亡。"
+      }
+    },
+    {
+      "id": "informasi",
+      "text": "informasi",
+      "pos": "名詞",
+      "yue": "資訊",
+      "en": "information",
+      "enBridge": "information → informasi（-tion → -si）。",
+      "example": {
+        "id": "Polisi belum punya informasi.",
+        "yue": "警方仲未有資料。"
+      }
+    },
+    {
+      "id": "situasi",
+      "text": "situasi",
+      "pos": "名詞",
+      "yue": "情況",
+      "en": "situation",
+      "enBridge": "situation → situasi（-tion → -si）。",
+      "example": {
+        "id": "Bagaimana situasi sekarang?",
+        "yue": "而家情況點呀？"
+      }
+    },
+    {
+      "id": "polisi",
+      "text": "polisi",
+      "pos": "名詞",
+      "yue": "警察",
+      "en": "police",
+      "example": {
+        "id": "Polisi sudah datang.",
+        "yue": "警察嚟咗喇。"
+      }
+    },
+    {
+      "id": "terjadi",
+      "text": "terjadi",
+      "pron": "têrjadi",
+      "pos": "動詞",
+      "yue": "發生",
+      "en": "to happen, occur",
+      "root": "jadi",
+      "example": {
+        "id": "Banjir terjadi di Bogor kemarin.",
+        "yue": "尋日茂物發生水浸。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "c",
+      "j"
+    ],
+    [
+      "r",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "yang：連接名詞和描述",
+    "explain": "yang 把描述接到名詞後面：orang yang tinggal di Jakarta（住喺雅加達嘅人）。中文把描述放在「的」前面，印尼語放在 yang 後面，次序和英文的 who、which、that 相同。\n\n描述可以是動詞，也可以是形容詞。單一形容詞通常不需要 yang：rumah baru（新屋）。說 rumah yang baru 有「新的那一間」的對比意味。\n\n英文 -tion 結尾的詞，很多在印尼語是 -si：informasi、situasi。",
+    "focus": "yang",
+    "examples": [
+      {
+        "id": "Orang yang tinggal di rumah itu nenek saya.",
+        "yue": "住喺嗰間屋嘅人係我嫲嫲。",
+        "gloss": "人／的／住／在／房子／那／奶奶／我"
+      },
+      {
+        "id": "Warga yang tinggal di desa itu takut.",
+        "yue": "住喺嗰條村嘅居民好驚。",
+        "gloss": "居民／的／住／在／村／那／害怕"
+      },
+      {
+        "id": "Saya mau rumah yang besar.",
+        "yue": "我想要大嗰間屋。",
+        "gloss": "我／要／房子／的／大"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Agus, bagaimana situasi di Bogor?",
+      "yue": "Agus 先生，茂物而家情況點？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Ada banjir. Banjir terjadi pukul lima pagi.",
+      "yue": "有水浸。水浸喺朝早五點發生。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apakah ada korban?",
+      "yue": "有冇傷亡？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Tidak ada. Warga yang tinggal dekat pasar sudah keluar dari rumah.",
+      "yue": "冇。住喺街市附近嘅居民已經離開屋企。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Boleh saya minta informasi lagi nanti?",
+      "yue": "我陣間可唔可以再問你攞資料？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Boleh.",
+      "yue": "可以。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-12-1-x1",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [
+        {
+          "text": "curi",
+          "yue": "偷"
+        },
+        {
+          "text": "juri",
+          "yue": "評判"
+        }
+      ],
+      "answer": "juri"
+    },
+    {
+      "id": "L1-12-1-x2",
+      "type": "minimalPair",
+      "focus": "r-l",
+      "options": [
+        {
+          "text": "parang",
+          "yue": "大刀"
+        },
+        {
+          "text": "palang",
+          "yue": "橫閂"
+        }
+      ],
+      "answer": "parang"
+    },
+    {
+      "id": "L1-12-1-x3",
+      "type": "dictation",
+      "focus": "sudah-belum",
+      "text": "Polisi belum punya informasi.",
+      "yue": "警方仲未有資料。"
+    },
+    {
+      "id": "L1-12-1-x4",
+      "type": "dictation",
+      "focus": "c-j",
+      "text": "Banjir terjadi kemarin.",
+      "yue": "尋日發生水浸。"
+    },
+    {
+      "id": "L1-12-1-x5",
+      "type": "fill",
+      "focus": "yang",
+      "sentence": "Orang ___ berbicara itu guru saya.",
+      "yue": "講嘢嗰個人係我老師。",
+      "options": [
+        "yang",
+        "dan",
+        "untuk"
+      ],
+      "answer": "yang"
+    },
+    {
+      "id": "L1-12-1-x6",
+      "type": "fill",
+      "focus": "yang",
+      "sentence": "Anjing ___ sedang tidur itu anjing saya.",
+      "yue": "瞓緊覺嗰隻狗係我隻狗。",
+      "answer": "yang"
+    },
+    {
+      "id": "L1-12-1-x7",
+      "type": "order",
+      "focus": "yang",
+      "yue": "住喺嗰條村嘅居民好驚。",
+      "tokens": [
+        "warga",
+        "yang",
+        "tinggal",
+        "di",
+        "desa",
+        "itu",
+        "takut"
+      ],
+      "answer": "Warga yang tinggal di desa itu takut."
+    },
+    {
+      "id": "L1-12-1-x8",
+      "type": "order",
+      "focus": "tidak-bukan",
+      "yue": "冇人喺水浸中傷亡。",
+      "tokens": [
+        "tidak",
+        "ada",
+        "korban",
+        "banjir"
+      ],
+      "answer": "Tidak ada korban banjir.",
+      "accept": [
+        "Korban banjir tidak ada"
+      ]
+    },
+    {
+      "id": "L1-12-1-x9",
+      "type": "translate",
+      "focus": "yang",
+      "yue": "寫嗰篇文章嘅記者係我朋友。",
+      "answer": "Jurnalis yang menulis artikel itu teman saya.",
+      "accept": [
+        "Wartawan yang menulis artikel itu teman saya.",
+        "Jurnalis yang menulis artikel itu temanku.",
+        "Jurnalis yang menulis artikel itu kawan saya.",
+        "Wartawan yang menulis artikel itu temanku.",
+        "Wartawan yang menulis artikel itu kawan saya.",
+        "Jurnalis yang menulis artikel itu adalah teman saya.",
+        "Wartawan yang menulis artikel itu adalah teman saya.",
+        "Jurnalis yang menulis artikel itu adalah temanku.",
+        "Jurnalis yang menulis artikel itu adalah kawan saya.",
+        "Wartawan yang menulis artikel itu adalah temanku.",
+        "Wartawan yang menulis artikel itu adalah kawan saya."
+      ]
+    },
+    {
+      "id": "L1-12-1-x10",
+      "type": "translate",
+      "focus": "sudah-belum",
+      "yue": "警察仲未到。",
+      "answer": "Polisi belum datang.",
+      "accept": [
+        "Polisi masih belum datang",
+        "Polisi belum tiba",
+        "Pak polisi belum datang",
+        "Polisinya belum datang",
+        "Polisi belum sampai"
+      ]
+    },
+    {
+      "id": "L1-12-1-x11",
+      "type": "translate",
+      "focus": "question",
+      "yue": "有冇傷亡？",
+      "answer": "Apakah ada korban?",
+      "accept": [
+        "Ada korban?",
+        "Apa ada korban?",
+        "Apakah ada korban atau tidak?",
+        "Ada korban atau tidak?",
+        "Apakah ada korbannya?",
+        "Ada korbannya?",
+        "Ada korban tidak?"
+      ]
+    },
+    {
+      "id": "L1-12-1-x12",
+      "type": "speak",
+      "focus": "yang",
+      "text": "Warga yang tinggal dekat pasar sudah keluar dari rumah.",
+      "yue": "住喺街市附近嘅居民已經離開屋企。"
+    }
+  ]
+}

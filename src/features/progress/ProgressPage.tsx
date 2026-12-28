@@ -13,10 +13,10 @@ const load = async (now: number) => {
   const [words, due, done, attempts] = await Promise.all([
     db.cards.filter((c) => c.kind === 'word').count(),
     db.cards.where('due').below(dayEnd(now)).count(),
-    db.lessons.filter((l) => l.completedAt !== undefined).count(),
+    db.lessons.filter((l) => l.completedAt !== undefined).primaryKeys(),
     db.attempts.toArray(),
   ])
-  return { words, due, done, weak: weakest(attempts) }
+  return { words, due, done: new Set(done), weak: weakest(attempts) }
 }
 
 export function ProgressPage() {
@@ -30,7 +30,7 @@ export function ProgressPage() {
       <dl className="stats">
         <div><dt>已學詞彙</dt><dd>{data.words}</dd></div>
         <div><dt>今日到期</dt><dd>{data.due}</dd></div>
-        <div><dt>完成課數</dt><dd>{data.done}<small>／{lessons.length}</small></dd></div>
+        <div><dt>完成課數</dt><dd>{data.done.size}<small>／{lessons.length}</small></dd></div>
       </dl>
 
       <section>
@@ -40,7 +40,7 @@ export function ProgressPage() {
         ) : (
           <ol className="weak">
             {data.weak.map((w) => {
-              const lesson = lessonForFocus(w.focus)
+              const lesson = lessonForFocus(w.focus, data.done)
               return (
                 <li key={w.focus}>
                   <span className="weak-label">{focusLabel(w.focus)}</span>

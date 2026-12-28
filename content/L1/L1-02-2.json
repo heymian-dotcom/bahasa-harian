@@ -1,0 +1,114 @@
+{
+  "id": "L1-02-2",
+  "unit": "L1-02",
+  "title": "你幾多歲？",
+  "words": [
+    {
+      "id": "sebelas", "text": "sebelas", "pron": "sêbêlas", "pos": "數詞", "yue": "十一", "en": "eleven",
+      "trap": "十一是 sebelas，不說 satu belas。",
+      "example": { "id": "Umur anak saya sebelas tahun.", "yue": "我個細路十一歲。" }
+    },
+    {
+      "id": "belas", "text": "belas", "pron": "bêlas", "pos": "數詞", "yue": "十幾（十二至十九）", "en": "-teen",
+      "enBridge": "用法像英文的 -teen：個位數字加 belas。",
+      "trap": "belas 不能單獨用，前面要有數字。留意 l，和 beras（米）不同。",
+      "example": { "id": "Dua belas, tiga belas, empat belas.", "yue": "十二、十三、十四。" }
+    },
+    {
+      "id": "puluh", "text": "puluh", "pos": "數詞", "yue": "十（位數）", "en": "tens, -ty",
+      "yueBridge": "dua puluh lima 和「二十五」的排法一樣：二／十／五。",
+      "trap": "單獨的「十」是 sepuluh，不說 satu puluh。",
+      "example": { "id": "Umur ibu saya lima puluh tahun.", "yue": "我媽媽五十歲。" }
+    },
+    {
+      "id": "umur", "text": "umur", "pos": "名詞", "yue": "年紀、歲數", "en": "age",
+      "example": { "id": "Umur Anda berapa?", "yue": "你幾多歲？" }
+    },
+    {
+      "id": "tahun", "text": "tahun", "pos": "名詞", "yue": "年、歲", "en": "year, years old",
+      "trap": "h 在中間也要讀出來：ta-hun。",
+      "example": { "id": "Umur saya dua puluh tahun.", "yue": "我二十歲。" }
+    },
+    {
+      "id": "dia", "text": "dia", "pos": "代詞", "yue": "佢", "en": "he, she; him, her",
+      "yueBridge": "和「佢」一樣，不分男女。",
+      "example": { "id": "Dia teman saya.", "yue": "佢係我朋友。" }
+    },
+    {
+      "id": "masih", "text": "masih", "pos": "副詞", "yue": "仲、仍然", "en": "still",
+      "yueBridge": "位置和「佢仲係大學生」的「仲」一樣，放在主語後面。",
+      "example": { "id": "Dia masih mahasiswa.", "yue": "佢仲係大學生。" }
+    },
+    {
+      "id": "muda", "text": "muda", "pos": "形容詞", "yue": "後生", "en": "young",
+      "trap": "字尾沒有 h。mudah（有 h）是「容易」。",
+      "example": { "id": "Guru saya masih muda.", "yue": "我老師仲好後生。" }
+    }
+  ],
+  "contrasts": [["r", "l"], ["h", ""], ["t", "d"]],
+  "grammar": {
+    "point": "十一到九十九：belas 和 puluh",
+    "explain": "十二至十九是「個位 + belas」：dua belas 是 12，tujuh belas 是 17。十一例外，是 sebelas。\n\n整十是「數字 + puluh」：dua puluh 是 20，lima puluh 是 50。其餘照「二十五」的次序接上個位：dua puluh lima。\n\n問年齡用 Umur Anda berapa?（您的年紀是多少？），回答可以說 Umur saya dua puluh lima tahun，或更短的 Saya dua puluh lima tahun。",
+    "focus": "numbers",
+    "examples": [
+      { "id": "Saya dua puluh lima tahun.", "yue": "我二十五歲。", "gloss": "我／二／十／五／歲" },
+      { "id": "Umur Budi tujuh belas tahun.", "yue": "Budi 十七歲。", "gloss": "年紀／Budi／七／十幾／歲" },
+      { "id": "Umur guru saya empat puluh dua tahun.", "yue": "我老師四十二歲。", "gloss": "年紀／老師／我／四／十／二／歲" }
+    ]
+  },
+  "dialogue": [
+    { "speaker": "Maya", "id": "Siapa itu?", "yue": "嗰個係邊個？" },
+    { "speaker": "Budi", "id": "Itu Rina. Dia teman saya.", "yue": "嗰個係 Rina，佢係我朋友。" },
+    { "speaker": "Maya", "id": "Dia guru?", "yue": "佢係老師？" },
+    { "speaker": "Budi", "id": "Bukan. Dia masih mahasiswa.", "yue": "唔係，佢仲係大學生。" },
+    { "speaker": "Maya", "id": "Berapa umur dia?", "yue": "佢幾多歲？" },
+    { "speaker": "Budi", "id": "Dua puluh satu tahun.", "yue": "二十一歲。" }
+  ],
+  "exercises": [
+    {
+      "id": "L1-02-2-x1", "type": "minimalPair", "focus": "r-l",
+      "options": [{ "text": "beras", "pron": "bêras", "yue": "米（未煮）" }, { "text": "belas", "pron": "bêlas", "yue": "十幾" }],
+      "answer": "belas"
+    },
+    {
+      "id": "L1-02-2-x2", "type": "minimalPair", "focus": "final-h",
+      "options": [{ "text": "muda", "yue": "後生" }, { "text": "mudah", "yue": "容易" }],
+      "answer": "muda"
+    },
+    { "id": "L1-02-2-x3", "type": "dictation", "focus": "final-h", "text": "Dia masih muda.", "yue": "佢仲好後生。" },
+    { "id": "L1-02-2-x4", "type": "dictation", "focus": "t-d", "text": "Umur saya dua puluh tahun.", "yue": "我二十歲。" },
+    {
+      "id": "L1-02-2-x5", "type": "fill", "focus": "noun-sentence",
+      "sentence": "Dia ___ mahasiswa.", "yue": "佢仲係大學生。",
+      "options": ["masih", "muda", "umur"], "answer": "masih"
+    },
+    {
+      "id": "L1-02-2-x6", "type": "fill", "focus": "numbers",
+      "sentence": "Umur saya dua ___ lima tahun.", "yue": "我二十五歲。", "answer": "puluh"
+    },
+    {
+      "id": "L1-02-2-x7", "type": "order", "focus": "noun-sentence",
+      "yue": "我老師仲好後生。", "tokens": ["guru", "saya", "masih", "muda"], "answer": "Guru saya masih muda."
+    },
+    {
+      "id": "L1-02-2-x8", "type": "order", "focus": "numbers",
+      "yue": "我朋友十九歲。", "tokens": ["umur", "teman", "saya", "sembilan", "belas", "tahun"],
+      "answer": "Umur teman saya sembilan belas tahun.",
+      "accept": ["Teman saya umur sembilan belas tahun"]
+    },
+    {
+      "id": "L1-02-2-x9", "type": "translate", "focus": "numbers",
+      "yue": "你幾多歲？", "answer": "Umur Anda berapa?",
+      "accept": ["Berapa umur Anda?", "Anda umur berapa?", "Anda berumur berapa?", "Umur Anda berapa tahun?", "Berapa tahun umur Anda?", "Berapa usia Anda?", "Usia Anda berapa?", "Anda berusia berapa?", "Berapa umur Bapak?", "Berapa umur Ibu?", "Umur Bapak berapa?", "Umur Ibu berapa?", "Berapa usia Bapak?", "Berapa usia Ibu?", "Usia Bapak berapa?", "Usia Ibu berapa?", "Umur kamu berapa?", "Berapa umur kamu?", "Kamu umur berapa?", "Kamu berumur berapa?", "Umurmu berapa?", "Berapa umurmu?", "Usia kamu berapa?", "Berapa usia kamu?", "Berapa usiamu?"]
+    },
+    {
+      "id": "L1-02-2-x10", "type": "translate", "focus": "numbers",
+      "yue": "佢十一歲。", "answer": "Umur dia sebelas tahun.",
+      "accept": ["Dia sebelas tahun", "Dia berumur sebelas tahun", "Dia umur sebelas tahun", "Usia dia sebelas tahun", "Dia berusia sebelas tahun", "Umurnya sebelas tahun", "Usianya sebelas tahun", "Ia berumur sebelas tahun", "Ia berusia sebelas tahun"]
+    },
+    {
+      "id": "L1-02-2-x11", "type": "speak", "focus": "t-d",
+      "text": "Umur saya dua puluh tujuh tahun.", "yue": "我二十七歲。"
+    }
+  ]
+}

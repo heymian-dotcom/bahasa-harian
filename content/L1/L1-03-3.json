@@ -1,0 +1,387 @@
+{
+  "id": "L1-03-3",
+  "unit": "L1-03",
+  "title": "呢個係邊個㗎？",
+  "words": [
+    {
+      "id": "punya",
+      "text": "punya",
+      "pos": "動詞",
+      "yue": "有、擁有",
+      "en": "to have, to own",
+      "trap": "punya 是「某人擁有」；介紹某處有某樣東西用 ada。",
+      "example": {
+        "id": "Saya punya kamera baru.",
+        "yue": "我有部新相機。"
+      }
+    },
+    {
+      "id": "kunci",
+      "text": "kunci",
+      "pos": "名詞",
+      "yue": "鎖匙",
+      "en": "key",
+      "example": {
+        "id": "Kunci mobil saya hilang.",
+        "yue": "我條車匙唔見咗。"
+      }
+    },
+    {
+      "id": "dompet",
+      "text": "dompet",
+      "pron": "dompét",
+      "pos": "名詞",
+      "yue": "銀包",
+      "en": "wallet",
+      "example": {
+        "id": "Dompet hitam itu dompet Budi.",
+        "yue": "嗰個黑色嘅銀包係 Budi 嘅銀包。"
+      }
+    },
+    {
+      "id": "kamera",
+      "text": "kamera",
+      "pron": "kaméra",
+      "pos": "名詞",
+      "yue": "相機",
+      "en": "camera",
+      "example": {
+        "id": "Kamera saya rusak.",
+        "yue": "我部相機壞咗。"
+      }
+    },
+    {
+      "id": "foto",
+      "text": "foto",
+      "pos": "名詞",
+      "yue": "相",
+      "en": "photo",
+      "example": {
+        "id": "Itu foto ibu saya.",
+        "yue": "嗰張係我媽媽嘅相。"
+      }
+    },
+    {
+      "id": "ponsel",
+      "text": "ponsel",
+      "pron": "ponsél",
+      "pos": "名詞",
+      "yue": "手機",
+      "en": "mobile phone",
+      "informal": "HP",
+      "enBridge": "ponsel 來自 telepon seluler（cellular phone）。口語多數說 HP（讀 ha-pé）。",
+      "example": {
+        "id": "Ponsel Anda bagus.",
+        "yue": "你部手機好靚。"
+      }
+    },
+    {
+      "id": "rusak",
+      "text": "rusak",
+      "pos": "形容詞",
+      "yue": "壞咗",
+      "en": "broken, damaged",
+      "trap": "字尾 k 不爆破；不要讀成 rusa（鹿）。",
+      "example": {
+        "id": "Mobilnya rusak.",
+        "yue": "佢架車壞咗。"
+      }
+    },
+    {
+      "id": "hilang",
+      "text": "hilang",
+      "pos": "動詞",
+      "yue": "唔見咗",
+      "en": "lost, missing",
+      "example": {
+        "id": "Dompet saya hilang.",
+        "yue": "我個銀包唔見咗。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "-nya",
+      "yue": "佢嘅"
+    }
+  ],
+  "contrasts": [
+    [
+      "k",
+      ""
+    ],
+    [
+      "ny",
+      "n"
+    ],
+    [
+      "k",
+      "g"
+    ]
+  ],
+  "grammar": {
+    "point": "擁有：名詞 + 人；-nya；punya",
+    "explain": "說「我嘅嘢」不用任何「嘅」，把人放在東西後面就可以：kunci saya（我條鎖匙）、dompet Budi（Budi 個銀包）。\n\n「佢嘅」用字尾 -nya，直接連着寫：ponselnya（佢部手機）。-nya 也可以指前文提過的那件東西：說完一部手機，接着說 Warnanya hitam，就是「佢（部手機）係黑色嘅」。\n\npunya 是動詞「有」：Saya punya kamera（我有部相機）。要講「呢條係我嘅」，標準說法是 Ini kunci saya；口語常說 Ini punya saya（呢個我㗎）。",
+    "focus": "punya",
+    "examples": [
+      {
+        "id": "Ini kunci saya.",
+        "yue": "呢條係我嘅鎖匙。",
+        "gloss": "這／鑰匙／我"
+      },
+      {
+        "id": "Kameranya rusak.",
+        "yue": "佢部相機壞咗。",
+        "gloss": "相機-他的／壞了"
+      },
+      {
+        "id": "Dia punya dua ponsel.",
+        "yue": "佢有兩部手機。",
+        "gloss": "他／有／兩／手機"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Apa kabar, Budi?",
+      "yue": "Budi，最近點呀？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Tidak baik, Maya. Ponsel saya hilang.",
+      "yue": "唔好呀，Maya。我部手機唔見咗。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apa warnanya?",
+      "yue": "佢係咩顏色？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Warnanya hitam.",
+      "yue": "佢係黑色嘅。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ini ponsel Anda?",
+      "yue": "呢部係咪你嘅手機？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Ya, itu ponsel saya! Terima kasih.",
+      "yue": "係呀，嗰部係我嘅手機！多謝。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-03-3-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "rusa",
+          "yue": "鹿"
+        },
+        {
+          "text": "rusak",
+          "yue": "壞咗"
+        }
+      ],
+      "answer": "rusak"
+    },
+    {
+      "id": "L1-03-3-x2",
+      "type": "minimalPair",
+      "focus": "ny",
+      "options": [
+        {
+          "text": "nyata",
+          "yue": "真實"
+        },
+        {
+          "text": "nata",
+          "yue": "椰果"
+        }
+      ],
+      "answer": "nyata"
+    },
+    {
+      "id": "L1-03-3-x3",
+      "type": "dictation",
+      "focus": "punya",
+      "text": "Dompetnya hilang.",
+      "yue": "佢個銀包唔見咗。"
+    },
+    {
+      "id": "L1-03-3-x4",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Kunci saya hilang.",
+      "yue": "我條鎖匙唔見咗。"
+    },
+    {
+      "id": "L1-03-3-x5",
+      "type": "fill",
+      "focus": "punya",
+      "sentence": "Saya ___ dua kamera.",
+      "yue": "我有兩部相機。",
+      "options": [
+        "punya",
+        "bukan",
+        "bertemu"
+      ],
+      "answer": "punya"
+    },
+    {
+      "id": "L1-03-3-x6",
+      "type": "fill",
+      "focus": "punya",
+      "sentence": "Itu Budi. ___ rusak.",
+      "yue": "嗰位係 Budi。佢架車壞咗。",
+      "answer": "Mobilnya",
+      "accept": [
+        "Mobil dia"
+      ]
+    },
+    {
+      "id": "L1-03-3-x7",
+      "type": "order",
+      "focus": "punya",
+      "yue": "佢個黑色嘅銀包唔見咗。",
+      "tokens": [
+        "dompet",
+        "hitamnya",
+        "hilang"
+      ],
+      "answer": "Dompet hitamnya hilang.",
+      "accept": [
+        "Hilang dompet hitamnya"
+      ]
+    },
+    {
+      "id": "L1-03-3-x8",
+      "type": "order",
+      "focus": "punya",
+      "yue": "我朋友有部舊相機。",
+      "tokens": [
+        "teman",
+        "saya",
+        "punya",
+        "kamera",
+        "lama"
+      ],
+      "answer": "Teman saya punya kamera lama."
+    },
+    {
+      "id": "L1-03-3-x9",
+      "type": "translate",
+      "focus": "punya",
+      "yue": "佢部手機壞咗。",
+      "answer": "Ponselnya rusak.",
+      "accept": [
+        "Ponsel dia rusak",
+        "HP-nya rusak",
+        "HP dia rusak",
+        "Teleponnya rusak",
+        "Ponselnya sudah rusak",
+        "Hapenya rusak",
+        "Ponsel dia sudah rusak",
+        "HP-nya sudah rusak"
+      ]
+    },
+    {
+      "id": "L1-03-3-x10",
+      "type": "translate",
+      "focus": "punya",
+      "yue": "呢張係我嘅相。",
+      "answer": "Ini foto saya.",
+      "accept": [
+        "Ini adalah foto saya",
+        "Ini fotoku",
+        "Ini foto aku",
+        "Ini adalah fotoku"
+      ]
+    },
+    {
+      "id": "L1-03-3-x11",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Kamera saya rusak.",
+      "yue": "我部相機壞咗。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則短訊：一位記者的器材不見了。讀完後回答問題。",
+    "lines": [
+      {
+        "id": "Dewi jurnalis dari Bandung.",
+        "yue": "Dewi 係由萬隆嚟嘅記者。"
+      },
+      {
+        "id": "Dia punya kamera kecil.",
+        "yue": "佢有一部細相機。"
+      },
+      {
+        "id": "Warna kameranya hitam.",
+        "yue": "部相機係黑色嘅。"
+      },
+      {
+        "id": "Kamera itu hilang.",
+        "yue": "嗰部相機唔見咗。"
+      },
+      {
+        "id": "Banyak foto bagus juga hilang.",
+        "yue": "好多靚相都唔見埋。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L1-03-3-j1",
+        "type": "fill",
+        "focus": "punya",
+        "sentence": "Dewi punya ___ kecil.",
+        "yue": "（按新聞）Dewi 有一部細嘅乜嘢？",
+        "options": [
+          "kamera",
+          "ponsel",
+          "dompet"
+        ],
+        "answer": "kamera"
+      },
+      {
+        "id": "L1-03-3-j2",
+        "type": "fill",
+        "focus": "adj-after",
+        "sentence": "Warna kameranya ___.",
+        "yue": "（按新聞）部相機係咩顏色？",
+        "options": [
+          "hitam",
+          "putih",
+          "biru"
+        ],
+        "answer": "hitam"
+      },
+      {
+        "id": "L1-03-3-j3",
+        "type": "translate",
+        "focus": "punya",
+        "yue": "Dewi 部相機唔見咗。",
+        "answer": "Kamera Dewi hilang.",
+        "accept": [
+          "Kamera Ibu Dewi hilang",
+          "Kamera Bu Dewi hilang",
+          "Kamera Dewi sudah hilang",
+          "Kameranya Dewi hilang"
+        ]
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "dialogue[1].id",
+      "reason": "回答「Apa kabar?」用 Tidak baik 是否自然（也可能說 Kurang baik，但 kurang 未教），請母語者確認。"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "id": "L1-08-3",
+  "unit": "L1-08",
+  "title": "街市",
+  "words": [
+    {
+      "id": "beras",
+      "text": "beras",
+      "pron": "bêras",
+      "pos": "名詞",
+      "yue": "米（未煮）",
+      "en": "uncooked rice",
+      "yueBridge": "beras ＝ 米，nasi ＝ 飯，分法和粵語一樣。",
+      "example": {
+        "id": "Harga beras naik.",
+        "yue": "米價升咗。"
+      }
+    },
+    {
+      "id": "cabai",
+      "text": "cabai",
+      "pos": "名詞",
+      "yue": "辣椒",
+      "en": "chilli",
+      "trap": "cabai 的 ai 是雙母音。cabai 是印尼物價新聞的常客。",
+      "example": {
+        "id": "Harga cabai turun.",
+        "yue": "辣椒價錢跌咗。"
+      },
+      "informal": "cabe"
+    },
+    {
+      "id": "jeruk",
+      "text": "jeruk",
+      "pron": "jêruk",
+      "pos": "名詞",
+      "yue": "橙、柑",
+      "en": "orange; citrus",
+      "example": {
+        "id": "Jeruk ini manis sekali.",
+        "yue": "呢啲橙好甜。"
+      }
+    },
+    {
+      "id": "kilo",
+      "text": "kilo",
+      "pos": "名詞",
+      "yue": "公斤",
+      "en": "kilo",
+      "enBridge": "即英文的 kilo (kilogram)。",
+      "example": {
+        "id": "Saya mau dua kilo jeruk.",
+        "yue": "我要兩公斤橙。"
+      }
+    },
+    {
+      "id": "penjual",
+      "text": "penjual",
+      "pron": "pênjual",
+      "pos": "名詞",
+      "yue": "賣嘢嘅人",
+      "en": "seller",
+      "root": "jual",
+      "example": {
+        "id": "Penjual itu jual beras.",
+        "yue": "嗰個檔主賣米。"
+      }
+    },
+    {
+      "id": "pembeli",
+      "text": "pembeli",
+      "pron": "pêmbêli",
+      "pos": "名詞",
+      "yue": "買嘢嘅人、客人",
+      "en": "buyer, customer",
+      "root": "beli",
+      "example": {
+        "id": "Hari ini banyak pembeli.",
+        "yue": "今日好多客。"
+      }
+    },
+    {
+      "id": "bayar",
+      "text": "bayar",
+      "pos": "動詞",
+      "yue": "畀錢",
+      "en": "to pay",
+      "trap": "書面語是 membayar。",
+      "example": {
+        "id": "Saya mau bayar.",
+        "yue": "我想畀錢。"
+      }
+    },
+    {
+      "id": "semua",
+      "text": "semua",
+      "pron": "sêmua",
+      "pos": "數詞",
+      "yue": "全部、所有",
+      "en": "all",
+      "trap": "semua 放在名詞前：semua pembeli（所有客人）。",
+      "example": {
+        "id": "Semua ini berapa?",
+        "yue": "呢啲全部幾多錢？"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "sekilo",
+      "pron": "sêkilo",
+      "yue": "一公斤"
+    }
+  ],
+  "contrasts": [
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ],
+    [
+      "c",
+      "j"
+    ]
+  ],
+  "grammar": {
+    "point": "單價和升跌：… sekilo；naik / turun",
+    "explain": "單價的說法是「物件的價錢 + 數目 + 單位」：Harga beras lima belas ribu rupiah sekilo（米價每公斤一萬五千印尼盾）。sekilo 就是「一公斤」，放在最後，作用像英文的 a kilo。\n\n講升跌用 naik（升）和 turun（跌），和搭車、落車是同一對詞：Harga cabai naik（辣椒價升）。這是物價新聞常見的句式。\n\n問總數可以說 Semuanya berapa?（一共幾多錢？）。",
+    "focus": "market",
+    "examples": [
+      {
+        "id": "Harga beras lima belas ribu rupiah sekilo.",
+        "yue": "米一公斤一萬五千印尼盾。",
+        "gloss": "價錢／米／五／十幾／千／印尼盾／一公斤"
+      },
+      {
+        "id": "Harga cabai naik.",
+        "yue": "辣椒價升咗。",
+        "gloss": "價錢／辣椒／上升"
+      },
+      {
+        "id": "Harga jeruk turun.",
+        "yue": "橙價跌咗。",
+        "gloss": "價錢／橙／下跌"
+      },
+      {
+        "id": "Semuanya berapa, Bu?",
+        "yue": "老闆娘，一共幾多錢？",
+        "gloss": "全部／多少／女士"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat pagi, Bu. Harga cabai naik?",
+      "yue": "早晨，女士。辣椒係咪貴咗？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Ya, Mbak. Sekarang enam puluh ribu rupiah sekilo.",
+      "yue": "係呀，小姐。而家六萬印尼盾一公斤。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Harga beras juga naik?",
+      "yue": "米價都升咗？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Tidak. Harga beras turun.",
+      "yue": "冇呀。米價跌咗。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Hari ini banyak pembeli?",
+      "yue": "今日多唔多客？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Tidak banyak, Mbak. Cabai terlalu mahal.",
+      "yue": "唔多呀，小姐。辣椒太貴喇。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-08-3-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "peras",
+          "pron": "pêras",
+          "yue": "榨（汁）"
+        },
+        {
+          "text": "beras",
+          "pron": "bêras",
+          "yue": "米（未煮）"
+        }
+      ],
+      "answer": "beras"
+    },
+    {
+      "id": "L1-08-3-x2",
+      "type": "minimalPair",
+      "focus": "c-j",
+      "options": [
+        {
+          "text": "ceruk",
+          "pron": "cêruk",
+          "yue": "凹位"
+        },
+        {
+          "text": "jeruk",
+          "pron": "jêruk",
+          "yue": "柑橘、橙"
+        }
+      ],
+      "answer": "jeruk"
+    },
+    {
+      "id": "L1-08-3-x3",
+      "type": "dictation",
+      "focus": "market",
+      "text": "Harga jeruk naik.",
+      "yue": "橙價升咗。"
+    },
+    {
+      "id": "L1-08-3-x4",
+      "type": "dictation",
+      "focus": "e-schwa",
+      "text": "Semuanya berapa, Bu?",
+      "yue": "老闆娘，一共幾多錢？"
+    },
+    {
+      "id": "L1-08-3-x5",
+      "type": "fill",
+      "focus": "market",
+      "sentence": "Harga cabai lima puluh ribu rupiah ___.",
+      "yue": "辣椒一公斤五萬印尼盾。",
+      "options": [
+        "sekilo",
+        "seribu",
+        "sebuah"
+      ],
+      "answer": "sekilo"
+    },
+    {
+      "id": "L1-08-3-x6",
+      "type": "fill",
+      "focus": "market",
+      "sentence": "___ itu jual jeruk.",
+      "yue": "嗰個檔主賣橙。",
+      "options": [
+        "Penjual",
+        "Pembeli",
+        "Harga"
+      ],
+      "answer": "Penjual"
+    },
+    {
+      "id": "L1-08-3-x7",
+      "type": "order",
+      "focus": "market",
+      "yue": "米價跌咗。",
+      "tokens": [
+        "harga",
+        "beras",
+        "turun"
+      ],
+      "answer": "Harga beras turun."
+    },
+    {
+      "id": "L1-08-3-x8",
+      "type": "order",
+      "focus": "market",
+      "yue": "我想畀晒所有錢。",
+      "tokens": [
+        "saya",
+        "mau",
+        "bayar",
+        "semua"
+      ],
+      "answer": "Saya mau bayar semua.",
+      "accept": [
+        "Semua mau saya bayar"
+      ]
+    },
+    {
+      "id": "L1-08-3-x9",
+      "type": "translate",
+      "focus": "market",
+      "yue": "我要一公斤橙。",
+      "answer": "Saya mau sekilo jeruk.",
+      "accept": [
+        "Saya mau satu kilo jeruk",
+        "Saya mau jeruk sekilo",
+        "Saya mau jeruk satu kilo",
+        "Saya minta sekilo jeruk",
+        "Saya minta satu kilo jeruk",
+        "Minta jeruk sekilo",
+        "Minta jeruk satu kilo",
+        "Minta sekilo jeruk",
+        "Minta satu kilo jeruk",
+        "Aku mau sekilo jeruk",
+        "Aku mau satu kilo jeruk"
+      ]
+    },
+    {
+      "id": "L1-08-3-x10",
+      "type": "translate",
+      "focus": "di",
+      "yue": "所有客人都喺舖頭前面。",
+      "answer": "Semua pembeli di depan toko.",
+      "accept": [
+        "Semua pembeli ada di depan toko",
+        "Semua pembeli di depan toko itu",
+        "Semua pembeli ada di depan toko itu",
+        "Semua pembeli berada di depan toko"
+      ]
+    },
+    {
+      "id": "L1-08-3-x11",
+      "type": "speak",
+      "focus": "market",
+      "text": "Harga beras naik, harga cabai turun.",
+      "yue": "米價升，辣椒價跌。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你在街市做物價採訪。問一位檔主辣椒的價錢、米價有沒有上升，以及今天客人多不多。",
+    "exercises": [
+      {
+        "id": "L1-08-3-j1",
+        "type": "translate",
+        "focus": "price",
+        "yue": "辣椒幾多錢一公斤呀？",
+        "answer": "Berapa harga cabai sekilo?",
+        "accept": [
+          "Harga cabai sekilo berapa?",
+          "Harga cabai berapa sekilo?",
+          "Berapa harga cabai satu kilo?",
+          "Harga cabai satu kilo berapa?",
+          "Berapa harga sekilo cabai?",
+          "Harga sekilo cabai berapa?",
+          "Berapa harga satu kilo cabai?",
+          "Cabai sekilo berapa?",
+          "Cabai berapa sekilo?",
+          "Cabai satu kilo berapa?",
+          "Berapa harga cabai sekilo, Bu?",
+          "Harga cabai sekilo berapa, Bu?",
+          "Berapa harga cabai sekilo, Pak?",
+          "Harga cabai sekilo berapa, Pak?",
+          "Berapa harga cabai per kilo?",
+          "Harga cabai per kilo berapa?",
+          "Berapa sekilo cabai?"
+        ]
+      },
+      {
+        "id": "L1-08-3-j2",
+        "type": "translate",
+        "focus": "market",
+        "yue": "米價係咪升咗？",
+        "answer": "Harga beras naik?",
+        "accept": [
+          "Apakah harga beras naik?",
+          "Apa harga beras naik?",
+          "Harga beras sudah naik?",
+          "Apakah harga beras sudah naik?",
+          "Harga beras naik, Bu?",
+          "Harga beras naik, Pak?",
+          "Harga beras naik tidak?"
+        ]
+      },
+      {
+        "id": "L1-08-3-j3",
+        "type": "translate",
+        "focus": "market",
+        "yue": "今日多唔多客？",
+        "answer": "Hari ini banyak pembeli?",
+        "accept": [
+          "Banyak pembeli hari ini?",
+          "Apakah hari ini banyak pembeli?",
+          "Apakah banyak pembeli hari ini?",
+          "Hari ini pembeli banyak?",
+          "Pembeli hari ini banyak?",
+          "Apakah pembeli hari ini banyak?",
+          "Hari ini ada banyak pembeli?",
+          "Ada banyak pembeli hari ini?",
+          "Apakah hari ini ada banyak pembeli?",
+          "Hari ini pembelinya banyak?",
+          "Pembelinya banyak hari ini?",
+          "Hari ini banyak pembeli tidak?"
+        ]
+      }
+    ]
+  }
+}

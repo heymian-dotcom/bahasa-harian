@@ -1,0 +1,334 @@
+{
+  "id": "L1-04-1",
+  "unit": "L1-04",
+  "title": "Pak、Bu、Mas、Mbak",
+  "words": [
+    {
+      "id": "pak",
+      "text": "Pak",
+      "pos": "稱呼",
+      "yue": "先生、阿叔（稱呼）",
+      "en": "Mr, sir",
+      "trap": "後面跟名字，通常是名而不是姓。Pak 是 Bapak 的簡短形式。",
+      "example": {
+        "id": "Selamat pagi, Pak Budi.",
+        "yue": "Budi 先生，早晨。"
+      }
+    },
+    {
+      "id": "bu",
+      "text": "Bu",
+      "pos": "稱呼",
+      "yue": "女士、阿姨（稱呼）",
+      "en": "Ms, Mrs, ma'am",
+      "trap": "Bu 是 Ibu 的簡短形式；沒結婚的成年女士也可以這樣稱呼，不一定指媽媽。",
+      "example": {
+        "id": "Apa kabar, Bu Sari?",
+        "yue": "Sari 女士，最近點呀？"
+      }
+    },
+    {
+      "id": "mas",
+      "text": "Mas",
+      "pos": "稱呼",
+      "yue": "哥（稱呼後生男士）",
+      "en": "(young man) brother",
+      "example": {
+        "id": "Mas Andi dari mana?",
+        "yue": "Andi 哥，你由邊度嚟？"
+      }
+    },
+    {
+      "id": "mbak",
+      "text": "Mbak",
+      "pos": "稱呼",
+      "yue": "姐（稱呼後生女士）",
+      "en": "(young woman) sister",
+      "example": {
+        "id": "Mbak Rina juga jurnalis?",
+        "yue": "Rina 姐，你都係記者？"
+      }
+    },
+    {
+      "id": "keluarga",
+      "text": "keluarga",
+      "pron": "kêluarga",
+      "pos": "名詞",
+      "yue": "屋企人、家庭",
+      "en": "family",
+      "example": {
+        "id": "Ini foto keluarga saya.",
+        "yue": "呢張係我屋企人嘅相。"
+      }
+    },
+    {
+      "id": "ayah",
+      "text": "ayah",
+      "pos": "名詞",
+      "yue": "爸爸（書面、禮貌）",
+      "en": "father",
+      "trap": "bapak 也可解爸爸，同時是對男士的尊稱；ayah 主要指爸爸。",
+      "example": {
+        "id": "Ayah saya guru.",
+        "yue": "我爸爸係老師。"
+      }
+    },
+    {
+      "id": "kakak",
+      "text": "kakak",
+      "pos": "名詞",
+      "yue": "哥哥、家姐",
+      "en": "older brother or sister",
+      "trap": "kakak 只表示「比我大」，不分男女。",
+      "example": {
+        "id": "Kakak saya punya dua anak.",
+        "yue": "我阿哥／家姐有兩個細路。"
+      }
+    },
+    {
+      "id": "adik",
+      "text": "adik",
+      "pos": "名詞",
+      "yue": "細佬、細妹",
+      "en": "younger brother or sister",
+      "trap": "adik 只表示「比我細」，不分男女。",
+      "example": {
+        "id": "Adik saya masih mahasiswa.",
+        "yue": "我細佬／細妹仲係大學生。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "k",
+      ""
+    ],
+    [
+      "p",
+      "k"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "稱呼：Pak / Bu / Mas / Mbak + 名字",
+    "explain": "印尼人一般用名字互相稱呼，前面加稱呼：Pak Budi、Bu Sari。很多印尼人只有一個名，或者姓氏並不常用。\n\n年紀較長或身分較高的人用 Pak、Bu；年紀和你相近或較年輕的成年人，可用 Mas（男）、Mbak（女）。兩個詞源自爪哇語，在大城市很通用。\n\n稱呼可以代替「你」：Bapak dari mana?（先生你由邊度嚟？）。代替「你」時用完整的 Bapak、Ibu；放在句尾招呼對方，就用短的 Pak、Bu：Ini siapa, Pak?\n\n兄弟姊妹只按年紀分，不分性別：kakak 是哥哥或家姐，adik 是細佬或細妹。粵語則年紀和性別都要分。",
+    "focus": "address",
+    "examples": [
+      {
+        "id": "Pak Joko dari mana?",
+        "yue": "Joko 先生，你由邊度嚟？",
+        "gloss": "先生／Joko／從／哪裏"
+      },
+      {
+        "id": "Berapa nomor telepon Ibu?",
+        "yue": "女士，你嘅電話號碼係幾多？",
+        "gloss": "多少／號碼／電話／女士"
+      },
+      {
+        "id": "Ini Mbak Lina, kakak saya.",
+        "yue": "呢位係 Lina 姐，我家姐。",
+        "gloss": "這／姐姐稱呼／Lina／兄姊／我"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Joko, ini foto keluarga Bapak?",
+      "yue": "Joko 先生，呢張係咪你屋企人嘅相？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Ya, Mbak Maya. Ini ayah saya.",
+      "yue": "係呀，Maya 姐。呢位係我爸爸。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ini siapa, Pak?",
+      "yue": "先生，呢個係邊個？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Ini kakak saya, dan itu adik saya.",
+      "yue": "呢個係我阿哥／家姐，嗰個係我細佬／細妹。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Adik Bapak masih muda.",
+      "yue": "你細佬／細妹仲好後生。"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Ya. Dia mahasiswa.",
+      "yue": "係呀。佢係大學生。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-04-1-x1",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kakap",
+          "yue": "盲鰽、紅鮋（海魚）"
+        },
+        {
+          "text": "kakak",
+          "yue": "哥哥、家姐"
+        }
+      ],
+      "answer": "kakak"
+    },
+    {
+      "id": "L1-04-1-x2",
+      "type": "minimalPair",
+      "focus": "final-ptk",
+      "options": [
+        {
+          "text": "kota",
+          "yue": "城市"
+        },
+        {
+          "text": "kotak",
+          "yue": "盒"
+        }
+      ],
+      "answer": "kota"
+    },
+    {
+      "id": "L1-04-1-x3",
+      "type": "dictation",
+      "focus": "final-ptk",
+      "text": "Itu kakak saya.",
+      "yue": "嗰位係我阿哥／家姐。"
+    },
+    {
+      "id": "L1-04-1-x4",
+      "type": "dictation",
+      "focus": "address",
+      "text": "Selamat siang, Bu Dewi.",
+      "yue": "Dewi 女士，午安。"
+    },
+    {
+      "id": "L1-04-1-x5",
+      "type": "fill",
+      "focus": "address",
+      "sentence": "Selamat pagi, ___ Rina.",
+      "yue": "（對一位後生女士）Rina 姐，早晨。",
+      "options": [
+        "Mbak",
+        "Mas",
+        "Pak"
+      ],
+      "answer": "Mbak"
+    },
+    {
+      "id": "L1-04-1-x6",
+      "type": "fill",
+      "focus": "noun-sentence",
+      "sentence": "Ini ___ saya. Dia masih kecil.",
+      "yue": "呢個係我細佬／細妹。佢仲好細個。",
+      "answer": "adik"
+    },
+    {
+      "id": "L1-04-1-x7",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "呢張係我屋企人嘅相。",
+      "tokens": [
+        "ini",
+        "foto",
+        "keluarga",
+        "saya"
+      ],
+      "answer": "Ini foto keluarga saya."
+    },
+    {
+      "id": "L1-04-1-x8",
+      "type": "order",
+      "focus": "noun-sentence",
+      "yue": "我爸爸係老師。",
+      "tokens": [
+        "ayah",
+        "saya",
+        "guru"
+      ],
+      "answer": "Ayah saya guru."
+    },
+    {
+      "id": "L1-04-1-x9",
+      "type": "translate",
+      "focus": "address",
+      "yue": "（對一位後生男士）Budi 哥，你由邊度嚟？",
+      "answer": "Mas Budi dari mana?",
+      "accept": [
+        "Dari mana, Mas Budi?",
+        "Mas Budi berasal dari mana?",
+        "Mas Budi, Mas dari mana?",
+        "Mas Budi, Anda dari mana?",
+        "Mas Budi asalnya dari mana?",
+        "Mas Budi datang dari mana?",
+        "Mas Budi asal mana?"
+      ]
+    },
+    {
+      "id": "L1-04-1-x10",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "我阿哥／家姐係記者。",
+      "answer": "Kakak saya jurnalis.",
+      "accept": [
+        "Kakak saya seorang jurnalis",
+        "Kakak saya adalah jurnalis",
+        "Kakak saya adalah seorang jurnalis",
+        "Kakakku jurnalis",
+        "Kakak aku jurnalis",
+        "Kakak saya wartawan",
+        "Kakak saya seorang wartawan",
+        "Kakakku seorang jurnalis",
+        "Kakakku wartawan",
+        "Kakak saya adalah wartawan"
+      ]
+    },
+    {
+      "id": "L1-04-1-x11",
+      "type": "translate",
+      "focus": "address",
+      "yue": "（稱呼佢 Bu Sari）Sari 女士，你爸爸幾多歲？",
+      "answer": "Bu Sari, berapa umur ayah Ibu?",
+      "accept": [
+        "Bu Sari, umur ayah Ibu berapa?",
+        "Berapa umur ayah Ibu, Bu Sari?",
+        "Umur ayah Ibu berapa, Bu Sari?",
+        "Bu Sari, ayah Ibu umurnya berapa?",
+        "Bu Sari, ayah Ibu umur berapa?",
+        "Bu Sari, berapa usia ayah Ibu?",
+        "Bu Sari, usia ayah Ibu berapa?",
+        "Bu Sari, berapa umur ayah Anda?",
+        "Bu Sari, umur ayah Anda berapa?",
+        "Bu Sari, berapa umur bapak Ibu?",
+        "Bu Sari, umur bapak Ibu berapa?",
+        "Bu Sari, ayah Ibu berumur berapa?",
+        "Bu Sari, umur ayah Ibu berapa tahun?",
+        "Bu Sari, berapa tahun umur ayah Ibu?"
+      ]
+    },
+    {
+      "id": "L1-04-1-x12",
+      "type": "speak",
+      "focus": "final-ptk",
+      "text": "Itu adik saya, Mbak.",
+      "yue": "姐，嗰個係我細佬／細妹。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "grammar.explain",
+      "reason": "Mas / Mbak 在非爪哇地區（例如巴厘、蘇門答臘部分地方）的接受程度可能不同，請確認文化說明。"
+    }
+  ]
+}

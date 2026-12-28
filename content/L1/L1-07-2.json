@@ -1,0 +1,326 @@
+{
+  "id": "L1-07-2",
+  "unit": "L1-07",
+  "title": "去機場",
+  "words": [
+    {
+      "id": "ke",
+      "text": "ke",
+      "pron": "kê",
+      "pos": "介詞",
+      "yue": "去、到（方向）",
+      "en": "to",
+      "trap": "di 是「喺」，ke 是「去」，dari 是「由」。有移動就用 ke，不要用 di。",
+      "example": {
+        "id": "Saya mau ke bandara.",
+        "yue": "我想去機場。"
+      }
+    },
+    {
+      "id": "pergi",
+      "text": "pergi",
+      "pron": "pêrgi",
+      "pos": "動詞",
+      "yue": "去",
+      "en": "to go",
+      "trap": "口語常省略 pergi，只說 mau ke …（想去…）。",
+      "example": {
+        "id": "Dia pergi ke kantor.",
+        "yue": "佢去咗辦公室。"
+      }
+    },
+    {
+      "id": "naik",
+      "text": "naik",
+      "pos": "動詞",
+      "yue": "搭（車）、上、升",
+      "en": "to ride; to go up",
+      "yueBridge": "naik bus ＝ 搭巴士，動詞在前、交通工具在後，次序一樣。",
+      "example": {
+        "id": "Saya naik taksi ke hotel.",
+        "yue": "我搭的士去酒店。"
+      }
+    },
+    {
+      "id": "turun",
+      "text": "turun",
+      "pos": "動詞",
+      "yue": "落（車）、下跌",
+      "en": "to get off; to go down",
+      "trap": "落車的地點用 di：turun di …，不是 ke。",
+      "example": {
+        "id": "Saya turun di Stasiun Bogor.",
+        "yue": "我喺茂物火車站落車。"
+      }
+    },
+    {
+      "id": "kereta",
+      "text": "kereta",
+      "pron": "kêréta",
+      "pos": "名詞",
+      "yue": "火車",
+      "en": "train",
+      "trap": "在印尼 kereta 通常指火車，也叫 kereta api；在馬來西亞 kereta 卻是汽車，不要混淆。",
+      "example": {
+        "id": "Saya naik kereta ke Bandung.",
+        "yue": "我搭火車去萬隆。"
+      }
+    },
+    {
+      "id": "bus",
+      "text": "bus",
+      "pos": "名詞",
+      "yue": "巴士",
+      "en": "bus",
+      "example": {
+        "id": "Bus ke bandara di mana?",
+        "yue": "去機場嘅巴士喺邊？"
+      }
+    },
+    {
+      "id": "taksi",
+      "text": "taksi",
+      "pos": "名詞",
+      "yue": "的士",
+      "en": "taxi",
+      "enBridge": "taxi → taksi，x 寫成 ks。",
+      "example": {
+        "id": "Taksi itu di depan hotel.",
+        "yue": "嗰架的士喺酒店前面。"
+      }
+    },
+    {
+      "id": "tiket",
+      "text": "tiket",
+      "pron": "tikét",
+      "pos": "名詞",
+      "yue": "飛、車票",
+      "en": "ticket",
+      "example": {
+        "id": "Minta dua tiket ke Bogor.",
+        "yue": "唔該，兩張去茂物嘅飛。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "k",
+      "g"
+    ],
+    [
+      "p",
+      "b"
+    ],
+    [
+      "t",
+      "d"
+    ]
+  ],
+  "grammar": {
+    "point": "ke（去）和 dari（由）",
+    "explain": "三個表示位置和方向的詞要分清：di 是「喺」（靜止），ke 是「去、到」（目的地），dari 是「由」（出發點）。\n\n由甲地到乙地：dari Jakarta ke Bandung。問去哪裏用 ke mana，問從哪裏來用 dari mana。\n\n交通工具用 naik：naik kereta、naik bus、naik taksi。落車用 turun，地點用 di：turun di stasiun。",
+    "focus": "ke-dari",
+    "examples": [
+      {
+        "id": "Anda mau ke mana?",
+        "yue": "你想去邊度？",
+        "gloss": "您／要／去／哪裏"
+      },
+      {
+        "id": "Saya pergi ke Bandung.",
+        "yue": "我去萬隆。",
+        "gloss": "我／去／到／萬隆"
+      },
+      {
+        "id": "Kereta dari Jakarta ke Bogor.",
+        "yue": "由雅加達去茂物嘅火車。",
+        "gloss": "火車／從／雅加達／到／茂物"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, mau ke mana?",
+      "yue": "Maya，去邊呀？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ke Bogor. Ada rapat jam dua.",
+      "yue": "去茂物。兩點有個會。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Naik apa? Taksi?",
+      "yue": "搭咩去？的士？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bukan, naik kereta. Ini tiket saya.",
+      "yue": "唔係，搭火車。呢張係我張飛。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Dari Stasiun Bogor naik apa?",
+      "yue": "由茂物火車站搭咩？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Naik bus. Saya turun di depan kantor itu.",
+      "yue": "搭巴士。我喺嗰間辦公室前面落車。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-07-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [
+        {
+          "text": "saku",
+          "yue": "衫袋"
+        },
+        {
+          "text": "sagu",
+          "yue": "西米"
+        }
+      ],
+      "answer": "saku"
+    },
+    {
+      "id": "L1-07-2-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "pola",
+          "yue": "模式"
+        },
+        {
+          "text": "bola",
+          "yue": "波"
+        }
+      ],
+      "answer": "bola"
+    },
+    {
+      "id": "L1-07-2-x3",
+      "type": "dictation",
+      "focus": "ke-dari",
+      "text": "Saya naik taksi ke bandara.",
+      "yue": "我搭的士去機場。"
+    },
+    {
+      "id": "L1-07-2-x4",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Dia turun dari bus.",
+      "yue": "佢落巴士。"
+    },
+    {
+      "id": "L1-07-2-x5",
+      "type": "fill",
+      "focus": "ke-dari",
+      "sentence": "Saya pergi ___ stasiun.",
+      "yue": "我去火車站。",
+      "options": [
+        "ke",
+        "di",
+        "dari"
+      ],
+      "answer": "ke"
+    },
+    {
+      "id": "L1-07-2-x6",
+      "type": "fill",
+      "focus": "ke-dari",
+      "sentence": "Kereta ___ Bandung sudah datang.",
+      "yue": "由萬隆嚟嘅火車到咗喇。",
+      "answer": "dari"
+    },
+    {
+      "id": "L1-07-2-x7",
+      "type": "order",
+      "focus": "ke-dari",
+      "yue": "我想搭火車去泗水。",
+      "tokens": [
+        "saya",
+        "mau",
+        "naik",
+        "kereta",
+        "ke",
+        "Surabaya"
+      ],
+      "answer": "Saya mau naik kereta ke Surabaya.",
+      "accept": [
+        "Saya mau ke Surabaya naik kereta"
+      ]
+    },
+    {
+      "id": "L1-07-2-x8",
+      "type": "order",
+      "focus": "ke-dari",
+      "yue": "我哋（包括你）搭巴士去酒店。",
+      "tokens": [
+        "kita",
+        "naik",
+        "bus",
+        "ke",
+        "hotel"
+      ],
+      "answer": "Kita naik bus ke hotel.",
+      "accept": [
+        "Kita ke hotel naik bus"
+      ]
+    },
+    {
+      "id": "L1-07-2-x9",
+      "type": "translate",
+      "focus": "ke-dari",
+      "yue": "你想去邊度？",
+      "answer": "Anda mau ke mana?",
+      "accept": [
+        "Kamu mau ke mana?",
+        "Mau ke mana?",
+        "Bapak mau ke mana?",
+        "Ibu mau ke mana?",
+        "Mau ke mana, Pak?",
+        "Mau ke mana, Bu?",
+        "Ke mana Anda mau pergi?",
+        "Anda mau pergi ke mana?",
+        "Kamu mau pergi ke mana?",
+        "Mau pergi ke mana?",
+        "Bapak mau pergi ke mana?",
+        "Ibu mau pergi ke mana?",
+        "Anda ingin ke mana?",
+        "Anda ingin pergi ke mana?",
+        "Kamu ingin pergi ke mana?",
+        "Mau ke mana Anda?",
+        "Mau ke mana kamu?"
+      ]
+    },
+    {
+      "id": "L1-07-2-x10",
+      "type": "translate",
+      "focus": "ke-dari",
+      "yue": "唔該，兩張去萬隆嘅飛。",
+      "answer": "Minta dua tiket ke Bandung.",
+      "accept": [
+        "Minta tiket ke Bandung dua",
+        "Saya minta dua tiket ke Bandung",
+        "Minta dua buah tiket ke Bandung",
+        "Saya mau dua tiket ke Bandung",
+        "Tiket ke Bandung dua",
+        "Minta dua lembar tiket ke Bandung",
+        "Boleh minta dua tiket ke Bandung?"
+      ]
+    },
+    {
+      "id": "L1-07-2-x11",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Saya turun di depan bandara.",
+      "yue": "我喺機場前面落車。"
+    }
+  ]
+}

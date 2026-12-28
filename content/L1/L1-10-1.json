@@ -1,0 +1,388 @@
+{
+  "id": "L1-10-1",
+  "unit": "L1-10",
+  "title": "唔知、唔係",
+  "words": [
+    {
+      "id": "tahu",
+      "text": "tahu",
+      "pron": "tau",
+      "pos": "動詞",
+      "yue": "知道",
+      "en": "to know",
+      "trap": "解「知道」時常讀成一個音節 tau；另一個詞 tahu（豆腐）讀 ta-hu。拼寫完全一樣。",
+      "example": {
+        "id": "Saya tidak tahu.",
+        "yue": "我唔知。"
+      }
+    },
+    {
+      "id": "mengerti",
+      "text": "mengerti",
+      "pron": "mêngêrti",
+      "pos": "動詞",
+      "yue": "明白",
+      "en": "to understand",
+      "root": "erti",
+      "example": {
+        "id": "Maaf, saya tidak mengerti.",
+        "yue": "唔好意思，我唔明。"
+      }
+    },
+    {
+      "id": "benar",
+      "text": "benar",
+      "pron": "bênar",
+      "pos": "形容詞",
+      "yue": "啱、真",
+      "en": "true, correct",
+      "example": {
+        "id": "Ya, itu benar.",
+        "yue": "係呀，冇錯。"
+      }
+    },
+    {
+      "id": "salah",
+      "text": "salah",
+      "pos": "形容詞",
+      "yue": "錯",
+      "en": "wrong",
+      "example": {
+        "id": "Nomor itu salah.",
+        "yue": "嗰個號碼錯咗。"
+      }
+    },
+    {
+      "id": "setuju",
+      "text": "setuju",
+      "pron": "sêtuju",
+      "pos": "動詞",
+      "yue": "同意",
+      "en": "to agree",
+      "example": {
+        "id": "Saya setuju dengan Anda.",
+        "yue": "我同意你。"
+      }
+    },
+    {
+      "id": "percaya",
+      "text": "percaya",
+      "pron": "pêrcaya",
+      "pos": "動詞",
+      "yue": "信",
+      "en": "to believe",
+      "example": {
+        "id": "Dia tidak percaya berita itu.",
+        "yue": "佢唔信嗰單新聞。"
+      }
+    },
+    {
+      "id": "berita",
+      "text": "berita",
+      "pron": "bêrita",
+      "pos": "名詞",
+      "yue": "新聞",
+      "en": "news",
+      "example": {
+        "id": "Berita itu tidak benar.",
+        "yue": "嗰單新聞唔係真嘅。"
+      }
+    },
+    {
+      "id": "tetapi",
+      "text": "tetapi",
+      "pron": "têtapi",
+      "pos": "連詞",
+      "yue": "但係",
+      "en": "but",
+      "informal": "tapi",
+      "example": {
+        "id": "Saya mengerti, tetapi saya tidak setuju.",
+        "yue": "我明，但係我唔同意。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "tidak（唔）和 bukan（唔係）",
+    "explain": "tidak 否定動詞和形容詞：tidak tahu（唔知）、tidak benar（唔啱）。bukan 否定名詞：bukan berita（唔係新聞）。這和「唔」、「唔係」的分工很接近。\n\nbukan 也用來更正：先否定錯的，再說出對的，例如 Ini bukan teh, ini kopi。日常也常說 bukan teh, tetapi kopi；正式文章的固定配搭是 bukan … melainkan …（不是……而是……）。\n\n口語裏 tidak 常說成 nggak，tetapi 常說成 tapi。寫作和正式採訪用 tidak 和 tetapi。",
+    "focus": "tidak-bukan",
+    "examples": [
+      {
+        "id": "Saya tidak setuju.",
+        "yue": "我唔同意。",
+        "gloss": "我／不／同意"
+      },
+      {
+        "id": "Itu bukan berita baru.",
+        "yue": "嗰個唔係新消息。",
+        "gloss": "那／不是／新聞／新"
+      },
+      {
+        "id": "Ini bukan teh, ini kopi.",
+        "yue": "呢杯唔係茶，係咖啡。",
+        "gloss": "這／不是／茶／這／咖啡"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Budi",
+      "id": "Maya, kamu sudah tahu berita itu?",
+      "yue": "Maya，你知唔知嗰單新聞？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Berita apa?",
+      "yue": "咩新聞？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Besok harga beras akan naik.",
+      "yue": "聽日米價會升。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Itu tidak benar. Saya sudah bertemu dengan penjual beras di pasar.",
+      "yue": "唔係真㗎。我見過街市啲賣米嘅人。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik, saya percaya. Berita itu salah.",
+      "yue": "好，我信你。嗰單新聞係錯嘅。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-10-1-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "talam",
+          "yue": "托盤"
+        },
+        {
+          "text": "dalam",
+          "yue": "入面、深"
+        }
+      ],
+      "answer": "dalam"
+    },
+    {
+      "id": "L1-10-1-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "paku",
+          "yue": "釘"
+        },
+        {
+          "text": "baku",
+          "yue": "標準嘅"
+        }
+      ],
+      "answer": "baku"
+    },
+    {
+      "id": "L1-10-1-x3",
+      "type": "dictation",
+      "focus": "tidak-bukan",
+      "text": "Saya tidak tahu.",
+      "yue": "我唔知。"
+    },
+    {
+      "id": "L1-10-1-x4",
+      "type": "dictation",
+      "focus": "tidak-bukan",
+      "text": "Itu bukan berita baru.",
+      "yue": "嗰個唔係新消息。"
+    },
+    {
+      "id": "L1-10-1-x5",
+      "type": "fill",
+      "focus": "tidak-bukan",
+      "sentence": "Itu ___ berita, itu foto lama.",
+      "yue": "嗰個唔係新聞，係舊相。",
+      "options": [
+        "bukan",
+        "tidak",
+        "belum"
+      ],
+      "answer": "bukan"
+    },
+    {
+      "id": "L1-10-1-x6",
+      "type": "fill",
+      "focus": "tidak-bukan",
+      "sentence": "Maaf, saya ___ mengerti.",
+      "yue": "唔好意思，我唔明。",
+      "answer": "tidak",
+      "accept": [
+        "nggak",
+        "tak"
+      ]
+    },
+    {
+      "id": "L1-10-1-x7",
+      "type": "order",
+      "focus": "tidak-bukan",
+      "yue": "我唔同意你。",
+      "tokens": [
+        "saya",
+        "tidak",
+        "setuju",
+        "dengan",
+        "Anda"
+      ],
+      "answer": "Saya tidak setuju dengan Anda.",
+      "accept": [
+        "Dengan Anda saya tidak setuju"
+      ]
+    },
+    {
+      "id": "L1-10-1-x8",
+      "type": "order",
+      "focus": "tidak-bukan",
+      "yue": "呢杯唔係茶，係咖啡。",
+      "tokens": [
+        "ini",
+        "bukan",
+        "teh",
+        "ini",
+        "kopi"
+      ],
+      "answer": "Ini bukan teh, ini kopi.",
+      "accept": [
+        "Ini kopi, ini bukan teh"
+      ]
+    },
+    {
+      "id": "L1-10-1-x9",
+      "type": "translate",
+      "focus": "tidak-bukan",
+      "yue": "佢唔係記者，係大學生。",
+      "answer": "Dia bukan jurnalis, dia mahasiswa.",
+      "accept": [
+        "Dia bukan jurnalis, tetapi mahasiswa.",
+        "Dia bukan wartawan, tetapi mahasiswa.",
+        "Dia bukan seorang jurnalis, tetapi mahasiswa.",
+        "Dia bukan jurnalis, tetapi seorang mahasiswa.",
+        "Dia bukan jurnalis, tetapi mahasiswi.",
+        "Dia bukan jurnalis, tetapi seorang mahasiswi.",
+        "Dia bukan wartawan, tetapi seorang mahasiswa.",
+        "Dia bukan wartawan, tetapi mahasiswi.",
+        "Dia bukan wartawan, tetapi seorang mahasiswi.",
+        "Dia bukan seorang jurnalis, tetapi seorang mahasiswa.",
+        "Dia bukan seorang jurnalis, tetapi mahasiswi.",
+        "Dia bukan seorang jurnalis, tetapi seorang mahasiswi.",
+        "Dia bukan jurnalis, tapi mahasiswa.",
+        "Dia bukan wartawan, tapi mahasiswa.",
+        "Dia bukan seorang jurnalis, tapi mahasiswa.",
+        "Dia bukan jurnalis, tapi seorang mahasiswa.",
+        "Dia bukan jurnalis, tapi mahasiswi.",
+        "Dia bukan jurnalis, tapi seorang mahasiswi.",
+        "Dia bukan wartawan, tapi seorang mahasiswa.",
+        "Dia bukan wartawan, tapi mahasiswi.",
+        "Dia bukan wartawan, tapi seorang mahasiswi.",
+        "Dia bukan seorang jurnalis, tapi seorang mahasiswa.",
+        "Dia bukan seorang jurnalis, tapi mahasiswi.",
+        "Dia bukan seorang jurnalis, tapi seorang mahasiswi.",
+        "Dia bukan wartawan, dia mahasiswa.",
+        "Dia bukan seorang jurnalis, dia mahasiswa.",
+        "Dia bukan jurnalis, dia seorang mahasiswa.",
+        "Dia bukan jurnalis, dia mahasiswi.",
+        "Dia bukan jurnalis, dia seorang mahasiswi.",
+        "Dia bukan wartawan, dia seorang mahasiswa.",
+        "Dia bukan wartawan, dia mahasiswi.",
+        "Dia bukan wartawan, dia seorang mahasiswi.",
+        "Dia bukan seorang jurnalis, dia seorang mahasiswa.",
+        "Dia bukan seorang jurnalis, dia mahasiswi.",
+        "Dia bukan seorang jurnalis, dia seorang mahasiswi.",
+        "Dia bukan jurnalis, melainkan mahasiswa.",
+        "Dia bukan wartawan, melainkan mahasiswa.",
+        "Dia bukan seorang jurnalis, melainkan mahasiswa.",
+        "Dia bukan jurnalis, melainkan seorang mahasiswa.",
+        "Dia bukan jurnalis, melainkan mahasiswi.",
+        "Dia bukan jurnalis, melainkan seorang mahasiswi.",
+        "Dia bukan wartawan, melainkan seorang mahasiswa.",
+        "Dia bukan wartawan, melainkan mahasiswi.",
+        "Dia bukan wartawan, melainkan seorang mahasiswi.",
+        "Dia bukan seorang jurnalis, melainkan seorang mahasiswa.",
+        "Dia bukan seorang jurnalis, melainkan mahasiswi.",
+        "Dia bukan seorang jurnalis, melainkan seorang mahasiswi."
+      ]
+    },
+    {
+      "id": "L1-10-1-x10",
+      "type": "translate",
+      "focus": "tidak-bukan",
+      "yue": "我唔信嗰單新聞。",
+      "answer": "Saya tidak percaya berita itu.",
+      "accept": [
+        "Aku tidak percaya berita itu.",
+        "Saya nggak percaya berita itu.",
+        "Saya tak percaya berita itu.",
+        "Aku nggak percaya berita itu.",
+        "Aku tak percaya berita itu.",
+        "Saya tidak percaya dengan berita itu.",
+        "Aku tidak percaya dengan berita itu.",
+        "Saya nggak percaya dengan berita itu.",
+        "Saya tak percaya dengan berita itu.",
+        "Aku nggak percaya dengan berita itu.",
+        "Aku tak percaya dengan berita itu.",
+        "Saya tidak percaya pada berita itu.",
+        "Aku tidak percaya pada berita itu.",
+        "Saya nggak percaya pada berita itu.",
+        "Saya tak percaya pada berita itu.",
+        "Aku nggak percaya pada berita itu.",
+        "Aku tak percaya pada berita itu.",
+        "Saya tidak memercayai berita itu",
+        "Saya tidak mempercayai berita itu"
+      ]
+    },
+    {
+      "id": "L1-10-1-x11",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "你啱。",
+      "answer": "Anda benar.",
+      "accept": [
+        "Kamu benar",
+        "Bapak benar",
+        "Ibu benar",
+        "Anda betul",
+        "Kamu betul",
+        "Bapak betul",
+        "Ibu betul"
+      ]
+    },
+    {
+      "id": "L1-10-1-x12",
+      "type": "speak",
+      "focus": "tidak-bukan",
+      "text": "Saya mengerti, tetapi saya tidak setuju.",
+      "yue": "我明，但係我唔同意。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "words[0].pron",
+      "reason": "tahu（知道）讀 tau 是常見讀法，但正式場合和部分地區仍讀 ta-hu；請母語者確認 app 應示範哪一個。"
+    }
+  ]
+}

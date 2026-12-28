@@ -1,0 +1,358 @@
+{
+  "id": "L1-11-1",
+  "unit": "L1-11",
+  "title": "點解、幾時、點樣",
+  "words": [
+    {
+      "id": "kapan",
+      "text": "kapan",
+      "pos": "疑問詞",
+      "yue": "幾時",
+      "en": "when",
+      "example": {
+        "id": "Kapan Anda akan datang?",
+        "yue": "你幾時嚟？"
+      }
+    },
+    {
+      "id": "mengapa",
+      "text": "mengapa",
+      "pron": "mêngapa",
+      "pos": "疑問詞",
+      "yue": "點解",
+      "en": "why",
+      "informal": "kenapa",
+      "example": {
+        "id": "Mengapa Anda belajar bahasa Indonesia?",
+        "yue": "你點解學印尼語？"
+      }
+    },
+    {
+      "id": "bagaimana",
+      "text": "bagaimana",
+      "pos": "疑問詞",
+      "yue": "點樣、如何",
+      "en": "how",
+      "example": {
+        "id": "Bagaimana kabar Anda?",
+        "yue": "你最近點呀？"
+      }
+    },
+    {
+      "id": "karena",
+      "text": "karena",
+      "pron": "karêna",
+      "pos": "連詞",
+      "yue": "因為",
+      "en": "because",
+      "example": {
+        "id": "Saya tidak datang karena sakit.",
+        "yue": "我因為病所以冇嚟。"
+      }
+    },
+    {
+      "id": "wawancara",
+      "text": "wawancara",
+      "pos": "名詞",
+      "yue": "採訪、訪問",
+      "en": "interview",
+      "example": {
+        "id": "Wawancara mulai pukul sepuluh.",
+        "yue": "訪問十點開始。"
+      }
+    },
+    {
+      "id": "narasumber",
+      "text": "narasumber",
+      "pron": "narasumbêr",
+      "pos": "名詞",
+      "yue": "受訪者、消息來源",
+      "en": "interviewee, source",
+      "example": {
+        "id": "Narasumber kami sudah datang.",
+        "yue": "我哋（唔包括你）嘅受訪者嚟咗喇。"
+      }
+    },
+    {
+      "id": "pekerjaan",
+      "text": "pekerjaan",
+      "pron": "pêkêrjaan",
+      "pos": "名詞",
+      "yue": "工作、職業",
+      "en": "work, job",
+      "root": "kerja",
+      "example": {
+        "id": "Apa pekerjaan Anda?",
+        "yue": "你做咩工？"
+      }
+    },
+    {
+      "id": "pertanyaan",
+      "text": "pertanyaan",
+      "pron": "pêrtanyaan",
+      "pos": "名詞",
+      "yue": "問題",
+      "en": "question",
+      "root": "tanya",
+      "trap": "pertanyaan 是「問題、提問」（question），不是「麻煩」的那種問題。",
+      "example": {
+        "id": "Saya punya dua pertanyaan.",
+        "yue": "我有兩條問題。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "n",
+      "ng"
+    ],
+    [
+      "r",
+      "l"
+    ],
+    [
+      "p",
+      "b"
+    ]
+  ],
+  "grammar": {
+    "point": "5W1H 疑問詞",
+    "explain": "英文的 5W1H 在印尼語是：apa（what）、siapa（who）、kapan（when）、di mana（where）、mengapa（why）、bagaimana（how）。問數量用 berapa。\n\n記者提問時，疑問詞多放句首：Kapan Anda datang? 日常對話也常留在後面：Anda datang kapan?\n\n回答 mengapa 用 karena（因為）。口語常把 mengapa 說成 kenapa。",
+    "focus": "5w1h",
+    "examples": [
+      {
+        "id": "Kapan wawancara mulai?",
+        "yue": "訪問幾時開始？",
+        "gloss": "甚麼時候／訪問／開始"
+      },
+      {
+        "id": "Mengapa Anda tidak datang?",
+        "yue": "你點解冇嚟？",
+        "gloss": "為甚麼／您／不／來"
+      },
+      {
+        "id": "Bagaimana keluarga Anda?",
+        "yue": "你屋企人點呀？",
+        "gloss": "怎麼樣／家人／您"
+      },
+      {
+        "id": "Karena saya sakit.",
+        "yue": "因為我病咗。",
+        "gloss": "因為／我／生病"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat pagi, Pak Hasan. Bapak sudah siap untuk wawancara?",
+      "yue": "早晨，Hasan 先生。你準備好做訪問未？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Sudah siap.",
+      "yue": "準備好喇。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apa pekerjaan Bapak?",
+      "yue": "你做咩工？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Saya guru di desa.",
+      "yue": "我喺鄉下做老師。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Mengapa Bapak bekerja di desa?",
+      "yue": "你點解喺鄉下做嘢？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Karena keluarga saya tinggal di desa.",
+      "yue": "因為我屋企人喺鄉下住。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-11-1-x1",
+      "type": "minimalPair",
+      "focus": "n-ng",
+      "options": [
+        {
+          "text": "insan",
+          "yue": "人類"
+        },
+        {
+          "text": "insang",
+          "yue": "魚鰓"
+        }
+      ],
+      "answer": "insang"
+    },
+    {
+      "id": "L1-11-1-x2",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "kapur",
+          "yue": "石灰、粉筆"
+        },
+        {
+          "text": "kabur",
+          "yue": "走佬、逃走；朦"
+        }
+      ],
+      "answer": "kabur"
+    },
+    {
+      "id": "L1-11-1-x3",
+      "type": "dictation",
+      "focus": "5w1h",
+      "text": "Kapan wawancara mulai?",
+      "yue": "訪問幾時開始？"
+    },
+    {
+      "id": "L1-11-1-x4",
+      "type": "dictation",
+      "focus": "r-l",
+      "text": "Bagaimana kabar keluarga Anda?",
+      "yue": "你屋企人最近點呀？"
+    },
+    {
+      "id": "L1-11-1-x5",
+      "type": "fill",
+      "focus": "5w1h",
+      "sentence": "___ Anda tidak datang? Karena saya sakit.",
+      "yue": "你點解冇嚟？因為我病咗。",
+      "options": [
+        "Mengapa",
+        "Kapan",
+        "Bagaimana"
+      ],
+      "answer": "Mengapa"
+    },
+    {
+      "id": "L1-11-1-x6",
+      "type": "fill",
+      "focus": "5w1h",
+      "sentence": "Dia tidak bekerja ___ sakit.",
+      "yue": "佢因為病所以冇返工。",
+      "answer": "karena",
+      "accept": [
+        "sebab"
+      ]
+    },
+    {
+      "id": "L1-11-1-x7",
+      "type": "order",
+      "focus": "5w1h",
+      "yue": "你幾時去泗水？",
+      "tokens": [
+        "kapan",
+        "Anda",
+        "pergi",
+        "ke",
+        "Surabaya"
+      ],
+      "answer": "Kapan Anda pergi ke Surabaya?",
+      "accept": [
+        "Anda pergi ke Surabaya kapan?",
+        "Anda kapan pergi ke Surabaya?"
+      ]
+    },
+    {
+      "id": "L1-11-1-x8",
+      "type": "order",
+      "focus": "interview",
+      "yue": "我有兩條問題想問你。",
+      "tokens": [
+        "saya",
+        "punya",
+        "dua",
+        "pertanyaan",
+        "untuk",
+        "Anda"
+      ],
+      "answer": "Saya punya dua pertanyaan untuk Anda.",
+      "accept": [
+        "Untuk Anda saya punya dua pertanyaan"
+      ]
+    },
+    {
+      "id": "L1-11-1-x9",
+      "type": "translate",
+      "focus": "5w1h",
+      "yue": "你做咩工？",
+      "answer": "Apa pekerjaan Anda?",
+      "accept": [
+        "Apa pekerjaan kamu?",
+        "Apa pekerjaan Bapak?",
+        "Apa pekerjaan Ibu?",
+        "Pekerjaan Anda apa?",
+        "Pekerjaan kamu apa?",
+        "Pekerjaan Bapak apa?",
+        "Pekerjaan Ibu apa?",
+        "Apa pekerjaanmu?",
+        "Pekerjaanmu apa?",
+        "Anda bekerja sebagai apa?",
+        "Kamu bekerja sebagai apa?",
+        "Bapak bekerja sebagai apa?",
+        "Ibu bekerja sebagai apa?",
+        "Anda kerja apa?",
+        "Kamu kerja apa?",
+        "Bapak kerja apa?",
+        "Ibu kerja apa?"
+      ]
+    },
+    {
+      "id": "L1-11-1-x10",
+      "type": "translate",
+      "focus": "5w1h",
+      "yue": "你點解學印尼語？",
+      "answer": "Mengapa Anda belajar bahasa Indonesia?",
+      "accept": [
+        "Kenapa Anda belajar bahasa Indonesia?",
+        "Mengapa kamu belajar bahasa Indonesia?",
+        "Mengapa Bapak belajar bahasa Indonesia?",
+        "Mengapa Ibu belajar bahasa Indonesia?",
+        "Kenapa kamu belajar bahasa Indonesia?",
+        "Kenapa Bapak belajar bahasa Indonesia?",
+        "Kenapa Ibu belajar bahasa Indonesia?",
+        "Anda belajar bahasa Indonesia kenapa?",
+        "Kamu belajar bahasa Indonesia kenapa?",
+        "Bapak belajar bahasa Indonesia kenapa?",
+        "Ibu belajar bahasa Indonesia kenapa?",
+        "Anda kenapa belajar bahasa Indonesia?",
+        "Kamu kenapa belajar bahasa Indonesia?"
+      ]
+    },
+    {
+      "id": "L1-11-1-x11",
+      "type": "translate",
+      "focus": "5w1h",
+      "yue": "受訪者幾時嚟？",
+      "answer": "Kapan narasumber datang?",
+      "accept": [
+        "Kapan narasumbernya datang?",
+        "Kapan narasumber itu datang?",
+        "Narasumber datang kapan?",
+        "Kapan narasumber akan datang?",
+        "Kapan narasumbernya akan datang?",
+        "Kapan narasumber itu akan datang?",
+        "Narasumbernya datang kapan?",
+        "Narasumber kapan datang?",
+        "Narasumbernya kapan datang?"
+      ]
+    },
+    {
+      "id": "L1-11-1-x12",
+      "type": "speak",
+      "focus": "interview",
+      "text": "Saya punya satu pertanyaan untuk Anda.",
+      "yue": "我有一條問題想問你。"
+    }
+  ]
+}

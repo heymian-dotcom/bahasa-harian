@@ -1,0 +1,436 @@
+{
+  "id": "L1-06-3",
+  "unit": "L1-06",
+  "title": "星期幾，幾月幾號",
+  "words": [
+    {
+      "id": "senin",
+      "text": "Senin",
+      "pron": "Sênin",
+      "pos": "名詞",
+      "yue": "星期一",
+      "en": "Monday",
+      "example": {
+        "id": "Hari Senin saya di Jakarta.",
+        "yue": "星期一我喺雅加達。"
+      }
+    },
+    {
+      "id": "selasa",
+      "text": "Selasa",
+      "pron": "Sêlasa",
+      "pos": "名詞",
+      "yue": "星期二",
+      "en": "Tuesday",
+      "example": {
+        "id": "Besok hari Selasa.",
+        "yue": "聽日星期二。"
+      }
+    },
+    {
+      "id": "rabu",
+      "text": "Rabu",
+      "pos": "名詞",
+      "yue": "星期三",
+      "en": "Wednesday",
+      "example": {
+        "id": "Hari ini hari Rabu.",
+        "yue": "今日星期三。"
+      }
+    },
+    {
+      "id": "kamis",
+      "text": "Kamis",
+      "pos": "名詞",
+      "yue": "星期四",
+      "en": "Thursday",
+      "example": {
+        "id": "Rapat hari Kamis jam sembilan.",
+        "yue": "星期四個會九點。"
+      }
+    },
+    {
+      "id": "jumat",
+      "text": "Jumat",
+      "pos": "名詞",
+      "yue": "星期五",
+      "en": "Friday",
+      "trap": "Jumat 是穆斯林每週聚禮的日子，中午時段很多男士會去清真寺，約訪時宜避開。",
+      "example": {
+        "id": "Hari Jumat dia datang.",
+        "yue": "佢星期五嚟。"
+      }
+    },
+    {
+      "id": "sabtu",
+      "text": "Sabtu",
+      "pos": "名詞",
+      "yue": "星期六",
+      "en": "Saturday",
+      "example": {
+        "id": "Kemarin hari Sabtu.",
+        "yue": "尋日係星期六。"
+      }
+    },
+    {
+      "id": "minggu",
+      "text": "Minggu",
+      "pos": "名詞",
+      "yue": "星期日；（細楷 minggu）星期",
+      "en": "Sunday; (lowercase) week",
+      "trap": "大楷 Minggu 是星期日，細楷 minggu 是「星期」：minggu ini 是今個星期。",
+      "example": {
+        "id": "Hari Minggu saya di rumah.",
+        "yue": "星期日我喺屋企。"
+      }
+    },
+    {
+      "id": "tanggal",
+      "text": "tanggal",
+      "pos": "名詞",
+      "yue": "日期、…號",
+      "en": "date",
+      "trap": "號數在月份之前：tanggal lima Mei 是五月五號。",
+      "example": {
+        "id": "Hari ini tanggal berapa?",
+        "yue": "今日幾號？"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "Januari",
+      "yue": "一月"
+    },
+    {
+      "text": "Februari",
+      "pron": "Fébruari",
+      "yue": "二月"
+    },
+    {
+      "text": "Maret",
+      "pron": "Marêt",
+      "yue": "三月"
+    },
+    {
+      "text": "April",
+      "yue": "四月"
+    },
+    {
+      "text": "Mei",
+      "pron": "Méi",
+      "yue": "五月"
+    },
+    {
+      "text": "Juni",
+      "yue": "六月"
+    },
+    {
+      "text": "Juli",
+      "yue": "七月"
+    },
+    {
+      "text": "Agustus",
+      "yue": "八月"
+    },
+    {
+      "text": "September",
+      "pron": "Séptémbêr",
+      "yue": "九月"
+    },
+    {
+      "text": "Oktober",
+      "pron": "Oktobêr",
+      "yue": "十月"
+    },
+    {
+      "text": "November",
+      "pron": "Novémbêr",
+      "yue": "十一月"
+    },
+    {
+      "text": "Desember",
+      "pron": "Désémbêr",
+      "yue": "十二月"
+    }
+  ],
+  "contrasts": [
+    [
+      "p",
+      "b"
+    ],
+    [
+      "k",
+      "g"
+    ],
+    [
+      "n",
+      "l"
+    ]
+  ],
+  "grammar": {
+    "point": "日期次序：星期、日、月、年",
+    "explain": "印尼語的日期由小到大，和英式寫法一樣，和中文相反：hari Senin, tanggal lima Mei（五月五號星期一）。如果有年份，放在最後。\n\n星期名前常加 hari：hari Rabu。星期和月份的首字母大寫。月份和英文很接近：Januari、Maret、Agustus。\n\n問日期：Tanggal berapa?（幾號？）。問星期幾：Hari apa?（星期幾？）",
+    "focus": "date",
+    "examples": [
+      {
+        "id": "Hari ini hari Rabu.",
+        "yue": "今日星期三。",
+        "gloss": "天／這／天／星期三"
+      },
+      {
+        "id": "Besok tanggal berapa?",
+        "yue": "聽日幾號？",
+        "gloss": "明天／日期／多少"
+      },
+      {
+        "id": "Rapat hari Senin, tanggal lima Mei.",
+        "yue": "個會喺五月五號星期一。",
+        "gloss": "會議／天／星期一／日期／五／五月"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Pak Agus, rapatnya hari apa?",
+      "yue": "Agus 先生，星期幾開會？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Hari Kamis, Mbak.",
+      "yue": "星期四，小姐。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Tanggal berapa?",
+      "yue": "幾號？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Tanggal sembilan Oktober.",
+      "yue": "十月九號。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Rapatnya mulai jam berapa?",
+      "yue": "會議幾點開始？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Jam sepuluh pagi, di kantor kami.",
+      "yue": "朝早十點，喺我哋辦公室。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-06-3-x1",
+      "type": "minimalPair",
+      "focus": "p-b",
+      "options": [
+        {
+          "text": "paku",
+          "yue": "釘"
+        },
+        {
+          "text": "baku",
+          "yue": "標準嘅"
+        }
+      ],
+      "answer": "baku"
+    },
+    {
+      "id": "L1-06-3-x2",
+      "type": "minimalPair",
+      "focus": "n-l",
+      "options": [
+        {
+          "text": "guna",
+          "yue": "用處"
+        },
+        {
+          "text": "gula",
+          "yue": "糖"
+        }
+      ],
+      "answer": "guna"
+    },
+    {
+      "id": "L1-06-3-x3",
+      "type": "dictation",
+      "focus": "date",
+      "text": "Hari Jumat tanggal berapa?",
+      "yue": "星期五係幾號？"
+    },
+    {
+      "id": "L1-06-3-x4",
+      "type": "dictation",
+      "focus": "date",
+      "text": "Besok hari Minggu, tanggal dua Februari.",
+      "yue": "聽日係二月二號星期日。"
+    },
+    {
+      "id": "L1-06-3-x5",
+      "type": "fill",
+      "focus": "date",
+      "sentence": "Hari ini hari Selasa. Besok hari ___.",
+      "yue": "今日星期二。聽日星期三。",
+      "options": [
+        "Rabu",
+        "Senin",
+        "Kamis"
+      ],
+      "answer": "Rabu"
+    },
+    {
+      "id": "L1-06-3-x6",
+      "type": "fill",
+      "focus": "date",
+      "sentence": "Kemarin hari Jumat. Hari ini hari ___.",
+      "yue": "尋日星期五。今日星期六。",
+      "answer": "Sabtu"
+    },
+    {
+      "id": "L1-06-3-x7",
+      "type": "order",
+      "focus": "date",
+      "yue": "五月五號星期一。",
+      "tokens": [
+        "hari",
+        "Senin",
+        "tanggal",
+        "lima",
+        "Mei"
+      ],
+      "answer": "Hari Senin, tanggal lima Mei.",
+      "accept": [
+        "Tanggal lima Mei hari Senin"
+      ]
+    },
+    {
+      "id": "L1-06-3-x8",
+      "type": "order",
+      "focus": "date",
+      "yue": "今日幾號？",
+      "tokens": [
+        "hari",
+        "ini",
+        "tanggal",
+        "berapa"
+      ],
+      "answer": "Hari ini tanggal berapa?",
+      "accept": [
+        "Tanggal berapa hari ini"
+      ]
+    },
+    {
+      "id": "L1-06-3-x9",
+      "type": "translate",
+      "focus": "date",
+      "yue": "今日星期四。",
+      "answer": "Hari ini hari Kamis.",
+      "accept": [
+        "Hari ini Kamis",
+        "Sekarang hari Kamis",
+        "Ini hari Kamis",
+        "Sekarang Kamis"
+      ]
+    },
+    {
+      "id": "L1-06-3-x10",
+      "type": "translate",
+      "focus": "date",
+      "yue": "會議喺八月十號。",
+      "answer": "Rapat tanggal sepuluh Agustus.",
+      "accept": [
+        "Rapatnya tanggal sepuluh Agustus",
+        "Rapat itu tanggal sepuluh Agustus",
+        "Tanggal sepuluh Agustus ada rapat",
+        "Ada rapat tanggal sepuluh Agustus",
+        "Rapat pada tanggal sepuluh Agustus",
+        "Rapatnya pada tanggal sepuluh Agustus",
+        "Rapat itu pada tanggal sepuluh Agustus",
+        "Rapat diadakan tanggal sepuluh Agustus"
+      ]
+    },
+    {
+      "id": "L1-06-3-x11",
+      "type": "speak",
+      "focus": "date",
+      "text": "Hari Sabtu, tanggal enam Desember.",
+      "yue": "十二月六號星期六。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一段會議日程的短消息，找出開會的日子和時間。",
+    "lines": [
+      {
+        "id": "Rapat besar di Jakarta mulai hari Senin, tanggal tiga Maret.",
+        "yue": "雅加達嘅大型會議喺三月三號星期一開始。"
+      },
+      {
+        "id": "Hari Senin rapat mulai pukul sembilan pagi.",
+        "yue": "星期一朝早九點開會。"
+      },
+      {
+        "id": "Jurnalis dari Australia juga datang.",
+        "yue": "由澳洲嚟嘅記者都會到。"
+      },
+      {
+        "id": "Rapat itu selesai hari Rabu, tanggal lima Maret.",
+        "yue": "個會喺三月五號星期三結束。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "L1-06-3-j1",
+        "type": "fill",
+        "focus": "date",
+        "sentence": "Rapat itu selesai hari ___.",
+        "yue": "個會星期幾結束？",
+        "options": [
+          "Rabu",
+          "Senin",
+          "Selasa"
+        ],
+        "answer": "Rabu"
+      },
+      {
+        "id": "L1-06-3-j2",
+        "type": "fill",
+        "focus": "date",
+        "sentence": "Rapat mulai tanggal ___ Maret.",
+        "yue": "個會三月幾號開始？",
+        "options": [
+          "tiga",
+          "lima",
+          "sembilan"
+        ],
+        "answer": "tiga"
+      },
+      {
+        "id": "L1-06-3-j3",
+        "type": "translate",
+        "focus": "date",
+        "yue": "由澳洲嚟嘅記者都嚟。",
+        "answer": "Jurnalis dari Australia juga datang.",
+        "accept": [
+          "Jurnalis dari Australia datang juga",
+          "Jurnalis Australia juga datang",
+          "Wartawan dari Australia juga datang",
+          "Wartawan Australia juga datang",
+          "Jurnalis dari Australia juga akan datang",
+          "Para jurnalis dari Australia juga datang",
+          "Jurnalis asal Australia juga datang"
+        ]
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "journalistTask.lines[0].id",
+      "reason": "用「rapat besar」表示大型會議（konferensi 未教），新聞體是否自然請確認。"
+    }
+  ]
+}

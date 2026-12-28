@@ -1,0 +1,312 @@
+{
+  "id": "L1-07-1",
+  "unit": "L1-07",
+  "title": "車站喺邊？",
+  "words": [
+    {
+      "id": "stasiun",
+      "text": "stasiun",
+      "pos": "名詞",
+      "yue": "火車站",
+      "en": "railway station",
+      "enBridge": "和英文 station 同源。",
+      "example": {
+        "id": "Stasiun di mana?",
+        "yue": "火車站喺邊？"
+      }
+    },
+    {
+      "id": "bandara",
+      "text": "bandara",
+      "pos": "名詞",
+      "yue": "機場",
+      "en": "airport",
+      "example": {
+        "id": "Bandara jauh? Tidak, dekat.",
+        "yue": "機場遠唔遠？唔遠，好近。"
+      }
+    },
+    {
+      "id": "hotel",
+      "text": "hotel",
+      "pron": "hotél",
+      "pos": "名詞",
+      "yue": "酒店",
+      "en": "hotel",
+      "example": {
+        "id": "Saya tinggal di hotel.",
+        "yue": "我住喺酒店。"
+      }
+    },
+    {
+      "id": "dekat",
+      "text": "dekat",
+      "pron": "dêkat",
+      "pos": "形容詞",
+      "yue": "近",
+      "en": "near",
+      "example": {
+        "id": "Hotel saya dekat stasiun.",
+        "yue": "我間酒店喺火車站附近。"
+      }
+    },
+    {
+      "id": "jauh",
+      "text": "jauh",
+      "pos": "形容詞",
+      "yue": "遠",
+      "en": "far",
+      "example": {
+        "id": "Kantor kami jauh dari stasiun.",
+        "yue": "我哋辦公室離火車站好遠。"
+      },
+      "enBridge": "jauh dari X 和英文 far from X 結構一樣，dari 就是 from。"
+    },
+    {
+      "id": "sebelah",
+      "text": "sebelah",
+      "pron": "sêbêlah",
+      "pos": "名詞",
+      "yue": "隔籬、…邊",
+      "en": "side; next to",
+      "trap": "di sebelah hotel 是「酒店隔籬」；di sebelah kiri 是「喺左邊」。",
+      "example": {
+        "id": "Restoran itu di sebelah hotel.",
+        "yue": "嗰間餐廳喺酒店隔籬。"
+      }
+    },
+    {
+      "id": "depan",
+      "text": "depan",
+      "pron": "dêpan",
+      "pos": "名詞",
+      "yue": "前面",
+      "en": "front",
+      "example": {
+        "id": "Saya di depan hotel.",
+        "yue": "我喺酒店前面。"
+      }
+    },
+    {
+      "id": "belakang",
+      "text": "belakang",
+      "pron": "bêlakang",
+      "pos": "名詞",
+      "yue": "後面",
+      "en": "back; behind",
+      "trap": "印尼語是「喺後面／車站」：di belakang stasiun，和粵語「車站後面」次序相反。",
+      "example": {
+        "id": "Kantor itu di belakang stasiun.",
+        "yue": "嗰間辦公室喺火車站後面。"
+      }
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "h",
+      ""
+    ],
+    [
+      "k",
+      "g"
+    ]
+  ],
+  "grammar": {
+    "point": "di + 地點；di depan / di belakang / di sebelah",
+    "explain": "di 表示「喺」：di Jakarta、di kantor。問地點用 di mana，例如 Stasiun di mana? 印尼語不需要另外的動詞「係」或「喺度」。\n\n方位詞的次序是 di + 方位 + 地點：di depan hotel（酒店前面）、di belakang stasiun（車站後面）、di sebelah restoran（餐廳隔籬）。和粵語「酒店前面」剛好相反，像英文 in front of the hotel。\n\ndi 作介詞時要和後面的詞分開寫。dekat 和 jauh 可直接描述地方：dekat stasiun、jauh dari stasiun。",
+    "focus": "di",
+    "examples": [
+      {
+        "id": "Stasiun di mana?",
+        "yue": "火車站喺邊？",
+        "gloss": "火車站／在／哪裏"
+      },
+      {
+        "id": "Stasiun di belakang hotel.",
+        "yue": "火車站喺酒店後面。",
+        "gloss": "火車站／在／後面／酒店"
+      },
+      {
+        "id": "Saya di depan restoran.",
+        "yue": "我喺餐廳前面。",
+        "gloss": "我／在／前面／餐廳"
+      },
+      {
+        "id": "Bandara jauh dari hotel.",
+        "yue": "機場離酒店好遠。",
+        "gloss": "機場／遠／由／酒店"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Maaf, Pak. Stasiun di mana?",
+      "yue": "唔好意思，先生。火車站喺邊？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Di belakang hotel itu, Mbak.",
+      "yue": "喺嗰間酒店後面，小姐。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Jauh?",
+      "yue": "遠唔遠？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Tidak, dekat. Di sebelah restoran.",
+      "yue": "唔遠，好近。喺餐廳隔籬。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Bandara juga dekat?",
+      "yue": "機場都近唔近？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Tidak, Mbak. Bandara jauh.",
+      "yue": "唔近，小姐。機場好遠。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-07-1-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "tari",
+          "yue": "舞"
+        },
+        {
+          "text": "dari",
+          "yue": "由、嚟自"
+        }
+      ],
+      "answer": "dari"
+    },
+    {
+      "id": "L1-07-1-x2",
+      "type": "minimalPair",
+      "focus": "final-h",
+      "options": [
+        {
+          "text": "bawa",
+          "yue": "帶、攞"
+        },
+        {
+          "text": "bawah",
+          "yue": "下面"
+        }
+      ],
+      "answer": "bawah"
+    },
+    {
+      "id": "L1-07-1-x3",
+      "type": "dictation",
+      "focus": "di",
+      "text": "Saya di depan hotel.",
+      "yue": "我喺酒店前面。"
+    },
+    {
+      "id": "L1-07-1-x4",
+      "type": "dictation",
+      "focus": "k-g",
+      "text": "Stasiun itu dekat kantor saya.",
+      "yue": "嗰個火車站近我辦公室。"
+    },
+    {
+      "id": "L1-07-1-x5",
+      "type": "fill",
+      "focus": "ke-dari",
+      "sentence": "Hotel saya jauh ___ stasiun.",
+      "yue": "我間酒店離火車站好遠。",
+      "options": [
+        "dari",
+        "di",
+        "dengan"
+      ],
+      "answer": "dari"
+    },
+    {
+      "id": "L1-07-1-x6",
+      "type": "fill",
+      "focus": "di",
+      "sentence": "Restoran itu di ___ hotel.",
+      "yue": "嗰間餐廳喺酒店後面。",
+      "answer": "belakang"
+    },
+    {
+      "id": "L1-07-1-x7",
+      "type": "order",
+      "focus": "di",
+      "yue": "嗰間酒店喺火車站前面。",
+      "tokens": [
+        "hotel",
+        "itu",
+        "di",
+        "depan",
+        "stasiun"
+      ],
+      "answer": "Hotel itu di depan stasiun."
+    },
+    {
+      "id": "L1-07-1-x8",
+      "type": "order",
+      "focus": "di",
+      "yue": "火車站喺餐廳隔籬。",
+      "tokens": [
+        "stasiun",
+        "di",
+        "sebelah",
+        "restoran"
+      ],
+      "answer": "Stasiun di sebelah restoran."
+    },
+    {
+      "id": "L1-07-1-x9",
+      "type": "translate",
+      "focus": "di",
+      "yue": "機場喺邊？",
+      "answer": "Bandara di mana?",
+      "accept": [
+        "Di mana bandara?",
+        "Di mana bandaranya?",
+        "Bandaranya di mana?",
+        "Di manakah bandara?",
+        "Bandar udara di mana?",
+        "Di mana bandar udara?"
+      ]
+    },
+    {
+      "id": "L1-07-1-x10",
+      "type": "translate",
+      "focus": "di",
+      "yue": "我間酒店好近火車站。",
+      "answer": "Hotel saya dekat stasiun.",
+      "accept": [
+        "Hotel saya dekat dengan stasiun",
+        "Hotel saya dekat dari stasiun",
+        "Hotelku dekat stasiun",
+        "Hotelku dekat dengan stasiun",
+        "Hotel aku dekat stasiun",
+        "Hotel saya sangat dekat dengan stasiun",
+        "Hotel saya sangat dekat stasiun",
+        "Hotel saya dekat sekali dengan stasiun"
+      ]
+    },
+    {
+      "id": "L1-07-1-x11",
+      "type": "speak",
+      "focus": "di",
+      "text": "Maaf, stasiun di mana?",
+      "yue": "唔好意思，火車站喺邊？"
+    }
+  ]
+}

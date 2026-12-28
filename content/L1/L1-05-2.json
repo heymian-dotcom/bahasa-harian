@@ -1,0 +1,346 @@
+{
+  "id": "L1-05-2",
+  "unit": "L1-05",
+  "title": "唔該，一杯茶",
+  "words": [
+    {
+      "id": "minta",
+      "text": "minta",
+      "pos": "動詞",
+      "yue": "（請）畀我",
+      "en": "to ask for; may I have",
+      "example": {
+        "id": "Mbak, minta nasi goreng dua.",
+        "yue": "姐，唔該兩個炒飯。"
+      }
+    },
+    {
+      "id": "teh",
+      "text": "teh",
+      "pron": "téh",
+      "pos": "名詞",
+      "yue": "茶",
+      "en": "tea",
+      "trap": "字尾 h 要輕輕呼出。",
+      "example": {
+        "id": "Saya mau teh panas.",
+        "yue": "我要熱茶。"
+      }
+    },
+    {
+      "id": "es",
+      "text": "es",
+      "pron": "és",
+      "pos": "名詞",
+      "yue": "冰",
+      "en": "ice",
+      "trap": "es teh 是凍茶；es 放在前面是固定說法。",
+      "example": {
+        "id": "Minta es teh, Mas.",
+        "yue": "哥，唔該要凍茶。"
+      }
+    },
+    {
+      "id": "panas",
+      "text": "panas",
+      "pos": "形容詞",
+      "yue": "熱",
+      "en": "hot",
+      "example": {
+        "id": "Supnya masih panas.",
+        "yue": "個湯仲好熱。"
+      }
+    },
+    {
+      "id": "gelas",
+      "text": "gelas",
+      "pron": "gêlas",
+      "pos": "名詞",
+      "yue": "玻璃杯、（一）杯",
+      "en": "glass",
+      "example": {
+        "id": "Gelas itu bersih.",
+        "yue": "嗰隻杯好乾淨。"
+      }
+    },
+    {
+      "id": "botol",
+      "text": "botol",
+      "pos": "名詞",
+      "yue": "樽",
+      "en": "bottle",
+      "example": {
+        "id": "Minta air dua botol.",
+        "yue": "唔該兩樽水。"
+      }
+    },
+    {
+      "id": "lagi",
+      "text": "lagi",
+      "pos": "副詞",
+      "yue": "再、多",
+      "en": "again, more",
+      "example": {
+        "id": "Bapak mau kopi lagi?",
+        "yue": "先生，仲要唔要咖啡？"
+      }
+    },
+    {
+      "id": "untuk",
+      "text": "untuk",
+      "pos": "介詞",
+      "yue": "為咗、畀",
+      "en": "for",
+      "example": {
+        "id": "Kopi ini untuk Bapak.",
+        "yue": "呢杯咖啡係畀你嘅，先生。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "segelas",
+      "pron": "sêgêlas",
+      "yue": "一杯"
+    },
+    {
+      "text": "sebotol",
+      "pron": "sêbotol",
+      "yue": "一樽"
+    }
+  ],
+  "contrasts": [
+    [
+      "k",
+      "g"
+    ],
+    [
+      "t",
+      "d"
+    ],
+    [
+      "h",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "minta + 名詞；用容器做量詞",
+    "explain": "點東西用 minta，即「唔該畀我」，比 mau 客氣：Minta es teh。\n\n數量用容器來數：dua botol air（兩樽水）、dua gelas teh（兩杯茶）。「一」可以縮成 se-，直接連着寫：segelas（一杯）、sebotol（一樽）。\n\n在食店口語中，數量也常放在最後：es teh satu。\n\n想再要一份，說 satu lagi（再嚟一個）。",
+    "focus": "minta",
+    "examples": [
+      {
+        "id": "Minta segelas teh panas.",
+        "yue": "唔該畀杯熱茶我。",
+        "gloss": "請給／一杯／茶／熱"
+      },
+      {
+        "id": "Minta dua botol air putih.",
+        "yue": "唔該兩樽清水。",
+        "gloss": "請給／兩／瓶／水／白"
+      },
+      {
+        "id": "Es teh satu lagi, Mas.",
+        "yue": "哥，唔該再嚟一杯凍茶。",
+        "gloss": "冰／茶／一／再／哥"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Selamat siang, Bu. Mau minum apa?",
+      "yue": "女士，午安。想飲乜嘢？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Minta es teh satu, Mbak.",
+      "yue": "姐，唔該一杯凍茶。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Untuk Bapak?",
+      "yue": "先生你呢？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Saya minta kopi panas dan sebotol air putih.",
+      "yue": "唔該我要熱咖啡同一樽清水。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Es teh ini enak. Minta satu lagi, Mbak.",
+      "yue": "呢杯凍茶好好飲。姐，唔該再嚟一杯。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Baik, Bu.",
+      "yue": "好嘅，女士。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-05-2-x1",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [
+        {
+          "text": "karam",
+          "yue": "沉沒"
+        },
+        {
+          "text": "garam",
+          "yue": "鹽"
+        }
+      ],
+      "answer": "garam"
+    },
+    {
+      "id": "L1-05-2-x2",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "pantai",
+          "yue": "沙灘"
+        },
+        {
+          "text": "pandai",
+          "yue": "叻、聰明"
+        }
+      ],
+      "answer": "pandai"
+    },
+    {
+      "id": "L1-05-2-x3",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Minta es teh satu, Mas.",
+      "yue": "哥，唔該一杯凍茶。"
+    },
+    {
+      "id": "L1-05-2-x4",
+      "type": "dictation",
+      "focus": "minta",
+      "text": "Kopi panas untuk Bapak.",
+      "yue": "熱咖啡係畀先生你嘅。"
+    },
+    {
+      "id": "L1-05-2-x5",
+      "type": "fill",
+      "focus": "minta",
+      "sentence": "___ segelas air putih, Mbak.",
+      "yue": "姐，唔該畀杯清水我。",
+      "options": [
+        "Minta",
+        "Suka",
+        "Punya"
+      ],
+      "answer": "Minta"
+    },
+    {
+      "id": "L1-05-2-x6",
+      "type": "fill",
+      "focus": "classifiers",
+      "sentence": "Saya minta dua ___ air.",
+      "yue": "（指樽裝水）我要兩樽水。",
+      "answer": "botol"
+    },
+    {
+      "id": "L1-05-2-x7",
+      "type": "order",
+      "focus": "noun-sentence",
+      "yue": "呢杯茶係畀女士你嘅。",
+      "tokens": [
+        "teh",
+        "ini",
+        "untuk",
+        "Ibu"
+      ],
+      "answer": "Teh ini untuk Ibu.",
+      "accept": [
+        "Untuk Ibu teh ini"
+      ]
+    },
+    {
+      "id": "L1-05-2-x8",
+      "type": "order",
+      "focus": "minta",
+      "yue": "唔該，再嚟一杯凍茶。",
+      "tokens": [
+        "minta",
+        "es",
+        "teh",
+        "satu",
+        "lagi"
+      ],
+      "answer": "Minta es teh satu lagi.",
+      "accept": [
+        "Minta satu es teh lagi",
+        "Minta satu lagi es teh",
+        "Minta es teh lagi satu",
+        "Minta lagi satu es teh"
+      ]
+    },
+    {
+      "id": "L1-05-2-x9",
+      "type": "translate",
+      "focus": "minta",
+      "yue": "唔該，畀杯熱茶我。",
+      "answer": "Minta segelas teh panas.",
+      "accept": [
+        "Minta teh panas satu",
+        "Minta teh panas",
+        "Minta satu gelas teh panas",
+        "Minta teh panas segelas",
+        "Minta teh panas satu gelas",
+        "Minta satu teh panas",
+        "Saya minta segelas teh panas",
+        "Saya minta teh panas",
+        "Boleh minta segelas teh panas?",
+        "Boleh minta teh panas?",
+        "Aku minta segelas teh panas"
+      ]
+    },
+    {
+      "id": "L1-05-2-x10",
+      "type": "translate",
+      "focus": "classifiers",
+      "yue": "唔該，畀兩樽清水我。",
+      "answer": "Minta dua botol air putih.",
+      "accept": [
+        "Minta air putih dua botol",
+        "Saya minta dua botol air putih",
+        "Saya minta air putih dua botol",
+        "Minta dua botol air mineral",
+        "Minta air mineral dua botol",
+        "Boleh minta dua botol air putih?"
+      ]
+    },
+    {
+      "id": "L1-05-2-x11",
+      "type": "translate",
+      "focus": "minta",
+      "yue": "（問一位男士，用 Bapak）你仲要唔要咖啡？",
+      "answer": "Bapak mau kopi lagi?",
+      "accept": [
+        "Mau kopi lagi, Pak?",
+        "Anda mau kopi lagi?",
+        "Pak, mau kopi lagi?",
+        "Apakah Bapak mau kopi lagi?",
+        "Apakah Anda mau kopi lagi?",
+        "Bapak mau minum kopi lagi?",
+        "Mau kopi lagi?",
+        "Bapak masih mau kopi?",
+        "Anda masih mau kopi?",
+        "Mau tambah kopi, Pak?"
+      ]
+    },
+    {
+      "id": "L1-05-2-x12",
+      "type": "speak",
+      "focus": "final-h",
+      "text": "Saya mau teh panas.",
+      "yue": "我要熱茶。"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     {
       "id": "selamat", "text": "selamat", "pron": "sêlamat", "pos": "形容詞",
       "yue": "平安；（問候語開頭）", "en": "safe; (in greetings) good …",
-      "trap": "單獨說 selamat 不是「你好」，後面要加時段：selamat pagi、selamat malam。",
+      "trap": "單獨說 selamat 是「恭喜」，不是「你好」。打招呼要在後面加時段：selamat pagi、selamat malam。",
       "example": { "id": "Selamat pagi, Bapak.", "yue": "早晨，先生。" }
     },
     {
@@ -83,7 +83,8 @@
     },
     {
       "id": "L1-01-1-x7", "type": "order", "focus": "noun-sentence",
-      "yue": "我個名叫 Maya。", "tokens": ["nama", "saya", "Maya"], "answer": "Nama saya Maya."
+      "yue": "我個名叫 Maya。", "tokens": ["nama", "saya", "Maya"], "answer": "Nama saya Maya.",
+      "accept": ["Maya nama saya"]
     },
     {
       "id": "L1-01-1-x8", "type": "order", "focus": "noun-sentence",
@@ -92,12 +93,12 @@
     {
       "id": "L1-01-1-x9", "type": "translate", "focus": "noun-sentence",
       "yue": "我係老師。", "answer": "Saya guru.",
-      "accept": ["Saya seorang guru", "Saya adalah guru", "Saya adalah seorang guru", "Aku guru"]
+      "accept": ["Saya seorang guru", "Saya adalah guru", "Saya adalah seorang guru", "Aku guru", "Aku seorang guru", "Aku adalah guru", "Aku adalah seorang guru"]
     },
     {
       "id": "L1-01-1-x10", "type": "translate", "focus": "greeting",
       "yue": "幾好，多謝。", "answer": "Baik, terima kasih.",
-      "accept": ["Kabar baik, terima kasih", "Baik-baik saja, terima kasih", "Baik, makasih"]
+      "accept": ["Kabar baik, terima kasih", "Kabar saya baik, terima kasih", "Saya baik, terima kasih", "Baik-baik saja, terima kasih", "Saya baik-baik saja, terima kasih", "Baik, makasih"]
     },
     {
       "id": "L1-01-1-x11", "type": "speak", "focus": "n-l",

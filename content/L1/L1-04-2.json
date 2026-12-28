@@ -1,0 +1,329 @@
+{
+  "id": "L1-04-2",
+  "unit": "L1-04",
+  "title": "你結咗婚未？",
+  "words": [
+    {
+      "id": "kamu",
+      "text": "kamu",
+      "pos": "代詞",
+      "yue": "你（熟人）",
+      "en": "you (informal)",
+      "trap": "對受訪者、長輩和陌生人不要用 kamu。",
+      "example": {
+        "id": "Siapa nama kamu?",
+        "yue": "（問小朋友）你叫咩名呀？"
+      }
+    },
+    {
+      "id": "suami",
+      "text": "suami",
+      "pos": "名詞",
+      "yue": "老公",
+      "en": "husband",
+      "example": {
+        "id": "Suami saya dari Bandung.",
+        "yue": "我老公由萬隆嚟。"
+      }
+    },
+    {
+      "id": "istri",
+      "text": "istri",
+      "pos": "名詞",
+      "yue": "老婆",
+      "en": "wife",
+      "example": {
+        "id": "Istri Pak Hasan guru.",
+        "yue": "Hasan 先生嘅太太係老師。"
+      }
+    },
+    {
+      "id": "laki-laki",
+      "text": "laki-laki",
+      "pos": "名詞",
+      "yue": "男人、男性",
+      "en": "man, male",
+      "trap": "不是複數，這個詞本身就要重疊。單說 laki 是口語，而且常解作「老公」。",
+      "example": {
+        "id": "Kakak laki-laki saya tinggal di Medan.",
+        "yue": "我阿哥住喺棉蘭。"
+      }
+    },
+    {
+      "id": "perempuan",
+      "text": "perempuan",
+      "pron": "pêrêmpuan",
+      "pos": "名詞",
+      "yue": "女人、女性",
+      "en": "woman, female",
+      "example": {
+        "id": "Anak perempuan saya masih kecil.",
+        "yue": "我個女仲好細個。"
+      }
+    },
+    {
+      "id": "tinggal",
+      "text": "tinggal",
+      "pos": "動詞",
+      "yue": "住",
+      "en": "to live, to reside",
+      "example": {
+        "id": "Saya tinggal di Hong Kong.",
+        "yue": "我住喺香港。"
+      }
+    },
+    {
+      "id": "di",
+      "text": "di",
+      "pos": "介詞",
+      "yue": "喺",
+      "en": "in, at",
+      "trap": "di 和後面的地方分開寫。",
+      "example": {
+        "id": "Bu Lina tinggal di Bali.",
+        "yue": "Lina 女士住喺峇里。"
+      }
+    },
+    {
+      "id": "menikah",
+      "text": "menikah",
+      "pron": "mênikah",
+      "pos": "動詞",
+      "yue": "結婚",
+      "en": "to marry, to get married",
+      "informal": "nikah",
+      "root": "nikah",
+      "example": {
+        "id": "Apakah Anda sudah menikah?",
+        "yue": "請問你結咗婚未？"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "apakah",
+      "yue": "（正式）係咪…？"
+    }
+  ],
+  "contrasts": [
+    [
+      "t",
+      "d"
+    ],
+    [
+      "k",
+      "g"
+    ],
+    [
+      "h",
+      ""
+    ]
+  ],
+  "grammar": {
+    "point": "Anda / kamu 怎樣選",
+    "explain": "Anda 是客氣而中性的「你」，寫作時大寫開頭，適合問卷、廣播和不熟的成年人。kamu 只用於朋友、同輩熟人和小朋友。\n\n面對面採訪時，更有禮貌的做法是用 Bapak／Ibu 代替「你」：Ibu tinggal di mana?\n\n正式的是非問句，在句首加 apakah：Apakah Anda sudah menikah? 口語多數省去，只靠語調。\n\n「住喺邊度」是 tinggal di mana；「住喺某地」是 tinggal di 加地名。",
+    "focus": "anda-kamu",
+    "examples": [
+      {
+        "id": "Anda tinggal di mana?",
+        "yue": "你住喺邊度？",
+        "gloss": "您／住／在／哪裏"
+      },
+      {
+        "id": "Kamu tinggal di mana?",
+        "yue": "（對熟人）你住喺邊呀？",
+        "gloss": "你／住／在／哪裏"
+      },
+      {
+        "id": "Apakah Ibu sudah menikah?",
+        "yue": "請問女士你結咗婚未？",
+        "gloss": "是否／女士／已經／結婚"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Ibu tinggal di mana?",
+      "yue": "女士，你住喺邊度？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Saya tinggal di Bogor.",
+      "yue": "我住喺茂物。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Apakah Ibu sudah menikah?",
+      "yue": "請問你結咗婚未？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Ya, sudah. Suami saya guru.",
+      "yue": "結咗喇。我老公係老師。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ibu punya anak?",
+      "yue": "你有冇細路？"
+    },
+    {
+      "speaker": "Wati",
+      "id": "Ya, dua. Satu perempuan, satu laki-laki.",
+      "yue": "有呀，兩個。一個女，一個仔。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L1-04-2-x1",
+      "type": "minimalPair",
+      "focus": "t-d",
+      "options": [
+        {
+          "text": "tari",
+          "yue": "舞"
+        },
+        {
+          "text": "dari",
+          "yue": "由、嚟自"
+        }
+      ],
+      "answer": "dari"
+    },
+    {
+      "id": "L1-04-2-x2",
+      "type": "minimalPair",
+      "focus": "k-g",
+      "options": [
+        {
+          "text": "kaji",
+          "yue": "研究"
+        },
+        {
+          "text": "gaji",
+          "yue": "人工、薪水"
+        }
+      ],
+      "answer": "gaji"
+    },
+    {
+      "id": "L1-04-2-x3",
+      "type": "dictation",
+      "focus": "t-d",
+      "text": "Anda tinggal di mana?",
+      "yue": "你住喺邊度？"
+    },
+    {
+      "id": "L1-04-2-x4",
+      "type": "dictation",
+      "focus": "final-h",
+      "text": "Apakah Anda sudah menikah?",
+      "yue": "請問你結咗婚未？"
+    },
+    {
+      "id": "L1-04-2-x5",
+      "type": "fill",
+      "focus": "anda-kamu",
+      "sentence": "Siapa nama ___?",
+      "yue": "（問一個小朋友）你叫咩名呀？",
+      "options": [
+        "kamu",
+        "Anda",
+        "dia"
+      ],
+      "answer": "kamu"
+    },
+    {
+      "id": "L1-04-2-x6",
+      "type": "fill",
+      "focus": "di",
+      "sentence": "Saya tinggal ___ Jakarta.",
+      "yue": "我住喺雅加達。",
+      "answer": "di"
+    },
+    {
+      "id": "L1-04-2-x7",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "Hasan 先生嘅太太住喺峇里。",
+      "tokens": [
+        "istri",
+        "Pak",
+        "Hasan",
+        "tinggal",
+        "di",
+        "Bali"
+      ],
+      "answer": "Istri Pak Hasan tinggal di Bali."
+    },
+    {
+      "id": "L1-04-2-x8",
+      "type": "order",
+      "focus": "question",
+      "yue": "（正式）請問你結咗婚未？",
+      "tokens": [
+        "apakah",
+        "Anda",
+        "sudah",
+        "menikah"
+      ],
+      "answer": "Apakah Anda sudah menikah?"
+    },
+    {
+      "id": "L1-04-2-x9",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "我老公係澳洲人。",
+      "answer": "Suami saya orang Australia.",
+      "accept": [
+        "Suami saya adalah orang Australia",
+        "Suami saya seorang warga Australia",
+        "Suamiku orang Australia",
+        "Suami aku orang Australia",
+        "Suami saya dari Australia",
+        "Suamiku adalah orang Australia",
+        "Suami saya adalah warga negara Australia",
+        "Suami saya warga negara Australia"
+      ]
+    },
+    {
+      "id": "L1-04-2-x10",
+      "type": "translate",
+      "focus": "address",
+      "yue": "（問一位男士）你太太住喺邊度？",
+      "answer": "Istri Bapak tinggal di mana?",
+      "accept": [
+        "Istri Anda tinggal di mana?",
+        "Di mana istri Bapak tinggal?",
+        "Di mana istri Anda tinggal?",
+        "Bapak, istri Bapak tinggal di mana?",
+        "Pak, istri Bapak tinggal di mana?",
+        "Pak, istri Anda tinggal di mana?",
+        "Di mana tempat tinggal istri Bapak?"
+      ]
+    },
+    {
+      "id": "L1-04-2-x11",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "我個仔結咗婚喇。",
+      "answer": "Anak laki-laki saya sudah menikah.",
+      "accept": [
+        "Anak laki-laki saya sudah nikah",
+        "Anak laki-laki saya sudah kawin",
+        "Anak laki-laki aku sudah menikah",
+        "Anak laki-lakiku sudah menikah",
+        "Putra saya sudah menikah",
+        "Anak lelaki saya sudah menikah",
+        "Anak saya yang laki-laki sudah menikah"
+      ]
+    },
+    {
+      "id": "L1-04-2-x12",
+      "type": "speak",
+      "focus": "t-d",
+      "text": "Saya tinggal di Hong Kong.",
+      "yue": "我住喺香港。"
+    }
+  ]
+}

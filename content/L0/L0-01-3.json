@@ -53,7 +53,7 @@
       "pos": "名詞",
       "yue": "左、左邊",
       "en": "left",
-      "example": { "id": "Kiri, Bapak.", "yue": "左邊呀，師傅。" }
+      "example": { "id": "Ini kiri, itu kanan.", "yue": "呢邊係左，嗰邊係右。" }
     },
     {
       "id": "kanan",
@@ -62,7 +62,7 @@
       "yue": "右、右邊",
       "en": "right",
       "trap": "兩個都是 n；讀成 l 就聽不明。",
-      "example": { "id": "Kanan, Bapak.", "yue": "右邊呀，師傅。" }
+      "example": { "id": "Kanan, Bapak. Itu rumah guru.", "yue": "右邊呀，先生。嗰間係老師屋企。" }
     },
     {
       "id": "baru",
@@ -86,7 +86,7 @@
   },
   "dialogue": [
     { "speaker": "Rina", "id": "Pagi, Bapak Budi. Ini rumah baru?", "yue": "早晨，Budi 先生。呢間係新屋？" },
-    { "speaker": "Budi", "id": "Ini rumah lama. Itu rumah baru.", "yue": "呢間係舊屋，嗰間先係新屋。" },
+    { "speaker": "Budi", "id": "Ini rumah lama. Itu rumah baru.", "yue": "呢間係舊屋，嗰間係新屋。" },
     { "speaker": "Rina", "id": "Itu? Kiri?", "yue": "嗰間？左邊？" },
     { "speaker": "Budi", "id": "Kanan.", "yue": "右邊。" },
     { "speaker": "Rina", "id": "Besar!", "yue": "好大間呀！" }
@@ -142,7 +142,7 @@
     {
       "id": "L0-01-3-x9",
       "type": "order",
-      "focus": "r-l",
+      "focus": "adj-after",
       "yue": "呢啲係五間大屋。",
       "tokens": ["ini", "lima", "rumah", "besar"],
       "answer": "Ini lima rumah besar."
@@ -150,25 +150,25 @@
     {
       "id": "L0-01-3-x10",
       "type": "translate",
-      "focus": "r-l",
+      "focus": "noun-sentence",
       "yue": "嗰杯係水。",
       "answer": "Itu air.",
-      "accept": ["Itu adalah air"]
+      "accept": ["Itu adalah air", "Itu segelas air", "Itu air putih"]
     },
     {
       "id": "L0-01-3-x11",
       "type": "translate",
-      "focus": "r-l",
+      "focus": "adj-after",
       "yue": "呢間係新屋。",
       "answer": "Ini rumah baru.",
-      "accept": ["Ini adalah rumah baru", "Ini sebuah rumah baru"]
+      "accept": ["Ini adalah rumah baru", "Ini sebuah rumah baru", "Ini adalah sebuah rumah baru"]
     },
     {
       "id": "L0-01-3-x12",
       "type": "speak",
       "focus": "r-l",
-      "text": "Kiri rumah lama, kanan rumah baru.",
-      "yue": "左邊係舊屋，右邊係新屋。"
+      "text": "Ini rumah lama, itu rumah baru.",
+      "yue": "呢間係舊屋，嗰間係新屋。"
     }
   ]
 }

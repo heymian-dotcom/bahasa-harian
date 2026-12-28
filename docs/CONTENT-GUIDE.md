@@ -45,4 +45,18 @@
 
 ## 常見問題（審校後補充）
 
-（單元 2 審校後填寫）
+- 介紹存在的東西用 Ada，不要用 Itu sebuah…／Itu seekor…：誤「Itu sebuah kursi.」→ 正「Ada sebuah kursi.」；說「那是…」就不加量詞：「Itu anjing saya.」
+- 「你有幾多…」不可只寫 Ada berapa…（聽的人不知問誰）：誤「Ada berapa ekor anjing, Ibu?」→ 正「Anjing Ibu ada berapa ekor?」
+- 名詞句的 ini／itu 放句首；放在名詞後就是「這個…」，不是句子。誤：把「Nomor telepon saya ini」放進「呢個係我嘅電話號碼」的 accept。
+- 有數詞就不可重疊名詞：誤「Empat anak-anak」→ 正「Empat anak」「Empat orang anak」。accept 每一項都要是對的印尼語。
+- 「名詞＋形容詞」做「好…」類描述時，要是慣用搭配（orang baik、anak baik）；其他改用主謂句：誤「Itu guru baik.」→ 正「Bapak Budi baik.」
+- 位置和方向詞不要懸空，未教 di 就用名詞句：誤「Kiri rumah lama, kanan rumah baru.」→ 正「Ini kiri, itu kanan.」。Kiri, Pak! 在小巴上解「有落」，不要譯「左邊呀」。
+- order 要試「主題 + ada + 數量」和倒裝：「Ada lima orang guru.」的 accept 要有「Guru ada lima orang」；「Nama saya Maya.」要有「Maya nama saya」。
+- 問句的 accept 要齊：疑問詞前／後、Anda／kamu／-mu、Bapak／Ibu、umur／usia、telepon／HP、apakah／apa。例：「Umur Anda berapa?」還要「Berapa umurmu?」「Usia Ibu berapa?」
+- 陳述句的 accept 要齊：saya／aku、seorang 可有可無、adalah 可有可無，以及三者的組合。例：「Saya guru.」還要「Aku adalah seorang guru」。
+- 選擇題至少一個干擾項要考本課陷阱，不要放詞性完全不合的詞：誤「Nomor telepon Anda ___?」配 berapa／siapa／dari → 正配 berapa／siapa／apa。
+- 對話每一句都要有原因，不可為了用上新詞突然轉題：誤：談完車忽然問有幾多張櫈 → 正：先說「Ada empat orang.」再問「Ada berapa buah kursi?」
+- yue 逐詞核對數量和稱呼：anak saya（一個）誤「我個仔女」→ 正「我個細路」；「Terima kasih, Ibu.」要譯出「女士」；同一句（masih muda）在全課只用同一譯法（仲好後生）。
+- `focus` 看題目考甚麼，不是看單元主題：重組 rumah besar 填 adj-after，譯「嗰本係書」填 noun-sentence，不可填 r-l 或 vowel。
+- `explain`、`trap` 不要說過頭：誤「名詞不用加任何東西表示複數」（有 anak-anak）→ 正「前面有數字時不用改成複數」。同理 aktual 在字典也有「真實存在」一義，只可說「新聞中多指最新的」。
+- 字典已有定論的（kantuk → mengantuk、unit 數汽車）不要寫 needsReview；e 的標音只抄 syllabus.json 和 pairs.json，不可自己估。
