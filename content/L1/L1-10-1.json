@@ -382,7 +382,7 @@
   "needsReview": [
     {
       "path": "words[0].pron",
-      "reason": "tahu（知道）讀 tau 是常見讀法，但正式場合和部分地區仍讀 ta-hu；請母語者確認 app 應示範哪一個。"
+      "reason": "tahu（知道）的 tau 和 ta-hu 兩個讀法字典都有列出；請母語者確認 App 應示範哪一個。裝置語音很可能會讀 ta-hu。 ／ For tahu = “to know”, dictionaries list both ta-hu and tau. Which one should learners copy?"
     }
   ]
 }

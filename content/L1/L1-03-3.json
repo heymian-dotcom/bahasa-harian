@@ -381,7 +381,7 @@
   "needsReview": [
     {
       "path": "dialogue[1].id",
-      "reason": "回答「Apa kabar?」用 Tidak baik 是否自然（也可能說 Kurang baik，但 kurang 未教），請母語者確認。"
+      "reason": "回答「Apa kabar?」用 Tidak baik 是否自然（也可能說 Kurang baik，但 kurang 未教），請母語者確認。 ／ Is “Tidak baik” natural as an answer to “Apa kabar?”, or would you only say “Kurang baik”?"
     }
   ]
 }

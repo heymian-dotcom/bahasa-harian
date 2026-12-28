@@ -328,7 +328,7 @@
   "needsReview": [
     {
       "path": "grammar.explain",
-      "reason": "Mas / Mbak 在非爪哇地區（例如巴厘、蘇門答臘部分地方）的接受程度可能不同，請確認文化說明。"
+      "reason": "Mas / Mbak 在非爪哇地區（例如巴厘、蘇門答臘部分地方）的接受程度可能不同，請確認文化說明。 ／ We say Mas/Mbak come from Javanese but are used in cities across Indonesia. Is that fair for Bali, Sumatra, etc.?"
     }
   ]
 }

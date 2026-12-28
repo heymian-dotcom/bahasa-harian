@@ -15,10 +15,10 @@
 
 先打開 App，看「進度」頁最下面。顯示「已安裝」就不用做這一步。
 
-- **iPhone／iPad**：設定 → 輔助使用 → 閱讀與朗讀（舊版叫「語音內容」）→ 聲音 → 印尼文 → 下載一把聲音，有增強版就選增強版。
-  英文介面：Settings → Accessibility → Read & Speak（舊版 Spoken Content）→ Voices → Indonesian。
-- **Android**：設定 → 搜尋「文字轉語音」→ 引擎選 Google → 齒輪 → 安裝語音資料 → 印尼文。
-  英文介面：Settings → 搜尋 “Text-to-speech” → Google → Install voice data → Indonesian。
+- **iPhone／iPad**：設定 → 輔助使用 → 閲讀與朗讀（iOS 18 或以前叫「朗讀內容」）→ 聲音 → 印尼文 → 下載一把聲音，有「較高質素」就選它。
+  英文介面：Settings → Accessibility → Read & Speak（iOS 18 或以前叫 Spoken Content）→ Voices → Indonesian。
+- **Android**：設定 → 無障礙設定 → 文字轉語音輸出 → 引擎選 Google → 齒輪 → 安裝語音資料 → 印尼文。找不到就在設定裏搜尋「文字轉語音」。
+  英文介面：Settings → Accessibility → Text-to-speech output → Google → Install voice data → Indonesian。
 
 裝好後把 App 完全關閉再打開。聽不到聲音時，先檢查手機側邊的靜音掣。
 

@@ -430,7 +430,7 @@
   "needsReview": [
     {
       "path": "journalistTask.lines[0].id",
-      "reason": "用「rapat besar」表示大型會議（konferensi 未教），新聞體是否自然請確認。"
+      "reason": "用「rapat besar」表示大型會議（konferensi 未教），新聞體是否自然請確認。 ／ Is “rapat besar” acceptable in news style for a large meeting? (“konferensi” has not been taught yet.)"
     }
   ]
 }

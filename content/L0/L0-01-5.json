@@ -168,5 +168,5 @@
     },
     { "id": "L0-01-5-x12", "type": "speak", "focus": "final-ptk", "text": "Empat sup cukup.", "yue": "四碗湯夠喇。" }
   ],
-  "needsReview": [{ "path": "grammar.explain", "reason": "重音規則（倒數第二音節；遇 ê 移到最後）是一般教學說法，實際因地區而異，請確認說法是否恰當。" }]
+  "needsReview": [{ "path": "grammar.explain", "reason": "重音規則（倒數第二音節；遇 ê 移到最後）是一般教學說法，實際因地區而異，請確認說法是否恰當。 ／ Stress rule as taught: light stress on the second-last syllable, moving to the last one when that vowel is ê (be-SAR). Is this a fair description for beginners?" }]
 }

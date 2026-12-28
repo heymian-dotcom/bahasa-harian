@@ -8,7 +8,8 @@
 - E 交付：`README.md`、`docs/CLIENT-GUIDE.md`、`docs/REVIEW.md`，build 成功。
 
 ## 未完成
-- 標音（ê/é）未逐詞查 KBBI：寫作環境連不到字典網站。全部標音列在 `docs/REVIEW.md` 附錄。
+- 標音（ê/é）已逐詞和 Wiktionary 資料比對，有條目的 171 個全部吻合；10 個無條目，KBBI 連不上。見 `docs/REVIEW.md` 附錄。
+- `docs/REVIEW.md` 有 7 項要由母語者核對。
 - 未在真 iPhone／Android 試過 TTS、錄音和加到主畫面。
 
 ## 決定

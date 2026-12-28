@@ -111,6 +111,6 @@
     { "id": "L0-01-2-x11", "type": "speak", "focus": "k-g", "text": "Dua kopi, tiga kue.", "yue": "兩杯咖啡，三件糕。" }
   ],
   "needsReview": [
-    { "path": "words[0].example.id", "reason": "初段課文用全寫 Bapak／Ibu 直接稱呼對方（Pagi, Bapak!），因為 Pak／Bu 到第四單元才教。請確認這樣說只是較正式，不會聽來不自然。" }
+    { "path": "words[0].example.id", "reason": "初段課文用全寫 Bapak／Ibu 直接稱呼對方（Pagi, Bapak!），因為 Pak／Bu 到第四單元才教。請確認這樣說只是較正式，不會聽來不自然。 ／ Early lessons address people with the full forms Bapak/Ibu (“Pagi, Bapak!”) because Pak/Bu is only taught in unit 4. Is this merely more formal, or does it sound odd?" }
   ]
 }

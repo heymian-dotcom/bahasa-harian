@@ -407,11 +407,5 @@
         ]
       }
     ]
-  },
-  "needsReview": [
-    {
-      "path": "words[1].pron",
-      "reason": "konferensi 第二個 e 標成 ê（konfêrénsi）；請按大印尼語詞典和日常讀法確認是 ê 還是 é。"
-    }
-  ]
+  }
 }

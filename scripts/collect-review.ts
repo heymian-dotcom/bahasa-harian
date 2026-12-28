@@ -30,6 +30,10 @@ const sections = lessons
     return `## ${l.id}　${l.title}\n\n${rows.join('\n')}`
   })
 
+/** 2026-12-28 用 Wiktionary 的印尼語資料（kaikki.org）逐詞比對時，查不到條目的詞。 */
+const NO_ENTRY =
+  'bêrtêmu、sêbêlas、sêbuah、sêgêlas、sêbotol、sêjuta、sêkilo、mênurut；聽辨詞 ngêri、kêrat、landai、galah、sulam、tukan、nata'
+
 /** 全部含 e 的詞，按課列出標音，方便一眼掃過。 */
 const prons = (content.syllabus as Syllabus).units
   .flatMap((u) => u.lessons)
@@ -41,6 +45,8 @@ const text = `# 待核對清單
 
 給印尼語母語者。以下 ${items.length} 項是課程中沒有十足把握的地方，分布在 ${sections.length} 課。請逐條剔選，並在「核對結果」寫「正確」或寫出應有的寫法。
 
+*For native speakers of Indonesian: please check each item, tick it, and write “OK” or the correct form after 核對結果.*
+
 *Untuk penutur asli bahasa Indonesia: mohon periksa setiap butir di bawah ini. Tandai kotaknya, lalu tulis "benar" atau tuliskan bentuk yang tepat di "核對結果".*
 
 標音符號：ê ＝ /ə/（besar），é ＝ /e/ 或 /ɛ/（enak）。
@@ -51,7 +57,9 @@ ${sections.join('\n\n')}
 
 ## 附錄：全部標音
 
-每個詞的 e 是 ê 還是 é。看到不對的，直接圈出來。
+以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到條目、請特別留意的有：${NO_ENTRY}。
+
+看到不對的，直接圈出來。
 
 ${prons.join('\n')}
 `

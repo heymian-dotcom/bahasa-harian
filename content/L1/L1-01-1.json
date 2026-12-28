@@ -106,6 +106,6 @@
     }
   ],
   "needsReview": [
-    { "path": "words[1].yue", "reason": "siang 和 sore 的分界時間（約下午三點）各地習慣可能不同，請確認。" }
+    { "path": "words[1].yue", "reason": "siang 和 sore 的分界時間（約下午三點）各地習慣可能不同，請確認。 ／ We say siang is roughly 11:00–15:00 and sore 15:00–sunset. Is 15:00 a reasonable boundary?" }
   ]
 }
