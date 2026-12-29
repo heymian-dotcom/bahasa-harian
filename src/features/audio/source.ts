@@ -12,36 +12,50 @@ export interface AudioSource {
 const SLOW_FILE_RATE = 0.7
 const NORMAL_TTS_RATE = 0.95
 const SLOW_TTS_RATE = 0.55
+const START_TIMEOUT = 8000
 
 export class FileSource implements AudioSource {
-  private current: { audio: HTMLAudioElement; finish: () => void } | undefined
+  // Safari 的播放許可跟着元素。按過喇叭後，下一題沿用同一個播放器。
+  private audio?: HTMLAudioElement
+  private finish?: () => void
 
   canPlay(request: AudioRequest) {
     return Boolean(request.audioFile)
   }
 
   play({ audioFile, slow }: AudioRequest) {
+    if (!audioFile) return Promise.reject(new Error('沒有音檔'))
     this.stop()
     return new Promise<void>((resolve, reject) => {
-      const audio = new Audio(audioFile)
-      audio.playbackRate = slow ? SLOW_FILE_RATE : 1
-      this.current = { audio, finish: resolve }
-      audio.onended = () => resolve()
-      audio.onerror = () => reject(new Error('音檔播放失敗'))
-      audio.play().catch(reject)
+      const audio = (this.audio ??= new Audio())
+      audio.src = audioFile
+      audio.defaultPlaybackRate = slow ? SLOW_FILE_RATE : 1
+      audio.playbackRate = audio.defaultPlaybackRate
+      const finish = (error?: Error) => {
+        if (this.finish !== finish) return
+        clearTimeout(timer)
+        this.finish = undefined
+        audio.onended = audio.onerror = null
+        audio.pause()
+        if (error) reject(error)
+        else resolve()
+      }
+      const timer = setTimeout(() => finish(new Error('音檔載入逾時')), START_TIMEOUT)
+      this.finish = finish
+      audio.onended = () => finish()
+      audio.onerror = () => finish(new Error('音檔播放失敗'))
+      audio.play().then(() => clearTimeout(timer), finish)
     })
   }
 
   stop() {
-    this.current?.audio.pause()
-    this.current?.finish()
-    this.current = undefined
+    this.finish?.()
   }
 }
 
 export class TtsSource implements AudioSource {
   /** iOS 會回收沒有引用的 utterance，令 onend 不觸發，所以要留住它。 */
-  private current: SpeechSynthesisUtterance | undefined
+  private current?: { utterance: SpeechSynthesisUtterance; finish: () => void }
   private readonly getVoice: () => SpeechSynthesisVoice | undefined
 
   constructor(getVoice: () => SpeechSynthesisVoice | undefined) {
@@ -62,18 +76,31 @@ export class TtsSource implements AudioSource {
       u.voice = voice
       u.lang = voice.lang.replace('_', '-')
       u.rate = slow ? SLOW_TTS_RATE : NORMAL_TTS_RATE
-      u.onend = () => resolve()
-      u.onerror = (e) =>
-        e.error === 'canceled' || e.error === 'interrupted' ? resolve() : reject(new Error(e.error))
-      this.current = u
+      const finish = (error?: string) => {
+        if (this.current?.utterance !== u) return
+        clearTimeout(timer)
+        this.current = undefined
+        if (error) reject(new Error(error))
+        else resolve()
+      }
+      const timer = setTimeout(() => {
+        finish('語音啟動逾時')
+        speechSynthesis.cancel()
+      }, START_TIMEOUT)
+      u.onstart = () => clearTimeout(timer)
+      u.onend = () => finish()
+      u.onerror = (e) => finish(e.error)
+      this.current = { utterance: u, finish }
+      if (speechSynthesis.paused) speechSynthesis.resume()
       speechSynthesis.speak(u)
     })
   }
 
   stop() {
     // 沒有在讀就不要 cancel：部分瀏覽器會連緊接着的 speak 也一併取消。
-    if (this.current && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel()
-    this.current = undefined
+    if (!this.current) return
+    this.current.finish()
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel()
   }
 
   /** iOS 要由用戶的觸碰觸發過一次，之後才容許自動播放。 */
@@ -87,9 +114,10 @@ export class TtsSource implements AudioSource {
   }
 }
 
-/** 依次問每個來源，第一個播得到的負責播放。 */
+/** 音檔失效時才試印尼語 TTS。已經換題或重播就不再接手。 */
 export class FirstAvailable implements AudioSource {
   private readonly sources: AudioSource[]
+  private run = 0
 
   constructor(...sources: AudioSource[]) {
     this.sources = sources
@@ -99,13 +127,24 @@ export class FirstAvailable implements AudioSource {
     return this.sources.some((s) => s.canPlay(request))
   }
 
-  play(request: AudioRequest) {
+  async play(request: AudioRequest) {
     this.stop()
-    const source = this.sources.find((s) => s.canPlay(request))
-    return source ? source.play(request) : Promise.reject(new Error('沒有印尼語語音'))
+    const id = this.run
+    let error: unknown = new Error('沒有印尼語語音')
+    for (const source of this.sources) {
+      if (!source.canPlay(request)) continue
+      try {
+        return await source.play(request)
+      } catch (e) {
+        if (id !== this.run) return
+        error = e
+      }
+    }
+    throw error
   }
 
   stop() {
+    this.run++
     for (const s of this.sources) s.stop()
   }
 }

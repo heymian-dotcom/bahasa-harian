@@ -50,6 +50,8 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 
 已發布的課號、詞 id、題目 id 不要改，學習進度靠它們對應。
 
-換真人錄音：把音檔放進 `public/audio/`，在該詞或句加 `"audioFile": "audio/檔名.mp3"`，有檔案就播檔案，沒有才用裝置語音。
+聽寫的內置合成語音放在 `content/dictation/<題目 id>.mp3`，由 Supertonic 3（印尼語 `id`、F1）依照題目文字預先產生。改動聽寫原文時，記得一併更換對應音檔。Vite 會產生帶雜湊的網址，離線快取亦包含這些音檔。裝置不用安裝合成模型。
+
+換真人錄音：把音檔放進 `public/audio/`，在該詞或句加 `"audioFile": "audio/檔名.mp3"`。指定音檔優先於內置音檔。沒有音檔或播放失敗時，只會用裝置的印尼語語音。
 
 架構見 `docs/PLAN.md`，規格見 `SPEC.md`。

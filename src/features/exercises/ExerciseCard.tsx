@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import type { GradeResult, Verdict } from '../../lib/grade.ts'
 import type { Exercise, Lesson } from '../../lib/types.ts'
 import { useAudio } from '../audio/AudioProvider.tsx'
+import { SpeakButtons } from '../audio/SpeakButtons.tsx'
+import type { AudioRequest } from '../audio/source.ts'
 import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { Dictation } from './Dictation.tsx'
 import { Feedback } from './Feedback.tsx'
@@ -22,8 +24,11 @@ const INSTRUCTION: Record<Exercise['type'], string> = {
   speak: '跟讀',
 }
 
-const needsAudio = (x: Exercise) =>
-  x.type === 'minimalPair' || x.type === 'dictation' || (x.type === 'fill' && Boolean(x.listen))
+function listeningPrompt(x: Exercise): AudioRequest | undefined {
+  if (x.type === 'dictation') return x
+  if (x.type === 'minimalPair') return x.options.find((o) => o.text === x.answer)
+  if (x.type === 'fill' && x.listen) return { text: x.listen }
+}
 
 type Props = {
   exercise: Exercise
@@ -33,10 +38,22 @@ type Props = {
 }
 
 export function ExerciseCard({ exercise, lesson, onAnswered, onNext }: Props) {
-  const { status } = useAudio()
+  const { status, canPlay, play, failed } = useAudio()
   const [result, setResult] = useState<GradeResult>()
   const next = useRef<HTMLButtonElement>(null)
-  const blocked = needsAudio(exercise) && status === 'missing'
+  const prompt = listeningPrompt(exercise)
+  const { text, audioFile } = prompt ?? {}
+  const available = prompt && canPlay(prompt)
+  const blocked = prompt && !available && status === 'missing'
+  const retry = prompt && failed === text
+  let hint = exercise.type === 'dictation' ? '按喇叭重播合成語音，按「慢」放慢。' : ''
+  if (!available) hint = '正在載入語音……'
+  else if (retry) hint = '未能播放，請按喇叭再試，並檢查媒體音量。'
+
+  // 等到這一題有聲音才播。音檔已可用時，語音清單稍後載入也不用重播。
+  useEffect(() => {
+    if (available && text) void play({ text, audioFile })
+  }, [available, text, audioFile, play])
 
   const answer = (r: GradeResult) => {
     setResult(r)
@@ -51,16 +68,22 @@ export function ExerciseCard({ exercise, lesson, onAnswered, onNext }: Props) {
   return (
     <div className="exercise">
       <h2 className="instruction">{INSTRUCTION[exercise.type]}</h2>
+      {prompt && !blocked && (
+        <div className="listen-stage">
+          {available && <SpeakButtons text={prompt.text} audioFile={audioFile} size="large" hideText />}
+          {hint && <p className="hint" role="status">{hint}</p>}
+        </div>
+      )}
       {blocked ? <VoiceNotice compact /> : <View exercise={exercise} {...props} />}
       {result && <Feedback exercise={exercise} result={result} />}
-      {(result || blocked || exercise.type === 'speak') && (
+      {(result || blocked || retry || exercise.type === 'speak') && (
         <button
           ref={next}
           type="button"
           className="button button-wide push-down"
           onClick={() => onNext(result?.verdict ?? 'skipped')}
         >
-          {blocked ? '略過這題' : '繼續'}
+          {!result && (blocked || retry) ? '略過這題' : '繼續'}
         </button>
       )}
     </div>

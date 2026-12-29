@@ -7,6 +7,10 @@ import namesJson from '../../content/names.json'
 import focusJson from '../../content/focus.json'
 
 const files = import.meta.glob<Lesson>('../../content/L*/*.json', { eager: true, import: 'default' })
+// Vite 只把音檔網址放進程式，音檔本身由 service worker 快取。
+const dictationFiles = import.meta.glob<string>('../../content/dictation/*.mp3', {
+  eager: true, query: '?url', import: 'default',
+})
 const byId = new Map(Object.values(files).map((l) => [l.id, l]))
 const syllabus = syllabusJson as unknown as Syllabus
 
@@ -48,7 +52,12 @@ const exercises = new Map<string, { exercise: Exercise; lesson: Lesson }>()
 for (const lesson of lessons) {
   for (const word of lesson.words) words.set(word.id, { word, lesson })
   const all = [...lesson.exercises, ...(lesson.journalistTask?.exercises ?? [])]
-  for (const exercise of all) exercises.set(exercise.id, { exercise, lesson })
+  for (const exercise of all) {
+    if (exercise.type === 'dictation') {
+      exercise.audioFile ??= dictationFiles[`../../content/dictation/${exercise.id}.mp3`]
+    }
+    exercises.set(exercise.id, { exercise, lesson })
+  }
 }
 
 export const wordById = (id: string) => words.get(id)

@@ -1,7 +1,7 @@
 .exercise { flex: 1; display: flex; flex-direction: column; gap: 20px; }
 .prompt { font-size: 1.25rem; line-height: 1.55; }
 .prompt-large { font-size: 1.625rem; line-height: 1.5; padding: 2vh 0; }
-.listen-stage { padding: 3vh 0; display: flex; justify-content: center; }
+.listen-stage { padding: 3vh 0; display: grid; justify-items: center; gap: 12px; text-align: center; }
 
 .choices { display: grid; gap: 12px; }
 .choices-pair { grid-template-columns: 1fr 1fr; }

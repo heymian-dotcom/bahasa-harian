@@ -1,10 +1,10 @@
 import { Icon } from '../../ui/Icon.tsx'
 import { playKey, useAudio } from './AudioProvider.tsx'
 
-type Props = { text: string; audioFile?: string; size?: 'large' | 'small' }
+type Props = { text: string; audioFile?: string; size?: 'large' | 'small'; hideText?: boolean }
 
 /** 正常和慢速兩個掣。沒有印尼語語音時不顯示，由 VoiceNotice 解釋。 */
-export function SpeakButtons({ text, audioFile, size = 'small' }: Props) {
+export function SpeakButtons({ text, audioFile, size = 'small', hideText }: Props) {
   const { canPlay, play, playing } = useAudio()
   if (!canPlay({ text, audioFile })) return null
   const normal = { text, audioFile }
@@ -16,7 +16,7 @@ export function SpeakButtons({ text, audioFile, size = 'small' }: Props) {
         type="button"
         className={cls(playKey(normal))}
         onClick={() => void play(normal)}
-        aria-label={`播放：${text}`}
+        aria-label={hideText ? '播放題目' : `播放：${text}`}
       >
         <Icon name="sound" />
       </button>
@@ -24,7 +24,7 @@ export function SpeakButtons({ text, audioFile, size = 'small' }: Props) {
         type="button"
         className={`${cls(playKey(slow))} speak-slow`}
         onClick={() => void play(slow)}
-        aria-label={`慢速播放：${text}`}
+        aria-label={hideText ? '慢速播放題目' : `慢速播放：${text}`}
       >
         慢
       </button>

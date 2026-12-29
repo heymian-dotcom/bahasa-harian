@@ -9,6 +9,7 @@ type AudioApi = {
   status: VoiceStatus
   /** 正在播放的文字；慢速時加上「:slow」。 */
   playing: string | undefined
+  failed: string | undefined
   canPlay: (request: AudioRequest) => boolean
   play: (request: AudioRequest) => Promise<void>
   stop: () => void
@@ -31,17 +32,25 @@ export function AudioProvider({ children }: { children: ReactNode }) {
   const voice = useRef<SpeechSynthesisVoice | undefined>(undefined)
   const [status, setStatus] = useState<VoiceStatus>('loading')
   const [playing, setPlaying] = useState<string>()
+  const [failed, setFailed] = useState<string>()
+  const run = useRef(0)
   const tts = useMemo(() => new TtsSource(() => voice.current), [])
   const source = useMemo(() => new FirstAvailable(new FileSource(), tts), [tts])
 
   useEffect(() => {
-    if (!('speechSynthesis' in window)) {
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
       setStatus('missing')
       return
     }
     const refresh = () => {
-      voice.current = pickVoice(speechSynthesis.getVoices())
+      try {
+        voice.current = pickVoice(speechSynthesis.getVoices())
+      } catch {
+        // 部分內置瀏覽器只提供了介面，讀取清單會出錯。音檔仍可照播。
+        voice.current = undefined
+      }
       if (voice.current) setStatus('ready')
+      else setStatus((prev) => prev === 'ready' ? 'missing' : prev)
       return voice.current !== undefined
     }
     const poll = setInterval(() => refresh() && clearInterval(poll), 250)
@@ -71,26 +80,35 @@ export function AudioProvider({ children }: { children: ReactNode }) {
 
   const play = useCallback(
     async (request: AudioRequest) => {
-      // 沒有印尼語語音就不出聲，畫面另有安裝說明。
+      // 沒有音檔也沒有印尼語語音，畫面另有安裝說明。
       if (!source.canPlay(request)) return
-      const key = playKey(request)
-      setPlaying(key)
+      const id = ++run.current
+      setFailed(undefined)
+      setPlaying(playKey(request))
       try {
         await source.play(request)
       } catch (e) {
-        console.warn('播放失敗', e)
+        if (id === run.current) {
+          setFailed(request.text)
+          console.warn('播放失敗', e)
+        }
       } finally {
-        setPlaying((now) => (now === key ? undefined : now))
+        if (id === run.current) setPlaying(undefined)
       }
     },
     [source],
   )
-  const stop = useCallback(() => source.stop(), [source])
+  const stop = useCallback(() => {
+    run.current++
+    source.stop()
+    setPlaying(undefined)
+    setFailed(undefined)
+  }, [source])
   const canPlay = useCallback((r: AudioRequest) => source.canPlay(r), [source, status])
 
   const api = useMemo(
-    () => ({ status, playing, canPlay, play, stop }),
-    [status, playing, canPlay, play, stop],
+    () => ({ status, playing, failed, canPlay, play, stop }),
+    [status, playing, failed, canPlay, play, stop],
   )
   return <Context.Provider value={api}>{children}</Context.Provider>
 }
