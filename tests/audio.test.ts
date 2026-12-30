@@ -1,8 +1,18 @@
 import { expect, it, vi } from 'vitest'
-import { FileSource, FirstAvailable, TtsSource } from '../src/features/audio/source.ts'
+import { FileSource, FirstAvailable, playbackRate, TtsSource } from '../src/features/audio/source.ts'
 
 const prompt = { text: 'Ini buku besar.', audioFile: 'audio/test.mp3', slow: true }
 const source = (play = vi.fn(async () => {})) => ({ canPlay: () => true, play, stop: vi.fn() })
+
+it.each([
+  ['file', 1, 0.7, 0.5],
+  ['tts', 0.95, 0.55, 0.4],
+] as const)('聽寫預設用原有慢速，慢速再放慢，其他練習不變（%s）', (kind, normal, slow, extraSlow) => {
+  expect(playbackRate(kind, {})).toBe(normal)
+  expect(playbackRate(kind, { slow: true })).toBe(slow)
+  expect(playbackRate(kind, { dictation: true })).toBe(slow)
+  expect(playbackRate(kind, { dictation: true, slow: true })).toBe(extraSlow)
+})
 
 it('沒有印尼語語音仍可播放有音檔的題目', () => {
   const audio = new FirstAvailable(new FileSource(), new TtsSource(() => undefined))

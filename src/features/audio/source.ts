@@ -1,6 +1,6 @@
 /** 聲音來源。有 audioFile 就播檔案，否則用裝置的印尼語 TTS。 */
 
-export type AudioRequest = { text: string; audioFile?: string; slow?: boolean }
+export type AudioRequest = { text: string; audioFile?: string; slow?: boolean; dictation?: boolean }
 
 export interface AudioSource {
   canPlay(request: AudioRequest): boolean
@@ -9,9 +9,18 @@ export interface AudioSource {
   stop(): void
 }
 
-const SLOW_FILE_RATE = 0.7
-const NORMAL_TTS_RATE = 0.95
-const SLOW_TTS_RATE = 0.55
+const RATES = {
+  file: { normal: 1, slow: 0.7, extraSlow: 0.5 },
+  tts: { normal: 0.95, slow: 0.55, extraSlow: 0.4 },
+}
+
+/** 聽寫要留時間逐字聽，預設用原來的慢速。 */
+export function playbackRate(source: keyof typeof RATES, { dictation, slow }: Pick<AudioRequest, 'dictation' | 'slow'>) {
+  const rates = RATES[source]
+  if (dictation) return slow ? rates.extraSlow : rates.slow
+  return slow ? rates.slow : rates.normal
+}
+
 const START_TIMEOUT = 8000
 
 export class FileSource implements AudioSource {
@@ -23,13 +32,13 @@ export class FileSource implements AudioSource {
     return Boolean(request.audioFile)
   }
 
-  play({ audioFile, slow }: AudioRequest) {
+  play({ audioFile, ...options }: AudioRequest) {
     if (!audioFile) return Promise.reject(new Error('沒有音檔'))
     this.stop()
     return new Promise<void>((resolve, reject) => {
       const audio = (this.audio ??= new Audio())
       audio.src = audioFile
-      audio.defaultPlaybackRate = slow ? SLOW_FILE_RATE : 1
+      audio.defaultPlaybackRate = playbackRate('file', options)
       audio.playbackRate = audio.defaultPlaybackRate
       const finish = (error?: Error) => {
         if (this.finish !== finish) return
@@ -66,7 +75,7 @@ export class TtsSource implements AudioSource {
     return this.getVoice() !== undefined
   }
 
-  play({ text, slow }: AudioRequest) {
+  play({ text, ...options }: AudioRequest) {
     const voice = this.getVoice()
     // 沒有印尼語 voice 就不出聲，絕不讓系統改用其他語言代讀。
     if (!voice) return Promise.reject(new Error('沒有印尼語語音'))
@@ -75,7 +84,7 @@ export class TtsSource implements AudioSource {
       const u = new SpeechSynthesisUtterance(text)
       u.voice = voice
       u.lang = voice.lang.replace('_', '-')
-      u.rate = slow ? SLOW_TTS_RATE : NORMAL_TTS_RATE
+      u.rate = playbackRate('tts', options)
       const finish = (error?: string) => {
         if (this.current?.utterance !== u) return
         clearTimeout(timer)

@@ -55,7 +55,11 @@ export function Feedback({ exercise, result }: { exercise: Exercise; result: Gra
       {exercise.type !== 'minimalPair' && (
         <div className="feedback-sentence">
           <Indo text={sentence} />
-          <SpeakButtons text={sentence} audioFile={'audioFile' in exercise ? exercise.audioFile : undefined} />
+          <SpeakButtons
+            text={sentence}
+            audioFile={'audioFile' in exercise ? exercise.audioFile : undefined}
+            dictation={exercise.type === 'dictation'}
+          />
           <p className="translation">{exercise.yue}</p>
         </div>
       )}

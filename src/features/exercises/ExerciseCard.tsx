@@ -45,18 +45,19 @@ export function ExerciseCard({ exercise, lesson, practice, onAnswered, onNext }:
   const [result, setResult] = useState<GradeResult>()
   const next = useRef<HTMLButtonElement>(null)
   const prompt = listeningPrompt(exercise)
+  const dictation = exercise.type === 'dictation'
   const { text, audioFile } = prompt ?? {}
   const available = prompt && canPlay(prompt)
   const blocked = prompt && !available && status === 'missing'
   const retry = prompt && failed === text
-  let hint = exercise.type === 'dictation' ? '按「播放」聽合成語音，再打出句子。' : ''
+  let hint = dictation ? '按「播放」聽合成語音，再打出句子。' : ''
   if (!available) hint = '正在載入語音……'
   else if (retry) hint = '未能播放，請按喇叭再試，並檢查媒體音量。'
 
   // 等到這一題有聲音才播。音檔已可用時，語音清單稍後載入也不用重播。
   useEffect(() => {
-    if (!practice && available && text) void play({ text, audioFile })
-  }, [practice, available, text, audioFile, play])
+    if (!practice && available && text) void play({ text, audioFile, dictation })
+  }, [practice, available, text, audioFile, dictation, play])
 
   const answer = (r: GradeResult) => {
     setResult(r)
@@ -73,9 +74,9 @@ export function ExerciseCard({ exercise, lesson, practice, onAnswered, onNext }:
       {!practice && <h2 className="instruction">{INSTRUCTION[exercise.type]}</h2>}
       {prompt && !blocked && (
         <div className="listen-stage">
-          {available && <SpeakButtons text={prompt.text} audioFile={audioFile} size="large" hideText />}
+          {available && <SpeakButtons text={prompt.text} audioFile={audioFile} dictation={dictation} size="large" hideText />}
           {hint && <p className="hint" role="status">{hint}</p>}
-          {audioFile && <BackupPlayer src={audioFile} />}
+          {audioFile && <BackupPlayer src={audioFile} dictation={dictation} />}
         </div>
       )}
       {blocked ? <VoiceNotice compact /> : <View exercise={exercise} {...props} />}
