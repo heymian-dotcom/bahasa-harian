@@ -3,11 +3,12 @@ import { useState, type FormEvent } from 'react'
 type Props = {
   label: string
   locked: boolean
+  autoFocus?: boolean
   onSubmit: (value: string) => void
 }
 
 /** 打字題共用的輸入框。檢查掣緊貼輸入框，手機鍵盤升起時仍然看得到。 */
-export function TypedAnswer({ label, locked, onSubmit }: Props) {
+export function TypedAnswer({ label, locked, autoFocus = true, onSubmit }: Props) {
   const [value, setValue] = useState('')
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -22,7 +23,7 @@ export function TypedAnswer({ label, locked, onSubmit }: Props) {
         value={value}
         onChange={(e) => setValue(e.target.value)}
         lang="id"
-        autoFocus
+        autoFocus={autoFocus}
         autoCapitalize="none"
         autoComplete="off"
         autoCorrect="off"

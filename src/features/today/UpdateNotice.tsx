@@ -1,35 +1,28 @@
-import { useEffect, useState } from 'react'
+import { useSyncExternalStore } from 'react'
+import { checkForUpdate, snapshot, subscribe } from './updates.ts'
 
-/** 登記離線用的 service worker；有新版本時讓用戶自己決定何時更新。 */
 export function UpdateNotice() {
-  const [waiting, setWaiting] = useState<ServiceWorker | null>(null)
+  const { phase, audio } = useSyncExternalStore(subscribe, snapshot)
+  const busy = phase === 'checking' || phase === 'installing'
+  const message = {
+    idle: audio || '印尼語日課',
+    checking: '正在檢查版本……',
+    installing: '正在更新……',
+    waiting: '有新版本，學習進度會保留。',
+    current: '已是最新版本',
+    failed: '檢查失敗，請連網再試。',
+    unsupported: '可連網做聽寫',
+  }[phase]
 
-  useEffect(() => {
-    if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return
-    let alive = true
-    const watch = (r: ServiceWorkerRegistration) => {
-      if (alive && r.waiting && navigator.serviceWorker.controller) setWaiting(r.waiting)
-      r.addEventListener('updatefound', () => {
-        const worker = r.installing
-        worker?.addEventListener('statechange', () => {
-          if (alive && worker.state === 'installed' && navigator.serviceWorker.controller) setWaiting(worker)
-        })
-      })
-    }
-    navigator.serviceWorker.register('./sw.js').then(watch, (e) => console.warn('離線功能未能啟用', e))
-    return () => {
-      alive = false
-    }
-  }, [])
-
-  if (!waiting) return null
-  const update = () => {
-    navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true })
-    waiting.postMessage('update')
-  }
   return (
-    <button type="button" className="notice notice-link" onClick={update}>
-      有新版本，按這裏更新。學習進度不受影響。
-    </button>
+    <div className="update-tools">
+      <p role="status" className="hint">
+        {message}
+        {phase === 'current' && audio && <><br />{audio}</>}
+      </p>
+      <button type="button" className="text-button" disabled={busy} onClick={checkForUpdate}>
+        {phase === 'waiting' ? '立即更新' : '檢查更新'}
+      </button>
+    </div>
   )
 }

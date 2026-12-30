@@ -1,6 +1,7 @@
 import { lessonById } from './data/content.ts'
 import { go, useRoute } from './ui/useRoute.ts'
 import { CoursePage } from './features/course/CoursePage.tsx'
+import { DictationPractice } from './features/exercises/DictationPractice.tsx'
 import { LessonPlayer } from './features/lesson/LessonPlayer.tsx'
 import { ProgressPage } from './features/progress/ProgressPage.tsx'
 import { SearchPage } from './features/search/SearchPage.tsx'
@@ -19,6 +20,7 @@ const PAGES = { course: CoursePage, search: SearchPage, progress: ProgressPage }
 
 export function App() {
   const [head = '', id = ''] = useRoute()
+  if (head === 'dictation') return <DictationPractice />
   if (head === 'session') return <TodaySession />
   const lesson = head === 'lesson' ? lessonById(id) : undefined
   if (lesson) return <LessonPlayer key={lesson.id} lesson={lesson} onExit={() => go('course')} />

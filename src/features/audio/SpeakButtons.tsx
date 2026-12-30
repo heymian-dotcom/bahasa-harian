@@ -19,6 +19,7 @@ export function SpeakButtons({ text, audioFile, size = 'small', hideText }: Prop
         aria-label={hideText ? '播放題目' : `播放：${text}`}
       >
         <Icon name="sound" />
+        {hideText && '播放'}
       </button>
       <button
         type="button"
@@ -26,7 +27,7 @@ export function SpeakButtons({ text, audioFile, size = 'small', hideText }: Prop
         onClick={() => void play(slow)}
         aria-label={hideText ? '慢速播放題目' : `慢速播放：${text}`}
       >
-        慢
+        {hideText ? '慢速' : '慢'}
       </button>
     </span>
   )

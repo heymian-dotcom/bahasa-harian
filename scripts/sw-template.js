@@ -1,43 +1,93 @@
 /* 由 scripts/sw-plugin.ts 產生，不要直接改 dist/sw.js。 */
 const PREFIX = 'indo-pwa-'
-const CACHE = `${PREFIX}__VERSION__`
+const CACHE = `${PREFIX}v2-__VERSION__`
 const FILES = __FILES__
 
+const isClip = (f) => f.startsWith('assets/') && f.endsWith('.mp3')
+const clips = FILES.filter(isClip)
+const legacyCache = (key) => /^indo-pwa-[a-f0-9]{12}$/.test(key)
+const batchSize = 8
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(installFiles())
+  event.waitUntil(installApp())
 })
 
-async function installFiles() {
+async function installApp() {
   const cache = await caches.open(CACHE)
-  const isClip = (f) => f.startsWith('assets/') && f.endsWith('.mp3')
-  const clips = FILES.filter(isClip)
-  const other = FILES.filter((f) => !isClip(f))
-  await cache.addAll(other.map((f) => new Request(f, { cache: 'reload' })))
-  // 音檔網址含 Vite 內容雜湊，更新時可重用。分批處理，避免同時發出數百個請求。
-  for (let i = 0; i < clips.length; i += 12) {
-    await Promise.all(clips.slice(i, i + 12).map(async (url) => {
-      const hit = await caches.match(url)
-      if (hit) await cache.put(url, hit)
-      else await cache.add(url)
-    }))
+  const shell = FILES.filter((f) => !isClip(f))
+  await cache.addAll(shell.map((f) => new Request(f, { cache: 'reload' })))
+
+  // 沿用已有的音檔。缺少或下載不到的音檔不會阻止 App 更新。
+  const keys = await caches.keys()
+  if (keys.some((k) => k.startsWith(PREFIX) && k !== CACHE)) {
+    for (let i = 0; i < clips.length; i += batchSize) {
+      await Promise.allSettled(clips.slice(i, i + batchSize).map(async (url) => {
+        const hit = await caches.match(url)
+        if (hit) await cache.put(url, hit)
+      }))
+    }
   }
+  // 舊版只有等候中的更新掣，而且可能錯過安裝事件。只在這次過渡自動接手。
+  if (keys.some(legacyCache)) await self.skipWaiting()
 }
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches
-      .keys()
-      .then((keys) =>
-        Promise.all(keys.filter((k) => k.startsWith(PREFIX) && k !== CACHE).map((k) => caches.delete(k))),
-      )
-      .then(() => self.clients.claim()),
-  )
+  event.waitUntil(activateApp())
 })
 
-// 用戶按「更新」才換版本，免得上課中途換掉檔案。
+async function activateApp() {
+  const keys = await caches.keys()
+  await Promise.all(keys.filter((k) => k.startsWith(PREFIX) && k !== CACHE).map((k) => caches.delete(k)))
+  await self.clients.claim()
+  if (!keys.some(legacyCache)) return
+  // 舊版會把新連結送到快取的首頁。只重開這個專用網址。
+  // WindowClient.url 不一定反映頁內 hash 的轉變，不能憑首頁網址判斷用戶有沒有在答題。
+  const direct = new URL('dictation.html', self.registration.scope)
+  for (const client of await self.clients.matchAll({ type: 'window' })) {
+    const url = new URL(client.url)
+    if (url.pathname !== direct.pathname || url.hash) continue
+    // 導覽要等 activate 結束才可由新版本處理，這裏不能 await。
+    client.navigate?.(client.url).catch(() => {})
+  }
+}
+
+let download
 self.addEventListener('message', (event) => {
-  if (event.data === 'update') self.skipWaiting()
+  if (event.data === 'update') {
+    // 過渡期間，舊版「有新版本」按鈕可能在新 worker 已接手後才被按下。
+    if (self.serviceWorker?.state === 'activated' && event.source?.type === 'window') {
+      event.waitUntil(event.source.navigate(new URL('./', self.registration.scope).href))
+    } else {
+      event.waitUntil(self.skipWaiting())
+    }
+  }
+  if (event.data === 'cache-audio') {
+    if (!download) download = cacheClips().finally(() => { download = undefined })
+    event.waitUntil(download)
+  }
 })
+
+async function cacheClips() {
+  const cache = await caches.open(CACHE)
+  const stored = new Set((await cache.keys()).map((r) => r.url))
+  const missing = clips.filter((f) => !stored.has(new URL(f, self.registration.scope).href))
+  let saved = clips.length - missing.length
+  const report = async (done) => {
+    for (const client of await self.clients.matchAll({ type: 'window' })) {
+      client.postMessage({ type: 'audio-cache', saved, total: clips.length, done })
+    }
+  }
+  for (let i = 0; i < missing.length; i += batchSize) {
+    await report(false)
+    await Promise.all(missing.slice(i, i + batchSize).map(async (url) => {
+      try {
+        await cache.add(url)
+        saved++
+      } catch { /* 連線恢復、檢查更新或下次打開時補回 */ }
+    }))
+  }
+  await report(true)
+}
 
 self.addEventListener('fetch', (event) => {
   const { request } = event

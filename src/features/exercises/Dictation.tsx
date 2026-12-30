@@ -10,6 +10,7 @@ export function Dictation({ exercise, contrasts, result, onAnswer }: ViewProps<D
   return (
     <TypedAnswer
       label="打出你聽到的句子"
+      autoFocus={false}
       locked={Boolean(result)}
       onSubmit={(v) => onAnswer(gradeTyped(v, [text, ...accept], contrasts, knownWords))}
     />

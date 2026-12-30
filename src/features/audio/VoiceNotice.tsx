@@ -7,8 +7,8 @@ export function VoiceNotice({ compact = false }: { compact?: boolean }) {
   if (status !== 'missing') return null
   return (
     <section className="notice" aria-live="polite">
-      <h2>這部裝置還未有印尼語語音</h2>
-      <p>聽寫有內置音檔，可以照常做。要聽其他發音，請安裝印尼語語音。</p>
+      <h2>聽寫已有音檔，毋須安裝語音</h2>
+      <p>這部裝置還未有印尼語語音。要聽其他發音，請按以下步驟安裝。</p>
       {compact ? (
         <details>
           <summary>安裝步驟</summary>

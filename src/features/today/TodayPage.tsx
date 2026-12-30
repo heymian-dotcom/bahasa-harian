@@ -2,11 +2,12 @@ import { lessons } from '../../data/content.ts'
 import { db } from '../../data/db.ts'
 import { useLive } from '../../data/useLive.ts'
 import { useNow } from '../../ui/useNow.ts'
+import { Icon } from '../../ui/Icon.tsx'
 import { go } from '../../ui/useRoute.ts'
 import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { BackupReminder } from '../progress/BackupReminder.tsx'
 import { InstallNotice } from './InstallNotice.tsx'
-import { loadToday } from './loadToday.ts'
+import { loadToday, type Today } from './loadToday.ts'
 import { UpdateNotice } from './UpdateNotice.tsx'
 
 const greeting = (hour: number): [string, string] => {
@@ -20,20 +21,29 @@ export function TodayPage() {
   const now = useNow()
   const today = useLive(() => loadToday(db, lessons, now), [now])
   const [hello, yue] = greeting(new Date(now).getHours())
-  if (!today) return null
-
-  const { plan, next, learnedToday, started } = today
-  const idle = plan.reviews === 0 && !plan.newLesson
   return (
     <div className="page today">
       <header className="today-hello">
+        <UpdateNotice />
         <p className="hello" lang="id">{hello}.</p>
         <p className="hello-yue">{yue}</p>
       </header>
+      <button type="button" className="button button-wide practice-link" onClick={() => go('dictation')}>
+        <Icon name="sound" /> 聽寫練習 <Icon name="next" />
+      </button>
       <InstallNotice />
-      <UpdateNotice />
       <VoiceNotice compact />
       <BackupReminder />
+      {today && <DailyPlan today={today} />}
+    </div>
+  )
+}
+
+function DailyPlan({ today }: { today: Today }) {
+  const { plan, next, learnedToday, started } = today
+  const idle = plan.reviews === 0 && !plan.newLesson
+  return (
+    <>
       <section className="today-plan">
         {idle ? (
           <>
@@ -65,6 +75,6 @@ export function TodayPage() {
           </button>
         )}
       </div>
-    </div>
+    </>
   )
 }

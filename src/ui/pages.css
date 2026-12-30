@@ -19,7 +19,11 @@
 .today {
   min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; gap: 20px;
 }
-.today-hello { padding-top: 6vh; }
+.update-tools { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.update-tools .hint { font-size: 0.875rem; }
+.update-tools button { flex: none; }
+.practice-link { gap: 12px; font-size: 1.125rem; }
+.practice-link .icon:last-child { margin-left: auto; }
 .hello { font-size: clamp(2.4rem, 11.5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.01em; }
 .hello-yue { color: var(--muted); font-size: 1.125rem; margin-top: 6px; }
 .today-plan { margin-top: auto; display: grid; gap: 10px; }

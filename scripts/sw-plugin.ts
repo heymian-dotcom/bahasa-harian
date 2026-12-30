@@ -10,6 +10,9 @@ export function serviceWorker(): Plugin {
     apply: 'build',
     enforce: 'post',
     writeBundle({ dir = 'dist' }) {
+      // 獨立網址可從訊息直接打開，沿用同一套程式及音檔。
+      const index = readFileSync(join(dir, 'index.html'), 'utf8')
+      writeFileSync(join(dir, 'dictation.html'), index.replace('<title>印尼語日課', '<title>聽寫練習 · 印尼語日課'))
       const files = readdirSync(dir, { recursive: true, withFileTypes: true })
         .filter((f) => f.isFile() && f.name !== 'sw.js')
         .map((f) => join(f.parentPath, f.name).slice(dir.length + 1).replaceAll('\\', '/'))
@@ -17,6 +20,7 @@ export function serviceWorker(): Plugin {
       const hash = createHash('sha256')
       for (const f of files) hash.update(f).update(readFileSync(join(dir, f)))
       const template = readFileSync(join(import.meta.dirname, 'sw-template.js'), 'utf8')
+      hash.update(template)
       writeFileSync(
         join(dir, 'sw.js'),
         template
