@@ -35,6 +35,8 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 
 聽寫入口在「今日」的「聽寫練習」，也可直接打開 [dictation.html](https://heymian-dotcom.github.io/bahasa-harian/dictation.html)。自選練習有整句、填漏字、揀意思三種做法，可以只做學過的課或做錯的題。結果記在 `meta` 表的 `dictation.stats`，會跟備份匯出，不影響正課或複習排程。
 
+「背單詞」入口亦在「今日」（`#/words`），有詞卡、選擇、串字，範圍可選學過的、常錯、相似詞或全部。記錄在 `meta` 表的 `words.stats`，不影響複習排程。
+
 **網址定了就不要換。** 進度跟着網址儲存，換網域等於由零開始，要先匯出備份，再到新網址匯入。
 
 ## 交給使用者

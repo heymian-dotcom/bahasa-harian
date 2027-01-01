@@ -28,7 +28,10 @@ export function TodayPage() {
         <p className="hello" lang="id">{hello}.</p>
         <p className="hello-yue">{yue}</p>
       </header>
-      <button type="button" className="button button-wide practice-link" onClick={() => go('dictation')}>
+      <button type="button" className="button button-wide practice-link" onClick={() => go('words')}>
+        <Icon name="cards" /> 背單詞 <Icon name="next" />
+      </button>
+      <button type="button" className="button button-wide button-quiet practice-link" onClick={() => go('dictation')}>
         <Icon name="sound" /> 聽寫練習 <Icon name="next" />
       </button>
       <button type="button" className="button button-wide button-quiet practice-link" onClick={() => go('extra')}>

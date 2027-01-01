@@ -2,11 +2,12 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { exerciseById, wordById } from '../../data/content.ts'
 import { reviewExercise, reviewWord } from '../../data/store.ts'
 import type { Verdict } from '../../lib/grade.ts'
-import type { Recall, StoredCard } from '../../lib/srs.ts'
+import { showsIndonesianFirst, type Recall, type StoredCard } from '../../lib/srs.ts'
 import type { Exercise } from '../../lib/types.ts'
 import { Player } from '../../ui/Player.tsx'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { ExerciseCard } from '../exercises/ExerciseCard.tsx'
+import { saveWordResult } from '../words/deck.ts'
 import { WordCard } from './WordCard.tsx'
 
 type Item = { card: StoredCard; repeat: boolean }
@@ -34,7 +35,11 @@ export function ReviewSession({ cards, onExit, onDone }: Props) {
     setIndex((i) => i + 1)
   }
   const rateWord = (recall: Recall) => {
-    if (!repeat) void reviewWord(card, recall)
+    if (!repeat) {
+      void reviewWord(card, recall)
+      // 每日複習忘記的詞，也會出現在「背單詞」的「常錯」。
+      void saveWordResult(card.ref, recall === 'good' ? 'right' : recall === 'hard' ? 'hard' : 'wrong')
+    }
     advance(recall === 'forgot')
   }
   const rateExercise = (exercise: Exercise, verdict: Verdict) => {
@@ -45,7 +50,7 @@ export function ReviewSession({ cards, onExit, onDone }: Props) {
   const found = card.kind === 'exercise' ? exerciseById(card.ref) : undefined
   return (
     <Player progress={index / queue.length} onClose={onExit}>
-      {word && <WordCard key={index} word={word} card={card} onRate={rateWord} />}
+      {word && <WordCard key={index} word={word} indonesianFirst={showsIndonesianFirst(card)} onRate={rateWord} />}
       {found && (
         <Reshuffled key={index} exercise={found.exercise}>
           {(exercise) => (

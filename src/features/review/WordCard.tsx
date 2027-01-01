@@ -1,12 +1,19 @@
 import { useEffect, useState } from 'react'
-import { showsIndonesianFirst, type Recall, type StoredCard } from '../../lib/srs.ts'
+import type { Recall } from '../../lib/srs.ts'
 import type { Word } from '../../lib/types.ts'
 import { Indo } from '../../ui/Indo.tsx'
 import { WordDetail } from '../../ui/WordDetail.tsx'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { SpeakButtons } from '../audio/SpeakButtons.tsx'
+import { Lookalikes } from '../words/Lookalikes.tsx'
 
-type Props = { word: Word; card: StoredCard; onRate: (recall: Recall) => void }
+type Props = {
+  word: Word
+  indonesianFirst: boolean
+  /** 背單詞時，翻開後列出相似詞。 */
+  compare?: boolean
+  onRate: (recall: Recall) => void
+}
 
 const RATINGS: [Recall, string][] = [
   ['forgot', '忘記了'],
@@ -15,10 +22,9 @@ const RATINGS: [Recall, string][] = [
 ]
 
 /** 詞卡：先自己想，翻開後自評。兩個方向輪流出。 */
-export function WordCard({ word, card, onRate }: Props) {
+export function WordCard({ word, indonesianFirst, compare, onRate }: Props) {
   const [open, setOpen] = useState(false)
   const { play } = useAudio()
-  const indonesianFirst = showsIndonesianFirst(card)
   const audible = indonesianFirst || open
   useEffect(() => {
     if (audible) void play({ text: word.text, audioFile: word.audioFile })
@@ -42,6 +48,7 @@ export function WordCard({ word, card, onRate }: Props) {
       </div>
       {open ? (
         <>
+          {compare && <Lookalikes word={word} />}
           <WordDetail word={word} />
           <div className="ratings push-down">
             {RATINGS.map(([recall, label]) => (

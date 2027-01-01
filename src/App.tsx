@@ -7,6 +7,7 @@ import { ProgressPage } from './features/progress/ProgressPage.tsx'
 import { SearchPage } from './features/search/SearchPage.tsx'
 import { TodayPage } from './features/today/TodayPage.tsx'
 import { TodaySession } from './features/today/TodaySession.tsx'
+import { WordDrill } from './features/words/WordDrill.tsx'
 import { Icon, type IconName } from './ui/Icon.tsx'
 
 const TABS: { path: string; label: string; icon: IconName }[] = [
@@ -21,6 +22,7 @@ const PAGES = { course: CoursePage, extra: ExtraPage, search: SearchPage, progre
 export function App() {
   const [head = '', id = ''] = useRoute()
   if (head === 'dictation') return <DictationPractice />
+  if (head === 'words') return <WordDrill />
   if (head === 'session') return <TodaySession />
   const lesson = head === 'lesson' ? lessonById(id) : undefined
   if (lesson) return <LessonPlayer key={lesson.id} lesson={lesson} onExit={() => go(lesson.unit.startsWith('X') ? 'extra' : 'course')} />

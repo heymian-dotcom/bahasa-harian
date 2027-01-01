@@ -6,6 +6,7 @@ import { entriesOf, search, type SearchEntry } from '../../lib/search.ts'
 import { Indo } from '../../ui/Indo.tsx'
 import { WordDetail } from '../../ui/WordDetail.tsx'
 import { SpeakButtons } from '../audio/SpeakButtons.tsx'
+import { Lookalikes } from '../words/Lookalikes.tsx'
 import { GrammarStep } from '../lesson/GrammarStep.tsx'
 
 export function SearchPage() {
@@ -75,6 +76,7 @@ function Result({ entry }: { entry: SearchEntry }) {
           {entry.kind === 'word' ? (
             <>
               <SpeakButtons text={entry.word.text} audioFile={entry.word.audioFile} />
+              <Lookalikes word={entry.word} />
               <WordDetail word={entry.word} />
               <p className="hint">出自「{lesson.title}」</p>
             </>

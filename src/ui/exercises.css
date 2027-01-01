@@ -115,3 +115,14 @@ mark { background: none; color: inherit; font-weight: 700; text-decoration: unde
 .listen-stage:has(.dictation-audio) { padding: 0; gap: 8px; }
 .listen-stage .parts .speak:first-child { min-width: 52px; }
 .course > .hint, .course > .notice { margin-bottom: 20px; }
+
+/* 背單詞 */
+.segmented-tight button { padding: 6px 4px; }
+.lookalikes { display: grid; gap: 6px; padding: 14px 16px; background: var(--tint); border-radius: var(--radius); }
+.lookalikes h2 { font-size: 1.0625rem; }
+.lookalikes li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 12px; align-items: center; min-height: 48px; }
+.lookalikes li [lang='id'] { font-size: 1.375rem; line-height: 1.3; overflow-wrap: anywhere; }
+.lookalikes mark { color: var(--bad); }
+.lookalikes .speak { background: var(--surface); }
+.lookalikes .speak.is-playing { background: var(--accent); }
+.lookalikes .speak-slow { display: none; }
