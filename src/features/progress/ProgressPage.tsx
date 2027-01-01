@@ -65,9 +65,15 @@ export function ProgressPage() {
       <BackupPanel />
 
       <section>
-        <h2>印尼語語音</h2>
-        <p>{status === 'ready' ? '已安裝，可以正常播放。' : status === 'loading' ? '正在檢查……' : '這部裝置還未安裝。'}</p>
-        {status === 'missing' && <VoiceSteps />}
+        <h2>發音</h2>
+        <p>詞和句子都有內置音檔，手機靜音也聽得到。播過一次的，離線都可以再聽。</p>
+        {status === 'missing' && (
+          <details>
+            <summary>離線時想聽未播過的發音</summary>
+            <p>要安裝裝置的印尼語語音，App 播不到音檔時會改用它。</p>
+            <VoiceSteps />
+          </details>
+        )}
       </section>
 
       <section>

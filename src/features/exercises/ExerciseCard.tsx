@@ -5,7 +5,6 @@ import { useAudio } from '../audio/AudioProvider.tsx'
 import { SpeakButtons } from '../audio/SpeakButtons.tsx'
 import { BackupPlayer } from '../audio/BackupPlayer.tsx'
 import type { AudioRequest } from '../audio/source.ts'
-import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { currentPace, usePace } from '../audio/usePace.ts'
 import { Dictation } from './Dictation.tsx'
 import { DictationAudio, dictationRequest } from './DictationAudio.tsx'
@@ -43,26 +42,22 @@ type Props = {
 )
 
 export function ExerciseCard({ exercise, lesson, practice, onAnswered, onNext }: Props) {
-  const { status, canPlay, play, failed } = useAudio()
+  const { play, failed } = useAudio()
   const [result, setResult] = useState<GradeResult>()
   const next = useRef<HTMLButtonElement>(null)
   const prompt = listeningPrompt(exercise)
   const dictation = exercise.type === 'dictation'
   const pace = usePace()
   const { text, audioFile, measured } = prompt ?? {}
-  const available = prompt && canPlay(prompt)
-  const blocked = prompt && !available && status === 'missing'
   // 逐段播放時 failed 是那一段的文字。
   const retry = prompt && (dictation ? failed !== undefined : failed === text)
   let hint = dictation ? '按「播放」聽合成語音，再打出句子。' : ''
-  if (!available) hint = '正在載入語音……'
-  else if (retry) hint = '未能播放，請按喇叭再試，並檢查媒體音量。'
+  if (retry) hint = '未能播放，請按喇叭再試，並檢查媒體音量。'
 
-  // 等到這一題有聲音才播。音檔已可用時，語音清單稍後載入也不用重播。
   useEffect(() => {
-    if (practice || !available || !text) return
+    if (practice || !text) return
     void play(dictation ? { text, audioFile, measured, pace: currentPace() } : { text, audioFile })
-  }, [practice, available, text, audioFile, measured, dictation, play])
+  }, [practice, text, audioFile, measured, dictation, play])
 
   const answer = (r: GradeResult) => {
     setResult(r)
@@ -77,25 +72,25 @@ export function ExerciseCard({ exercise, lesson, practice, onAnswered, onNext }:
   return (
     <div className="exercise">
       {!practice && <h2 className="instruction">{INSTRUCTION[exercise.type]}</h2>}
-      {prompt && !blocked && !(dictation && result) && (
+      {prompt && !(dictation && result) && (
         <div className="listen-stage">
-          {available && (dictation
+          {dictation
             ? <DictationAudio exercise={exercise} />
-            : <SpeakButtons text={prompt.text} audioFile={audioFile} size="large" hideText />)}
+            : <SpeakButtons text={prompt.text} audioFile={audioFile} size="large" hideText />}
           {hint && <p className="hint" role="status">{hint}</p>}
           {audioFile && <BackupPlayer src={audioFile} pace={dictation ? pace : undefined} measured={measured} />}
         </div>
       )}
-      {blocked ? <VoiceNotice compact /> : <View exercise={exercise} {...props} />}
+      <View exercise={exercise} {...props} />
       {result && <Feedback exercise={exercise} result={result} />}
-      {(result || blocked || retry || exercise.type === 'speak') && (
+      {(result || retry || exercise.type === 'speak') && (
         <button
           ref={next}
           type="button"
           className="button button-wide push-down"
           onClick={() => onNext(result?.verdict ?? 'skipped')}
         >
-          {!result && (blocked || retry) ? '略過這題' : '繼續'}
+          {!result && retry ? '略過這題' : '繼續'}
         </button>
       )}
     </div>

@@ -29,7 +29,7 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
    - Netlify、Cloudflare Pages、Vercel：build 指令填 `npm run build`，輸出目錄填 `dist`，Node 版本選 22。
    - 自己的伺服器：複製到網站目錄。
 3. 若可以設定快取，令 `sw.js` 和 `index.html` 不被長期快取（`Cache-Control: no-cache`），`assets/` 可長期快取。
-4. 用手機打開網址，確認「進度」頁顯示印尼語語音已安裝，再加到主畫面，開飛行模式重開一次。
+4. 用手機打開網址，按一個喇叭確認有聲，再加到主畫面，開飛行模式重開一次。
 
 更新版本：重新 build 和上載。在「進度」按「檢查更新」，如見到「立即更新」就按一下。App 先更新程式，聽寫音檔分批下載，未齊時可以連網練習。按「檢查更新」亦會補下載缺少的音檔。
 
@@ -41,7 +41,7 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 
 ## 交給使用者
 
-- `docs/CLIENT-GUIDE.md`：加到主畫面、安裝語音、備份。
+- `docs/CLIENT-GUIDE.md`：加到主畫面、聲音、備份。
 - `docs/REVIEW.md`：交付前最好先請印尼語母語者逐條核對。
 
 ## 修改內容
@@ -59,6 +59,8 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 聽寫的內置合成語音放在 `content/dictation/<題目 id>.mp3`，由 Supertonic 3（印尼語 `id`、F1）依照題目文字預先產生。改動聽寫原文時，記得一併更換對應音檔。Vite 會產生帶雜湊的網址，離線快取亦包含這些音檔。裝置不用安裝合成模型。
 
 每題另有「逐段」版本，放在 `content/dictation-slow/`：同一段聲音分成幾小段，中間加停頓。`timing.json` 記住每段的時間和原聲語速（每秒音節數），App 靠它把各題調到差不多快。換了 `content/dictation/` 的音檔，就要按 `scripts/audio/align.py` 開頭的說明重新產生；測試會檢查逐段文字和原句是否一致。
+
+單詞、例句、對話等其餘文字的音檔在 `public/speech/`，檔名由文字算出（`src/lib/speech.ts`），同樣由 Supertonic 3 產生。新增或改動詞句後，按 `scripts/audio/speech.py` 開頭的說明補產生；`npm run check` 會查有沒有漏。這批音檔播到才下載和快取。換了同一句的錄音，要改 `scripts/sw-template.js` 的 `SPEECH` 名稱，舊快取才會作廢。
 
 換真人錄音：把音檔放進 `public/audio/`，在該詞或句加 `"audioFile": "audio/檔名.mp3"`。指定音檔優先於內置音檔。沒有音檔或播放失敗時，只會用裝置的印尼語語音。
 

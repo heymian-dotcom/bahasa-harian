@@ -4,7 +4,7 @@ import type { AudioRequest } from './source.ts'
 
 type Props = Pick<AudioRequest, 'text' | 'audioFile'> & { size?: 'large' | 'small'; hideText?: boolean }
 
-/** 正常和慢速兩個掣。沒有印尼語語音時不顯示，由 VoiceNotice 解釋。 */
+/** 正常和慢速兩個掣。 */
 export function SpeakButtons({ text, audioFile, size = 'small', hideText }: Props) {
   const { canPlay, play, playing } = useAudio()
   const normal = { text, audioFile }

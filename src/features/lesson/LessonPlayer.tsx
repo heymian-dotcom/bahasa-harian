@@ -5,7 +5,6 @@ import { lessonSteps, type Step } from '../../lib/steps.ts'
 import type { Lesson } from '../../lib/types.ts'
 import { Player } from '../../ui/Player.tsx'
 import { useAudio } from '../audio/AudioProvider.tsx'
-import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { ExerciseCard, type Outcome } from '../exercises/ExerciseCard.tsx'
 import { DialogueStep } from './DialogueStep.tsx'
 import { GrammarStep } from './GrammarStep.tsx'
@@ -58,7 +57,6 @@ export function LessonPlayer({ lesson, onExit, onDone }: Props) {
       onClose={onExit}
       onBack={index > 0 && step.kind !== 'exercise' ? () => setIndex(index - 1) : undefined}
     >
-      {index === 0 && <VoiceNotice compact />}
       {step.kind === 'exercise' ? (
         <ExerciseCard
           key={step.exercise.id}

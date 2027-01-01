@@ -94,8 +94,8 @@ v1 只做「發音 + A1」。A2 以上只需要架構容納得下，不要提前
 
 ### 發音
 
-- 用 Web Speech API 的印尼語 voice。語言碼可能是 `id-ID`、`id_ID` 或 `in-ID`，要統一處理。
-- 找不到印尼語 voice 時，顯示 iOS / Android 安裝語音的步驟。**絕不可用其他語言的 voice 代讀。**
+- 先播內置音檔（第八階段起，見 `docs/PLAN.md`）；播不到才用 Web Speech API 的印尼語 voice。語言碼可能是 `id-ID`、`id_ID` 或 `in-ID`，要統一處理。
+- 兩樣都沒有而找不到印尼語 voice 時，顯示 iOS / Android 安裝語音的步驟。**絕不可用其他語言的 voice 代讀。**
 - 提供正常和慢速。
 - `AudioSource` 做成介面：有 `audioFile` 就播檔案，否則用 TTS，方便日後換真人錄音。
 

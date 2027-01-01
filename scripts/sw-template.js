@@ -2,6 +2,8 @@
 const PREFIX = 'indo-pwa-'
 const CACHE = `${PREFIX}v2-__VERSION__`
 const FILES = __FILES__
+/** 播過的詞句音檔。App 更新也保留；若換了同一句的錄音，就要改這個名。 */
+const SPEECH = `${PREFIX}speech-1`
 
 const isClip = (f) => f.startsWith('assets/') && f.endsWith('.mp3')
 const clips = FILES.filter(isClip)
@@ -19,7 +21,7 @@ async function installApp() {
 
   // 沿用已有的音檔。缺少或下載不到的音檔不會阻止 App 更新。
   const keys = await caches.keys()
-  if (keys.some((k) => k.startsWith(PREFIX) && k !== CACHE)) {
+  if (keys.some((k) => k.startsWith(PREFIX) && k !== CACHE && k !== SPEECH)) {
     for (let i = 0; i < clips.length; i += batchSize) {
       await Promise.allSettled(clips.slice(i, i + batchSize).map(async (url) => {
         const hit = await caches.match(url)
@@ -37,7 +39,7 @@ self.addEventListener('activate', (event) => {
 
 async function activateApp() {
   const keys = await caches.keys()
-  await Promise.all(keys.filter((k) => k.startsWith(PREFIX) && k !== CACHE).map((k) => caches.delete(k)))
+  await Promise.all(keys.filter((k) => k.startsWith(PREFIX) && k !== CACHE && k !== SPEECH).map((k) => caches.delete(k)))
   await self.clients.claim()
   if (!keys.some(legacyCache)) return
   // 舊版會把新連結送到快取的首頁。只重開這個專用網址。
@@ -92,6 +94,10 @@ async function cacheClips() {
 self.addEventListener('fetch', (event) => {
   const { request } = event
   if (request.method !== 'GET' || new URL(request.url).origin !== location.origin) return
+  if (request.url.startsWith(new URL('speech/', self.registration.scope).href)) {
+    event.respondWith(speech(request))
+    return
+  }
   const key = request.mode === 'navigate' ? 'index.html' : request
   event.respondWith(
     caches
@@ -104,6 +110,20 @@ self.addEventListener('fetch', (event) => {
       }),
   )
 })
+
+async function speech(request) {
+  const cache = await caches.open(SPEECH)
+  let hit = await cache.match(request.url)
+  if (!hit) {
+    // 不帶 Range，取回整個檔案才可以快取。
+    const response = await fetch(request.url)
+    if (response.status !== 200) return response
+    await cache.put(request.url, response.clone()).catch(() => {})
+    hit = response
+  }
+  const range = request.headers.get('Range')
+  return range ? audioRange(hit, range) : hit
+}
 
 // Safari 會先索取開頭幾個位元組。離線時也要像伺服器一樣回傳 206。
 async function audioRange(hit, range) {

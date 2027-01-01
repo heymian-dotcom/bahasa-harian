@@ -17,7 +17,7 @@ export function LessonDone({ lesson, score, onNext }: Props) {
           {score.wrong > 0 && '答錯的題也會加入複習。'}
         </p>
       )}
-      {score.skipped > 0 && <p>有 {score.skipped} 題因為未有語音而略過，裝好語音後可以在「課程」重做。</p>}
+      {score.skipped > 0 && <p>有 {score.skipped} 題因為播不到聲音而略過，可以在「課程」重做。</p>}
       <button type="button" className="button button-wide push-down" onClick={onNext}>完成</button>
     </main>
   )

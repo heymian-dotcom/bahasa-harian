@@ -4,7 +4,6 @@ import { useLive } from '../../data/useLive.ts'
 import { useNow } from '../../ui/useNow.ts'
 import { go } from '../../ui/useRoute.ts'
 import { countWeak } from '../words/deck.ts'
-import { VoiceNotice } from '../audio/VoiceNotice.tsx'
 import { BackupReminder } from '../progress/BackupReminder.tsx'
 import { InstallNotice } from './InstallNotice.tsx'
 import { loadToday, type Today } from './loadToday.ts'
@@ -33,7 +32,6 @@ export function TodayPage() {
       </section>
       <Practice />
       <InstallNotice />
-      <VoiceNotice compact />
       <BackupReminder />
     </div>
   )

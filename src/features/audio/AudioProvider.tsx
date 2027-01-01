@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
+import { speechFile } from '../../lib/speech.ts'
 import { pickVoice } from '../../lib/voice.ts'
 import { FileSource, FirstAvailable, TtsSource, type AudioRequest } from './source.ts'
 
@@ -26,6 +27,9 @@ export const useAudio = (): AudioApi => {
 
 export const playKey = ({ text, slow, pace, part, audioFile }: AudioRequest) =>
   [text, slow && 'slow', pace && `${pace}@${audioFile}`, part?.start].filter((x) => x !== undefined && x !== false).join(':')
+
+/** 先播內置音檔。iPhone 開了靜音模式時，只有音檔有聲，系統朗讀沒有。 */
+const withFile = (r: AudioRequest): AudioRequest => ({ ...r, audioFile: r.audioFile ?? speechFile(r.text) })
 
 /** Chrome 和 Android 要等一會才交出 voice 清單。 */
 const GIVE_UP_AFTER = 3000
@@ -82,13 +86,11 @@ export function AudioProvider({ children }: { children: ReactNode }) {
 
   const play = useCallback(
     async (request: AudioRequest) => {
-      // 沒有音檔也沒有印尼語語音，畫面另有安裝說明。
-      if (!source.canPlay(request)) return false
       const id = ++run.current
       setFailed(undefined)
       setPlaying(playKey(request))
       try {
-        await source.play(request)
+        await source.play(withFile(request))
         return id === run.current
       } catch (e) {
         if (id === run.current) {
@@ -108,7 +110,7 @@ export function AudioProvider({ children }: { children: ReactNode }) {
     setPlaying(undefined)
     setFailed(undefined)
   }, [source])
-  const canPlay = useCallback((r: AudioRequest) => source.canPlay(r), [source, status])
+  const canPlay = useCallback((r: AudioRequest) => source.canPlay(withFile(r)), [source])
 
   const api = useMemo(
     () => ({ status, playing, failed, canPlay, play, stop }),

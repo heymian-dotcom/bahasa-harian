@@ -108,5 +108,6 @@
 .weak li { padding: 12px 0; border-top: 1px solid var(--line); display: grid; justify-items: start; }
 .weak-label { font-weight: 600; font-size: 1.125rem; }
 .weak-rate { color: var(--muted); font-size: 0.9375rem; }
+.progress summary { min-height: 44px; display: flex; align-items: center; color: var(--accent); cursor: pointer; }
 .backup-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .notice .backup-actions { margin-top: 12px; }

@@ -1,5 +1,9 @@
+import { existsSync } from 'node:fs'
 import { expect, it, vi } from 'vitest'
 import { FileSource, FirstAvailable, playbackRate, TtsSource } from '../src/features/audio/source.ts'
+import { speechTexts } from '../scripts/audio/speech-list.ts'
+import { lessons } from '../src/data/content.ts'
+import { speechFile } from '../src/lib/speech.ts'
 
 const prompt = { text: 'Ini buku besar.', audioFile: 'audio/test.mp3', slow: true }
 const source = (play = vi.fn(async () => {})) => ({ canPlay: () => true, play, stop: vi.fn() })
@@ -45,4 +49,10 @@ it('沒有可用後備時將播放錯誤交給畫面處理', async () => {
   file.play.mockRejectedValueOnce(new Error('播放受限'))
   const audio = new FirstAvailable(file, new TtsSource(() => undefined))
   await expect(audio.play(prompt)).rejects.toThrow('播放受限')
+})
+
+it('全課程的詞和句子都有內置音檔', () => {
+  const { words, sentences } = speechTexts(lessons)
+  const missing = [...words, ...sentences].filter((t) => !existsSync(`public/${speechFile(t)}`))
+  expect(missing).toEqual([])
 })

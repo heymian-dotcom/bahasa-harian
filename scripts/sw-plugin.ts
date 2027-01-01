@@ -16,6 +16,8 @@ export function serviceWorker(): Plugin {
       const files = readdirSync(dir, { recursive: true, withFileTypes: true })
         .filter((f) => f.isFile() && f.name !== 'sw.js')
         .map((f) => join(f.parentPath, f.name).slice(dir.length + 1).replaceAll('\\', '/'))
+        // 詞句音檔有幾千個，播到才快取，不預先下載。
+        .filter((f) => !f.startsWith('speech/'))
         .sort()
       const hash = createHash('sha256')
       for (const f of files) hash.update(f).update(readFileSync(join(dir, f)))
