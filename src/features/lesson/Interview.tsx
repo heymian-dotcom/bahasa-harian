@@ -25,7 +25,8 @@ function Turn({ turn, number, onDone }: { turn: InterviewTurn; number: number; o
   const showAsk = async () => {
     setStage(audible ? 'heard' : 'read')
     if (!audible) onDone()
-    await play({ text: ask.id, audioFile: ask.audioFile })
+    // 離開了這一頁或按了其他喇叭，就不再播回答，免得聲音跑到下一題。
+    if (!(await play({ text: ask.id, audioFile: ask.audioFile }))) return
     await play({ text: reply.id, audioFile: reply.audioFile })
   }
   return (

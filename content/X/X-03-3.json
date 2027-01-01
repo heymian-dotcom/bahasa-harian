@@ -1,0 +1,366 @@
+{
+  "id": "X-03-3",
+  "unit": "X-03",
+  "title": "覆訊息、約人",
+  "words": [
+    {
+      "id": "balas",
+      "text": "balas",
+      "pos": "動詞",
+      "yue": "覆",
+      "en": "to reply",
+      "trap": "標準寫法是 membalas。",
+      "example": {
+        "id": "Dia belum balas.",
+        "yue": "佢仲未覆。"
+      }
+    },
+    {
+      "id": "telat",
+      "text": "telat",
+      "pron": "têlat",
+      "pos": "形容詞",
+      "yue": "遲到",
+      "en": "late",
+      "trap": "正式說法是 terlambat。",
+      "example": {
+        "id": "Maaf, saya telat lima menit.",
+        "yue": "唔好意思，我遲到五分鐘。"
+      }
+    },
+    {
+      "id": "oke",
+      "text": "oke",
+      "pron": "oké",
+      "pos": "感歎詞",
+      "yue": "OK、好",
+      "en": "OK",
+      "example": {
+        "id": "Oke, besok jam tujuh.",
+        "yue": "OK，聽日七點。"
+      }
+    },
+    {
+      "id": "bentar",
+      "text": "bentar",
+      "pron": "bêntar",
+      "pos": "副詞",
+      "yue": "等陣、一陣",
+      "en": "just a moment",
+      "trap": "由 sebentar 縮短而成。",
+      "example": {
+        "id": "Bentar, saya masih di jalan.",
+        "yue": "等陣，我仲喺路上。"
+      }
+    },
+    {
+      "id": "makasih",
+      "text": "makasih",
+      "pos": "感歎詞",
+      "yue": "多謝、唔該",
+      "en": "thanks",
+      "trap": "由 terima kasih 縮短而成。",
+      "example": {
+        "id": "Makasih banyak, Mas.",
+        "yue": "哥，唔該晒。"
+      }
+    },
+    {
+      "id": "ketemu",
+      "text": "ketemu",
+      "pron": "kêtêmu",
+      "pos": "動詞",
+      "yue": "見面；搵到",
+      "en": "to meet; to find",
+      "trap": "正式說法是 bertemu。",
+      "example": {
+        "id": "Kita ketemu di mana?",
+        "yue": "我哋喺邊度見？"
+      }
+    },
+    {
+      "id": "ngobrol",
+      "text": "ngobrol",
+      "pos": "動詞",
+      "yue": "傾偈",
+      "en": "to chat",
+      "example": {
+        "id": "Kami ngobrol di pantai.",
+        "yue": "我哋喺海灘傾偈。"
+      }
+    },
+    {
+      "id": "santai",
+      "text": "santai",
+      "pos": "形容詞",
+      "yue": "輕鬆、唔使急",
+      "en": "relaxed",
+      "example": {
+        "id": "Hari Minggu saya santai di rumah.",
+        "yue": "禮拜日我喺屋企輕輕鬆鬆。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "約人的訊息",
+    "explain": "訊息裏的動詞常常縮短：membalas → balas（省去整個前綴）、mengobrol → ngobrol（只省去 me-）。bertemu 就多數寫 ketemu。\n\n常見縮寫看得懂就可以：yg ＝ yang、dgn ＝ dengan、bgt ＝ banget、blm ＝ belum、sdh ＝ sudah、otw ＝ 在路上。\n\n朋友說 santai aja，即是「唔使急」。約訪問或者談公事，仍然要寫清楚日期和時間。",
+    "focus": "chat",
+    "examples": [
+      {
+        "id": "Santai aja, saya juga telat.",
+        "yue": "唔使急，我都遲到。",
+        "gloss": "輕鬆／就好／我／也／遲到"
+      },
+      {
+        "id": "Nanti saya balas.",
+        "yue": "我遲啲覆你。",
+        "gloss": "稍後／我／回覆"
+      },
+      {
+        "id": "Oke, ketemu di stasiun jam enam.",
+        "yue": "OK，六點喺車站見。",
+        "gloss": "好／見面／在／車站／點／六"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Mas Andi, besok bisa ketemu?",
+      "yue": "Andi 哥，聽日可唔可以見面？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Bisa. Jam berapa?",
+      "yue": "可以。幾點？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Jam empat sore, di kampus.",
+      "yue": "晏晝四點，喺大學。"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Oke. Saya telat sepuluh menit, boleh?",
+      "yue": "OK。我遲十分鐘，得唔得？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Santai aja, Mas. Kita ngobrol aja.",
+      "yue": "唔使急，哥。我哋傾吓偈啫。"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Oke, makasih!",
+      "yue": "OK，唔該！"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-03-3-x1",
+      "type": "fill",
+      "focus": "chat",
+      "sentence": "Maaf, saya ___ sepuluh menit.",
+      "yue": "唔好意思，我遲到十分鐘。",
+      "options": [
+        "santai",
+        "balas",
+        "telat"
+      ],
+      "answer": "telat"
+    },
+    {
+      "id": "X-03-3-x2",
+      "type": "fill",
+      "focus": "chat",
+      "sentence": "Kita ___ di kampus, oke?",
+      "yue": "我哋喺大學見，OK？",
+      "options": [
+        "ketemu",
+        "balas",
+        "telat"
+      ],
+      "answer": "ketemu"
+    },
+    {
+      "id": "X-03-3-x3",
+      "type": "fill",
+      "focus": "chat",
+      "sentence": "Kenapa belum ___?",
+      "yue": "點解仲未覆？",
+      "answer": "balas",
+      "accept": [
+        "dibalas",
+        "membalas"
+      ]
+    },
+    {
+      "id": "X-03-3-x4",
+      "type": "order",
+      "focus": "chat",
+      "yue": "等陣，我仲喺間舖度。",
+      "tokens": [
+        "bentar",
+        "saya",
+        "masih",
+        "di",
+        "toko"
+      ],
+      "answer": "Bentar, saya masih di toko."
+    },
+    {
+      "id": "X-03-3-x5",
+      "type": "order",
+      "focus": "chat",
+      "yue": "我哋尋晚傾咗好耐偈。",
+      "tokens": [
+        "kemarin",
+        "malam",
+        "kami",
+        "ngobrol",
+        "lama"
+      ],
+      "answer": "Kemarin malam kami ngobrol lama.",
+      "accept": [
+        "Kami ngobrol lama kemarin malam",
+        "Kami kemarin malam ngobrol lama"
+      ]
+    },
+    {
+      "id": "X-03-3-x6",
+      "type": "translate",
+      "focus": "chat",
+      "yue": "唔該，聽日見！（用 makasih、ketemu）",
+      "answer": "Makasih, ketemu besok!",
+      "accept": [
+        "Makasih, besok ketemu",
+        "Makasih, sampai ketemu besok",
+        "Makasih banyak, sampai ketemu besok",
+        "Makasih banyak, ketemu besok",
+        "Makasih ya, ketemu besok",
+        "Makasih ya, sampai ketemu besok"
+      ]
+    },
+    {
+      "id": "X-03-3-x7",
+      "type": "translate",
+      "focus": "chat",
+      "yue": "唔好意思，我遲咗覆。（用 telat）",
+      "answer": "Maaf, saya telat balas.",
+      "accept": [
+        "Maaf, saya telat membalas",
+        "Maaf telat balas",
+        "Maaf, aku telat balas",
+        "Maaf ya, saya telat balas",
+        "Maaf ya, telat balas",
+        "Maaf, saya telat balasnya",
+        "Maaf, balasnya telat"
+      ]
+    },
+    {
+      "id": "X-03-3-x8",
+      "type": "translate",
+      "focus": "chat",
+      "yue": "唔使急呀。（用 santai）",
+      "answer": "Santai aja.",
+      "accept": [
+        "Santai saja",
+        "Santai",
+        "Santai aja ya"
+      ]
+    },
+    {
+      "id": "X-03-3-x9",
+      "type": "speak",
+      "focus": "e-schwa",
+      "text": "Bentar, nanti saya balas.",
+      "yue": "等陣，我遲啲覆你。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一段朋友之間的虛構訊息，然後回答問題。訊息沒有寫名字，一人一句，第一句是對 Rudi 說的。",
+    "lines": [
+      {
+        "id": "Rudi, besok kita ketemu, kan?",
+        "yue": "Rudi，聽日我哋見面，係咪？"
+      },
+      {
+        "id": "Oke! Jam berapa?",
+        "yue": "OK！幾點？"
+      },
+      {
+        "id": "Jam tujuh malam, di restoran ayam goreng.",
+        "yue": "夜晚七點，喺間炸雞餐廳。"
+      },
+      {
+        "id": "Saya telat lima belas menit, boleh?",
+        "yue": "我遲十五分鐘，得唔得？"
+      },
+      {
+        "id": "Santai aja, saya juga sering telat.",
+        "yue": "唔使急，我都成日遲到。"
+      },
+      {
+        "id": "Makasih. Ketemu besok!",
+        "yue": "多謝。聽日見！"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "X-03-3-j1",
+        "type": "fill",
+        "focus": "jam",
+        "sentence": "Mereka ketemu jam ___ malam.",
+        "yue": "（按訊息）佢哋夜晚幾點見？",
+        "options": [
+          "tujuh",
+          "lima",
+          "delapan"
+        ],
+        "answer": "tujuh"
+      },
+      {
+        "id": "X-03-3-j2",
+        "type": "fill",
+        "focus": "di",
+        "sentence": "Mereka ketemu di ___.",
+        "yue": "（按訊息）佢哋喺邊度見？",
+        "options": [
+          "stasiun",
+          "restoran",
+          "kampus"
+        ],
+        "answer": "restoran"
+      },
+      {
+        "id": "X-03-3-j3",
+        "type": "fill",
+        "focus": "numbers",
+        "sentence": "Rudi telat ___ menit.",
+        "yue": "（按訊息）Rudi 會遲幾多分鐘？",
+        "options": [
+          "lima",
+          "tujuh",
+          "lima belas"
+        ],
+        "answer": "lima belas"
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "grammar.explain",
+      "reason": "訊息縮寫（yg、dgn、bgt、blm、sdh、otw）是否仍然常用？ ／ Are these chat abbreviations still in common use?"
+    },
+    {
+      "path": "exercises[7].yue",
+      "reason": "Santai aja 用來回應「我會遲到」是否自然？ ／ Is “Santai aja” natural in reply to someone who will be late?"
+    },
+    {
+      "path": "dialogue[3].id",
+      "reason": "Saya telat sepuluh menit, boleh? 是否自然，還是多數說 nggak apa-apa? ／ Natural, or would people say “nggak apa-apa?”"
+    }
+  ]
+}

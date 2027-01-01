@@ -1,5 +1,5 @@
 import type { FocusMap, Lesson, NameEntry, PairEntry, Syllabus } from '../types.ts'
-import { addLessonEntries, emptyLexicon } from '../lexicon.ts'
+import { addLessonEntries, emptyLexicon, type Lexicon } from '../lexicon.ts'
 import { hasE } from '../text.ts'
 import { pairKeys } from './exercises.ts'
 import { pronProblem } from './language.ts'
@@ -65,24 +65,40 @@ export function validateCourse(raw: RawContent): Issue[] {
   const lexicon = emptyLexicon(names)
   const pairBank = pairKeys(pairs)
   const planned = new Set<string>()
+  const extras = new Set(syllabus.levels.filter((l) => l.extra).map((l) => l.id))
   for (const unit of syllabus.units) {
+    const extra = extras.has(unit.level)
+    // 專題單元各自獨立：只可用 after 那一課或之前的詞，加本單元的詞。
+    const known = extra ? emptyLexicon(names) : lexicon
+    if (extra && !addUntil(known, syllabus, unit.after)) {
+      issues.push({ file: 'syllabus.json', path: unit.id, message: '專題要有 after，而且要是正課的課號' })
+    }
     unit.lessons.forEach((plan) => {
       planned.add(plan.id)
       // 未寫好的課也按分配表計入，後面的課才可以先寫。
-      addLessonEntries(lexicon, plan)
+      addLessonEntries(known, plan)
       const entry = byId.get(plan.id)
       if (!entry) return
       const { file, lesson } = entry
       if (lesson.unit !== unit.id) {
         issues.push({ file, path: 'unit', message: `應該是「${unit.id}」` })
       }
-      issues.push(...at(file, lessonProblems(lesson, { lexicon, focus, pairBank, plan })))
+      issues.push(...at(file, lessonProblems(lesson, { lexicon: known, focus, pairBank, plan, extra })))
     })
   }
   for (const { file, lesson } of byId.values()) {
     if (!planned.has(lesson.id)) issues.push({ file, path: 'id', message: 'syllabus.json 沒有這一課' })
   }
   return issues
+}
+
+/** 加入由第一課到 after（包括）教過的詞；找不到 after 就回傳 false。 */
+function addUntil(lexicon: Lexicon, syllabus: Syllabus, after: string | undefined): boolean {
+  for (const lesson of syllabus.units.flatMap((u) => u.lessons)) {
+    addLessonEntries(lexicon, lesson)
+    if (lesson.id === after) return true
+  }
+  return false
 }
 
 /** 分配表本身：標音齊全、同一個詞不可教兩次。 */

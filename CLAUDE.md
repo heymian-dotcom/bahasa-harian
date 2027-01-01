@@ -9,6 +9,7 @@
 - `npm run validate:content`：只驗內容
 - `node scripts/known-words.ts <課號>`：列出直到該課可用的詞
 - `node scripts/collect-review.ts`：重新產生 `docs/REVIEW.md`
+- `node scripts/published-steps.ts`：加了新課才跑；已上線的課不可加減或調動步驟
 
 ## 目錄
 

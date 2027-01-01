@@ -1,6 +1,6 @@
 import { lessonById } from './data/content.ts'
 import { go, useRoute } from './ui/useRoute.ts'
-import { CoursePage } from './features/course/CoursePage.tsx'
+import { CoursePage, ExtraPage } from './features/course/CoursePage.tsx'
 import { DictationPractice } from './features/exercises/DictationPractice.tsx'
 import { LessonPlayer } from './features/lesson/LessonPlayer.tsx'
 import { ProgressPage } from './features/progress/ProgressPage.tsx'
@@ -16,14 +16,14 @@ const TABS: { path: string; label: string; icon: IconName }[] = [
   { path: 'progress', label: '進度', icon: 'progress' },
 ]
 
-const PAGES = { course: CoursePage, search: SearchPage, progress: ProgressPage }
+const PAGES = { course: CoursePage, extra: ExtraPage, search: SearchPage, progress: ProgressPage }
 
 export function App() {
   const [head = '', id = ''] = useRoute()
   if (head === 'dictation') return <DictationPractice />
   if (head === 'session') return <TodaySession />
   const lesson = head === 'lesson' ? lessonById(id) : undefined
-  if (lesson) return <LessonPlayer key={lesson.id} lesson={lesson} onExit={() => go('course')} />
+  if (lesson) return <LessonPlayer key={lesson.id} lesson={lesson} onExit={() => go(lesson.unit.startsWith('X') ? 'extra' : 'course')} />
 
   const Page = PAGES[head as keyof typeof PAGES] ?? TodayPage
   return (
@@ -36,7 +36,7 @@ export function App() {
           <a
             key={t.path}
             href={`#/${t.path}`}
-            aria-current={t.path === (head in PAGES ? head : '') ? 'page' : undefined}
+            aria-current={t.path === (head === 'extra' ? 'course' : head in PAGES ? head : '') ? 'page' : undefined}
           >
             <Icon name={t.icon} />
             {t.label}

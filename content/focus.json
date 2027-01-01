@@ -141,5 +141,14 @@
   "profile-structure": {"label": "人物稿結構", "kind": "grammar"},
   "hypothetical": {"label": "seandainya", "kind": "grammar"},
   "regardless": {"label": "terlepas dari", "kind": "grammar"},
-  "final-report": {"label": "完整報道", "kind": "grammar"}
+  "final-report": {"label": "完整報道", "kind": "grammar"},
+  "english-bridge": {"label": "英文詞變印尼文", "kind": "grammar"},
+  "false-friend": {"label": "似英文但意思不同", "kind": "grammar"},
+  "hokkien": {"label": "福建話來的詞", "kind": "grammar"},
+  "food": {"label": "肉類和打包", "kind": "grammar"},
+  "colloquial": {"label": "口語寫法", "kind": "grammar"},
+  "particle": {"label": "語氣詞", "kind": "grammar"},
+  "chat": {"label": "約人的訊息", "kind": "grammar"},
+  "self-intro": {"label": "介紹背景", "kind": "grammar"},
+  "travel": {"label": "tolong 和旅行用語", "kind": "grammar"}
 }

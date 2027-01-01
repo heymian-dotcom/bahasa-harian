@@ -21,7 +21,9 @@ export async function loadToday(db: AppDb, lessons: Lesson[], now: number): Prom
   ])
   const done = new Set(rows.filter((r) => r.completedAt !== undefined).map((r) => r.id))
   const next = lessons.find((l) => !done.has(l.id))
-  const learnedToday = rows.some((r) => (r.completedAt ?? 0) >= end - DAY_MS)
+  // 只看正課：做了專題，今日的新課仍然照排。
+  const main = new Set(lessons.map((l) => l.id))
+  const learnedToday = rows.some((r) => main.has(r.id) && (r.completedAt ?? 0) >= end - DAY_MS)
   return {
     plan: planToday(
       due.length,

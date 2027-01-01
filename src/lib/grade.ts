@@ -17,6 +17,8 @@ export type GradeResult = {
   given: string
   edit?: Edit
   reason?: 'contrast' | 'otherWord'
+  /** 聽寫練習：第二次才打對。 */
+  retried?: boolean
 }
 
 /** 剛好相差一個字母時回傳位置，否則 undefined。 */

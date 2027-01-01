@@ -19,7 +19,7 @@ export function readContent(): RawContent {
     }
   }
   const shared = Object.fromEntries(SHARED.map((k) => [k, read(`${k}.json`)]))
-  const lessons = files.filter((f) => /^L\d+[\\/]/.test(f))
+  const lessons = files.filter((f) => /^(L\d+|X)[\\/]/.test(f))
   return {
     ...(shared as Omit<RawContent, 'lessons'>),
     lessons: Object.fromEntries(lessons.map((f) => [f, read(f)])),

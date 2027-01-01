@@ -41,6 +41,20 @@ const prons = (content.syllabus as Syllabus).units
   .filter(({ list }) => list.length > 0)
   .map(({ id, list }) => `- ${id}：${list.join('、')}`)
 
+/** 專題課未經母語者看過，所以連例句、對話和題目全部列出。 */
+const unchecked = lessons
+  .filter((l) => l.id.startsWith('X'))
+  .map((l) => {
+    const task = l.journalistTask
+    const lines = [
+      ...l.words.map((w) => `**${w.text}**（${w.yue}）${w.example.id} — ${w.example.yue}`),
+      ...[...l.grammar.examples, ...l.dialogue, ...(task?.lines ?? [])].map((s) => `${s.id} — ${s.yue}`),
+      ...[...l.exercises, ...(task?.exercises ?? [])].map((x) =>
+        `${x.type === 'speak' || x.type === 'dictation' ? x.text : x.type === 'fill' ? x.sentence.replace('___', `[${x.answer}]`) : x.answer} — ${'yue' in x ? x.yue : ''}`),
+    ]
+    return `### ${l.id}　${l.title}\n\n${lines.map((t) => `- [ ] ${t}`).join('\n')}`
+  })
+
 const text = `# 待核對清單
 
 給印尼語母語者。以下 ${items.length} 項是課程中沒有十足把握的地方，分布在 ${sections.length} 課。請逐條剔選，並在「核對結果」寫「正確」或寫出應有的寫法。
@@ -55,9 +69,15 @@ const text = `# 待核對清單
 
 ${sections.join('\n\n')}
 
+## 專題課：請逐句核對
+
+專題 ${unchecked.length} 課在 2027 年 1 月加入，只核對過字典和參考資料，未經母語者看過。*All sentences in the ${unchecked.length} extra lessons are listed below; none has been checked by a native speaker yet.*
+
+${unchecked.join('\n\n')}
+
 ## 附錄：全部標音
 
-以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合；未能連上 KBBI。查不到讀音資料、請特別留意的有：${NO_ENTRY}。
+以下標音已和 Wiktionary 的印尼語資料逐詞比對，查得到的全部吻合。專題課的標音另外抽查過 KBBI。查不到讀音資料、請特別留意的有：${NO_ENTRY}。
 
 看到不對的，直接圈出來。
 

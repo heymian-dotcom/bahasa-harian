@@ -1,0 +1,355 @@
+{
+  "id": "X-04-3",
+  "unit": "X-04",
+  "title": "去到印尼",
+  "words": [
+    {
+      "id": "visa",
+      "text": "visa",
+      "pos": "名詞",
+      "yue": "簽證",
+      "en": "visa",
+      "example": {
+        "id": "Visa saya belum selesai.",
+        "yue": "我個簽證仲未搞掂。"
+      }
+    },
+    {
+      "id": "koper",
+      "text": "koper",
+      "pron": "kopêr",
+      "pos": "名詞",
+      "yue": "行李箱",
+      "en": "suitcase",
+      "example": {
+        "id": "Koper hitam itu punya saya.",
+        "yue": "嗰個黑色行李箱係我嘅。"
+      }
+    },
+    {
+      "id": "pulsa",
+      "text": "pulsa",
+      "pos": "名詞",
+      "yue": "電話儲值額",
+      "en": "phone credit",
+      "example": {
+        "id": "Saya mau beli pulsa lima puluh ribu.",
+        "yue": "我想買五萬盾電話儲值額。"
+      }
+    },
+    {
+      "id": "oleh-oleh",
+      "text": "oleh-oleh",
+      "pron": "oléh-oléh",
+      "pos": "名詞",
+      "yue": "手信",
+      "en": "souvenir, gift from a trip",
+      "example": {
+        "id": "Oleh-oleh ini untuk keluarga saya.",
+        "yue": "呢啲手信係畀我屋企人嘅。"
+      }
+    },
+    {
+      "id": "antre",
+      "text": "antre",
+      "pron": "antré",
+      "pos": "動詞",
+      "yue": "排隊",
+      "en": "to queue",
+      "trap": "街上很多人寫 antri，標準寫法是 antre。",
+      "example": {
+        "id": "Kami antre satu jam.",
+        "yue": "我哋排咗一個鐘隊。"
+      }
+    },
+    {
+      "id": "jemput",
+      "text": "jemput",
+      "pron": "jêmput",
+      "pos": "動詞",
+      "yue": "接（人）",
+      "en": "to pick up",
+      "trap": "完整形式是 menjemput。",
+      "example": {
+        "id": "Tolong jemput saya di bandara.",
+        "yue": "唔該嚟機場接我。"
+      }
+    },
+    {
+      "id": "kedutaan",
+      "text": "kedutaan",
+      "pron": "kêdutaan",
+      "pos": "名詞",
+      "yue": "大使館",
+      "en": "embassy",
+      "root": "duta",
+      "example": {
+        "id": "Kedutaan Australia ada di Jakarta.",
+        "yue": "澳洲大使館喺雅加達。"
+      }
+    },
+    {
+      "id": "berkunjung",
+      "text": "berkunjung",
+      "pron": "bêrkunjung",
+      "pos": "動詞",
+      "yue": "探訪",
+      "en": "to visit",
+      "root": "kunjung",
+      "example": {
+        "id": "Saya mau berkunjung ke rumah nenek.",
+        "yue": "我想去探婆婆。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "tolong 加動詞原形",
+    "explain": "請人做事，tolong 後面用動詞原形，不加 me-：Tolong jemput saya（完整形式是 menjemput）。\n\n說明自己的安排，用 mau 或 akan：Saya akan berkunjung ke kantor Bapak。berkunjung 後面要加 ke。\n\noleh-oleh 就是「手信」。探訪人家時帶一點，是常見的禮貌。",
+    "focus": "travel",
+    "examples": [
+      {
+        "id": "Tolong jemput saya jam delapan.",
+        "yue": "唔該八點嚟接我。",
+        "gloss": "請／接／我／點／八"
+      },
+      {
+        "id": "Kami akan berkunjung ke sekolah itu besok.",
+        "yue": "我哋聽日會去嗰間學校參觀。",
+        "gloss": "我們／將／探訪／到／學校／那／明天"
+      },
+      {
+        "id": "Banyak orang antre di depan kedutaan.",
+        "yue": "好多人喺大使館前面排隊。",
+        "gloss": "很多／人／排隊／在／前面／大使館"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Putri",
+      "id": "Mas Agus, saya sudah di bandara.",
+      "yue": "Agus 哥，我到咗機場喇。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Selamat datang! Saya jemput sekarang.",
+      "yue": "歡迎！我而家嚟接你。"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Terima kasih, Mas. Koper saya dua.",
+      "yue": "唔該，哥。我有兩個行李箱。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Banyak sekali! Ada apa di koper itu?",
+      "yue": "咁多！行李箱入面有咩？"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Oleh-oleh untuk keluarga Mas.",
+      "yue": "畀你屋企人嘅手信。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-04-3-x1",
+      "type": "fill",
+      "focus": "travel",
+      "sentence": "Kami ___ dua jam di bandara.",
+      "yue": "我哋喺機場排咗兩個鐘隊。",
+      "options": [
+        "antre",
+        "jemput",
+        "berkunjung"
+      ],
+      "answer": "antre"
+    },
+    {
+      "id": "X-04-3-x2",
+      "type": "fill",
+      "focus": "travel",
+      "sentence": "Anda sudah punya ___ Indonesia?",
+      "yue": "你有印尼簽證未？",
+      "options": [
+        "koper",
+        "visa",
+        "pulsa"
+      ],
+      "answer": "visa"
+    },
+    {
+      "id": "X-04-3-x3",
+      "type": "fill",
+      "focus": "travel",
+      "sentence": "Di mana saya bisa beli ___?",
+      "yue": "邊度可以買電話儲值額？",
+      "answer": "pulsa"
+    },
+    {
+      "id": "X-04-3-x4",
+      "type": "order",
+      "focus": "travel",
+      "yue": "唔該聽朝六點嚟酒店接我。",
+      "tokens": [
+        "tolong",
+        "jemput",
+        "saya",
+        "di hotel",
+        "besok",
+        "jam enam pagi"
+      ],
+      "answer": "Tolong jemput saya di hotel besok jam enam pagi.",
+      "accept": [
+        "Tolong jemput saya di hotel jam enam pagi besok",
+        "Tolong jemput saya jam enam pagi besok di hotel",
+        "Tolong jemput saya besok di hotel jam enam pagi",
+        "Tolong jemput saya besok jam enam pagi di hotel",
+        "Besok jam enam pagi tolong jemput saya di hotel",
+        "Besok tolong jemput saya di hotel jam enam pagi",
+        "Besok tolong jemput saya jam enam pagi di hotel"
+      ]
+    },
+    {
+      "id": "X-04-3-x5",
+      "type": "order",
+      "focus": "travel",
+      "yue": "女士，呢啲手信係由峇里帶返嚟畀你嘅。",
+      "tokens": [
+        "oleh-oleh",
+        "ini",
+        "dari Bali",
+        "untuk Ibu"
+      ],
+      "answer": "Oleh-oleh ini dari Bali, untuk Ibu.",
+      "accept": [
+        "Ini oleh-oleh dari Bali untuk Ibu",
+        "Oleh-oleh dari Bali ini untuk Ibu"
+      ]
+    },
+    {
+      "id": "X-04-3-x6",
+      "type": "translate",
+      "focus": "travel",
+      "yue": "我個行李箱唔見咗。",
+      "answer": "Koper saya hilang.",
+      "accept": [
+        "Koperku hilang",
+        "Kopor saya hilang",
+        "Koper saya sudah hilang"
+      ]
+    },
+    {
+      "id": "X-04-3-x7",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "大使館幾點開門？",
+      "answer": "Kedutaan buka jam berapa?",
+      "accept": [
+        "Kedutaan besar buka jam berapa",
+        "Jam berapa kedutaan besar buka",
+        "Jam berapa kedutaan buka",
+        "Kedutaan buka pukul berapa",
+        "Kedutaannya buka jam berapa",
+        "Kedutaan dibuka jam berapa",
+        "Pukul berapa kedutaan buka",
+        "Jam berapa kedutaan dibuka"
+      ]
+    },
+    {
+      "id": "X-04-3-x8",
+      "type": "translate",
+      "focus": "travel",
+      "yue": "我想去你間學校參觀。（用 berkunjung）",
+      "answer": "Saya mau berkunjung ke sekolah Anda.",
+      "accept": [
+        "Saya ingin berkunjung ke sekolah Bapak",
+        "Saya ingin berkunjung ke sekolah Ibu",
+        "Saya ingin berkunjung ke sekolah kamu",
+        "Saya ingin berkunjung ke sekolah Anda",
+        "Saya mau berkunjung ke sekolahmu",
+        "Saya ingin berkunjung ke sekolahmu",
+        "Aku mau berkunjung ke sekolahmu",
+        "Saya mau berkunjung ke sekolah kamu",
+        "Saya mau berkunjung ke sekolah Bapak",
+        "Saya mau berkunjung ke sekolah Ibu"
+      ]
+    },
+    {
+      "id": "X-04-3-x9",
+      "type": "speak",
+      "focus": "c-j",
+      "text": "Tolong jemput saya di bandara jam tujuh malam.",
+      "yue": "唔該夜晚七點嚟機場接我。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則虛構短訊，關於機場的人龍，然後回答問題。",
+    "lines": [
+      {
+        "id": "Banyak orang antre di bandara Surabaya kemarin pagi.",
+        "yue": "尋日朝早好多人喺泗水機場排隊。"
+      },
+      {
+        "id": "Menurut seorang warga, mereka antre lebih dari dua jam.",
+        "yue": "據一個市民講，佢哋排咗超過兩個鐘。"
+      },
+      {
+        "id": "Ibu Wati mengatakan bahwa anaknya sangat mengantuk.",
+        "yue": "Wati 女士話佢個細路好眼瞓。"
+      },
+      {
+        "id": "Masalah itu terjadi karena tidak ada koneksi di bandara.",
+        "yue": "出問題係因為機場冇網絡。"
+      },
+      {
+        "id": "Masalah itu selesai jam sebelas siang.",
+        "yue": "問題喺朝早十一點搞掂咗。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "X-04-3-j1",
+        "type": "fill",
+        "focus": "numbers",
+        "sentence": "Mereka antre lebih dari ___ jam.",
+        "yue": "（按新聞）佢哋排咗超過幾多個鐘？",
+        "options": [
+          "lima",
+          "dua",
+          "sebelas"
+        ],
+        "answer": "dua"
+      },
+      {
+        "id": "X-04-3-j2",
+        "type": "fill",
+        "focus": "5w1h",
+        "sentence": "Masalah itu terjadi karena ___.",
+        "yue": "（按新聞）點解會出事？",
+        "options": [
+          "hujan",
+          "banjir",
+          "tidak ada koneksi"
+        ],
+        "answer": "tidak ada koneksi"
+      },
+      {
+        "id": "X-04-3-j3",
+        "type": "translate",
+        "focus": "travel",
+        "yue": "好多人喺機場排隊。",
+        "answer": "Banyak orang antre di bandara.",
+        "accept": [
+          "Ada banyak orang antre di bandara",
+          "Banyak orang antri di bandara",
+          "Di bandara banyak orang antre",
+          "Banyak orang sedang antre di bandara",
+          "Banyak orang mengantre di bandara"
+        ]
+      }
+    ]
+  }
+}

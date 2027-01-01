@@ -1,0 +1,299 @@
+{
+  "id": "X-02-1",
+  "unit": "X-02",
+  "title": "麵、包、春卷",
+  "words": [
+    {
+      "id": "mi",
+      "text": "mi",
+      "pos": "名詞",
+      "yue": "麵",
+      "en": "noodles",
+      "yueBridge": "來自福建話的「麵」。",
+      "trap": "街上常寫 mie，標準寫法是 mi。",
+      "example": {
+        "id": "Saya suka mi goreng.",
+        "yue": "我鍾意食炒麵。"
+      }
+    },
+    {
+      "id": "bakmi",
+      "text": "bakmi",
+      "pos": "名詞",
+      "yue": "（華人做法嘅）麵",
+      "en": "Chinese-style noodles",
+      "yueBridge": "來自福建話「肉麵」，bak 就是「肉」。",
+      "trap": "現在多數配雞肉，不一定有豬肉。",
+      "example": {
+        "id": "Bakmi ayam di restoran itu enak.",
+        "yue": "嗰間餐廳嘅雞肉麵好好食。"
+      }
+    },
+    {
+      "id": "bakso",
+      "text": "bakso",
+      "pos": "名詞",
+      "yue": "肉丸",
+      "en": "meatballs",
+      "yueBridge": "來自福建話，bak 就是「肉」。",
+      "example": {
+        "id": "Minta bakso tanpa mi.",
+        "yue": "唔該，肉丸走麵。"
+      }
+    },
+    {
+      "id": "bakpao",
+      "text": "bakpao",
+      "pos": "名詞",
+      "yue": "包",
+      "en": "steamed bun",
+      "yueBridge": "來自福建話「肉包」。",
+      "trap": "甜餡的包也叫 bakpao。",
+      "example": {
+        "id": "Bakpao ini masih panas.",
+        "yue": "呢個包仲好熱。"
+      }
+    },
+    {
+      "id": "lumpia",
+      "text": "lumpia",
+      "pos": "名詞",
+      "yue": "春卷",
+      "en": "spring roll",
+      "yueBridge": "來自福建話「潤餅」。",
+      "example": {
+        "id": "Lumpia Semarang sangat enak.",
+        "yue": "三寶壟春卷好好食。"
+      }
+    },
+    {
+      "id": "taoge",
+      "text": "taoge",
+      "pron": "taogé",
+      "pos": "名詞",
+      "yue": "芽菜",
+      "en": "bean sprouts",
+      "informal": "toge",
+      "yueBridge": "來自福建話「豆芽」。",
+      "example": {
+        "id": "Ayah tidak suka taoge.",
+        "yue": "爸爸唔鍾意食芽菜。"
+      }
+    },
+    {
+      "id": "kecap",
+      "text": "kecap",
+      "pron": "kécap",
+      "pos": "名詞",
+      "yue": "豉油",
+      "en": "soy sauce",
+      "yueBridge": "來自福建話「膎汁」，原指魚露。",
+      "enBridge": "英文 ketchup 一般認為同源。",
+      "trap": "不是茄汁。印尼菜最常用的是 kecap manis（甜豉油）。",
+      "example": {
+        "id": "Nasi goreng ini pakai kecap manis.",
+        "yue": "呢碟炒飯落咗甜豉油。"
+      }
+    },
+    {
+      "id": "kwetiau",
+      "text": "kwetiau",
+      "pron": "kwétiau",
+      "pos": "名詞",
+      "yue": "粿條、河粉",
+      "en": "flat rice noodles",
+      "yueBridge": "來自福建話「粿條」。",
+      "example": {
+        "id": "Kwetiau goreng satu, Mas.",
+        "yue": "哥，唔該一碟炒粿條。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "bak 就是「肉」",
+    "explain": "印尼的華人移民很多來自福建，所以不少食物詞來自福建話（閩南語）。用廣東話讀音去猜，常常猜到一半。\n\nbak 就是「肉」：bakmi（肉麵）、bakpao（肉包）、bakso（肉丸）。mi 就是「麵」。\n\n做法和材料照樣放在後面：mi goreng（炒麵）、bakmi ayam（雞肉麵）。\n\n現在這些食物不一定用豬肉。有忌口的話，仍然要問清楚。",
+    "focus": "hokkien",
+    "examples": [
+      {
+        "id": "Mi goreng ini pakai taoge.",
+        "yue": "呢碟炒麵加咗芽菜。",
+        "gloss": "麵／炒／這／加／豆芽"
+      },
+      {
+        "id": "Kwetiau goreng itu sangat panas.",
+        "yue": "嗰碟炒粿條好熱。",
+        "gloss": "粿條／炒／那／很／熱"
+      },
+      {
+        "id": "Saya mau dua bakpao.",
+        "yue": "我想要兩個包。",
+        "gloss": "我／想要／二／包"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Lina",
+      "id": "Mas, ada bakmi?",
+      "yue": "哥，有冇麵？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Ada. Mau bakmi ayam atau bakmi bakso?",
+      "yue": "有。想要雞肉麵定肉丸麵？"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Bakmi bakso, tanpa taoge.",
+      "yue": "肉丸麵，走芽菜。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Pakai sambal?",
+      "yue": "加唔加辣椒醬？"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Tidak. Minta kecap manis, Mas.",
+      "yue": "唔使。哥，唔該畀啲甜豉油。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik, Mbak. Mau lumpia juga?",
+      "yue": "好，小姐。要唔要埋春卷？"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-02-1-x1",
+      "type": "fill",
+      "focus": "pakai-tanpa",
+      "sentence": "Kwetiau ini tanpa ___.",
+      "yue": "呢碟粿條走芽菜。",
+      "options": [
+        "kecap",
+        "lumpia",
+        "taoge"
+      ],
+      "answer": "taoge"
+    },
+    {
+      "id": "X-02-1-x2",
+      "type": "fill",
+      "focus": "minta",
+      "sentence": "Minta ___ manis untuk ayam goreng.",
+      "yue": "唔該畀啲甜豉油，用嚟配炸雞。",
+      "options": [
+        "kecap",
+        "taoge",
+        "bakso"
+      ],
+      "answer": "kecap"
+    },
+    {
+      "id": "X-02-1-x3",
+      "type": "fill",
+      "focus": "hokkien",
+      "sentence": "___ Semarang ini masih panas.",
+      "yue": "呢條三寶壟春卷仲好熱。",
+      "answer": "Lumpia"
+    },
+    {
+      "id": "X-02-1-x4",
+      "type": "order",
+      "focus": "minta",
+      "yue": "唔該，兩個包同一杯茶。",
+      "tokens": [
+        "minta",
+        "dua",
+        "bakpao",
+        "dan",
+        "segelas",
+        "teh"
+      ],
+      "answer": "Minta dua bakpao dan segelas teh.",
+      "accept": [
+        "Minta bakpao dua dan segelas teh",
+        "Minta segelas teh dan bakpao dua",
+        "Minta segelas teh dan dua bakpao"
+      ]
+    },
+    {
+      "id": "X-02-1-x5",
+      "type": "order",
+      "focus": "mau",
+      "yue": "我想叫炒粿條。",
+      "tokens": [
+        "saya",
+        "mau",
+        "pesan",
+        "kwetiau",
+        "goreng"
+      ],
+      "answer": "Saya mau pesan kwetiau goreng."
+    },
+    {
+      "id": "X-02-1-x6",
+      "type": "translate",
+      "focus": "hokkien",
+      "yue": "我唔鍾意食芽菜。",
+      "answer": "Saya tidak suka taoge.",
+      "accept": [
+        "Saya tidak suka makan taoge",
+        "Saya tidak suka toge",
+        "Saya tidak suka tauge",
+        "Aku tidak suka taoge",
+        "Saya nggak suka taoge",
+        "Saya tidak suka makan toge",
+        "Saya tidak suka makan tauge",
+        "Aku tidak suka makan taoge"
+      ]
+    },
+    {
+      "id": "X-02-1-x7",
+      "type": "translate",
+      "focus": "mau",
+      "yue": "你想食炒麵定肉丸？",
+      "answer": "Anda mau makan mi goreng atau bakso?",
+      "accept": [
+        "Anda ingin makan mi goreng atau bakso",
+        "Anda mau mi goreng atau bakso",
+        "Kamu mau makan mi goreng atau bakso",
+        "Kamu mau mi goreng atau bakso",
+        "Mau makan mi goreng atau bakso",
+        "Mau mi goreng atau bakso",
+        "Anda mau makan mie goreng atau bakso",
+        "Anda mau mie goreng atau bakso",
+        "Kamu mau makan mie goreng atau bakso",
+        "Kamu mau mie goreng atau bakso",
+        "Mau makan mie goreng atau bakso",
+        "Mau mie goreng atau bakso"
+      ]
+    },
+    {
+      "id": "X-02-1-x8",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "呢啲肉丸好辣。",
+      "answer": "Bakso ini sangat pedas.",
+      "accept": [
+        "Bakso ini pedas sekali",
+        "Bakso ini pedas"
+      ]
+    },
+    {
+      "id": "X-02-1-x9",
+      "type": "speak",
+      "focus": "final-ptk",
+      "text": "Bakmi ayam satu, pakai sambal, tanpa taoge.",
+      "yue": "一碗雞肉麵，加辣椒醬，走芽菜。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "words[3].trap",
+      "reason": "甜餡的包（例如豆沙）是否同樣叫 bakpao？ ／ Are sweet-filled buns also called bakpao?"
+    }
+  ]
+}

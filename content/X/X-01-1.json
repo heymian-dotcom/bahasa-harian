@@ -1,0 +1,284 @@
+{
+  "id": "X-01-1",
+  "unit": "X-01",
+  "title": "-tion 變 -si",
+  "words": [
+    {
+      "id": "televisi",
+      "text": "televisi",
+      "pron": "télévisi",
+      "pos": "名詞",
+      "yue": "電視",
+      "en": "television",
+      "example": {
+        "id": "Televisi di kamar saya rusak.",
+        "yue": "我間房部電視壞咗。"
+      }
+    },
+    {
+      "id": "organisasi",
+      "text": "organisasi",
+      "pos": "名詞",
+      "yue": "機構、組織",
+      "en": "organisation",
+      "example": {
+        "id": "Kantor organisasi itu di Bandung.",
+        "yue": "嗰個機構嘅辦公室喺萬隆。"
+      }
+    },
+    {
+      "id": "diskusi",
+      "text": "diskusi",
+      "pos": "名詞",
+      "yue": "討論",
+      "en": "discussion",
+      "example": {
+        "id": "Ada diskusi di kantor siang ini.",
+        "yue": "今日晏晝喺公司有個討論。"
+      }
+    },
+    {
+      "id": "presentasi",
+      "text": "presentasi",
+      "pron": "préséntasi",
+      "pos": "名詞",
+      "yue": "簡報",
+      "en": "presentation",
+      "example": {
+        "id": "Presentasi Anda sangat bagus.",
+        "yue": "你個簡報好好。"
+      }
+    },
+    {
+      "id": "investigasi",
+      "text": "investigasi",
+      "pron": "invéstigasi",
+      "pos": "名詞",
+      "yue": "調查",
+      "en": "investigation",
+      "example": {
+        "id": "Ini foto dari investigasi kami.",
+        "yue": "呢張係我哋調查嘅相。"
+      }
+    },
+    {
+      "id": "koleksi",
+      "text": "koleksi",
+      "pron": "koléksi",
+      "pos": "名詞",
+      "yue": "收藏",
+      "en": "collection",
+      "example": {
+        "id": "Koleksi buku kakek sangat banyak.",
+        "yue": "爺爺啲藏書好多。"
+      }
+    },
+    {
+      "id": "komunikasi",
+      "text": "komunikasi",
+      "pos": "名詞",
+      "yue": "溝通",
+      "en": "communication",
+      "example": {
+        "id": "Komunikasi mereka sangat baik.",
+        "yue": "佢哋溝通得好好。"
+      }
+    },
+    {
+      "id": "operasi",
+      "text": "operasi",
+      "pron": "opêrasi",
+      "pos": "名詞",
+      "yue": "手術；行動",
+      "en": "surgery; operation",
+      "trap": "在新聞裏也可指警方或軍方的行動，要看上文下理。",
+      "example": {
+        "id": "Nenek saya sudah operasi.",
+        "yue": "我婆婆已經做咗手術。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "英文 -tion、-sion 變 -si",
+    "explain": "英文的 -tion、-sion，印尼語通常寫成 -si：communication → komunikasi、discussion → diskusi。這些詞很多是經荷蘭語傳入，所以不一定和英文逐個字母對應。\n\n拼法跟讀音走：讀 k 的 c 寫成 k（collection → koleksi），雙字母通常只寫一個（discussion → diskusi）。\n\n尾音 -si 要清楚讀出「si」，不要讀成英文的 shun。重音較輕，通常在倒數第二個音節：te-le-VI-si。\n\n見到生字可以先用這條規則猜，但不是每個 -tion 都這樣變，例如 question 是 pertanyaan。有些詞兩種說法都有：education 有 edukasi，不過平時多說 pendidikan。",
+    "focus": "english-bridge",
+    "examples": [
+      {
+        "id": "Diskusi kami sangat panjang.",
+        "yue": "我哋嘅討論好長。",
+        "gloss": "討論／我們／很／長"
+      },
+      {
+        "id": "Televisi baru itu besar.",
+        "yue": "嗰部新電視好大。",
+        "gloss": "電視／新／那／大"
+      },
+      {
+        "id": "Ini presentasi dari organisasi kami.",
+        "yue": "呢個係我哋機構嘅簡報。",
+        "gloss": "這／簡報／來自／機構／我們"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "id": "Selamat siang, Pak Andi. Ada diskusi di kantor?",
+      "yue": "Andi 先生，午安。公司有討論呀？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Ya, diskusi dan presentasi.",
+      "yue": "係呀，有討論同簡報。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Presentasi dari siapa?",
+      "yue": "邊個嘅簡報？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Dari organisasi Ibu Dewi. Investigasi mereka sangat bagus.",
+      "yue": "Dewi 女士個機構。佢哋嘅調查好好。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Ada fotonya juga?",
+      "yue": "有冇相㗎？"
+    },
+    {
+      "speaker": "Andi",
+      "id": "Ada. Koleksi fotonya sangat banyak.",
+      "yue": "有，佢哋收藏咗好多相。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-01-1-x1",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "Saya tidak punya ___.",
+      "yue": "我冇電視。",
+      "options": [
+        "operasi",
+        "televisi",
+        "diskusi"
+      ],
+      "answer": "televisi"
+    },
+    {
+      "id": "X-01-1-x2",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "___ Anda dengan mereka sangat baik.",
+      "yue": "你同佢哋溝通得好好。（communication）",
+      "answer": "Komunikasi"
+    },
+    {
+      "id": "X-01-1-x3",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "Ayah saya sudah ___.",
+      "yue": "我爸爸已經做咗手術。（operation）",
+      "answer": "operasi",
+      "accept": [
+        "dioperasi"
+      ]
+    },
+    {
+      "id": "X-01-1-x4",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "嗰個機構嘅簡報好長。",
+      "tokens": [
+        "presentasi",
+        "organisasi",
+        "itu",
+        "sangat",
+        "panjang"
+      ],
+      "answer": "Presentasi organisasi itu sangat panjang.",
+      "accept": [
+        "Sangat panjang presentasi organisasi itu"
+      ]
+    },
+    {
+      "id": "X-01-1-x5",
+      "type": "order",
+      "focus": "di",
+      "yue": "今朝公司有個討論。",
+      "tokens": [
+        "ada",
+        "diskusi",
+        "di",
+        "kantor",
+        "pagi",
+        "ini"
+      ],
+      "answer": "Ada diskusi di kantor pagi ini.",
+      "accept": [
+        "Pagi ini ada diskusi di kantor",
+        "Di kantor ada diskusi pagi ini",
+        "Di kantor pagi ini ada diskusi",
+        "Pagi ini di kantor ada diskusi",
+        "Ada diskusi pagi ini di kantor"
+      ]
+    },
+    {
+      "id": "X-01-1-x6",
+      "type": "translate",
+      "focus": "english-bridge",
+      "yue": "我哋嘅調查好好。",
+      "answer": "Investigasi kami sangat bagus.",
+      "accept": [
+        "Investigasi kita sangat bagus",
+        "Investigasi kami bagus",
+        "Investigasi kita bagus",
+        "Investigasi kami sangat baik",
+        "Investigasi kita sangat baik",
+        "Investigasi kami bagus sekali",
+        "Investigasi kita bagus sekali"
+      ]
+    },
+    {
+      "id": "X-01-1-x7",
+      "type": "translate",
+      "focus": "english-bridge",
+      "yue": "呢啲係我嘅相片收藏。",
+      "answer": "Ini koleksi foto saya.",
+      "accept": [
+        "Ini koleksi fotoku",
+        "Ini adalah koleksi foto saya",
+        "Ini adalah koleksi fotoku"
+      ]
+    },
+    {
+      "id": "X-01-1-x8",
+      "type": "translate",
+      "focus": "english-bridge",
+      "yue": "你個簡報長唔長？",
+      "answer": "Apakah presentasi Anda panjang?",
+      "accept": [
+        "Apa presentasi kamu panjang",
+        "Apa presentasimu panjang",
+        "Presentasi Anda panjang tidak",
+        "Presentasi kamu panjang tidak",
+        "Presentasi Anda panjang",
+        "Apa presentasi Anda panjang",
+        "Apakah presentasimu panjang",
+        "Presentasimu panjang",
+        "Presentasi kamu panjang",
+        "Apakah presentasi kamu panjang",
+        "Presentasi Anda panjang atau tidak"
+      ]
+    },
+    {
+      "id": "X-01-1-x9",
+      "type": "speak",
+      "focus": "e-schwa",
+      "text": "Komunikasi kami dengan organisasi itu sangat baik.",
+      "yue": "我哋同嗰個機構溝通得好好。"
+    }
+  ]
+}

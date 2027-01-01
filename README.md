@@ -1,6 +1,6 @@
 # 印尼語日課
 
-給粵語母語者的印尼語學習 PWA，由發音到 B2，共 134 課。沒有後端、沒有登入，進度只存在使用者的裝置；可離線使用。
+給粵語母語者的印尼語學習 PWA，由發音到 B2，共 134 課，另有 12 課專題。沒有後端、沒有登入，進度只存在使用者的裝置；可離線使用。
 
 網址：https://heymian-dotcom.github.io/bahasa-harian/
 
@@ -33,7 +33,7 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 
 更新版本：重新 build 和上載。在「今日」按「檢查更新」，如見到「立即更新」就按一下。App 先更新程式，聽寫音檔分批下載，未齊時可以連網練習。按「檢查更新」亦會補下載缺少的音檔。
 
-聽寫入口在「今日」的「聽寫練習」，也可直接打開 [dictation.html](https://heymian-dotcom.github.io/bahasa-harian/dictation.html)。自選練習沿用課程的判分方式，只在本機記住題號，不影響正課或複習排程。
+聽寫入口在「今日」的「聽寫練習」，也可直接打開 [dictation.html](https://heymian-dotcom.github.io/bahasa-harian/dictation.html)。自選練習有整句、填漏字、揀意思三種做法，可以只做學過的課或做錯的題。結果記在 `meta` 表的 `dictation.stats`，會跟備份匯出，不影響正課或複習排程。
 
 **網址定了就不要換。** 進度跟着網址儲存，換網域等於由零開始，要先匯出備份，再到新網址匯入。
 
@@ -50,9 +50,13 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 2. 按 `docs/CONTENT-GUIDE.md` 寫 `content/<級>/<課號>.json`。
 3. `npm run validate:content` 到零錯誤，再 `node scripts/collect-review.ts` 更新待核對清單。
 
-已發布的課號、詞 id、題目 id 不要改，學習進度靠它們對應。
+已發布的課號、詞 id、題目 id 不要改，學習進度靠它們對應。未做完的課只記住「第幾步」，所以已發布的課也**不可加減或調動詞和題目**；`tests/published.test.ts` 會攔住。只加新課時，跑 `node scripts/published-steps.ts` 更新清單。
+
+專題放在 `content/X/`，在 `syllabus.json` 用 `after` 註明學完哪一課才夠詞彙。專題不會排進每日課程，也沒有合成音檔，所以不設聽寫和聽辨題。
 
 聽寫的內置合成語音放在 `content/dictation/<題目 id>.mp3`，由 Supertonic 3（印尼語 `id`、F1）依照題目文字預先產生。改動聽寫原文時，記得一併更換對應音檔。Vite 會產生帶雜湊的網址，離線快取亦包含這些音檔。裝置不用安裝合成模型。
+
+每題另有「逐段」版本，放在 `content/dictation-slow/`：同一段聲音分成幾小段，中間加停頓。`timing.json` 記住每段的時間和原聲語速（每秒音節數），App 靠它把各題調到差不多快。換了 `content/dictation/` 的音檔，就要按 `scripts/audio/align.py` 開頭的說明重新產生；測試會檢查逐段文字和原句是否一致。
 
 換真人錄音：把音檔放進 `public/audio/`，在該詞或句加 `"audioFile": "audio/檔名.mp3"`。指定音檔優先於內置音檔。沒有音檔或播放失敗時，只會用裝置的印尼語語音。
 

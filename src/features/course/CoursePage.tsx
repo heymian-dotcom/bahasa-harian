@@ -1,4 +1,5 @@
-import { course } from '../../data/content.ts'
+import type { ReactNode } from 'react'
+import { extraCourse, lessonById, mainCourse, type CourseLevel } from '../../data/content.ts'
 import { db, type LessonRow } from '../../data/db.ts'
 import { useLive } from '../../data/useLive.ts'
 import { go } from '../../ui/useRoute.ts'
@@ -9,23 +10,50 @@ const statusOf = (row: LessonRow | undefined) =>
 
 const LABEL = { done: '已完成', started: '未做完', new: '' } as const
 
+/** 每日課程：L0 至 L4。 */
 export function CoursePage() {
+  return (
+    <CourseList title="課程" levels={mainCourse} suggestNext>
+      <button type="button" className="notice notice-link" onClick={() => go('extra')}>
+        專題加強：英文變印尼文、華人食物、口語和視像訪問，想學就揀。
+      </button>
+    </CourseList>
+  )
+}
+
+/** 專題：次序自由，只提示學完哪一課才夠詞彙。 */
+export function ExtraPage() {
+  return (
+    <CourseList title="專題加強" levels={extraCourse}>
+      <p className="hint">專題不會排進每日課程，也不影響正課進度。新詞會加入複習。</p>
+    </CourseList>
+  )
+}
+
+type Props = { title: string; levels: CourseLevel[]; suggestNext?: boolean; children: ReactNode }
+
+function CourseList({ title, levels, suggestNext = false, children }: Props) {
   const rows = useLive(() => db.lessons.toArray())
   if (!rows) return null
   const byId = new Map(rows.map((r) => [r.id, r]))
-  const nextId = course
-    .flatMap((l) => l.units.flatMap((u) => u.lessons))
-    .find((l) => byId.get(l.id)?.completedAt === undefined)?.id
+  const isDone = (id: string) => byId.get(id)?.completedAt !== undefined
+  const nextId = suggestNext
+    ? levels.flatMap((l) => l.units.flatMap((u) => u.lessons)).find((l) => !isDone(l.id))?.id
+    : undefined
 
   return (
     <div className="page course">
-      <h1>課程</h1>
-      {course.map((level) => (
+      <h1>{title}</h1>
+      {children}
+      {levels.map((level) => (
         <section key={level.id}>
-          <h2 className="level">{level.title}</h2>
+          {!level.extra && <h2 className="level">{level.title}</h2>}
           {level.units.map((unit) => (
             <div key={unit.id} className="unit">
-              {level.units.length > 1 && <h3>{unit.title}</h3>}
+              {(level.extra || level.units.length > 1) && <h3>{unit.title}</h3>}
+              {unit.after && !isDone(unit.after) && (
+                <p className="hint">建議先學完「{lessonById(unit.after)?.title}」（{unit.after}）。</p>
+              )}
               <ul>
                 {unit.lessons.map((lesson) => {
                   const status = statusOf(byId.get(lesson.id))

@@ -4,14 +4,11 @@ import { FileSource, FirstAvailable, playbackRate, TtsSource } from '../src/feat
 const prompt = { text: 'Ini buku besar.', audioFile: 'audio/test.mp3', slow: true }
 const source = (play = vi.fn(async () => {})) => ({ canPlay: () => true, play, stop: vi.fn() })
 
-it.each([
-  ['file', 1, 0.7, 0.5],
-  ['tts', 0.95, 0.55, 0.4],
-] as const)('聽寫預設用原有慢速，慢速再放慢，其他練習不變（%s）', (kind, normal, slow, extraSlow) => {
-  expect(playbackRate(kind, {})).toBe(normal)
-  expect(playbackRate(kind, { slow: true })).toBe(slow)
-  expect(playbackRate(kind, { dictation: true })).toBe(slow)
-  expect(playbackRate(kind, { dictation: true, slow: true })).toBe(extraSlow)
+it('一般播放沿用原有倍數', () => {
+  expect(playbackRate('file', {})).toBe(1)
+  expect(playbackRate('file', { slow: true })).toBe(0.7)
+  expect(playbackRate('tts', {})).toBe(0.95)
+  expect(playbackRate('tts', { slow: true })).toBe(0.55)
 })
 
 it('沒有印尼語語音仍可播放有音檔的題目', () => {

@@ -1,0 +1,294 @@
+{
+  "id": "X-03-1",
+  "unit": "X-03",
+  "title": "書面變口語",
+  "words": [
+    {
+      "id": "nggak",
+      "text": "nggak",
+      "pos": "否定詞",
+      "yue": "唔（口語）",
+      "en": "not (casual tidak)",
+      "trap": "也會寫成 gak、ga、enggak。",
+      "example": {
+        "id": "Saya nggak tahu.",
+        "yue": "我唔知。"
+      }
+    },
+    {
+      "id": "udah",
+      "text": "udah",
+      "pos": "副詞",
+      "yue": "咗、已經（口語）",
+      "en": "already (casual sudah)",
+      "example": {
+        "id": "Udah makan belum?",
+        "yue": "食咗飯未？"
+      }
+    },
+    {
+      "id": "aja",
+      "text": "aja",
+      "pos": "副詞",
+      "yue": "淨係、就得喇（口語）",
+      "en": "just, only (casual saja)",
+      "example": {
+        "id": "Minum air aja.",
+        "yue": "飲水就得喇。"
+      }
+    },
+    {
+      "id": "banget",
+      "text": "banget",
+      "pron": "bangêt",
+      "pos": "副詞",
+      "yue": "好、非常（口語）",
+      "en": "very (casual)",
+      "trap": "放在形容詞後面，和 sangat 的位置相反。",
+      "example": {
+        "id": "Kuenya enak banget!",
+        "yue": "啲糕餅好好食呀！"
+      }
+    },
+    {
+      "id": "gimana",
+      "text": "gimana",
+      "pos": "疑問詞",
+      "yue": "點、點樣（口語）",
+      "en": "how (casual bagaimana)",
+      "example": {
+        "id": "Gimana kabar keluarga?",
+        "yue": "屋企人點呀？"
+      }
+    },
+    {
+      "id": "kenapa",
+      "text": "kenapa",
+      "pron": "kênapa",
+      "pos": "疑問詞",
+      "yue": "點解",
+      "en": "why (casual mengapa)",
+      "example": {
+        "id": "Kenapa dia nggak datang?",
+        "yue": "點解佢冇嚟？"
+      }
+    },
+    {
+      "id": "gue",
+      "text": "gue",
+      "pron": "gué",
+      "pos": "代詞",
+      "yue": "我（好熟先用）",
+      "en": "I (very casual)",
+      "informal": "gua, gw",
+      "yueBridge": "來自福建話「我」。",
+      "trap": "只適合熟朋友。對長輩、受訪者和不熟的人用 saya。",
+      "example": {
+        "id": "Gue mau pulang.",
+        "yue": "我想返屋企。"
+      }
+    },
+    {
+      "id": "lo",
+      "text": "lo",
+      "pos": "代詞",
+      "yue": "你（好熟先用）",
+      "en": "you (very casual)",
+      "informal": "lu",
+      "yueBridge": "來自福建話「汝」，即是「你」。",
+      "trap": "和 gue 一對，只用於熟朋友。",
+      "example": {
+        "id": "Lo di mana sekarang?",
+        "yue": "你而家喺邊？"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "標準語變雅加達口語",
+    "explain": "訊息和日常說話很少逐字用標準語。常見對照：\ntidak → nggak\nsudah → udah\nsaja → aja\nsangat → banget（放後面）\nbagaimana → gimana\nmengapa → kenapa\n\nbanget 放在形容詞後面：sangat enak → enak banget。\n\ngue 和 lo 是雅加達一帶熟朋友之間的「我」和「你」。拿不準就用 saya，一定不會失禮。\n\n訪問、電郵和寫稿仍然用標準語。這一課先求聽得懂、看得懂。",
+    "focus": "colloquial",
+    "examples": [
+      {
+        "id": "Nggak mahal, murah banget.",
+        "yue": "唔貴，好平呀。",
+        "gloss": "不／貴／便宜／非常"
+      },
+      {
+        "id": "Kenapa lo belum tidur?",
+        "yue": "點解你仲未瞓？",
+        "gloss": "為何／你／未／睡"
+      },
+      {
+        "id": "Gue udah di stasiun.",
+        "yue": "我已經喺車站。",
+        "gloss": "我／已經／在／車站"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rudi",
+      "id": "Lo di mana? Gue udah di restoran.",
+      "yue": "你喺邊？我喺餐廳喇。"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Maaf, gue masih di bus.",
+      "yue": "唔好意思，我仲喺巴士度。"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Ya udah. Mau pesan apa?",
+      "yue": "咁好啦。想叫咩？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Nasi goreng aja.",
+      "yue": "炒飯就得喇。"
+    },
+    {
+      "speaker": "Rudi",
+      "id": "Minumnya apa?",
+      "yue": "飲咩呀？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Es teh. Hari ini panas banget!",
+      "yue": "凍茶。今日好熱呀！"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-03-1-x1",
+      "type": "fill",
+      "focus": "colloquial",
+      "sentence": "Sambal ini pedas ___!",
+      "yue": "呢啲辣椒醬好辣呀！",
+      "options": [
+        "banget",
+        "sangat",
+        "terlalu"
+      ],
+      "answer": "banget"
+    },
+    {
+      "id": "X-03-1-x2",
+      "type": "fill",
+      "focus": "colloquial",
+      "sentence": "Saya ___ makan, terima kasih.",
+      "yue": "我食咗喇，多謝。",
+      "options": [
+        "nggak",
+        "udah",
+        "aja"
+      ],
+      "answer": "udah"
+    },
+    {
+      "id": "X-03-1-x3",
+      "type": "fill",
+      "focus": "colloquial",
+      "sentence": "Gue ___ bisa datang besok.",
+      "yue": "我聽日嚟唔到。（口語，即係 tidak）",
+      "answer": "nggak",
+      "accept": [
+        "gak",
+        "ga",
+        "enggak"
+      ]
+    },
+    {
+      "id": "X-03-1-x4",
+      "type": "order",
+      "focus": "colloquial",
+      "yue": "點解你唔食嘢？",
+      "tokens": [
+        "kenapa",
+        "lo",
+        "nggak",
+        "makan"
+      ],
+      "answer": "Kenapa lo nggak makan?",
+      "accept": [
+        "Lo kenapa nggak makan"
+      ]
+    },
+    {
+      "id": "X-03-1-x5",
+      "type": "order",
+      "focus": "colloquial",
+      "yue": "我哋喺屋企食就得喇。",
+      "tokens": [
+        "kita",
+        "makan",
+        "di",
+        "rumah",
+        "aja"
+      ],
+      "answer": "Kita makan di rumah aja.",
+      "accept": [
+        "Kita makan aja di rumah"
+      ]
+    },
+    {
+      "id": "X-03-1-x6",
+      "type": "translate",
+      "focus": "colloquial",
+      "yue": "我已經返咗屋企。（用 gue、udah）",
+      "answer": "Gue udah pulang.",
+      "accept": [
+        "Gue udah sampai di rumah",
+        "Gue udah sampai rumah",
+        "Gua udah pulang",
+        "Gw udah pulang",
+        "Gue udah di rumah",
+        "Gue udah pulang ke rumah"
+      ]
+    },
+    {
+      "id": "X-03-1-x7",
+      "type": "translate",
+      "focus": "colloquial",
+      "yue": "好貴呀！（用 banget）",
+      "answer": "Mahal banget!",
+      "accept": [
+        "Mahal banget ya",
+        "Mahal banget sih"
+      ]
+    },
+    {
+      "id": "X-03-1-x8",
+      "type": "translate",
+      "focus": "colloquial",
+      "yue": "你間新屋點呀？（用 gimana）",
+      "answer": "Gimana rumah baru kamu?",
+      "accept": [
+        "Gimana rumah barumu",
+        "Rumah baru lo gimana",
+        "Gimana rumah baru lo",
+        "Rumah barumu gimana",
+        "Rumah baru kamu gimana",
+        "Gimana rumah baru Anda",
+        "Rumah baru Anda gimana"
+      ]
+    },
+    {
+      "id": "X-03-1-x9",
+      "type": "speak",
+      "focus": "n-ng",
+      "text": "Kenapa lo belum tidur? Udah malam banget.",
+      "yue": "點解你仲未瞓？好夜喇。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "words[6].trap",
+      "reason": "gue／lo 的使用範圍（雅加達一帶、只限熟朋友）說得是否恰當？ ／ Is this a fair description of when gue/lo is acceptable?"
+    },
+    {
+      "path": "words[7].text",
+      "reason": "lo 還是 lu 較常見？ ／ Which spelling is more usual in messages, lo or lu?"
+    }
+  ]
+}

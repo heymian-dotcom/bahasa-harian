@@ -1,0 +1,345 @@
+{
+  "id": "X-02-3",
+  "unit": "X-02",
+  "title": "肚餓、飽、打包",
+  "words": [
+    {
+      "id": "lapar",
+      "text": "lapar",
+      "pos": "形容詞",
+      "yue": "肚餓",
+      "en": "hungry",
+      "example": {
+        "id": "Saya sangat lapar.",
+        "yue": "我好肚餓。"
+      }
+    },
+    {
+      "id": "kenyang",
+      "text": "kenyang",
+      "pron": "kênyang",
+      "pos": "形容詞",
+      "yue": "飽",
+      "en": "full (after eating)",
+      "example": {
+        "id": "Terima kasih, saya sudah kenyang.",
+        "yue": "多謝，我飽喇。"
+      }
+    },
+    {
+      "id": "bungkus",
+      "text": "bungkus",
+      "pos": "動詞",
+      "yue": "打包、外賣",
+      "en": "to wrap; takeaway",
+      "trap": "店員可能問 makan di sini atau dibungkus?，即是「喺度食定打包？」",
+      "example": {
+        "id": "Nasi goreng satu, bungkus, Mas.",
+        "yue": "哥，一碟炒飯，打包。"
+      }
+    },
+    {
+      "id": "daging",
+      "text": "daging",
+      "pos": "名詞",
+      "yue": "肉",
+      "en": "meat",
+      "example": {
+        "id": "Saya tidak makan daging.",
+        "yue": "我唔食肉。"
+      }
+    },
+    {
+      "id": "sapi",
+      "text": "sapi",
+      "pos": "名詞",
+      "yue": "牛",
+      "en": "cow, beef",
+      "example": {
+        "id": "Sup daging sapi ini enak.",
+        "yue": "呢個牛肉湯好好食。"
+      }
+    },
+    {
+      "id": "babi",
+      "text": "babi",
+      "pos": "名詞",
+      "yue": "豬",
+      "en": "pig, pork",
+      "example": {
+        "id": "Mi ini pakai babi?",
+        "yue": "呢個麵有冇豬肉？"
+      }
+    },
+    {
+      "id": "halal",
+      "text": "halal",
+      "pos": "形容詞",
+      "yue": "清真",
+      "en": "halal",
+      "example": {
+        "id": "Restoran itu halal.",
+        "yue": "嗰間餐廳係清真嘅。"
+      }
+    },
+    {
+      "id": "sayur",
+      "text": "sayur",
+      "pos": "名詞",
+      "yue": "菜",
+      "en": "vegetables",
+      "example": {
+        "id": "Minta sayur lagi, Bu.",
+        "yue": "女士，唔該再要啲菜。"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "text": "dibungkus",
+      "yue": "打包（店員多數咁問）"
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "daging 加動物名",
+    "explain": "肉類用 daging 加動物名：daging sapi（牛肉）、daging babi（豬肉）、daging ayam（雞肉）。菜單常省去 daging，只寫 sup sapi。\n\n印尼大多數人是穆斯林，不吃豬肉。halal 指合乎伊斯蘭教規；賣豬肉的店很多會標明 non-halal。\n\n打包說 bungkus：Bungkus satu, Mas。正式一點說 dibungkus。\n\n吃飽了說 sudah kenyang，sudah 正好對應「飽咗」的「咗」。",
+    "focus": "food",
+    "examples": [
+      {
+        "id": "Ini daging sapi atau daging babi?",
+        "yue": "呢啲係牛肉定豬肉？",
+        "gloss": "這／肉／牛／還是／肉／豬"
+      },
+      {
+        "id": "Nasi ayam dua, bungkus, Bu.",
+        "yue": "女士，兩個雞飯，打包。",
+        "gloss": "飯／雞／二／打包／女士"
+      },
+      {
+        "id": "Kami sudah kenyang.",
+        "yue": "我哋飽喇。",
+        "gloss": "我們／已經／飽"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dian",
+      "id": "Mas, saya lapar. Ada ayam atau daging sapi?",
+      "yue": "哥，我肚餓。有雞定牛肉？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Ada sup sapi dan ayam goreng.",
+      "yue": "有牛肉湯同炸雞。"
+    },
+    {
+      "speaker": "Dian",
+      "id": "Halal, Mas?",
+      "yue": "哥，係咪清真㗎？"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Ya, halal. Kami tidak pakai babi.",
+      "yue": "係呀，清真。我哋唔用豬肉。"
+    },
+    {
+      "speaker": "Dian",
+      "id": "Baik. Minta sup sapi satu, pakai sayur.",
+      "yue": "好。唔該一碗牛肉湯，加菜。"
+    },
+    {
+      "speaker": "Agus",
+      "id": "Mau dibungkus, Mbak?",
+      "yue": "小姐，要唔要打包？"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-02-3-x1",
+      "type": "fill",
+      "focus": "pakai-tanpa",
+      "sentence": "Ada sup tanpa ___?",
+      "yue": "有冇走肉嘅湯？",
+      "options": [
+        "sayur",
+        "daging",
+        "nasi"
+      ],
+      "answer": "daging"
+    },
+    {
+      "id": "X-02-3-x2",
+      "type": "fill",
+      "focus": "food",
+      "sentence": "Saya sudah ___, terima kasih.",
+      "yue": "我飽喇，多謝。",
+      "options": [
+        "lapar",
+        "halal",
+        "kenyang"
+      ],
+      "answer": "kenyang"
+    },
+    {
+      "id": "X-02-3-x3",
+      "type": "fill",
+      "focus": "food",
+      "sentence": "Mi ayam satu, ___.",
+      "yue": "一個雞麵，打包。",
+      "answer": "bungkus",
+      "accept": [
+        "dibungkus"
+      ]
+    },
+    {
+      "id": "X-02-3-x4",
+      "type": "order",
+      "focus": "adj-after",
+      "yue": "呢個湯係牛肉定雞肉？",
+      "tokens": [
+        "sup",
+        "ini",
+        "daging sapi",
+        "atau",
+        "daging ayam"
+      ],
+      "answer": "Sup ini daging sapi atau daging ayam?",
+      "accept": [
+        "Ini sup daging sapi atau daging ayam",
+        "Ini sup daging ayam atau daging sapi",
+        "Sup ini daging ayam atau daging sapi"
+      ]
+    },
+    {
+      "id": "X-02-3-x5",
+      "type": "order",
+      "focus": "pakai-tanpa",
+      "yue": "唔該，炒飯加菜，走辣椒醬。",
+      "tokens": [
+        "minta",
+        "nasi",
+        "goreng",
+        "pakai",
+        "sayur",
+        "tanpa",
+        "sambal"
+      ],
+      "answer": "Minta nasi goreng pakai sayur, tanpa sambal.",
+      "accept": [
+        "Minta nasi goreng tanpa sambal pakai sayur"
+      ]
+    },
+    {
+      "id": "X-02-3-x6",
+      "type": "translate",
+      "focus": "food",
+      "yue": "我唔食豬肉。",
+      "answer": "Saya tidak makan babi.",
+      "accept": [
+        "Saya tidak makan daging babi",
+        "Aku tidak makan babi",
+        "Aku tidak makan daging babi",
+        "Saya nggak makan babi",
+        "Saya nggak makan daging babi"
+      ]
+    },
+    {
+      "id": "X-02-3-x7",
+      "type": "translate",
+      "focus": "food",
+      "yue": "你肚唔肚餓？",
+      "answer": "Apakah Anda lapar?",
+      "accept": [
+        "Anda lapar",
+        "Apa Anda lapar",
+        "Kamu lapar",
+        "Apakah kamu lapar",
+        "Apa kamu lapar",
+        "Lapar",
+        "Lapar tidak",
+        "Kamu lapar tidak",
+        "Anda lapar tidak",
+        "Kamu lapar nggak"
+      ]
+    },
+    {
+      "id": "X-02-3-x8",
+      "type": "translate",
+      "focus": "food",
+      "yue": "呢間餐廳係咪清真㗎？",
+      "answer": "Apakah restoran ini halal?",
+      "accept": [
+        "Restoran ini halal",
+        "Apa restoran ini halal",
+        "Restoran ini halal atau tidak",
+        "Restoran ini halal tidak"
+      ]
+    },
+    {
+      "id": "X-02-3-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Sup daging sapi satu, tanpa sambal, bungkus.",
+      "yue": "一碗牛肉湯，走辣椒醬，打包。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "ask",
+    "brief": "你為一篇虛構的美食報道，訪問一間小店的老闆。用學過的詞問三條問題。",
+    "exercises": [
+      {
+        "id": "X-02-3-j1",
+        "type": "translate",
+        "focus": "pakai-tanpa",
+        "yue": "呢個麵有冇用豬肉？",
+        "answer": "Apakah mi ini pakai babi?",
+        "accept": [
+          "Apa mi ini pakai daging babi",
+          "Mi ini pakai babi",
+          "Apa mi ini pakai babi",
+          "Apakah mi ini pakai daging babi",
+          "Mi ini pakai daging babi",
+          "Apakah mie ini pakai babi",
+          "Mie ini pakai babi",
+          "Apakah mi ini ada babinya",
+          "Mi ini ada babinya",
+          "Apakah mie ini pakai daging babi"
+        ]
+      },
+      {
+        "id": "X-02-3-j2",
+        "type": "translate",
+        "focus": "apa-siapa",
+        "yue": "你間餐廳叫咩名？",
+        "answer": "Apa nama restoran Anda?",
+        "accept": [
+          "Nama restoran Anda apa",
+          "Apa nama restoran Bapak",
+          "Apa nama restoran Ibu",
+          "Nama restoran Bapak apa",
+          "Nama restoran Ibu apa",
+          "Apa nama restoranmu",
+          "Nama restoranmu apa"
+        ]
+      },
+      {
+        "id": "X-02-3-j3",
+        "type": "translate",
+        "focus": "apa-siapa",
+        "yue": "你鍾意食咩？",
+        "answer": "Anda suka makan apa?",
+        "accept": [
+          "Kamu suka makan apa",
+          "Bapak suka makan apa",
+          "Ibu suka makan apa",
+          "Apa yang suka Anda makan",
+          "Anda suka makanan apa",
+          "Makanan apa yang Anda suka",
+          "Suka makan apa"
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,17 @@
 /** 聲音來源。有 audioFile 就播檔案，否則用裝置的印尼語 TTS。 */
 
-export type AudioRequest = { text: string; audioFile?: string; slow?: boolean; dictation?: boolean }
+import { paceRate, TTS_RATE, type Pace } from '../../lib/pace.ts'
+
+export type AudioRequest = {
+  text: string
+  audioFile?: string
+  slow?: boolean
+  /** 聽寫專用：想聽多快。有 measured（原聲每秒音節數）就按它換算，令每題快慢一致。 */
+  pace?: Pace
+  measured?: number
+  /** 只播音檔的其中一段（秒）。 */
+  part?: { start: number; end: number }
+}
 
 export interface AudioSource {
   canPlay(request: AudioRequest): boolean
@@ -10,15 +21,16 @@ export interface AudioSource {
 }
 
 const RATES = {
-  file: { normal: 1, slow: 0.7, extraSlow: 0.5 },
-  tts: { normal: 0.95, slow: 0.55, extraSlow: 0.4 },
+  file: { normal: 1, slow: 0.7 },
+  tts: { normal: 0.95, slow: 0.55 },
 }
 
-/** 聽寫要留時間逐字聽，預設用原來的慢速。 */
-export function playbackRate(source: keyof typeof RATES, { dictation, slow }: Pick<AudioRequest, 'dictation' | 'slow'>) {
-  const rates = RATES[source]
-  if (dictation) return slow ? rates.extraSlow : rates.slow
-  return slow ? rates.slow : rates.normal
+export function playbackRate(
+  source: keyof typeof RATES,
+  { slow, pace, measured }: Pick<AudioRequest, 'slow' | 'pace' | 'measured'>,
+) {
+  if (pace) return source === 'file' ? paceRate(pace, measured) : TTS_RATE[pace]
+  return slow ? RATES[source].slow : RATES[source].normal
 }
 
 const START_TIMEOUT = 8000
@@ -32,24 +44,34 @@ export class FileSource implements AudioSource {
     return Boolean(request.audioFile)
   }
 
-  play({ audioFile, ...options }: AudioRequest) {
+  play({ audioFile, part, ...options }: AudioRequest) {
     if (!audioFile) return Promise.reject(new Error('沒有音檔'))
     this.stop()
     return new Promise<void>((resolve, reject) => {
       const audio = (this.audio ??= new Audio())
-      audio.src = audioFile
-      audio.defaultPlaybackRate = playbackRate('file', options)
-      audio.playbackRate = audio.defaultPlaybackRate
+      const rate = playbackRate('file', options)
+      // 同一個音檔不用重新載入，逐段重聽時即時有聲。
+      if (audio.getAttribute('src') !== audioFile || audio.error) audio.src = audioFile
+      audio.defaultPlaybackRate = rate
+      audio.playbackRate = rate
+      const seek = () => { audio.currentTime = part?.start ?? 0 }
+      if (audio.readyState > 0) seek()
+      else audio.onloadedmetadata = seek
       const finish = (error?: Error) => {
         if (this.finish !== finish) return
         clearTimeout(timer)
+        clearInterval(watch)
         this.finish = undefined
-        audio.onended = audio.onerror = null
+        audio.onended = audio.onerror = audio.onloadedmetadata = null
         audio.pause()
         if (error) reject(error)
         else resolve()
       }
       const timer = setTimeout(() => finish(new Error('音檔載入逾時')), START_TIMEOUT)
+      // timeupdate 隔 250 毫秒才來一次，段與段之間雖有空白，仍然自己看準時間停。
+      const watch = part && setInterval(() => {
+        if (!audio.seeking && audio.currentTime >= part.end) finish()
+      }, 40)
       this.finish = finish
       audio.onended = () => finish()
       audio.onerror = () => finish(new Error('音檔播放失敗'))

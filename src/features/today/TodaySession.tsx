@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { lessons } from '../../data/content.ts'
+import { mainLessons } from '../../data/content.ts'
 import { db } from '../../data/db.ts'
 import { go } from '../../ui/useRoute.ts'
 import { LessonPlayer } from '../lesson/LessonPlayer.tsx'
@@ -14,7 +14,7 @@ export function TodaySession() {
   const afterReview = useCallback(() => setReviewed(true), [])
 
   useEffect(() => {
-    void loadToday(db, lessons, Date.now()).then(setToday)
+    void loadToday(db, mainLessons, Date.now()).then(setToday)
   }, [])
 
   const cards = today?.due.slice(0, today.plan.reviews) ?? []

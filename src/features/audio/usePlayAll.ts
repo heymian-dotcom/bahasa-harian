@@ -14,7 +14,8 @@ export function usePlayAll(lines: readonly Pick<Sentence, 'id' | 'audioFile'>[])
     for (const [i, line] of lines.entries()) {
       if (run.current !== me) return
       setCurrent(i)
-      await play({ text: line.id, audioFile: line.audioFile })
+      // 中途按了其他喇叭，就讓那一句講完，不再接着播。
+      if (!(await play({ text: line.id, audioFile: line.audioFile }))) break
     }
     if (run.current === me) setCurrent(undefined)
   }, [lines, play])

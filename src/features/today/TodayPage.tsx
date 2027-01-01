@@ -1,4 +1,4 @@
-import { lessons } from '../../data/content.ts'
+import { mainLessons } from '../../data/content.ts'
 import { db } from '../../data/db.ts'
 import { useLive } from '../../data/useLive.ts'
 import { useNow } from '../../ui/useNow.ts'
@@ -19,7 +19,7 @@ const greeting = (hour: number): [string, string] => {
 
 export function TodayPage() {
   const now = useNow()
-  const today = useLive(() => loadToday(db, lessons, now), [now])
+  const today = useLive(() => loadToday(db, mainLessons, now), [now])
   const [hello, yue] = greeting(new Date(now).getHours())
   return (
     <div className="page today">
@@ -30,6 +30,9 @@ export function TodayPage() {
       </header>
       <button type="button" className="button button-wide practice-link" onClick={() => go('dictation')}>
         <Icon name="sound" /> 聽寫練習 <Icon name="next" />
+      </button>
+      <button type="button" className="button button-wide button-quiet practice-link" onClick={() => go('extra')}>
+        <Icon name="course" /> 專題加強 <Icon name="next" />
       </button>
       <InstallNotice />
       <VoiceNotice compact />

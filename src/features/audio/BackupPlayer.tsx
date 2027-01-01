@@ -1,17 +1,17 @@
 import { useEffect, useRef } from 'react'
 import { useAudio } from './AudioProvider.tsx'
-import { playbackRate } from './source.ts'
+import { playbackRate, type AudioRequest } from './source.ts'
 
 /** 即使網頁的 play() 被拒，仍可直接操作手機的播放器。 */
-export function BackupPlayer({ src, dictation }: { src: string; dictation: boolean }) {
+export function BackupPlayer({ src, pace, measured }: { src: string } & Pick<AudioRequest, 'pace' | 'measured'>) {
   const { playing, stop } = useAudio()
   const player = useRef<HTMLAudioElement>(null)
   useEffect(() => {
     const audio = player.current
     if (!audio) return
-    audio.defaultPlaybackRate = playbackRate('file', { dictation })
+    audio.defaultPlaybackRate = playbackRate('file', { pace, measured })
     audio.playbackRate = audio.defaultPlaybackRate
-  }, [src, dictation])
+  }, [src, pace, measured])
 
   useEffect(() => {
     const audio = player.current

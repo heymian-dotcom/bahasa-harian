@@ -7,4 +7,6 @@ export type ViewProps<X> = {
   /** 有結果之後畫面鎖定，只作顯示。 */
   result: GradeResult | undefined
   onAnswer: (result: GradeResult) => void
+  /** 自選練習，不計入複習排程，所以可以改完再試。 */
+  practice?: boolean
 }

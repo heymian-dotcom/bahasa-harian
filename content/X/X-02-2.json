@@ -1,0 +1,296 @@
+{
+  "id": "X-02-2",
+  "unit": "X-02",
+  "title": "過年同飲茶",
+  "words": [
+    {
+      "id": "imlek",
+      "text": "Imlek",
+      "pron": "Imlék",
+      "pos": "名詞",
+      "yue": "農曆新年",
+      "en": "Lunar New Year",
+      "yueBridge": "來自福建話「陰曆」。",
+      "example": {
+        "id": "Selamat tahun baru Imlek!",
+        "yue": "農曆新年快樂！"
+      }
+    },
+    {
+      "id": "angpao",
+      "text": "angpao",
+      "pos": "名詞",
+      "yue": "利市",
+      "en": "red packet",
+      "informal": "angpau",
+      "yueBridge": "來自福建話「紅包」。",
+      "example": {
+        "id": "Anak-anak suka angpao.",
+        "yue": "啲細路鍾意利市。"
+      }
+    },
+    {
+      "id": "barongsai",
+      "text": "barongsai",
+      "pos": "名詞",
+      "yue": "舞獅",
+      "en": "lion dance",
+      "example": {
+        "id": "Barongsai itu sangat besar.",
+        "yue": "嗰隻舞獅好大。"
+      }
+    },
+    {
+      "id": "klenteng",
+      "text": "klenteng",
+      "pron": "klênténg",
+      "pos": "名詞",
+      "yue": "（華人）廟",
+      "en": "Chinese temple",
+      "trap": "字典以 kelenteng 為標準寫法，兩個都常見。",
+      "example": {
+        "id": "Ada klenteng tua di Semarang.",
+        "yue": "三寶壟有間舊廟。"
+      }
+    },
+    {
+      "id": "cawan",
+      "text": "cawan",
+      "pos": "名詞",
+      "yue": "茶杯",
+      "en": "teacup",
+      "yueBridge": "和「茶碗」同源。",
+      "trap": "飲水用的玻璃杯是 gelas。",
+      "example": {
+        "id": "Cawan teh itu kecil.",
+        "yue": "嗰隻茶杯好細。"
+      }
+    },
+    {
+      "id": "teko",
+      "text": "teko",
+      "pron": "téko",
+      "pos": "名詞",
+      "yue": "茶壺",
+      "en": "teapot",
+      "yueBridge": "來自福建話，te 就是「茶」。",
+      "example": {
+        "id": "Teko itu masih panas.",
+        "yue": "嗰個茶壺仲好熱。"
+      }
+    },
+    {
+      "id": "loteng",
+      "text": "loteng",
+      "pron": "loténg",
+      "pos": "名詞",
+      "yue": "閣樓、樓上",
+      "en": "attic, upper floor",
+      "yueBridge": "來自福建話「樓頂」。",
+      "example": {
+        "id": "Kamar saya di loteng.",
+        "yue": "我間房喺閣樓。"
+      }
+    },
+    {
+      "id": "becak",
+      "text": "becak",
+      "pron": "bécak",
+      "pos": "名詞",
+      "yue": "三輪車",
+      "en": "cycle rickshaw",
+      "yueBridge": "來自福建話「馬車」。",
+      "example": {
+        "id": "Ada banyak becak di Yogyakarta.",
+        "yue": "日惹有好多三輪車。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "Selamat 加節日",
+    "explain": "祝賀節日用 selamat 加節日名：Selamat tahun baru（新年快樂）、Selamat tahun baru Imlek（農曆新年快樂）。\n\n農曆新年在印尼是公眾假期。angpao 來自福建話「紅包」；barongsai 是本地詞 barong 加福建話 sai（獅）。這些詞現在不是華人也聽得懂。\n\n-nya 放在名詞後面，可以指「嗰個」，也可以指「佢嘅」：Tekonya panas。",
+    "focus": "hokkien",
+    "examples": [
+      {
+        "id": "Selamat tahun baru, Ibu Lina.",
+        "yue": "Lina 女士，新年快樂。",
+        "gloss": "祝賀／年／新／女士／Lina"
+      },
+      {
+        "id": "Angpaonya untuk anak-anak.",
+        "yue": "啲利市係畀細路嘅。",
+        "gloss": "利市／給／孩子們"
+      },
+      {
+        "id": "Klenteng itu sangat tua.",
+        "yue": "嗰間廟好舊。",
+        "gloss": "廟／那／很／舊"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Putri",
+      "id": "Selamat tahun baru Imlek, Lina!",
+      "yue": "Lina，農曆新年快樂！"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Terima kasih. Mau minum teh?",
+      "yue": "多謝。飲唔飲茶？"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Mau. Tekonya bagus. Dari mana?",
+      "yue": "好呀。個茶壺好靚，邊度嚟㗎？"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Dari kakek saya. Cawannya juga.",
+      "yue": "我爺爺畀嘅，啲茶杯都係。"
+    },
+    {
+      "speaker": "Putri",
+      "id": "Ada barongsai di klenteng malam ini?",
+      "yue": "今晚廟度有冇舞獅？"
+    },
+    {
+      "speaker": "Lina",
+      "id": "Ada. Anak-anak juga mau minta angpao.",
+      "yue": "有。啲細路都想攞利市。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-02-2-x1",
+      "type": "fill",
+      "focus": "greeting",
+      "sentence": "Selamat tahun baru ___!",
+      "yue": "農曆新年快樂！",
+      "options": [
+        "Imlek",
+        "angpao",
+        "klenteng"
+      ],
+      "answer": "Imlek"
+    },
+    {
+      "id": "X-02-2-x2",
+      "type": "fill",
+      "focus": "minta",
+      "sentence": "Minta satu ___ teh lagi.",
+      "yue": "唔該再嚟一壺茶。",
+      "options": [
+        "cawan",
+        "teko",
+        "loteng"
+      ],
+      "answer": "teko"
+    },
+    {
+      "id": "X-02-2-x3",
+      "type": "fill",
+      "focus": "hokkien",
+      "sentence": "Nenek punya dua kamar di ___.",
+      "yue": "婆婆喺閣樓有兩間房。",
+      "answer": "loteng"
+    },
+    {
+      "id": "X-02-2-x4",
+      "type": "order",
+      "focus": "di",
+      "yue": "嗰間廟有好多人。",
+      "tokens": [
+        "ada",
+        "banyak",
+        "orang",
+        "di",
+        "klenteng",
+        "itu"
+      ],
+      "answer": "Ada banyak orang di klenteng itu.",
+      "accept": [
+        "Di klenteng itu ada banyak orang"
+      ]
+    },
+    {
+      "id": "X-02-2-x5",
+      "type": "order",
+      "focus": "punya",
+      "yue": "嗰架紅色三輪車係我爺爺嘅。",
+      "tokens": [
+        "becak merah",
+        "itu",
+        "punya",
+        "kakek saya"
+      ],
+      "answer": "Becak merah itu punya kakek saya.",
+      "accept": [
+        "Kakek saya punya becak merah itu"
+      ]
+    },
+    {
+      "id": "X-02-2-x6",
+      "type": "translate",
+      "focus": "hokkien",
+      "yue": "呢封利市係畀你嘅。",
+      "answer": "Angpao ini untuk Anda.",
+      "accept": [
+        "Angpao ini untuk kamu",
+        "Angpao ini untukmu",
+        "Angpau ini untuk Anda",
+        "Angpau ini untuk kamu",
+        "Angpau ini untukmu",
+        "Ini angpao untuk Anda",
+        "Ini angpao untukmu",
+        "Ini angpao untuk kamu",
+        "Angpao ini buat kamu"
+      ]
+    },
+    {
+      "id": "X-02-2-x7",
+      "type": "translate",
+      "focus": "ini-itu",
+      "yue": "嗰啲茶杯好靚。",
+      "answer": "Cawan itu sangat bagus.",
+      "accept": [
+        "Cawan itu sangat indah",
+        "Cawan itu indah",
+        "Cawan itu sangat cantik",
+        "Cawan itu cantik",
+        "Cawan itu bagus",
+        "Cawan itu bagus sekali",
+        "Cawan-cawan itu sangat bagus",
+        "Cawan-cawan itu bagus"
+      ]
+    },
+    {
+      "id": "X-02-2-x8",
+      "type": "translate",
+      "focus": "hokkien",
+      "yue": "我哋鍾意舞獅。",
+      "answer": "Kami suka barongsai.",
+      "accept": [
+        "Kita suka barongsai"
+      ]
+    },
+    {
+      "id": "X-02-2-x9",
+      "type": "speak",
+      "focus": "greeting",
+      "text": "Selamat tahun baru Imlek untuk Bapak dan keluarga.",
+      "yue": "祝先生同屋企人農曆新年快樂。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "exercises[1].sentence",
+      "reason": "Minta satu teko teh lagi. 是否自然，還是 Minta teh satu teko lagi 較好？ ／ Is “Minta satu teko teh lagi” natural?"
+    },
+    {
+      "path": "exercises[8].text",
+      "reason": "Selamat … untuk Bapak dan keluarga 是否自然的祝賀說法？ ／ Is this a natural way to greet someone and their family?"
+    }
+  ]
+}

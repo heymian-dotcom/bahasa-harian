@@ -21,6 +21,13 @@ export type Word = {
 /** 本課語法帶出的變化形：sebuah、-nya、月份。前或後有連字號的是詞綴。 */
 export type Form = { text: string; pron?: string; yue: string }
 
+/** 聽寫的逐段版本：段與段之間有停頓。pace 是原聲每秒音節數。 */
+export type DictationClip = {
+  slowFile: string
+  pace: number
+  parts: [start: number, end: number, text: string][]
+}
+
 /** 對立音。空字串表示「沒有這個音」，例如 ["h", ""]。 */
 export type Contrast = [string, string]
 
@@ -139,11 +146,13 @@ export type SyllabusUnit = {
   id: string
   level: string
   title: string
+  /** 專題：學完哪一課才夠詞彙做。 */
+  after?: string
   lessons: SyllabusLesson[]
 }
 
 export type Syllabus = {
-  levels: { id: string; title: string }[]
+  levels: { id: string; title: string; extra?: boolean }[]
   units: SyllabusUnit[]
 }
 

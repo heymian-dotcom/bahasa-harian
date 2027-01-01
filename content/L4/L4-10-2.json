@@ -279,15 +279,5 @@
         "answer": "Dewi"
       }
     ]
-  },
-  "needsReview": [
-    {
-      "path": "words[4].pron",
-      "reason": "independen 首尾兩個 e 是否應讀 é（indépéndén），而不是 ê？ ／ Should independen be pronounced with é throughout (indépéndén) rather than schwa in the first and last syllables?"
-    },
-    {
-      "path": "words[1].pron",
-      "reason": "kode 的 e：Wiktionary 標 /ə/（kodê），也有人讀 kodé，請確認。 ／ Is the e in “kode” a schwa (kodê, as Wiktionary gives it) or é (kodé)?"
-    }
-  ]
+  }
 }

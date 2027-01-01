@@ -4,7 +4,8 @@
     {"id": "L1", "title": "A1 入門"},
     {"id": "L2", "title": "A2 詞綴系統"},
     {"id": "L3", "title": "B1 新聞閱讀"},
-    {"id": "L4", "title": "B2 採訪與寫稿"}
+    {"id": "L4", "title": "B2 採訪與寫稿"},
+    {"id": "X", "title": "專題加強", "extra": true}
   ],
   "units": [
     {
@@ -3065,6 +3066,247 @@
           ],
           "contrasts": [["r", "l"], ["t", "d"], ["m", "n"]],
           "task": "write"
+        }
+      ]
+    },
+    {
+      "id": "X-01",
+      "level": "X",
+      "title": "英文變印尼文",
+      "after": "L1-04-3",
+      "lessons": [
+        {
+          "id": "X-01-1",
+          "title": "-tion 變 -si",
+          "grammar": "英文 -tion、-sion 變 -si",
+          "focus": "english-bridge",
+          "words": [
+            {"text": "televisi", "pron": "télévisi", "yue": "電視"},
+            {"text": "organisasi", "yue": "機構、組織"},
+            {"text": "diskusi", "yue": "討論"},
+            {"text": "presentasi", "pron": "préséntasi", "yue": "簡報"},
+            {"text": "investigasi", "pron": "invéstigasi", "yue": "調查"},
+            {"text": "koleksi", "pron": "koléksi", "yue": "收藏"},
+            {"text": "komunikasi", "yue": "溝通"},
+            {"text": "operasi", "pron": "opêrasi", "yue": "手術；行動"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-01-2",
+          "title": "-ty、-ic、-ist 點變",
+          "grammar": "-ty → -tas，-ic → -ik，-ist → -is",
+          "focus": "english-bridge",
+          "words": [
+            {"text": "aktivitas", "yue": "活動"},
+            {"text": "fasilitas", "yue": "設施"},
+            {"text": "prioritas", "yue": "優先嘅嘢"},
+            {"text": "kreativitas", "pron": "kréativitas", "yue": "創意"},
+            {"text": "musik", "yue": "音樂"},
+            {"text": "politik", "yue": "政治"},
+            {"text": "publik", "yue": "公眾；公開"},
+            {"text": "turis", "yue": "遊客"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-01-3",
+          "title": "睇落似英文，其實唔係",
+          "grammar": "像英文的荷蘭語借詞",
+          "focus": "false-friend",
+          "words": [
+            {"text": "map", "yue": "文件夾"},
+            {"text": "peta", "pron": "pêta", "yue": "地圖"},
+            {"text": "rok", "yue": "裙"},
+            {"text": "gang", "yue": "巷"},
+            {"text": "ban", "yue": "車軚"},
+            {"text": "bon", "yue": "單據"},
+            {"text": "sopir", "yue": "司機"},
+            {"text": "kos", "yue": "出租房"}
+          ],
+          "contrasts": [],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "X-02",
+      "level": "X",
+      "title": "華人熟口面的詞",
+      "after": "L1-05-3",
+      "lessons": [
+        {
+          "id": "X-02-1",
+          "title": "麵、包、春卷",
+          "grammar": "bak 就是「肉」",
+          "focus": "hokkien",
+          "words": [
+            {"text": "mi", "yue": "麵"},
+            {"text": "bakmi", "yue": "（華人做法嘅）麵"},
+            {"text": "bakso", "yue": "肉丸"},
+            {"text": "bakpao", "yue": "包"},
+            {"text": "lumpia", "yue": "春卷"},
+            {"text": "taoge", "pron": "taogé", "yue": "芽菜"},
+            {"text": "kecap", "pron": "kécap", "yue": "豉油"},
+            {"text": "kwetiau", "pron": "kwétiau", "yue": "粿條、河粉"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-02-2",
+          "title": "過年同飲茶",
+          "grammar": "Selamat 加節日",
+          "focus": "hokkien",
+          "words": [
+            {"text": "Imlek", "pron": "Imlék", "yue": "農曆新年"},
+            {"text": "angpao", "yue": "利市"},
+            {"text": "barongsai", "yue": "舞獅"},
+            {"text": "klenteng", "pron": "klênténg", "yue": "（華人）廟"},
+            {"text": "cawan", "yue": "茶杯"},
+            {"text": "teko", "pron": "téko", "yue": "茶壺"},
+            {"text": "loteng", "pron": "loténg", "yue": "閣樓、樓上"},
+            {"text": "becak", "pron": "bécak", "yue": "三輪車"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-02-3",
+          "title": "肚餓、飽、打包",
+          "grammar": "daging 加動物名",
+          "focus": "food",
+          "words": [
+            {"text": "lapar", "yue": "肚餓"},
+            {"text": "kenyang", "pron": "kênyang", "yue": "飽"},
+            {"text": "bungkus", "yue": "打包、外賣"},
+            {"text": "daging", "yue": "肉"},
+            {"text": "sapi", "yue": "牛"},
+            {"text": "babi", "yue": "豬"},
+            {"text": "halal", "yue": "清真"},
+            {"text": "sayur", "yue": "菜"}
+          ],
+          "forms": [{"text": "dibungkus", "yue": "打包（店員多數咁問）"}],
+          "contrasts": [],
+          "task": "ask"
+        }
+      ]
+    },
+    {
+      "id": "X-03",
+      "level": "X",
+      "title": "口語和訊息",
+      "after": "L1-10-3",
+      "lessons": [
+        {
+          "id": "X-03-1",
+          "title": "書面變口語",
+          "grammar": "標準語變雅加達口語",
+          "focus": "colloquial",
+          "words": [
+            {"text": "nggak", "yue": "唔（口語）"},
+            {"text": "udah", "yue": "咗、已經（口語）"},
+            {"text": "aja", "yue": "淨係、就得喇（口語）"},
+            {"text": "banget", "pron": "bangêt", "yue": "好、非常（口語）"},
+            {"text": "gimana", "yue": "點、點樣（口語）"},
+            {"text": "kenapa", "pron": "kênapa", "yue": "點解"},
+            {"text": "gue", "pron": "gué", "yue": "我（好熟先用）"},
+            {"text": "lo", "yue": "你（好熟先用）"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-03-2",
+          "title": "啦、喎、㗎、係咪",
+          "grammar": "句尾語氣詞",
+          "focus": "particle",
+          "words": [
+            {"text": "sih", "yue": "究竟；係就係（語氣）"},
+            {"text": "dong", "yue": "啦（催人、求人）"},
+            {"text": "kok", "yue": "做乜……嘅；真係㗎"},
+            {"text": "deh", "pron": "déh", "yue": "啦（讓步、決定）"},
+            {"text": "nih", "yue": "嗱；呢個（口語 ini）"},
+            {"text": "tuh", "yue": "嗱；嗰個（口語 itu）"},
+            {"text": "lho", "yue": "㗎、喎（提你知）"},
+            {"text": "kan", "yue": "係咪；咪係"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-03-3",
+          "title": "覆訊息、約人",
+          "grammar": "約人的訊息",
+          "focus": "chat",
+          "words": [
+            {"text": "balas", "yue": "覆"},
+            {"text": "telat", "pron": "têlat", "yue": "遲到"},
+            {"text": "oke", "pron": "oké", "yue": "OK、好"},
+            {"text": "bentar", "pron": "bêntar", "yue": "等陣、一陣"},
+            {"text": "makasih", "yue": "多謝、唔該"},
+            {"text": "ketemu", "pron": "kêtêmu", "yue": "見面；搵到"},
+            {"text": "ngobrol", "yue": "傾偈"},
+            {"text": "santai", "yue": "輕鬆、唔使急"}
+          ],
+          "contrasts": [],
+          "task": "read"
+        }
+      ]
+    },
+    {
+      "id": "X-04",
+      "level": "X",
+      "title": "外地人講印尼話",
+      "after": "L1-12-3",
+      "lessons": [
+        {
+          "id": "X-04-1",
+          "title": "由邊度嚟，住喺邊",
+          "grammar": "介紹自己的背景",
+          "focus": "self-intro",
+          "words": [
+            {"text": "pindah", "yue": "搬"},
+            {"text": "media", "pron": "média", "yue": "傳媒"},
+            {"text": "majalah", "yue": "雜誌"},
+            {"text": "sedikit", "pron": "sêdikit", "yue": "少少"},
+            {"text": "lancar", "yue": "流利、順暢"},
+            {"text": "orang tua", "yue": "父母"},
+            {"text": "Inggris", "yue": "英國；英文"},
+            {"text": "Kanton", "yue": "廣東（話）"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-04-2",
+          "title": "視像訪問甩線",
+          "grammar": "視像訪問的救命句",
+          "focus": "interview",
+          "words": [
+            {"text": "daring", "yue": "網上"},
+            {"text": "tautan", "yue": "連結"},
+            {"text": "layar", "yue": "螢幕"},
+            {"text": "koneksi", "pron": "konéksi", "yue": "連線、網絡"},
+            {"text": "putus-putus", "yue": "斷斷續續"},
+            {"text": "zona waktu", "yue": "時區"},
+            {"text": "beda", "pron": "béda", "yue": "唔同"},
+            {"text": "ulang", "yue": "重複、再講"}
+          ],
+          "contrasts": []
+        },
+        {
+          "id": "X-04-3",
+          "title": "去到印尼",
+          "grammar": "tolong 加動詞原形",
+          "focus": "travel",
+          "words": [
+            {"text": "visa", "yue": "簽證"},
+            {"text": "koper", "pron": "kopêr", "yue": "行李箱"},
+            {"text": "pulsa", "yue": "電話儲值額"},
+            {"text": "oleh-oleh", "pron": "oléh-oléh", "yue": "手信"},
+            {"text": "antre", "pron": "antré", "yue": "排隊"},
+            {"text": "jemput", "pron": "jêmput", "yue": "接（人）"},
+            {"text": "kedutaan", "pron": "kêdutaan", "yue": "大使館"},
+            {"text": "berkunjung", "pron": "bêrkunjung", "yue": "探訪"}
+          ],
+          "contrasts": [],
+          "task": "read"
         }
       ]
     }

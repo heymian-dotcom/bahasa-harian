@@ -1,0 +1,352 @@
+{
+  "id": "X-01-3",
+  "unit": "X-01",
+  "title": "睇落似英文，其實唔係",
+  "words": [
+    {
+      "id": "map",
+      "text": "map",
+      "pos": "名詞",
+      "yue": "文件夾",
+      "en": "folder (for papers)",
+      "trap": "不是地圖。地圖是 peta。",
+      "example": {
+        "id": "Fotonya di map biru.",
+        "yue": "啲相喺藍色文件夾度。"
+      }
+    },
+    {
+      "id": "peta",
+      "text": "peta",
+      "pron": "pêta",
+      "pos": "名詞",
+      "yue": "地圖",
+      "en": "map",
+      "example": {
+        "id": "Ini peta Jakarta.",
+        "yue": "呢張係雅加達地圖。"
+      }
+    },
+    {
+      "id": "rok",
+      "text": "rok",
+      "pos": "名詞",
+      "yue": "裙",
+      "en": "skirt",
+      "trap": "讀音像 rock，但平時指裙。搖滾樂多寫 musik rock。",
+      "example": {
+        "id": "Rok merah itu sangat pendek.",
+        "yue": "嗰條紅色裙好短。"
+      }
+    },
+    {
+      "id": "gang",
+      "text": "gang",
+      "pos": "名詞",
+      "yue": "巷",
+      "en": "alley",
+      "trap": "不是黑幫；黑幫通常說 geng。",
+      "example": {
+        "id": "Rumahnya di gang kecil.",
+        "yue": "佢屋企喺條細巷度。"
+      }
+    },
+    {
+      "id": "ban",
+      "text": "ban",
+      "pos": "名詞",
+      "yue": "車軚",
+      "en": "tyre",
+      "trap": "不是英文的 ban（禁止）。",
+      "example": {
+        "id": "Mobil itu punya empat ban.",
+        "yue": "嗰架車有四條軚。"
+      }
+    },
+    {
+      "id": "bon",
+      "text": "bon",
+      "pos": "名詞",
+      "yue": "單據",
+      "en": "receipt, bill",
+      "example": {
+        "id": "Bonnya hilang.",
+        "yue": "張單唔見咗。"
+      }
+    },
+    {
+      "id": "sopir",
+      "text": "sopir",
+      "pos": "名詞",
+      "yue": "司機",
+      "en": "driver",
+      "informal": "supir",
+      "example": {
+        "id": "Sopir kami dari Surabaya.",
+        "yue": "我哋個司機係泗水嚟嘅。"
+      }
+    },
+    {
+      "id": "kos",
+      "text": "kos",
+      "pos": "名詞",
+      "yue": "出租房",
+      "en": "boarding house, rented room",
+      "trap": "讀音像 cost，但解出租的房間，多數租給學生和單身的上班族。",
+      "example": {
+        "id": "Kamar kos saya kecil.",
+        "yue": "我租嗰間房好細。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "像英文的荷蘭語借詞",
+    "explain": "印尼語有大量荷蘭語借詞，因為荷蘭曾經長期殖民統治這裏。它們看起來像英文，意思卻不同：map 是文件夾，rok 是裙，ban 是車軚。\n\n分辨方法是放回句子裏看。Ban mobil 後面是車，就不會是「禁止」。\n\n讀法照印尼語：ban、gang 的 a 都讀「呀」，不是英文的短 a。",
+    "focus": "false-friend",
+    "examples": [
+      {
+        "id": "Map ini bukan peta.",
+        "yue": "呢個文件夾唔係地圖。",
+        "gloss": "文件夾／這／不是／地圖"
+      },
+      {
+        "id": "Sopir itu punya dua ban baru.",
+        "yue": "嗰個司機有兩條新軚。",
+        "gloss": "司機／那／有／二／車軚／新"
+      },
+      {
+        "id": "Kos saya di gang itu.",
+        "yue": "我租嘅地方喺嗰條巷。",
+        "gloss": "出租房／我／在／巷／那"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Selamat sore, Pak. Anda sopir Ibu Wati?",
+      "yue": "午安，先生。你係 Wati 女士嘅司機呀？"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Ya. Kos Anda di mana, Mbak?",
+      "yue": "係呀。小姐，你租嘅地方喺邊？"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Di gang kecil, Pak. Ini petanya.",
+      "yue": "喺條細巷度，先生。呢張係地圖。"
+    },
+    {
+      "speaker": "Joko",
+      "id": "Maaf, Mbak, ban mobil saya rusak.",
+      "yue": "唔好意思，小姐，我架車條軚壞咗。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Baik, Pak. Ada nomor telepon sopir Ibu Dewi?",
+      "yue": "好嘅，先生。有冇 Dewi 女士個司機嘅電話？"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-01-3-x1",
+      "type": "fill",
+      "focus": "false-friend",
+      "sentence": "Ada ___ di mobil?",
+      "yue": "車入面有冇地圖？",
+      "options": [
+        "peta",
+        "map",
+        "rok"
+      ],
+      "answer": "peta"
+    },
+    {
+      "id": "X-01-3-x2",
+      "type": "fill",
+      "focus": "false-friend",
+      "sentence": "Foto itu di ___ hitam.",
+      "yue": "嗰張相喺黑色文件夾入面。",
+      "options": [
+        "peta",
+        "map",
+        "gang"
+      ],
+      "answer": "map"
+    },
+    {
+      "id": "X-01-3-x3",
+      "type": "fill",
+      "focus": "false-friend",
+      "sentence": "Ibu punya ___ putih.",
+      "yue": "媽媽有條白色裙。",
+      "answer": "rok"
+    },
+    {
+      "id": "X-01-3-x4",
+      "type": "order",
+      "focus": "di",
+      "yue": "嗰張單喺我銀包度。",
+      "tokens": [
+        "bon",
+        "itu",
+        "di",
+        "dompet",
+        "saya"
+      ],
+      "answer": "Bon itu di dompet saya."
+    },
+    {
+      "id": "X-01-3-x5",
+      "type": "order",
+      "focus": "ini-itu",
+      "yue": "嗰條巷好細。",
+      "tokens": [
+        "gang",
+        "itu",
+        "sangat",
+        "kecil"
+      ],
+      "answer": "Gang itu sangat kecil.",
+      "accept": [
+        "Sangat kecil gang itu"
+      ]
+    },
+    {
+      "id": "X-01-3-x6",
+      "type": "translate",
+      "focus": "false-friend",
+      "yue": "我哋個司機仲好後生。",
+      "answer": "Sopir kami masih muda.",
+      "accept": [
+        "Sopir kita masih muda",
+        "Supir kami masih muda",
+        "Supir kita masih muda",
+        "Sopir kami masih sangat muda",
+        "Sopir kita masih sangat muda"
+      ]
+    },
+    {
+      "id": "X-01-3-x7",
+      "type": "translate",
+      "focus": "false-friend",
+      "yue": "我架車條軚係新嘅。",
+      "answer": "Ban mobil saya baru.",
+      "accept": [
+        "Ban mobilku baru"
+      ]
+    },
+    {
+      "id": "X-01-3-x8",
+      "type": "translate",
+      "focus": "di",
+      "yue": "你租嘅房喺邊？（用 kos）",
+      "answer": "Kamar kos Anda di mana?",
+      "accept": [
+        "Kamar kos Anda ada di mana",
+        "Kos Anda ada di mana",
+        "Kosmu ada di mana",
+        "Kos kamu di mana",
+        "Di mana kos kamu",
+        "Di mana kamar kos Anda",
+        "Kamar kosmu di mana",
+        "Di mana kamar kosmu",
+        "Kos Anda di mana",
+        "Di mana kos Anda",
+        "Kosmu di mana",
+        "Di mana kosmu",
+        "Kamar kos kamu di mana",
+        "Di mana kamar kos kamu"
+      ]
+    },
+    {
+      "id": "X-01-3-x9",
+      "type": "speak",
+      "focus": "p-b",
+      "text": "Bon dan peta itu di map biru.",
+      "yue": "張單同地圖都喺藍色文件夾入面。"
+    }
+  ],
+  "journalistTask": {
+    "kind": "read",
+    "brief": "讀一則虛構短訊，關於一個遊客不見了的文件夾，然後回答問題。",
+    "lines": [
+      {
+        "id": "Map seorang turis hilang di Yogyakarta.",
+        "yue": "一個遊客喺日惹唔見咗個文件夾。"
+      },
+      {
+        "id": "Turis itu mahasiswa dari Australia.",
+        "yue": "嗰個遊客係澳洲嚟嘅大學生。"
+      },
+      {
+        "id": "Di map itu ada peta, foto, dan bon.",
+        "yue": "文件夾入面有地圖、相同單據。"
+      },
+      {
+        "id": "Map itu ada di mobil Pak Joko, seorang sopir.",
+        "yue": "個文件夾喺司機 Joko 先生架車度。"
+      },
+      {
+        "id": "Turis itu sangat senang.",
+        "yue": "嗰個遊客好開心。"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "X-01-3-j1",
+        "type": "fill",
+        "focus": "ke-dari",
+        "sentence": "Turis itu dari ___.",
+        "yue": "（按新聞）嗰個遊客由邊度嚟？",
+        "options": [
+          "Yogyakarta",
+          "Australia",
+          "Singapura"
+        ],
+        "answer": "Australia"
+      },
+      {
+        "id": "X-01-3-j2",
+        "type": "fill",
+        "focus": "di",
+        "sentence": "Map itu ada di ___ Pak Joko.",
+        "yue": "（按新聞）文件夾喺邊度？",
+        "options": [
+          "kantor",
+          "rumah",
+          "mobil"
+        ],
+        "answer": "mobil"
+      },
+      {
+        "id": "X-01-3-j3",
+        "type": "translate",
+        "focus": "di",
+        "yue": "文件夾入面有地圖。",
+        "answer": "Di map itu ada peta.",
+        "accept": [
+          "Ada peta di map itu",
+          "Di dalam map itu ada peta",
+          "Ada peta di dalam map itu",
+          "Di map ada peta",
+          "Ada peta di map",
+          "Di dalam map ada peta",
+          "Ada peta di dalam map"
+        ]
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "path": "words[3].trap",
+      "reason": "「黑幫」寫 geng 是否最常見的說法？ ／ Is “geng” the usual word for a criminal gang?"
+    },
+    {
+      "path": "grammar.examples[0].id",
+      "reason": "Map ini bukan peta. 是為了對比兩個詞而寫，請確認聽來不奇怪。 ／ Written to contrast map/peta; does it sound acceptable?"
+    }
+  ]
+}

@@ -15,6 +15,8 @@ export type LessonContext = {
   focus: FocusMap
   pairBank: Set<string>
   plan?: SyllabusLesson
+  /** 專題課：沒有合成音檔，所以不設聽寫和聽辨。 */
+  extra?: boolean
 }
 
 const between = (n: number, [min, max]: readonly [number, number]) => n >= min && n <= max
@@ -26,7 +28,7 @@ export function lessonProblems(lesson: Lesson, ctx: LessonContext): Problem[] {
   }
   const all = allExercises(lesson)
 
-  counts(lesson, add)
+  counts(lesson, add, ctx.extra)
   if (ctx.plan) matchesPlan(lesson, ctx.plan, add)
 
   lesson.words.forEach((w, i) => {
@@ -79,7 +81,7 @@ export function allExercises(lesson: Lesson): { x: Exercise; path: string }[] {
   ]
 }
 
-function counts(lesson: Lesson, add: Add) {
+function counts(lesson: Lesson, add: Add, extra = false) {
   if (!between(lesson.words.length, WORDS_PER_LESSON)) {
     add('words', `新詞要 6–8 個，現有 ${lesson.words.length}`)
   }
@@ -87,11 +89,12 @@ function counts(lesson: Lesson, add: Add) {
     add('exercises', `題目要 8–12 條，現有 ${lesson.exercises.length}`)
   }
   for (const type of EXERCISE_TYPES) {
+    if (extra && (type === 'dictation' || type === 'minimalPair')) continue
     if (!lesson.exercises.some((x) => x.type === type)) add('exercises', `缺少題型 ${type}`)
   }
   const task = lesson.journalistTask
   // L0–L2 是微新聞；L3 起以閱讀為主，文章較長。
-  const [min, max] = lesson.id < 'L3' ? [3, 5] : [5, 8]
+  const [min, max] = extra || lesson.id < 'L3' ? [3, extra ? 7 : 5] : [5, 8]
   if (task?.kind === 'read' && !between(task.lines?.length ?? 0, [min, max])) {
     add('journalistTask.lines', `新聞要 ${min}–${max} 句`)
   }

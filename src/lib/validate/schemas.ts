@@ -66,7 +66,7 @@ export const lessonShape = obj(
 )
 
 export const syllabusShape = obj({
-  levels: arr(obj({ id: str, title: str }), 1),
+  levels: arr(obj({ id: str, title: str }, { extra: (v) => (v === true ? [] : [{ path: 'extra', message: '只可以是 true' }]) }), 1),
   units: arr(
     obj({
       id: str,
@@ -86,7 +86,7 @@ export const syllabusShape = obj({
         ),
         1,
       ),
-    }),
+    }, { after: str }),
     1,
   ),
 })

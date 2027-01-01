@@ -1,0 +1,290 @@
+{
+  "id": "X-04-1",
+  "unit": "X-04",
+  "title": "由邊度嚟，住喺邊",
+  "words": [
+    {
+      "id": "pindah",
+      "text": "pindah",
+      "pos": "動詞",
+      "yue": "搬",
+      "en": "to move (house)",
+      "example": {
+        "id": "Kami pindah ke Australia bulan April.",
+        "yue": "我哋四月搬去澳洲。"
+      }
+    },
+    {
+      "id": "media",
+      "text": "media",
+      "pron": "média",
+      "pos": "名詞",
+      "yue": "傳媒",
+      "en": "media",
+      "example": {
+        "id": "Dia bekerja di media Australia.",
+        "yue": "佢喺澳洲嘅傳媒做嘢。"
+      }
+    },
+    {
+      "id": "majalah",
+      "text": "majalah",
+      "pos": "名詞",
+      "yue": "雜誌",
+      "en": "magazine",
+      "example": {
+        "id": "Adik saya suka membaca majalah.",
+        "yue": "我細佬／細妹鍾意睇雜誌。"
+      }
+    },
+    {
+      "id": "sedikit",
+      "text": "sedikit",
+      "pron": "sêdikit",
+      "pos": "副詞",
+      "yue": "少少",
+      "en": "a little",
+      "example": {
+        "id": "Saya mengerti sedikit.",
+        "yue": "我明少少。"
+      }
+    },
+    {
+      "id": "lancar",
+      "text": "lancar",
+      "pos": "形容詞",
+      "yue": "流利、順暢",
+      "en": "fluent, smooth",
+      "example": {
+        "id": "Bahasa Inggrisnya sangat lancar.",
+        "yue": "佢英文好流利。"
+      }
+    },
+    {
+      "id": "orang-tua",
+      "text": "orang tua",
+      "pos": "名詞",
+      "yue": "父母",
+      "en": "parents",
+      "trap": "字面是「老人」，平時多數指父母。",
+      "example": {
+        "id": "Orang tua saya tinggal di Hong Kong.",
+        "yue": "我父母住喺香港。"
+      }
+    },
+    {
+      "id": "inggris",
+      "text": "Inggris",
+      "pos": "名詞",
+      "yue": "英國；英文",
+      "en": "England, Britain; English",
+      "example": {
+        "id": "Saya menulis artikel bahasa Inggris.",
+        "yue": "我寫英文文章。"
+      }
+    },
+    {
+      "id": "kanton",
+      "text": "Kanton",
+      "pos": "名詞",
+      "yue": "廣東（話）",
+      "en": "Cantonese",
+      "example": {
+        "id": "Bahasa Kanton penting untuk keluarga saya.",
+        "yue": "廣東話對我屋企好重要。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "介紹自己的背景",
+    "explain": "說自己會甚麼語言，用 bisa 加語言名：Saya bisa bahasa Inggris。完整的說法是 Saya bisa berbicara bahasa Inggris。\n\nsedikit（少少）和 lancar（流利）說明程度：Bahasa Indonesia saya belum lancar。\n\n說住了多久，用 sudah 加時間：Saya sudah lima tahun tinggal di Australia。時間放最後也可以：Saya tinggal di Australia sudah lima tahun。\n\n別人問 Dari mana?，可能想知道出生地，也可能想知道現居地。兩個都說最清楚：Saya dari Hong Kong, tetapi tinggal di Australia。",
+    "focus": "self-intro",
+    "examples": [
+      {
+        "id": "Saya sudah lima tahun tinggal di Australia.",
+        "yue": "我喺澳洲住咗五年喇。",
+        "gloss": "我／已經／五／年／居住／在／澳洲"
+      },
+      {
+        "id": "Saya bisa bahasa Kanton dan bahasa Inggris.",
+        "yue": "我識廣東話同英文。",
+        "gloss": "我／會／語言／廣東／和／語言／英國"
+      },
+      {
+        "id": "Bahasa Indonesia saya belum lancar.",
+        "yue": "我印尼文仲未流利。",
+        "gloss": "語言／印尼／我／未／流利"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Dewi",
+      "id": "Anda dari mana, Mbak Maya?",
+      "yue": "Maya 小姐，你喺邊度嚟㗎？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Saya dari Hong Kong, tetapi tinggal di Australia.",
+      "yue": "我喺香港嚟嘅，不過住喺澳洲。"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Orang tua Anda juga pindah ke Australia?",
+      "yue": "你父母都搬咗去澳洲呀？"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Tidak, mereka masih di Hong Kong.",
+      "yue": "冇，佢哋仲喺香港。"
+    },
+    {
+      "speaker": "Dewi",
+      "id": "Bahasa Indonesia Anda lancar!",
+      "yue": "你印尼文好流利喎！"
+    },
+    {
+      "speaker": "Maya",
+      "id": "Terima kasih, Bu. Saya masih belajar.",
+      "yue": "多謝，女士。我仲學緊。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-04-1-x1",
+      "type": "fill",
+      "focus": "self-intro",
+      "sentence": "Saya ___ ke kota ini bulan Maret.",
+      "yue": "我三月搬嚟呢個城市。",
+      "options": [
+        "pulang",
+        "pindah",
+        "berangkat"
+      ],
+      "answer": "pindah"
+    },
+    {
+      "id": "X-04-1-x2",
+      "type": "fill",
+      "focus": "self-intro",
+      "sentence": "Kakak saya bekerja untuk sebuah ___.",
+      "yue": "我家姐幫一本雜誌做嘢。",
+      "options": [
+        "pasar",
+        "kampus",
+        "majalah"
+      ],
+      "answer": "majalah"
+    },
+    {
+      "id": "X-04-1-x3",
+      "type": "fill",
+      "focus": "self-intro",
+      "sentence": "Bahasa Jawanya sangat ___.",
+      "yue": "佢爪哇話講得好流利。",
+      "answer": "lancar",
+      "accept": [
+        "fasih"
+      ]
+    },
+    {
+      "id": "X-04-1-x4",
+      "type": "order",
+      "focus": "ber-verb",
+      "yue": "我父母喺屋企講廣東話。",
+      "tokens": [
+        "orang tua",
+        "saya",
+        "berbicara",
+        "bahasa Kanton",
+        "di rumah"
+      ],
+      "answer": "Orang tua saya berbicara bahasa Kanton di rumah.",
+      "accept": [
+        "Di rumah orang tua saya berbicara bahasa Kanton",
+        "Orang tua saya di rumah berbicara bahasa Kanton"
+      ]
+    },
+    {
+      "id": "X-04-1-x5",
+      "type": "order",
+      "focus": "sudah-belum",
+      "yue": "我喺香港住咗十年喇。",
+      "tokens": [
+        "saya",
+        "sudah",
+        "sepuluh tahun",
+        "tinggal",
+        "di Hong Kong"
+      ],
+      "answer": "Saya sudah sepuluh tahun tinggal di Hong Kong.",
+      "accept": [
+        "Saya tinggal di Hong Kong sudah sepuluh tahun",
+        "Saya sudah tinggal di Hong Kong sepuluh tahun",
+        "Sudah sepuluh tahun saya tinggal di Hong Kong"
+      ]
+    },
+    {
+      "id": "X-04-1-x6",
+      "type": "translate",
+      "focus": "self-intro",
+      "yue": "我識少少印尼文。",
+      "answer": "Saya bisa sedikit bahasa Indonesia.",
+      "accept": [
+        "Saya bisa bicara sedikit bahasa Indonesia",
+        "Saya bisa bicara bahasa Indonesia sedikit",
+        "Saya bisa bahasa Indonesia sedikit",
+        "Saya bisa berbicara sedikit bahasa Indonesia",
+        "Saya bisa berbicara bahasa Indonesia sedikit",
+        "Saya bisa sedikit berbahasa Indonesia",
+        "Saya bisa berbahasa Indonesia sedikit",
+        "Aku bisa sedikit bahasa Indonesia",
+        "Aku bisa bahasa Indonesia sedikit"
+      ]
+    },
+    {
+      "id": "X-04-1-x7",
+      "type": "translate",
+      "focus": "self-intro",
+      "yue": "佢喺英國嘅傳媒做嘢。",
+      "answer": "Dia bekerja di media Inggris.",
+      "accept": [
+        "Dia bekerja di sebuah media Inggris",
+        "Dia kerja di media Inggris",
+        "Dia bekerja untuk media Inggris",
+        "Dia bekerja di media di Inggris"
+      ]
+    },
+    {
+      "id": "X-04-1-x8",
+      "type": "translate",
+      "focus": "di",
+      "yue": "你父母住喺邊？",
+      "answer": "Orang tua Anda tinggal di mana?",
+      "accept": [
+        "Di mana orang tua Anda tinggal",
+        "Orang tuamu tinggal di mana",
+        "Di mana orang tuamu tinggal",
+        "Orang tua kamu tinggal di mana",
+        "Di mana orang tua kamu tinggal",
+        "Di mana orang tua Bapak tinggal",
+        "Orang tua Bapak tinggal di mana",
+        "Orang tua Ibu tinggal di mana"
+      ]
+    },
+    {
+      "id": "X-04-1-x9",
+      "type": "speak",
+      "focus": "r-l",
+      "text": "Saya sudah lama tinggal di luar negeri.",
+      "yue": "我喺外國住咗好耐。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "words[7].yue",
+      "reason": "「廣東話」說 bahasa Kanton 是否最自然？ ／ Is “bahasa Kanton” the usual name for Cantonese?"
+    }
+  ]
+}

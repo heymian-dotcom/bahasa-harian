@@ -2,6 +2,8 @@ import type { GradeResult } from '../../lib/grade.ts'
 import type { Exercise } from '../../lib/types.ts'
 import { Indo } from '../../ui/Indo.tsx'
 import { SpeakButtons } from '../audio/SpeakButtons.tsx'
+import { DictationAudio } from './DictationAudio.tsx'
+import { WordMarks } from './WordMarks.tsx'
 
 const TITLE = { correct: '正確', almost: '差少少', wrong: '不對' } as const
 
@@ -36,15 +38,24 @@ function Marked({ text, at, tone }: { text: string; at?: number; tone: 'bad' | '
   )
 }
 
-export function Feedback({ exercise, result }: { exercise: Exercise; result: GradeResult }) {
+type Props = {
+  exercise: Exercise
+  result: GradeResult
+  /** 選擇題的對錯已在選項上標出，不用再對照。 */
+  chosen?: boolean
+}
+
+export function Feedback({ exercise, result, chosen = false }: Props) {
   const { verdict, edit, reason, given, expected } = result
   const sentence = fullSentence(exercise)
-  const typed = verdict !== 'correct' && exercise.type !== 'minimalPair' && !('options' in exercise && exercise.options)
+  const dictation = exercise.type === 'dictation'
+  const typed = !chosen && verdict !== 'correct' && exercise.type !== 'minimalPair' && !('options' in exercise && exercise.options)
   return (
     <div className={`feedback feedback-${verdict}`} role="status">
       <p className="feedback-title">{TITLE[verdict]}</p>
       {reason && <p>{REASON[reason]}</p>}
-      {typed && (
+      {typed && dictation && <WordMarks expected={expected} given={given} />}
+      {typed && !dictation && (
         <dl className="diff" lang="id">
           <dt lang="zh-Hant-HK">你的答案</dt>
           <dd><Marked text={given} at={edit?.kind === 'missing' ? undefined : edit?.givenIndex} tone="bad" /></dd>
@@ -55,11 +66,11 @@ export function Feedback({ exercise, result }: { exercise: Exercise; result: Gra
       {exercise.type !== 'minimalPair' && (
         <div className="feedback-sentence">
           <Indo text={sentence} />
-          <SpeakButtons
-            text={sentence}
-            audioFile={'audioFile' in exercise ? exercise.audioFile : undefined}
-            dictation={exercise.type === 'dictation'}
-          />
+          {dictation ? (
+            <DictationAudio exercise={exercise} revealed />
+          ) : (
+            <SpeakButtons text={sentence} audioFile={'audioFile' in exercise ? exercise.audioFile : undefined} />
+          )}
           <p className="translation">{exercise.yue}</p>
         </div>
       )}

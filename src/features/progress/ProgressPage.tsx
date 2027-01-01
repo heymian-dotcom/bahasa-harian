@@ -1,4 +1,4 @@
-import { focusLabel, lessonForFocus, lessons } from '../../data/content.ts'
+import { extraCourse, focusLabel, lessonForFocus, mainLessons } from '../../data/content.ts'
 import { db } from '../../data/db.ts'
 import { useLive } from '../../data/useLive.ts'
 import { weakest } from '../../lib/progress.ts'
@@ -8,6 +8,8 @@ import { go } from '../../ui/useRoute.ts'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { VoiceSteps } from '../audio/VoiceSteps.tsx'
 import { BackupPanel } from './BackupPanel.tsx'
+
+const extraTotal = extraCourse.flatMap((l) => l.units.flatMap((u) => u.lessons)).length
 
 const load = async (now: number) => {
   const [words, due, done, attempts] = await Promise.all([
@@ -24,14 +26,16 @@ export function ProgressPage() {
   const data = useLive(() => load(now), [now])
   const { status } = useAudio()
   if (!data) return null
+  const mainDone = mainLessons.filter((l) => data.done.has(l.id)).length
   return (
     <div className="page progress">
       <h1>進度</h1>
       <dl className="stats">
         <div><dt>已學詞彙</dt><dd>{data.words}</dd></div>
         <div><dt>今日到期</dt><dd>{data.due}</dd></div>
-        <div><dt>完成課數</dt><dd>{data.done.size}<small>／{lessons.length}</small></dd></div>
+        <div><dt>完成課數</dt><dd>{mainDone}<small>／{mainLessons.length}</small></dd></div>
       </dl>
+      {data.done.size > mainDone && <p className="hint">另外完成了專題 {data.done.size - mainDone}／{extraTotal} 課。</p>}
 
       <section>
         <h2>最弱的 3 項</h2>

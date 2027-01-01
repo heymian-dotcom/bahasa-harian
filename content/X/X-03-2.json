@@ -1,0 +1,288 @@
+{
+  "id": "X-03-2",
+  "unit": "X-03",
+  "title": "啦、喎、㗎、係咪",
+  "words": [
+    {
+      "id": "sih",
+      "text": "sih",
+      "pos": "助詞",
+      "yue": "究竟；係就係（語氣）",
+      "en": "softener; \"I wonder\"",
+      "example": {
+        "id": "Siapa sih dia?",
+        "yue": "佢究竟係邊個呀？"
+      }
+    },
+    {
+      "id": "dong",
+      "text": "dong",
+      "pos": "助詞",
+      "yue": "啦（催人、求人）",
+      "en": "come on; of course",
+      "example": {
+        "id": "Pesan kopi dong.",
+        "yue": "叫杯咖啡啦。"
+      }
+    },
+    {
+      "id": "kok",
+      "text": "kok",
+      "pos": "助詞",
+      "yue": "做乜……嘅；真係㗎",
+      "en": "how come; really",
+      "example": {
+        "id": "Kok belum pulang?",
+        "yue": "做乜仲未返屋企嘅？"
+      }
+    },
+    {
+      "id": "deh",
+      "text": "deh",
+      "pron": "déh",
+      "pos": "助詞",
+      "yue": "啦（讓步、決定）",
+      "en": "all right then",
+      "example": {
+        "id": "Saya coba deh.",
+        "yue": "咁我試吓啦。"
+      }
+    },
+    {
+      "id": "nih",
+      "text": "nih",
+      "pos": "助詞",
+      "yue": "嗱；呢個（口語 ini）",
+      "en": "here; this",
+      "example": {
+        "id": "Nih, kopinya.",
+        "yue": "嗱，你杯咖啡。"
+      }
+    },
+    {
+      "id": "tuh",
+      "text": "tuh",
+      "pos": "助詞",
+      "yue": "嗱；嗰個（口語 itu）",
+      "en": "there; that",
+      "example": {
+        "id": "Tuh, busnya datang.",
+        "yue": "嗱，架巴士嚟喇。"
+      }
+    },
+    {
+      "id": "lho",
+      "text": "lho",
+      "pos": "助詞",
+      "yue": "㗎、喎（提你知）",
+      "en": "you know!",
+      "example": {
+        "id": "Kuenya enak lho.",
+        "yue": "啲糕餅好好食㗎。"
+      }
+    },
+    {
+      "id": "kan",
+      "text": "kan",
+      "pos": "助詞",
+      "yue": "係咪；咪係",
+      "en": "right?; as you know",
+      "example": {
+        "id": "Anda dari Hong Kong, kan?",
+        "yue": "你係香港嚟嘅，係咪？"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "句尾語氣詞",
+    "explain": "粵語靠句尾助詞表達語氣，印尼口語也一樣。意思要看語調和情境，以下只是最接近的粵語，不是逐字對應：\ndong：啦（催促、請求，或者「梗係啦」）\nkan：係咪、咪係\nlho：㗎、喎（提你知）\ndeh：啦（讓步、下決定）\nsih：問句裏像「究竟」；陳述句裏帶保留，像「貴就貴啲」\n\nkok 放在句首像「做乜……嘅」，放在句尾像「真係㗎」。\n\nnih、tuh 是 ini、itu 的口語，常用來遞東西或指給人看，就像粵語的「嗱」。\n\n語氣詞可以省去，句子照樣正確。正式文章不用。",
+    "focus": "particle",
+    "examples": [
+      {
+        "id": "Jangan lupa dong.",
+        "yue": "咪唔記得啦。",
+        "gloss": "不要／忘記／（語氣）"
+      },
+      {
+        "id": "Murah kok.",
+        "yue": "平㗎，真係。",
+        "gloss": "便宜／（語氣）"
+      },
+      {
+        "id": "Besok hari Minggu, kan?",
+        "yue": "聽日禮拜日，係咪？",
+        "gloss": "明天／日／星期日／（對嗎）"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Sari",
+      "id": "Kok belum tidur?",
+      "yue": "做乜仲未瞓嘅？"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Saya masih bekerja nih.",
+      "yue": "我仲做緊嘢呀。"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Tuh, sudah jam dua belas malam, lho.",
+      "yue": "你睇，已經夜晚十二點㗎喇。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Besok hari Sabtu, kan?",
+      "yue": "聽日禮拜六，係咪？"
+    },
+    {
+      "speaker": "Sari",
+      "id": "Ya, tetapi kita berangkat pagi.",
+      "yue": "係，不過我哋朝早出發。"
+    },
+    {
+      "speaker": "Budi",
+      "id": "Baik, saya tidur deh.",
+      "yue": "好，咁我瞓啦。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-03-2-x1",
+      "type": "fill",
+      "focus": "particle",
+      "sentence": "Kita bertemu jam lima, ___?",
+      "yue": "我哋五點見，係咪？",
+      "options": [
+        "dong",
+        "kan",
+        "deh"
+      ],
+      "answer": "kan"
+    },
+    {
+      "id": "X-03-2-x2",
+      "type": "fill",
+      "focus": "particle",
+      "sentence": "___ mahal?",
+      "yue": "做乜咁貴嘅？",
+      "options": [
+        "Dong",
+        "Deh",
+        "Kok"
+      ],
+      "answer": "Kok"
+    },
+    {
+      "id": "X-03-2-x3",
+      "type": "fill",
+      "focus": "particle",
+      "sentence": "Tolong buka pintunya ___!",
+      "yue": "唔該開門啦！",
+      "options": [
+        "dong",
+        "kan",
+        "sih"
+      ],
+      "answer": "dong"
+    },
+    {
+      "id": "X-03-2-x4",
+      "type": "order",
+      "focus": "particle",
+      "yue": "佢究竟想去邊呀？",
+      "tokens": [
+        "dia",
+        "mau",
+        "ke",
+        "mana",
+        "sih"
+      ],
+      "answer": "Dia mau ke mana sih?",
+      "accept": [
+        "Mau ke mana sih dia"
+      ]
+    },
+    {
+      "id": "X-03-2-x5",
+      "type": "order",
+      "focus": "particle",
+      "yue": "呢間酒店好平㗎。",
+      "tokens": [
+        "hotel",
+        "ini",
+        "sangat",
+        "murah",
+        "lho"
+      ],
+      "answer": "Hotel ini sangat murah lho.",
+      "accept": [
+        "Sangat murah lho hotel ini"
+      ]
+    },
+    {
+      "id": "X-03-2-x6",
+      "type": "translate",
+      "focus": "particle",
+      "yue": "咁我返屋企啦。（用 deh）",
+      "answer": "Saya pulang deh.",
+      "accept": [
+        "Aku pulang deh",
+        "Gue pulang deh",
+        "Saya pulang aja deh",
+        "Aku pulang aja deh",
+        "Saya pulang saja deh"
+      ]
+    },
+    {
+      "id": "X-03-2-x7",
+      "type": "translate",
+      "focus": "particle",
+      "yue": "嗱，架火車嚟喇。（用 tuh）",
+      "answer": "Tuh, keretanya datang.",
+      "accept": [
+        "Tuh, kereta apinya datang",
+        "Tuh, keretanya sudah datang",
+        "Tuh, kereta datang",
+        "Tuh, keretanya udah datang",
+        "Tuh, keretanya tiba",
+        "Tuh kereta sudah datang"
+      ]
+    },
+    {
+      "id": "X-03-2-x8",
+      "type": "translate",
+      "focus": "particle",
+      "yue": "嗱，你杯茶。（用 nih）",
+      "answer": "Nih, tehnya.",
+      "accept": [
+        "Tehnya nih",
+        "Ini nih tehnya",
+        "Nih, tehmu",
+        "Nih, teh kamu",
+        "Nih, teh Anda",
+        "Tehmu nih",
+        "Teh Anda nih"
+      ]
+    },
+    {
+      "id": "X-03-2-x9",
+      "type": "speak",
+      "focus": "k-g",
+      "text": "Kok masih di kantor? Sudah malam lho.",
+      "yue": "做乜仲喺公司嘅？好夜㗎喇。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "grammar.explain",
+      "reason": "每個語氣詞的意思只用最接近的粵語解釋，請確認有沒有誤導。 ／ Each particle is explained by its closest Cantonese equivalent; are any of the glosses or examples misleading?"
+    },
+    {
+      "path": "grammar.examples[0].id",
+      "reason": "Jangan lupa dong. 作為普通提醒是否自然，還是 Jangan lupa ya 較好？ ／ Natural as a plain reminder, or better “Jangan lupa ya”?"
+    }
+  ]
+}

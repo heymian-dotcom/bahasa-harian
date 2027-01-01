@@ -1,0 +1,292 @@
+{
+  "id": "X-04-2",
+  "unit": "X-04",
+  "title": "視像訪問甩線",
+  "words": [
+    {
+      "id": "daring",
+      "text": "daring",
+      "pos": "形容詞",
+      "yue": "網上",
+      "en": "online",
+      "informal": "online",
+      "trap": "由 dalam jaringan 縮成。對話中說 online 也完全聽得懂。",
+      "example": {
+        "id": "Rapat besok daring.",
+        "yue": "聽日個會係網上開。"
+      }
+    },
+    {
+      "id": "tautan",
+      "text": "tautan",
+      "pos": "名詞",
+      "yue": "連結",
+      "en": "link",
+      "informal": "link",
+      "example": {
+        "id": "Tautan ini salah.",
+        "yue": "呢條連結錯咗。"
+      }
+    },
+    {
+      "id": "layar",
+      "text": "layar",
+      "pos": "名詞",
+      "yue": "螢幕",
+      "en": "screen",
+      "example": {
+        "id": "Layar ponsel saya rusak.",
+        "yue": "我部手機個螢幕壞咗。"
+      }
+    },
+    {
+      "id": "koneksi",
+      "text": "koneksi",
+      "pron": "konéksi",
+      "pos": "名詞",
+      "yue": "連線、網絡",
+      "en": "connection",
+      "example": {
+        "id": "Koneksi di hotel ini tidak bagus.",
+        "yue": "呢間酒店嘅網絡唔好。"
+      }
+    },
+    {
+      "id": "putus-putus",
+      "text": "putus-putus",
+      "pos": "形容詞",
+      "yue": "斷斷續續",
+      "en": "breaking up, cutting out",
+      "example": {
+        "id": "Koneksinya putus-putus.",
+        "yue": "條線斷斷續續。"
+      }
+    },
+    {
+      "id": "zona-waktu",
+      "text": "zona waktu",
+      "pos": "名詞",
+      "yue": "時區",
+      "en": "time zone",
+      "example": {
+        "id": "Indonesia punya tiga zona waktu.",
+        "yue": "印尼有三個時區。"
+      }
+    },
+    {
+      "id": "beda",
+      "text": "beda",
+      "pron": "béda",
+      "pos": "形容詞",
+      "yue": "唔同",
+      "en": "different",
+      "trap": "正式一點說 berbeda。",
+      "example": {
+        "id": "Harga di toko itu beda.",
+        "yue": "嗰間舖頭嘅價錢唔同。"
+      }
+    },
+    {
+      "id": "ulang",
+      "text": "ulang",
+      "pos": "動詞",
+      "yue": "重複、再講",
+      "en": "to repeat",
+      "trap": "也常說 Tolong ulangi 或 Tolong diulang。",
+      "example": {
+        "id": "Tolong ulang pertanyaannya.",
+        "yue": "唔該重複條問題。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "視像訪問的救命句",
+    "explain": "連線不好時，這兩句最有用：\nMaaf, koneksinya putus-putus.（條線斷斷續續）\nTolong ulang sekali lagi.（唔該再講多次）\n\n約時間要講明時區。印尼分三個時區：WIB（雅加達，UTC+7）、WITA（峇里，UTC+8，和香港一樣）、WIT（東部，UTC+9）。\n\n說法是時間後面加 waktu 和地名：jam sepuluh pagi waktu Jakarta（雅加達時間朝早十點）。",
+    "focus": "interview",
+    "examples": [
+      {
+        "id": "Jam sepuluh pagi waktu Jakarta.",
+        "yue": "雅加達時間朝早十點。",
+        "gloss": "點／十／早上／時間／雅加達"
+      },
+      {
+        "id": "Maaf, koneksi saya putus-putus.",
+        "yue": "唔好意思，我條線斷斷續續。",
+        "gloss": "抱歉／連線／我／斷斷續續"
+      },
+      {
+        "id": "Tolong ulang sekali lagi, Pak.",
+        "yue": "先生，唔該再講多次。",
+        "gloss": "請／重複／一次／再／先生"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Selamat pagi, Pak. Bapak bisa melihat layar saya?",
+      "yue": "早晨，先生。你睇唔睇到我個畫面？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Bisa, tetapi koneksinya putus-putus.",
+      "yue": "睇到，不過條線斷斷續續。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Maaf, Pak. Ini tautan baru.",
+      "yue": "唔好意思，先生。呢條係新連結。"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Sekarang sudah bagus. Apa pertanyaannya?",
+      "yue": "而家好喇。條問題係咩？"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Menurut Bapak, mengapa harga beras naik?",
+      "yue": "先生，你認為點解米價會升？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Maaf, tolong ulang sekali lagi.",
+      "yue": "唔好意思，唔該再講多次。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-04-2-x1",
+      "type": "fill",
+      "focus": "adj-after",
+      "sentence": "Sekarang ada banyak toko ___.",
+      "yue": "而家有好多網店。",
+      "options": [
+        "murah",
+        "baru",
+        "daring"
+      ],
+      "answer": "daring"
+    },
+    {
+      "id": "X-04-2-x2",
+      "type": "fill",
+      "focus": "interview",
+      "sentence": "Tolong ___, saya belum mengerti.",
+      "yue": "唔該再講多次，我仲未明。",
+      "options": [
+        "ulang",
+        "buka",
+        "jawab"
+      ],
+      "answer": "ulang"
+    },
+    {
+      "id": "X-04-2-x3",
+      "type": "fill",
+      "focus": "interview",
+      "sentence": "Saya belum punya ___ untuk rapat itu.",
+      "yue": "我仲未有嗰個會嘅連結。",
+      "answer": "tautan",
+      "accept": [
+        "link"
+      ]
+    },
+    {
+      "id": "X-04-2-x4",
+      "type": "order",
+      "focus": "interview",
+      "yue": "峇里同雅加達嘅時區唔同。",
+      "tokens": [
+        "zona waktu",
+        "Bali",
+        "dan",
+        "Jakarta",
+        "beda"
+      ],
+      "answer": "Zona waktu Bali dan Jakarta beda.",
+      "accept": [
+        "Bali dan Jakarta beda zona waktu",
+        "Jakarta dan Bali beda zona waktu",
+        "Beda zona waktu Jakarta dan Bali",
+        "Zona waktu Jakarta dan Bali beda",
+        "Beda zona waktu Bali dan Jakarta"
+      ]
+    },
+    {
+      "id": "X-04-2-x5",
+      "type": "order",
+      "focus": "lebih-terlalu",
+      "yue": "我個螢幕太細。",
+      "tokens": [
+        "layar",
+        "saya",
+        "terlalu",
+        "kecil"
+      ],
+      "answer": "Layar saya terlalu kecil."
+    },
+    {
+      "id": "X-04-2-x6",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "今朝嘅網絡斷斷續續。",
+      "answer": "Koneksi pagi ini putus-putus.",
+      "accept": [
+        "Koneksi internet pagi ini putus-putus",
+        "Koneksinya pagi ini putus-putus",
+        "Pagi ini koneksi putus-putus",
+        "Pagi ini koneksinya putus-putus",
+        "Koneksinya putus-putus pagi ini",
+        "Koneksi putus-putus pagi ini",
+        "Internet pagi ini putus-putus",
+        "Pagi ini internet putus-putus",
+        "Pagi ini internetnya putus-putus"
+      ]
+    },
+    {
+      "id": "X-04-2-x7",
+      "type": "translate",
+      "focus": "interview",
+      "yue": "唔該再講多次。",
+      "answer": "Tolong ulang sekali lagi.",
+      "accept": [
+        "Tolong ulangi sekali lagi",
+        "Tolong diulang sekali lagi",
+        "Tolong diulangi sekali lagi",
+        "Tolong ulang lagi",
+        "Tolong ulangi lagi",
+        "Tolong ulang",
+        "Tolong diulang",
+        "Bisa diulang sekali lagi"
+      ]
+    },
+    {
+      "id": "X-04-2-x8",
+      "type": "translate",
+      "focus": "jam",
+      "yue": "訪問係雅加達時間幾點？",
+      "answer": "Wawancaranya jam berapa waktu Jakarta?",
+      "accept": [
+        "Jam berapa wawancaranya waktu Jakarta",
+        "Wawancaranya pukul berapa waktu Jakarta",
+        "Jam berapa waktu Jakarta wawancaranya",
+        "Wawancara jam berapa waktu Jakarta",
+        "Pukul berapa wawancaranya waktu Jakarta"
+      ]
+    },
+    {
+      "id": "X-04-2-x9",
+      "type": "speak",
+      "focus": "ny",
+      "text": "Maaf, koneksinya putus-putus. Tolong ulang pertanyaannya.",
+      "yue": "唔好意思，條線斷斷續續。唔該重複條問題。"
+    }
+  ],
+  "needsReview": [
+    {
+      "path": "words[7].example.id",
+      "reason": "Tolong ulang pertanyaannya. 是否自然，還是應寫 Tolong ulangi／Tolong diulang？ ／ Is “Tolong ulang pertanyaannya” natural, or should it be “Tolong ulangi” / “Tolong diulang”?"
+    }
+  ]
+}

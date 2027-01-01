@@ -7,11 +7,12 @@ export type VoiceStatus = 'loading' | 'ready' | 'missing'
 
 type AudioApi = {
   status: VoiceStatus
-  /** 正在播放的文字；慢速時加上「:slow」。 */
+  /** 正在播放哪一個掣，見 playKey。 */
   playing: string | undefined
   failed: string | undefined
   canPlay: (request: AudioRequest) => boolean
-  play: (request: AudioRequest) => Promise<void>
+  /** 完整播完才回傳 true；中途停止、換了別的聲音或播不到都是 false。 */
+  play: (request: AudioRequest) => Promise<boolean>
   stop: () => void
 }
 
@@ -23,7 +24,8 @@ export const useAudio = (): AudioApi => {
   return api
 }
 
-export const playKey = ({ text, slow }: AudioRequest) => (slow ? `${text}:slow` : text)
+export const playKey = ({ text, slow, pace, part, audioFile }: AudioRequest) =>
+  [text, slow && 'slow', pace && `${pace}@${audioFile}`, part?.start].filter((x) => x !== undefined && x !== false).join(':')
 
 /** Chrome 和 Android 要等一會才交出 voice 清單。 */
 const GIVE_UP_AFTER = 3000
@@ -81,17 +83,19 @@ export function AudioProvider({ children }: { children: ReactNode }) {
   const play = useCallback(
     async (request: AudioRequest) => {
       // 沒有音檔也沒有印尼語語音，畫面另有安裝說明。
-      if (!source.canPlay(request)) return
+      if (!source.canPlay(request)) return false
       const id = ++run.current
       setFailed(undefined)
       setPlaying(playKey(request))
       try {
         await source.play(request)
+        return id === run.current
       } catch (e) {
         if (id === run.current) {
           setFailed(request.text)
           console.warn('播放失敗', e)
         }
+        return false
       } finally {
         if (id === run.current) setPlaying(undefined)
       }

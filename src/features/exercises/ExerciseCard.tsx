@@ -6,7 +6,9 @@ import { SpeakButtons } from '../audio/SpeakButtons.tsx'
 import { BackupPlayer } from '../audio/BackupPlayer.tsx'
 import type { AudioRequest } from '../audio/source.ts'
 import { VoiceNotice } from '../audio/VoiceNotice.tsx'
+import { currentPace, usePace } from '../audio/usePace.ts'
 import { Dictation } from './Dictation.tsx'
+import { DictationAudio, dictationRequest } from './DictationAudio.tsx'
 import { Feedback } from './Feedback.tsx'
 import { Fill } from './Fill.tsx'
 import { MinimalPair } from './MinimalPair.tsx'
@@ -26,7 +28,7 @@ const INSTRUCTION: Record<Exercise['type'], string> = {
 }
 
 function listeningPrompt(x: Exercise): AudioRequest | undefined {
-  if (x.type === 'dictation') return x
+  if (x.type === 'dictation') return dictationRequest(x, currentPace())
   if (x.type === 'minimalPair') return x.options.find((o) => o.text === x.answer)
   if (x.type === 'fill' && x.listen) return { text: x.listen }
 }
@@ -36,7 +38,7 @@ type Props = {
   lesson: Lesson
   onNext: (outcome: Outcome) => void
 } & (
-  | { practice: true; onAnswered?: never }
+  | { practice: true; onAnswered: (verdict: Verdict, retried: boolean) => void }
   | { practice?: false; onAnswered: (verdict: Verdict) => void }
 )
 
@@ -46,37 +48,42 @@ export function ExerciseCard({ exercise, lesson, practice, onAnswered, onNext }:
   const next = useRef<HTMLButtonElement>(null)
   const prompt = listeningPrompt(exercise)
   const dictation = exercise.type === 'dictation'
-  const { text, audioFile } = prompt ?? {}
+  const pace = usePace()
+  const { text, audioFile, measured } = prompt ?? {}
   const available = prompt && canPlay(prompt)
   const blocked = prompt && !available && status === 'missing'
-  const retry = prompt && failed === text
+  // 逐段播放時 failed 是那一段的文字。
+  const retry = prompt && (dictation ? failed !== undefined : failed === text)
   let hint = dictation ? '按「播放」聽合成語音，再打出句子。' : ''
   if (!available) hint = '正在載入語音……'
   else if (retry) hint = '未能播放，請按喇叭再試，並檢查媒體音量。'
 
   // 等到這一題有聲音才播。音檔已可用時，語音清單稍後載入也不用重播。
   useEffect(() => {
-    if (!practice && available && text) void play({ text, audioFile, dictation })
-  }, [practice, available, text, audioFile, dictation, play])
+    if (practice || !available || !text) return
+    void play(dictation ? { text, audioFile, measured, pace: currentPace() } : { text, audioFile })
+  }, [practice, available, text, audioFile, measured, dictation, play])
 
   const answer = (r: GradeResult) => {
     setResult(r)
-    onAnswered?.(r.verdict)
+    onAnswered(r.verdict, r.retried ?? false)
   }
   // 答完後把焦點移到「繼續」：收起鍵盤，按 Enter 就去下一題。
   useEffect(() => {
     if (result) next.current?.focus({ preventScroll: true })
   }, [result])
 
-  const props = { contrasts: lesson.contrasts, result, onAnswer: answer }
+  const props = { contrasts: lesson.contrasts, result, onAnswer: answer, practice }
   return (
     <div className="exercise">
       {!practice && <h2 className="instruction">{INSTRUCTION[exercise.type]}</h2>}
-      {prompt && !blocked && (
+      {prompt && !blocked && !(dictation && result) && (
         <div className="listen-stage">
-          {available && <SpeakButtons text={prompt.text} audioFile={audioFile} dictation={dictation} size="large" hideText />}
+          {available && (dictation
+            ? <DictationAudio exercise={exercise} />
+            : <SpeakButtons text={prompt.text} audioFile={audioFile} size="large" hideText />)}
           {hint && <p className="hint" role="status">{hint}</p>}
-          {audioFile && <BackupPlayer src={audioFile} dictation={dictation} />}
+          {audioFile && <BackupPlayer src={audioFile} pace={dictation ? pace : undefined} measured={measured} />}
         </div>
       )}
       {blocked ? <VoiceNotice compact /> : <View exercise={exercise} {...props} />}

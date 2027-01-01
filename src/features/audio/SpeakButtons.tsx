@@ -2,12 +2,12 @@ import { Icon } from '../../ui/Icon.tsx'
 import { playKey, useAudio } from './AudioProvider.tsx'
 import type { AudioRequest } from './source.ts'
 
-type Props = Omit<AudioRequest, 'slow'> & { size?: 'large' | 'small'; hideText?: boolean }
+type Props = Pick<AudioRequest, 'text' | 'audioFile'> & { size?: 'large' | 'small'; hideText?: boolean }
 
 /** 正常和慢速兩個掣。沒有印尼語語音時不顯示，由 VoiceNotice 解釋。 */
-export function SpeakButtons({ text, audioFile, dictation, size = 'small', hideText }: Props) {
+export function SpeakButtons({ text, audioFile, size = 'small', hideText }: Props) {
   const { canPlay, play, playing } = useAudio()
-  const normal = { text, audioFile, dictation }
+  const normal = { text, audioFile }
   if (!canPlay(normal)) return null
   const slow = { ...normal, slow: true }
   const cls = (key: string) => `speak speak-${size}${playing === key ? ' is-playing' : ''}`

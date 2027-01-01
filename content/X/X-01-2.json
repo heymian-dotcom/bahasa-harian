@@ -1,0 +1,273 @@
+{
+  "id": "X-01-2",
+  "unit": "X-01",
+  "title": "-ty、-ic、-ist 點變",
+  "words": [
+    {
+      "id": "aktivitas",
+      "text": "aktivitas",
+      "pos": "名詞",
+      "yue": "活動",
+      "en": "activity",
+      "example": {
+        "id": "Ada banyak aktivitas di kantor pagi ini.",
+        "yue": "今朝公司有好多活動。"
+      }
+    },
+    {
+      "id": "fasilitas",
+      "text": "fasilitas",
+      "pos": "名詞",
+      "yue": "設施",
+      "en": "facility",
+      "example": {
+        "id": "Fasilitas kantor itu baru.",
+        "yue": "嗰間公司啲設施係新嘅。"
+      }
+    },
+    {
+      "id": "prioritas",
+      "text": "prioritas",
+      "pos": "名詞",
+      "yue": "優先嘅嘢",
+      "en": "priority",
+      "example": {
+        "id": "Prioritas saya keluarga.",
+        "yue": "我最優先嘅係屋企人。"
+      }
+    },
+    {
+      "id": "kreativitas",
+      "text": "kreativitas",
+      "pron": "kréativitas",
+      "pos": "名詞",
+      "yue": "創意",
+      "en": "creativity",
+      "example": {
+        "id": "Anak itu punya kreativitas.",
+        "yue": "嗰個細路有創意。"
+      }
+    },
+    {
+      "id": "musik",
+      "text": "musik",
+      "pos": "名詞",
+      "yue": "音樂",
+      "en": "music",
+      "example": {
+        "id": "Musik ini sangat bagus.",
+        "yue": "呢首音樂好好聽。"
+      }
+    },
+    {
+      "id": "politik",
+      "text": "politik",
+      "pos": "名詞",
+      "yue": "政治",
+      "en": "politics",
+      "example": {
+        "id": "Dia jurnalis politik.",
+        "yue": "佢係政治記者。"
+      }
+    },
+    {
+      "id": "publik",
+      "text": "publik",
+      "pos": "名詞",
+      "yue": "公眾；公開",
+      "en": "public",
+      "example": {
+        "id": "Ada diskusi publik malam ini.",
+        "yue": "今晚有個公開討論。"
+      }
+    },
+    {
+      "id": "turis",
+      "text": "turis",
+      "pos": "名詞",
+      "yue": "遊客",
+      "en": "tourist",
+      "example": {
+        "id": "Banyak turis dari Hong Kong di Bali.",
+        "yue": "峇里有好多香港遊客。"
+      }
+    }
+  ],
+  "contrasts": [],
+  "grammar": {
+    "point": "-ty → -tas，-ic → -ik，-ist → -is",
+    "explain": "-ty 多數變成 -tas：activity → aktivitas、priority → prioritas、facility → fasilitas。\n\n-ic 多數變成 -ik：music → musik、public → publik。politics 也是 politik，沒有 s。\n\n-ist 多數變成 -is：tourist → turis、journalist → jurnalis。jurnalis 你早就學過了。\n\n修飾語照樣放在後面：public discussion 是 diskusi publik，不是 publik diskusi。",
+    "focus": "english-bridge",
+    "examples": [
+      {
+        "id": "Itu musik dari Jawa.",
+        "yue": "嗰啲係爪哇音樂。",
+        "gloss": "那／音樂／來自／爪哇"
+      },
+      {
+        "id": "Turis itu dari Australia.",
+        "yue": "嗰個遊客係澳洲嚟嘅。",
+        "gloss": "遊客／那／來自／澳洲"
+      },
+      {
+        "id": "Fasilitas publik di Singapura bagus.",
+        "yue": "新加坡嘅公共設施好好。",
+        "gloss": "設施／公共／在／新加坡／好"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "Rina",
+      "id": "Selamat pagi, Pak. Banyak turis di Bali?",
+      "yue": "早晨，先生。峇里多唔多遊客？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Ya, sangat banyak. Banyak dari Australia.",
+      "yue": "多，好多。好多係澳洲嚟嘅。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Fasilitasnya bagus?",
+      "yue": "嗰度啲設施好唔好？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Bagus, dan musiknya juga bagus.",
+      "yue": "好呀，啲音樂都好好。"
+    },
+    {
+      "speaker": "Rina",
+      "id": "Anda jurnalis politik, Pak?",
+      "yue": "先生，你係政治記者呀？"
+    },
+    {
+      "speaker": "Hasan",
+      "id": "Bukan, saya jurnalis musik.",
+      "yue": "唔係，我係音樂記者。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "X-01-2-x1",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "Saya bukan jurnalis ___.",
+      "yue": "我唔係政治記者。",
+      "options": [
+        "musik",
+        "publik",
+        "politik"
+      ],
+      "answer": "politik"
+    },
+    {
+      "id": "X-01-2-x2",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "Apa ___ Anda?",
+      "yue": "你最優先嘅係乜嘢？（priority）",
+      "answer": "prioritas"
+    },
+    {
+      "id": "X-01-2-x3",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "Banyak ___ di jalan itu.",
+      "yue": "嗰條街好多遊客。（tourist）",
+      "answer": "turis",
+      "accept": [
+        "wisatawan"
+      ]
+    },
+    {
+      "id": "X-01-2-x4",
+      "type": "fill",
+      "focus": "english-bridge",
+      "sentence": "___ anak-anak sangat bagus.",
+      "yue": "啲細路嘅創意好好。（creativity）",
+      "answer": "Kreativitas"
+    },
+    {
+      "id": "X-01-2-x5",
+      "type": "order",
+      "focus": "punya",
+      "yue": "嗰間公司有好多設施。",
+      "tokens": [
+        "kantor",
+        "itu",
+        "punya",
+        "banyak",
+        "fasilitas"
+      ],
+      "answer": "Kantor itu punya banyak fasilitas."
+    },
+    {
+      "id": "X-01-2-x6",
+      "type": "order",
+      "focus": "di",
+      "yue": "屋企有好多活動。",
+      "tokens": [
+        "ada",
+        "banyak",
+        "aktivitas",
+        "di",
+        "rumah"
+      ],
+      "answer": "Ada banyak aktivitas di rumah.",
+      "accept": [
+        "Di rumah ada banyak aktivitas"
+      ]
+    },
+    {
+      "id": "X-01-2-x7",
+      "type": "translate",
+      "focus": "punya",
+      "yue": "嗰個遊客有部新相機。",
+      "answer": "Turis itu punya kamera baru.",
+      "accept": [
+        "Turis itu mempunyai kamera baru",
+        "Wisatawan itu memiliki kamera baru",
+        "Turis itu punya sebuah kamera baru",
+        "Turis itu memiliki kamera baru",
+        "Wisatawan itu punya kamera baru"
+      ]
+    },
+    {
+      "id": "X-01-2-x8",
+      "type": "translate",
+      "focus": "adj-after",
+      "yue": "嗰個係公開討論。",
+      "answer": "Itu diskusi publik.",
+      "accept": [
+        "Itu adalah diskusi publik",
+        "Itu sebuah diskusi publik",
+        "Itu diskusi terbuka"
+      ]
+    },
+    {
+      "id": "X-01-2-x9",
+      "type": "translate",
+      "focus": "noun-sentence",
+      "yue": "我哋最優先嘅係啲細路。",
+      "answer": "Prioritas kami anak-anak.",
+      "accept": [
+        "Prioritas kita anak-anak",
+        "Anak-anak prioritas kami",
+        "Anak-anak prioritas kita",
+        "Prioritas kami adalah anak-anak",
+        "Prioritas kita adalah anak-anak",
+        "Anak-anak adalah prioritas kami",
+        "Anak-anak adalah prioritas kita"
+      ]
+    },
+    {
+      "id": "X-01-2-x10",
+      "type": "speak",
+      "focus": "vowel",
+      "text": "Aktivitas turis di Bali sangat banyak.",
+      "yue": "遊客喺峇里嘅活動好多。"
+    }
+  ]
+}
