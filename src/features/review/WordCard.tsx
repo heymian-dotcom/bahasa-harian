@@ -48,8 +48,7 @@ export function WordCard({ word, indonesianFirst, compare, onRate }: Props) {
       </div>
       {open ? (
         <>
-          {compare && <Lookalikes word={word} />}
-          <WordDetail word={word} />
+          <WordDetail word={word}>{compare && <Lookalikes word={word} />}</WordDetail>
           <div className="ratings push-down">
             {RATINGS.map(([recall, label]) => (
               <button

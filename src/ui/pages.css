@@ -1,12 +1,12 @@
 .page { padding: calc(env(safe-area-inset-top, 0px) + 24px) var(--gutter) calc(96px + var(--safe-bottom)); }
-.page > h1 { margin-bottom: 20px; }
+.page > h1 { margin-bottom: 20px; font-size: 1.75rem; }
 
 .tabs {
   position: fixed; inset: auto 0 0; z-index: 2;
   display: grid; grid-template-columns: repeat(4, 1fr);
   max-width: 560px; margin: 0 auto;
   padding-bottom: var(--safe-bottom);
-  background: var(--surface); border-top: 1px solid var(--line);
+  background: var(--bg);
 }
 .tabs a {
   display: grid; justify-items: center; gap: 2px;
@@ -15,36 +15,63 @@
 }
 .tabs a[aria-current] { color: var(--accent); font-weight: 600; }
 
-/* 今日：動作放在拇指位置。 */
+/* 今日：一塊靛藍，一個掣。其餘都退到後面。 */
 .today {
-  min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; gap: 20px;
+  min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; gap: 12px;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 12px); padding-inline: 12px;
 }
-.update-tools { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-.update-tools .hint { font-size: 0.875rem; }
+.today-hero {
+  flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 32px;
+  min-height: 400px; padding: 28px 24px 24px; border-radius: 28px;
+  color: var(--on-hero); background-color: var(--hero); position: relative; overflow: hidden;
+}
+/* kawung：四瓣一組的蠟染花紋，由上而下淡出。 */
+.today-hero::before {
+  content: ''; position: absolute; inset: 0; background: var(--hero-line);
+  --petal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88'%3E%3Cg fill='%23000'%3E%3Cellipse id='a' cx='22' cy='22' rx='25' ry='12' transform='rotate(45 22 22)'/%3E%3Cellipse cx='66' cy='66' rx='25' ry='12' transform='rotate(45 66 66)'/%3E%3Cellipse cx='66' cy='22' rx='25' ry='12' transform='rotate(-45 66 22)'/%3E%3Cellipse cx='22' cy='66' rx='25' ry='12' transform='rotate(-45 22 66)'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask: var(--petal) right top / 88px; mask: var(--petal) right top / 88px;
+}
+.today-hero::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(200deg, transparent, var(--hero) 62%);
+}
+.today-hero > * { position: relative; z-index: 1; }
+.hello { font-size: clamp(2.6rem, 12vw, 3.4rem); line-height: 1.1; letter-spacing: -0.01em; }
+.hello-yue { margin-top: 6px; font-size: 1.0625rem; }
+.today-plan { display: grid; gap: 4px; }
+.today-plan h1 { font-size: 1.625rem; margin-bottom: 4px; }
+.button-start { margin-top: 20px; min-height: 64px; font-size: 1.25rem; background: #fff; color: #2f3f8f; }
+.today-hero :focus-visible { outline-color: #fff; }
+.practice { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.practice a {
+  display: grid; align-content: center; min-height: 72px; padding: 10px 18px; border-radius: 20px;
+  background: var(--surface); color: var(--ink); line-height: 1.4; text-decoration: none;
+}
+.practice b { font-size: 1.0625rem; font-weight: 600; }
+.practice span { color: var(--muted); font-size: 0.875rem; }
+.update-tools { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.today .update-tools { padding: 4px 12px; }
 .update-tools button { flex: none; }
-.practice-link { gap: 12px; font-size: 1.125rem; }
-.practice-link .icon:last-child { margin-left: auto; }
-.hello { font-size: clamp(2.4rem, 11.5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.01em; }
-.hello-yue { color: var(--muted); font-size: 1.125rem; margin-top: 6px; }
-.today-plan { margin-top: auto; display: grid; gap: 10px; }
-.today-steps li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 1.125rem; }
-.today-steps li:last-child { border-bottom: 1px solid var(--line); }
-.button-start { min-height: 64px; font-size: 1.25rem; }
 
 /* 課程 */
 .course section + section { margin-top: 36px; }
-.level { color: var(--muted); font-size: 1rem; margin-bottom: 8px; }
+.level { border-top: 1px solid var(--line); }
+.level > summary { min-height: 64px; }
+.level > summary span { margin-left: auto; color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.level > :last-child { margin-bottom: 28px; }
+.extra-link { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 56px; padding: 0 12px 0 18px; margin-bottom: 20px; background: var(--surface); border-radius: var(--radius); font-weight: 600; }
 .unit + .unit { margin-top: 28px; }
-.unit h3 { font-size: 1.125rem; margin-bottom: 4px; }
-.unit li + li { border-top: 1px solid var(--line); }
+.unit h3 { font-size: 0.9375rem; font-weight: 400; color: var(--muted); margin-bottom: 2px; }
 .lesson-row {
-  width: 100%; min-height: 64px; padding: 12px 0; text-align: left;
+  width: 100%; min-height: 52px; padding: 8px 0; text-align: left;
   display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center;
 }
 .lesson-title { font-weight: 600; line-height: 1.45; }
 .lesson-point { grid-column: 1; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
 .lesson-status { grid-area: 1 / 2 / span 2; color: var(--muted); font-size: 0.9375rem; }
 .is-done .lesson-status { color: var(--good); }
+.is-done .lesson-point { display: none; }
+.is-done .lesson-title { font-weight: 400; color: var(--muted); }
 .is-next .lesson-status { color: var(--accent); font-weight: 600; }
 
 /* 完成 */
@@ -57,7 +84,7 @@
 /* 查閱 */
 .search-input {
   width: 100%; min-height: 56px; padding: 10px 16px; font-size: 1.1875rem;
-  background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius);
+  background: var(--surface); border: 1.5px solid transparent; border-radius: var(--radius);
 }
 .search-input:focus { outline: none; border-color: var(--accent); }
 .search .hint { margin: 12px 0 4px; }
@@ -73,7 +100,7 @@
 
 /* 進度 */
 .progress section { margin-top: 36px; display: grid; gap: 12px; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); padding: 4px 18px; background: var(--surface); border-radius: var(--radius); }
 .stats div { padding: 14px 0; display: flex; flex-direction: column-reverse; }
 .stats dt { color: var(--muted); font-size: 0.9375rem; }
 .stats dd { font-size: 2rem; line-height: 1.2; font-weight: 600; font-variant-numeric: tabular-nums; }

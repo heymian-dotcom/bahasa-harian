@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { meaningOptions } from '../../lib/dictation.ts'
 import { useLive } from '../../data/useLive.ts'
 import { Player } from '../../ui/Player.tsx'
+import { Setup } from '../../ui/Setup.tsx'
 import { go } from '../../ui/useRoute.ts'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { ExerciseCard } from './ExerciseCard.tsx'
@@ -50,12 +51,11 @@ export function DictationPractice() {
   return (
     <Player progress={list.length ? Math.min(1, (index + 1) / list.length) : 0} onClose={exit}
       onBack={index && prompt ? () => setIndex(index - 1) : undefined}>
-      <Controls settings={settings} onChange={change} />
+      <Controls settings={settings} onChange={change}>
+        {prompt && <Picker list={list} index={index} onPick={setIndex} />}
+      </Controls>
       {prompt ? (
-        <>
-          <Picker list={list} index={index} onPick={setIndex} />
-          <Card key={`${mode}:${prompt.exercise.id}`} list={list} index={index} mode={mode} onNext={() => setIndex(index + 1)} />
-        </>
+        <Card key={`${mode}:${prompt.exercise.id}`} list={list} index={index} mode={mode} onNext={() => setIndex(index + 1)} />
       ) : (
         <Finished settings={settings} empty={list.length === 0} onRestart={() => setIndex(0)} onChange={change} />
       )}
@@ -80,10 +80,11 @@ function Card({ list, index, mode, onNext }: { list: Prompt[]; index: number; mo
 
 type ControlProps = { settings: Settings; onChange: (next: Partial<Settings>) => void }
 
-function Controls({ settings, onChange }: ControlProps) {
+const labelOf = (list: readonly (readonly [string, string])[], value: string) => list.find(([v]) => v === value)?.[1]
+
+function Controls({ settings, onChange, children }: ControlProps & { children: ReactNode }) {
   return (
-    <>
-      <h1 className="practice-title">聽寫練習</h1>
+    <Setup title="聽寫" current={`${labelOf(MODES, settings.mode)}・${labelOf(SCOPES, settings.scope)}`}>
       <div className="segmented segmented-wide" role="group" aria-label="練習方式">
         {MODES.map(([value, label]) => (
           <button key={value} type="button" aria-pressed={settings.mode === value} onClick={() => onChange({ mode: value })}>
@@ -98,7 +99,8 @@ function Controls({ settings, onChange }: ControlProps) {
           </button>
         ))}
       </div>
-    </>
+      {children}
+    </Setup>
   )
 }
 

@@ -76,8 +76,7 @@ function Result({ entry }: { entry: SearchEntry }) {
           {entry.kind === 'word' ? (
             <>
               <SpeakButtons text={entry.word.text} audioFile={entry.word.audioFile} />
-              <Lookalikes word={entry.word} />
-              <WordDetail word={entry.word} />
+              <WordDetail word={entry.word}><Lookalikes word={entry.word} /></WordDetail>
               <p className="hint">出自「{lesson.title}」</p>
             </>
           ) : (

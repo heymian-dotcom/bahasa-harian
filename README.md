@@ -31,9 +31,9 @@ npm run preview    # http://localhost:4173，試離線和安裝要用這個
 3. 若可以設定快取，令 `sw.js` 和 `index.html` 不被長期快取（`Cache-Control: no-cache`），`assets/` 可長期快取。
 4. 用手機打開網址，確認「進度」頁顯示印尼語語音已安裝，再加到主畫面，開飛行模式重開一次。
 
-更新版本：重新 build 和上載。在「今日」按「檢查更新」，如見到「立即更新」就按一下。App 先更新程式，聽寫音檔分批下載，未齊時可以連網練習。按「檢查更新」亦會補下載缺少的音檔。
+更新版本：重新 build 和上載。在「進度」按「檢查更新」，如見到「立即更新」就按一下。App 先更新程式，聽寫音檔分批下載，未齊時可以連網練習。按「檢查更新」亦會補下載缺少的音檔。
 
-聽寫入口在「今日」的「聽寫練習」，也可直接打開 [dictation.html](https://heymian-dotcom.github.io/bahasa-harian/dictation.html)。自選練習有整句、填漏字、揀意思三種做法，可以只做學過的課或做錯的題。結果記在 `meta` 表的 `dictation.stats`，會跟備份匯出，不影響正課或複習排程。
+聽寫入口在「今日」的「聽寫」，也可直接打開 [dictation.html](https://heymian-dotcom.github.io/bahasa-harian/dictation.html)。自選練習有整句、填漏字、揀意思三種做法，可以只做學過的課或做錯的題。結果記在 `meta` 表的 `dictation.stats`，會跟備份匯出，不影響正課或複習排程。
 
 「背單詞」入口亦在「今日」（`#/words`），有詞卡、選擇、串字，範圍可選學過的、常錯、相似詞或全部。記錄在 `meta` 表的 `words.stats`，不影響複習排程。
 

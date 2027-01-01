@@ -3,11 +3,12 @@ import { wordById } from '../../data/content.ts'
 import { useLive } from '../../data/useLive.ts'
 import { afterAnswer, STREAK_TO_CLEAR, type Outcome, type Turn } from '../../lib/drill.ts'
 import { Player } from '../../ui/Player.tsx'
+import { Setup } from '../../ui/Setup.tsx'
 import { go } from '../../ui/useRoute.ts'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { WordCard } from '../review/WordCard.tsx'
 import {
-  countWeak, loadRound, loadSettings, MODES, saveSettings, saveWordResult, SCOPES, type Round, type Settings,
+  countWeak, labelOf, loadRound, loadSettings, MODES, saveSettings, saveWordResult, SCOPES, type Round, type Settings,
 } from './deck.ts'
 import { WordQuiz } from './WordQuiz.tsx'
 
@@ -15,8 +16,8 @@ const exit = () => go('')
 const OUTCOMES = { good: 'right', hard: 'hard', forgot: 'wrong' } as const
 
 /** 背單詞：每輪 10 個詞，答錯的隔幾張再問。不改動正課和複習排程。 */
-export function WordDrill() {
-  const [settings, setSettings] = useState(loadSettings)
+export function WordDrill({ start }: { start: string }) {
+  const [settings, setSettings] = useState(() => loadSettings(start))
   const [round, setRound] = useState<Round & { key: number }>()
   const [queue, setQueue] = useState<Turn[]>([])
   const [answered, setAnswered] = useState(0)
@@ -81,8 +82,7 @@ type ControlProps = { settings: Settings; onChange: (next: Partial<Settings>) =>
 function Controls({ settings, onChange }: ControlProps) {
   const weak = useLive(countWeak)
   return (
-    <>
-      <h1 className="practice-title">背單詞</h1>
+    <Setup title="背單詞" current={`${labelOf(MODES, settings.mode)}・${labelOf(SCOPES, settings.scope)}`}>
       <div className="segmented segmented-wide" role="group" aria-label="練習方式">
         {MODES.map(([value, label]) => (
           <button key={value} type="button" aria-pressed={settings.mode === value} onClick={() => onChange({ mode: value })}>
@@ -97,7 +97,7 @@ function Controls({ settings, onChange }: ControlProps) {
           </button>
         ))}
       </div>
-    </>
+    </Setup>
   )
 }
 

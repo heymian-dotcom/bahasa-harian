@@ -7,6 +7,7 @@ import { useNow } from '../../ui/useNow.ts'
 import { go } from '../../ui/useRoute.ts'
 import { useAudio } from '../audio/AudioProvider.tsx'
 import { VoiceSteps } from '../audio/VoiceSteps.tsx'
+import { UpdateNotice } from '../today/UpdateNotice.tsx'
 import { BackupPanel } from './BackupPanel.tsx'
 
 const extraTotal = extraCourse.flatMap((l) => l.units.flatMap((u) => u.lessons)).length
@@ -67,6 +68,11 @@ export function ProgressPage() {
         <h2>印尼語語音</h2>
         <p>{status === 'ready' ? '已安裝，可以正常播放。' : status === 'loading' ? '正在檢查……' : '這部裝置還未安裝。'}</p>
         {status === 'missing' && <VoiceSteps />}
+      </section>
+
+      <section>
+        <h2>版本</h2>
+        <UpdateNotice />
       </section>
     </div>
   )

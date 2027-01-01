@@ -22,7 +22,7 @@ const PAGES = { course: CoursePage, extra: ExtraPage, search: SearchPage, progre
 export function App() {
   const [head = '', id = ''] = useRoute()
   if (head === 'dictation') return <DictationPractice />
-  if (head === 'words') return <WordDrill />
+  if (head === 'words') return <WordDrill key={id} start={id} />
   if (head === 'session') return <TodaySession />
   const lesson = head === 'lesson' ? lessonById(id) : undefined
   if (lesson) return <LessonPlayer key={lesson.id} lesson={lesson} onExit={() => go(lesson.unit.startsWith('X') ? 'extra' : 'course')} />

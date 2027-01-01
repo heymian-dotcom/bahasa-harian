@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import type { Word } from '../lib/types.ts'
 import { SpeakButtons } from '../features/audio/SpeakButtons.tsx'
 import { Indo } from './Indo.tsx'
@@ -10,15 +11,15 @@ const notes = (w: Word): [string, string | undefined, boolean?][] => [
   ['口語', w.informal, true],
 ]
 
-/** 意思、例句和提示；新詞、複習卡背面、查閱共用。 */
-export function WordDetail({ word }: { word: Word }) {
+/** 意思、例句和提示；新詞、複習卡背面、查閱共用。children 放在意思之後，例如相似詞。 */
+export function WordDetail({ word, children }: { word: Word; children?: ReactNode }) {
   return (
     <>
       <p className="meaning">
         <span>{word.yue}</span>
-        <span className="meaning-en" lang="en">{word.en}</span>
-        <span className="pos">{word.pos}</span>
+        <span className="meaning-en"><span lang="en">{word.en}</span>・{word.pos}</span>
       </p>
+      {children}
       <div className="example">
         <Indo text={word.example.id} />
         <SpeakButtons text={word.example.id} audioFile={word.example.audioFile} />

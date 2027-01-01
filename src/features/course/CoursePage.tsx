@@ -14,8 +14,8 @@ const LABEL = { done: '已完成', started: '未做完', new: '' } as const
 export function CoursePage() {
   return (
     <CourseList title="課程" levels={mainCourse} suggestNext>
-      <button type="button" className="notice notice-link" onClick={() => go('extra')}>
-        專題加強：英文變印尼文、華人食物、口語和視像訪問，想學就揀。
+      <button type="button" className="extra-link" onClick={() => go('extra')}>
+        <span>專題加強</span><Icon name="next" />
       </button>
     </CourseList>
   )
@@ -41,13 +41,15 @@ function CourseList({ title, levels, suggestNext = false, children }: Props) {
     ? levels.flatMap((l) => l.units.flatMap((u) => u.lessons)).find((l) => !isDone(l.id))?.id
     : undefined
 
+  // 只展開正在學的一級，其餘收起。
+  const current = levels.find((l) => l.units.some((u) => u.lessons.some((x) => x.id === nextId)))
+
   return (
     <div className="page course">
       <h1>{title}</h1>
       {children}
       {levels.map((level) => (
-        <section key={level.id}>
-          {!level.extra && <h2 className="level">{level.title}</h2>}
+        <Level key={level.id} level={level} open={level.extra || level === current} isDone={isDone}>
           {level.units.map((unit) => (
             <div key={unit.id} className="unit">
               {(level.extra || level.units.length > 1) && <h3>{unit.title}</h3>}
@@ -77,8 +79,24 @@ function CourseList({ title, levels, suggestNext = false, children }: Props) {
               </ul>
             </div>
           ))}
-        </section>
+        </Level>
       ))}
     </div>
+  )
+}
+
+type LevelProps = { level: CourseLevel; open: boolean; isDone: (id: string) => boolean; children: ReactNode }
+
+function Level({ level, open, isDone, children }: LevelProps) {
+  if (level.extra) return <section>{children}</section>
+  const all = level.units.flatMap((u) => u.lessons)
+  return (
+    <details className="level" open={open}>
+      <summary>
+        <h2>{level.title}</h2>
+        <span>{all.filter((l) => isDone(l.id)).length}／{all.length}</span>
+      </summary>
+      {children}
+    </details>
   )
 }

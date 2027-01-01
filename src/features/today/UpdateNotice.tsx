@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { checkForUpdate, snapshot, subscribe } from './updates.ts'
 
+/** 版本和聽寫音檔的狀態，放在「進度」。 */
 export function UpdateNotice() {
   const { phase, audio } = useSyncExternalStore(subscribe, snapshot)
   const busy = phase === 'checking' || phase === 'installing'
@@ -25,4 +26,10 @@ export function UpdateNotice() {
       </button>
     </div>
   )
+}
+
+/** 「今日」只在有新版本時才提示。 */
+export function UpdateBanner() {
+  const { phase } = useSyncExternalStore(subscribe, snapshot)
+  return phase === 'waiting' ? <UpdateNotice /> : null
 }

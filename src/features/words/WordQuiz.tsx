@@ -62,8 +62,7 @@ export function WordQuiz({ word, spell, indonesianFirst, onDone }: Props) {
       {answer && (
         <>
           <Result word={word} answer={answer} />
-          <Lookalikes word={word} first={answer.other?.id} />
-          <WordDetail word={word} />
+          <WordDetail word={word}><Lookalikes word={word} first={answer.other?.id} /></WordDetail>
           <button ref={next} type="button" className="button button-wide push-down" onClick={() => onDone(answer.outcome)}>
             繼續
           </button>

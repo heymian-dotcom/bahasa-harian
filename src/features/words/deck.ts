@@ -13,10 +13,14 @@ export type Mode = (typeof MODES)[number][0]
 export type Scope = (typeof SCOPES)[number][0]
 export type Settings = { mode: Mode; scope: Scope }
 
+export const labelOf = (list: readonly (readonly [string, string])[], value: string) =>
+  list.find(([v]) => v === value)?.[1] ?? ''
+
 const ROUND = 10
 const SETTINGS = 'words.settings'
 
-export function loadSettings(): Settings {
+/** start：由「今日」的「常錯的詞」或「相似詞」直接進入；「背單詞」就只記住學過的或全部。 */
+export function loadSettings(start: string): Settings {
   let saved = ''
   try {
     saved = localStorage.getItem(SETTINGS) ?? ''
@@ -24,7 +28,7 @@ export function loadSettings(): Settings {
   const [mode, scope] = saved.split(',')
   return {
     mode: MODES.find(([m]) => m === mode)?.[0] ?? 'card',
-    scope: SCOPES.find(([s]) => s === scope)?.[0] ?? 'learned',
+    scope: SCOPES.find(([s]) => s === start)?.[0] ?? (scope === 'all' ? 'all' : 'learned'),
   }
 }
 export function saveSettings({ mode, scope }: Settings) {
